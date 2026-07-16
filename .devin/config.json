@@ -1,0 +1,23 @@
+{
+  "$comment": "Project-level Devin config scaffolded by new-project-init (2026-07-15). Shared with teammates — keep secrets out; user-level overrides live in ~/.config/devin/config.json.",
+  "permissions": {
+    "allow": [
+      "Read(**)",
+      "Exec(git status)",
+      "Exec(git diff*)",
+      "Exec(git log*)",
+      "Exec(ls*)",
+      "Exec(rg*)",
+      "Exec(cat memories/*)"
+    ],
+    "deny": [
+      "Read(.env*)",
+      "Read(**/secrets/**)"
+    ]
+  },
+  "read_config_from": {
+    "claude": true,
+    "windsurf": true
+  },
+  "mcpServers": {}
+}

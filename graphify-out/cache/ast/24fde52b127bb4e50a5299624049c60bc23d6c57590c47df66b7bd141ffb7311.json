@@ -1,0 +1,252 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_config_registryutils_ts",
+      "label": "registryUtils.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "config_registryutils_basemodel",
+      "label": "BaseModel",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "config_registryutils_baseprovider",
+      "label": "BaseProvider",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "config_registryutils_registrymodelindexcache",
+      "label": "registryModelIndexCache",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "config_registryutils_getregistrymodelindex",
+      "label": "getRegistryModelIndex()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "config_registryutils_parsemodelfromregistry",
+      "label": "parseModelFromRegistry()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L52"
+    },
+    {
+      "id": "config_registryutils_getallmodelsfromregistry",
+      "label": "getAllModelsFromRegistry()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L82"
+    },
+    {
+      "id": "config_registryutils_buildauthheaders",
+      "label": "buildAuthHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L113"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_registryutils_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_registryutils_ts",
+      "target": "config_registryutils_basemodel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_registryutils_ts",
+      "target": "config_registryutils_baseprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_registryutils_ts",
+      "target": "config_registryutils_registrymodelindexcache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_registryutils_ts",
+      "target": "config_registryutils_getregistrymodelindex",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_registryutils_ts",
+      "target": "config_registryutils_parsemodelfromregistry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_registryutils_ts",
+      "target": "config_registryutils_getallmodelsfromregistry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_registryutils_ts",
+      "target": "config_registryutils_buildauthheaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "config_registryutils_parsemodelfromregistry",
+      "target": "config_registryutils_getregistrymodelindex",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L70",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "config_registryutils_getregistrymodelindex",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "config_registryutils_getregistrymodelindex",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "config_registryutils_getregistrymodelindex",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "config_registryutils_getregistrymodelindex",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "config_registryutils_getregistrymodelindex",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "config_registryutils_parsemodelfromregistry",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "config_registryutils_parsemodelfromregistry",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "config_registryutils_parsemodelfromregistry",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "config_registryutils_parsemodelfromregistry",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "config_registryutils_parsemodelfromregistry",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "config_registryutils_parsemodelfromregistry",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "config_registryutils_getallmodelsfromregistry",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "config_registryutils_getallmodelsfromregistry",
+      "callee": "extra",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "config_registryutils_getallmodelsfromregistry",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "config_registryutils_getallmodelsfromregistry",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\registryUtils.ts",
+      "source_location": "L96"
+    }
+  ]
+}

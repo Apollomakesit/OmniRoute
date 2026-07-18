@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_services_cliinstallfallback_ts",
+      "label": "cliInstallFallback.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\cliInstallFallback.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_cliinstallfallback_notinstalledresult",
+      "label": "NotInstalledResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\cliInstallFallback.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "services_cliinstallfallback_settingsfallbackresult",
+      "label": "SettingsFallbackResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\cliInstallFallback.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "services_cliinstallfallback_withsettingsfallback",
+      "label": "withSettingsFallback()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\cliInstallFallback.ts",
+      "source_location": "L53"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_cliinstallfallback_ts",
+      "target": "fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\cliInstallFallback.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_cliinstallfallback_ts",
+      "target": "services_cliinstallfallback_notinstalledresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\cliInstallFallback.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_cliinstallfallback_ts",
+      "target": "services_cliinstallfallback_settingsfallbackresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\cliInstallFallback.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_cliinstallfallback_ts",
+      "target": "services_cliinstallfallback_withsettingsfallback",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\cliInstallFallback.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_cliinstallfallback_withsettingsfallback",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\cliInstallFallback.ts",
+      "source_location": "L58"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_integration_resilience_chaos_test_ts",
+      "label": "resilience-chaos.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "integration_resilience_chaos_test_breaker",
+      "label": "breaker",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "integration_resilience_chaos_test_decision",
+      "label": "decision",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L60"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_integration_resilience_chaos_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_resilience_chaos_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_resilience_chaos_test_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_circuitbreaker_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_resilience_chaos_test_ts",
+      "target": "utils_circuitbreaker_getcircuitbreaker",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_resilience_chaos_test_ts",
+      "target": "utils_circuitbreaker_resetallcircuitbreakers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_resilience_chaos_test_ts",
+      "target": "utils_circuitbreaker_state",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_resilience_chaos_test_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_accountfallback_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_resilience_chaos_test_ts",
+      "target": "services_accountfallback_checkfallbackerror",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_resilience_chaos_test_ts",
+      "target": "e_github_repos_omniroute_tests_helpers_faultyupstream_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_resilience_chaos_test_ts",
+      "target": "helpers_faultyupstream_startfaultyupstream",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_resilience_chaos_test_ts",
+      "target": "helpers_faultyupstream_faultyupstream",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_resilience_chaos_test_ts",
+      "target": "integration_resilience_chaos_test_breaker",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_resilience_chaos_test_ts",
+      "target": "integration_resilience_chaos_test_breaker",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_resilience_chaos_test_ts",
+      "target": "integration_resilience_chaos_test_decision",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\resilience-chaos.test.ts",
+      "source_location": "L60",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

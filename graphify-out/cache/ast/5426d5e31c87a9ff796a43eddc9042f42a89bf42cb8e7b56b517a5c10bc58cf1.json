@@ -1,0 +1,282 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_base_headers_ts",
+      "label": "headers.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "base_headers_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "base_headers_mergeupstreamextraheaders",
+      "label": "mergeUpstreamExtraHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "base_headers_getcustomuseragent",
+      "label": "getCustomUserAgent()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "base_headers_setuseragentheader",
+      "label": "setUserAgentHeader()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "base_headers_applyconfigureduseragent",
+      "label": "applyConfiguredUserAgent()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "base_headers_isopenaicompatibleendpoint",
+      "label": "isOpenAICompatibleEndpoint()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L54"
+    },
+    {
+      "id": "base_headers_stripstainlessheadersforopenaicompat",
+      "label": "stripStainlessHeadersForOpenAICompat()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L67"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_base_headers_ts",
+      "target": "base_headers_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_base_headers_ts",
+      "target": "base_headers_mergeupstreamextraheaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_base_headers_ts",
+      "target": "base_headers_getcustomuseragent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_base_headers_ts",
+      "target": "base_headers_setuseragentheader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_base_headers_ts",
+      "target": "base_headers_applyconfigureduseragent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_base_headers_ts",
+      "target": "base_headers_isopenaicompatibleendpoint",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_base_headers_ts",
+      "target": "base_headers_stripstainlessheadersforopenaicompat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "base_headers_mergeupstreamextraheaders",
+      "target": "base_headers_setuseragentheader",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "base_headers_applyconfigureduseragent",
+      "target": "base_headers_getcustomuseragent",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "base_headers_applyconfigureduseragent",
+      "target": "base_headers_setuseragentheader",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "base_headers_stripstainlessheadersforopenaicompat",
+      "target": "base_headers_isopenaicompatibleendpoint",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "base_headers_stripstainlessheadersforopenaicompat",
+      "target": "base_headers_setuseragentheader",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L89",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "base_headers_mergeupstreamextraheaders",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "base_headers_mergeupstreamextraheaders",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "base_headers_getcustomuseragent",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "base_headers_isopenaicompatibleendpoint",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "base_headers_isopenaicompatibleendpoint",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "base_headers_isopenaicompatibleendpoint",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "base_headers_stripstainlessheadersforopenaicompat",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "base_headers_stripstainlessheadersforopenaicompat",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "base_headers_stripstainlessheadersforopenaicompat",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "base_headers_stripstainlessheadersforopenaicompat",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "base_headers_stripstainlessheadersforopenaicompat",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "base_headers_stripstainlessheadersforopenaicompat",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "base_headers_stripstainlessheadersforopenaicompat",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "base_headers_stripstainlessheadersforopenaicompat",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "base_headers_stripstainlessheadersforopenaicompat",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\base\\headers.ts",
+      "source_location": "L87"
+    }
+  ]
+}

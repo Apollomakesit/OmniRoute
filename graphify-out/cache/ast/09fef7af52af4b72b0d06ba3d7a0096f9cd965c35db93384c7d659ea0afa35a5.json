@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_helpers_faultyupstream_ts",
+      "label": "faultyUpstream.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\faultyUpstream.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "helpers_faultyupstream_faultmode",
+      "label": "FaultMode",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\faultyUpstream.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "helpers_faultyupstream_faultyupstream",
+      "label": "FaultyUpstream",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\faultyUpstream.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "helpers_faultyupstream_startfaultyupstream",
+      "label": "startFaultyUpstream()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\faultyUpstream.ts",
+      "source_location": "L18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_faultyupstream_ts",
+      "target": "node_http",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\faultyUpstream.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_faultyupstream_ts",
+      "target": "node_net",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\faultyUpstream.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_faultyupstream_ts",
+      "target": "helpers_faultyupstream_faultmode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\faultyUpstream.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_faultyupstream_ts",
+      "target": "helpers_faultyupstream_faultyupstream",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\faultyUpstream.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_faultyupstream_ts",
+      "target": "helpers_faultyupstream_startfaultyupstream",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\faultyUpstream.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "helpers_faultyupstream_startfaultyupstream",
+      "callee": "createServer",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\faultyUpstream.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "helpers_faultyupstream_startfaultyupstream",
+      "callee": "address",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\faultyUpstream.ts",
+      "source_location": "L58"
+    }
+  ]
+}

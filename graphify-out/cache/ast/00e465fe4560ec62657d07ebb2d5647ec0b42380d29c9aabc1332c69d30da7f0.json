@@ -1,0 +1,153 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_vscode_token_combos_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "combos_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_vscode_token_combos_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_combos_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_vscode_token_combos_route_ts",
+      "target": "db_combos_getcombos",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_vscode_token_combos_route_ts",
+      "target": "e_github_repos_omniroute_src_app_api_v1_combos_projectcombo_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_vscode_token_combos_route_ts",
+      "target": "combos_projectcombo_projectcombo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_vscode_token_combos_route_ts",
+      "target": "combos_projectcombo_publiccombo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_vscode_token_combos_route_ts",
+      "target": "combos_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "combos_route_get",
+      "target": "e_github_repos_omniroute_src_app_api_v1_vscode_token_route_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "combos_route_get",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "combos_route_get",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "combos_route_get",
+      "callee": "parentGET",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "combos_route_get",
+      "callee": "getCombos",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "combos_route_get",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "combos_route_get",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "combos_route_get",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "combos_route_get",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "combos_route_get",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\combos\\route.ts",
+      "source_location": "L37"
+    }
+  ]
+}

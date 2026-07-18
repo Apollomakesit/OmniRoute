@@ -1,0 +1,621 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "label": "visionBridgeRouter.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "guardrails_visionbridgerouter_visionmodelcandidate",
+      "label": "VisionModelCandidate",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "guardrails_visionbridgerouter_latencyrecord",
+      "label": "LatencyRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "guardrails_visionbridgerouter_visionbridgerouterconfig",
+      "label": "VisionBridgeRouterConfig",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "guardrails_visionbridgerouter_default_router_config",
+      "label": "DEFAULT_ROUTER_CONFIG",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "guardrails_visionbridgerouter_latencystore",
+      "label": "latencyStore",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L46"
+    },
+    {
+      "id": "guardrails_visionbridgerouter_selectioncache",
+      "label": "selectionCache",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "guardrails_visionbridgerouter_recordlatency",
+      "label": "recordLatency()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L52"
+    },
+    {
+      "id": "guardrails_visionbridgerouter_calculateaveragelatency",
+      "label": "calculateAverageLatency()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L72"
+    },
+    {
+      "id": "guardrails_visionbridgerouter_calculatesuccessrate",
+      "label": "calculateSuccessRate()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L88"
+    },
+    {
+      "id": "guardrails_visionbridgerouter_getvisioncapablemodels",
+      "label": "getVisionCapableModels()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L100"
+    },
+    {
+      "id": "guardrails_visionbridgerouter_selectbestmodel",
+      "label": "selectBestModel()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L141"
+    },
+    {
+      "id": "guardrails_visionbridgerouter_getbestvisionmodel",
+      "label": "getBestVisionModel()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L175"
+    },
+    {
+      "id": "guardrails_visionbridgerouter_getfallbackmodels",
+      "label": "getFallbackModels()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L218"
+    },
+    {
+      "id": "guardrails_visionbridgerouter_clearselectioncache",
+      "label": "clearSelectionCache()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L246"
+    },
+    {
+      "id": "guardrails_visionbridgerouter_getlatencystats",
+      "label": "getLatencyStats()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L253"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "e_github_repos_omniroute_src_lib_modelcapabilities_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "lib_modelcapabilities_getresolvedmodelcapabilities",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_providermodels_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "config_providermodels_provider_models",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "config_providermodels_provider_id_to_alias",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "guardrails_visionbridgerouter_visionmodelcandidate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "guardrails_visionbridgerouter_latencyrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "guardrails_visionbridgerouter_visionbridgerouterconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "guardrails_visionbridgerouter_default_router_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "guardrails_visionbridgerouter_latencystore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "guardrails_visionbridgerouter_selectioncache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "guardrails_visionbridgerouter_recordlatency",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "guardrails_visionbridgerouter_calculateaveragelatency",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "guardrails_visionbridgerouter_calculatesuccessrate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "guardrails_visionbridgerouter_getvisioncapablemodels",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "guardrails_visionbridgerouter_selectbestmodel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L141",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "guardrails_visionbridgerouter_getbestvisionmodel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L175",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "guardrails_visionbridgerouter_getfallbackmodels",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L218",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "guardrails_visionbridgerouter_clearselectioncache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L246",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_guardrails_visionbridgerouter_ts",
+      "target": "guardrails_visionbridgerouter_getlatencystats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L253",
+      "weight": 1.0
+    },
+    {
+      "source": "guardrails_visionbridgerouter_getvisioncapablemodels",
+      "target": "guardrails_visionbridgerouter_calculateaveragelatency",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L127",
+      "weight": 1.0
+    },
+    {
+      "source": "guardrails_visionbridgerouter_getvisioncapablemodels",
+      "target": "guardrails_visionbridgerouter_calculatesuccessrate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L129",
+      "weight": 1.0
+    },
+    {
+      "source": "guardrails_visionbridgerouter_getbestvisionmodel",
+      "target": "guardrails_visionbridgerouter_getvisioncapablemodels",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L196",
+      "weight": 1.0
+    },
+    {
+      "source": "guardrails_visionbridgerouter_getbestvisionmodel",
+      "target": "guardrails_visionbridgerouter_selectbestmodel",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L199",
+      "weight": 1.0
+    },
+    {
+      "source": "guardrails_visionbridgerouter_getfallbackmodels",
+      "target": "guardrails_visionbridgerouter_getvisioncapablemodels",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L223",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "guardrails_visionbridgerouter_recordlatency",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_recordlatency",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_recordlatency",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_recordlatency",
+      "callee": "splice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_recordlatency",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_calculateaveragelatency",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_calculateaveragelatency",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_calculateaveragelatency",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_calculateaveragelatency",
+      "callee": "reduce",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_calculatesuccessrate",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_calculatesuccessrate",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_calculatesuccessrate",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getvisioncapablemodels",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getvisioncapablemodels",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getvisioncapablemodels",
+      "callee": "getResolvedModelCapabilities",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getvisioncapablemodels",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getvisioncapablemodels",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_selectbestmodel",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L145"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_selectbestmodel",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_selectbestmodel",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L166"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getbestvisionmodel",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L188"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getbestvisionmodel",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L188"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getbestvisionmodel",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L190"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getbestvisionmodel",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L191"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getbestvisionmodel",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L207"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getbestvisionmodel",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L209"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getfallbackmodels",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L225"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getfallbackmodels",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L233"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getfallbackmodels",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L238"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getfallbackmodels",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L240"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getfallbackmodels",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L240"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_clearselectioncache",
+      "callee": "clear",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L247"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getlatencystats",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L256"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getlatencystats",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L257"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getlatencystats",
+      "callee": "reduce",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L260"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getlatencystats",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L261"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getlatencystats",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L264"
+    },
+    {
+      "caller_nid": "guardrails_visionbridgerouter_getlatencystats",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\guardrails\\visionBridgeRouter.ts",
+      "source_location": "L266"
+    }
+  ]
+}

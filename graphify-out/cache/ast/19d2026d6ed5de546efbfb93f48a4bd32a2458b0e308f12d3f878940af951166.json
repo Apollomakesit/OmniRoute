@@ -1,0 +1,193 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_maskemail_ts",
+      "label": "maskEmail.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_maskemail_maskemail",
+      "label": "maskEmail()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "utils_maskemail_maskemaillikevalue",
+      "label": "maskEmailLikeValue()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "utils_maskemail_pickmaskeddisplayvalue",
+      "label": "pickMaskedDisplayValue()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L49"
+    },
+    {
+      "id": "utils_maskemail_pickdisplayvalue",
+      "label": "pickDisplayValue()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L65"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_maskemail_ts",
+      "target": "utils_maskemail_maskemail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_maskemail_ts",
+      "target": "utils_maskemail_maskemaillikevalue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_maskemail_ts",
+      "target": "utils_maskemail_pickmaskeddisplayvalue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_maskemail_ts",
+      "target": "utils_maskemail_pickdisplayvalue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_maskemail_maskemaillikevalue",
+      "target": "utils_maskemail_maskemail",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_maskemail_pickmaskeddisplayvalue",
+      "target": "utils_maskemail_maskemaillikevalue",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_maskemail_pickdisplayvalue",
+      "target": "utils_maskemail_pickmaskeddisplayvalue",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L76",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_maskemail_maskemail",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "utils_maskemail_maskemail",
+      "callee": "lastIndexOf",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "utils_maskemail_maskemail",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "utils_maskemail_maskemail",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "utils_maskemail_maskemail",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "utils_maskemail_maskemail",
+      "callee": "repeat",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "utils_maskemail_maskemail",
+      "callee": "repeat",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "utils_maskemail_maskemail",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "utils_maskemail_maskemaillikevalue",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "utils_maskemail_maskemaillikevalue",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "utils_maskemail_pickdisplayvalue",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "utils_maskemail_pickdisplayvalue",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\maskEmail.ts",
+      "source_location": "L72"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_api_commands_telemetry_mjs",
+      "label": "telemetry.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\api-commands\\telemetry.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "api_commands_telemetry_register_telemetry",
+      "label": "register_telemetry()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\api-commands\\telemetry.mjs",
+      "source_location": "L6"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_api_commands_telemetry_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_api_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\api-commands\\telemetry.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_api_commands_telemetry_mjs",
+      "target": "cli_api_apifetch",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\api-commands\\telemetry.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_api_commands_telemetry_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_output_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\api-commands\\telemetry.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_api_commands_telemetry_mjs",
+      "target": "cli_output_emit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\api-commands\\telemetry.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_api_commands_telemetry_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\api-commands\\telemetry.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_api_commands_telemetry_mjs",
+      "target": "api_commands_telemetry_register_telemetry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\api-commands\\telemetry.mjs",
+      "source_location": "L6",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "api_commands_telemetry_register_telemetry",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\api-commands\\telemetry.mjs",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "api_commands_telemetry_register_telemetry",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\api-commands\\telemetry.mjs",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "api_commands_telemetry_register_telemetry",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\api-commands\\telemetry.mjs",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "api_commands_telemetry_register_telemetry",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\api-commands\\telemetry.mjs",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "api_commands_telemetry_register_telemetry",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\api-commands\\telemetry.mjs",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "api_commands_telemetry_register_telemetry",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\api-commands\\telemetry.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "api_commands_telemetry_register_telemetry",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\api-commands\\telemetry.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "api_commands_telemetry_register_telemetry",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\api-commands\\telemetry.mjs",
+      "source_location": "L17"
+    }
+  ]
+}

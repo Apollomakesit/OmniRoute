@@ -1,0 +1,134 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_rate_limit_queue_timeout_message_4165_test_ts",
+      "label": "rate-limit-queue-timeout-message-4165.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\rate-limit-queue-timeout-message-4165.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_rate_limit_queue_timeout_message_4165_test_test_data_dir",
+      "label": "TEST_DATA_DIR",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\rate-limit-queue-timeout-message-4165.test.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "unit_rate_limit_queue_timeout_message_4165_test_wait",
+      "label": "wait()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\rate-limit-queue-timeout-message-4165.test.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "unit_rate_limit_queue_timeout_message_4165_test_triggerqueuetimeout",
+      "label": "triggerQueueTimeout()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\rate-limit-queue-timeout-message-4165.test.ts",
+      "source_location": "L46"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_rate_limit_queue_timeout_message_4165_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\rate-limit-queue-timeout-message-4165.test.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_rate_limit_queue_timeout_message_4165_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\rate-limit-queue-timeout-message-4165.test.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_rate_limit_queue_timeout_message_4165_test_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\rate-limit-queue-timeout-message-4165.test.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_rate_limit_queue_timeout_message_4165_test_ts",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\rate-limit-queue-timeout-message-4165.test.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_rate_limit_queue_timeout_message_4165_test_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\rate-limit-queue-timeout-message-4165.test.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_rate_limit_queue_timeout_message_4165_test_ts",
+      "target": "unit_rate_limit_queue_timeout_message_4165_test_test_data_dir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\rate-limit-queue-timeout-message-4165.test.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_rate_limit_queue_timeout_message_4165_test_ts",
+      "target": "unit_rate_limit_queue_timeout_message_4165_test_wait",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\rate-limit-queue-timeout-message-4165.test.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_rate_limit_queue_timeout_message_4165_test_ts",
+      "target": "unit_rate_limit_queue_timeout_message_4165_test_triggerqueuetimeout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\rate-limit-queue-timeout-message-4165.test.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_rate_limit_queue_timeout_message_4165_test_triggerqueuetimeout",
+      "callee": "applyRequestQueueSettings",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\rate-limit-queue-timeout-message-4165.test.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "unit_rate_limit_queue_timeout_message_4165_test_triggerqueuetimeout",
+      "callee": "enableRateLimitProtection",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\rate-limit-queue-timeout-message-4165.test.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "unit_rate_limit_queue_timeout_message_4165_test_triggerqueuetimeout",
+      "callee": "withRateLimit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\rate-limit-queue-timeout-message-4165.test.ts",
+      "source_location": "L57"
+    }
+  ]
+}

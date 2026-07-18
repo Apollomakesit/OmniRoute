@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_targets_trae_ts",
+      "label": "trae.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\targets\\trae.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "targets_trae_trae_target",
+      "label": "TRAE_TARGET",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\targets\\trae.ts",
+      "source_location": "L12"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_targets_trae_ts",
+      "target": "e_github_repos_omniroute_src_mitm_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\targets\\trae.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_targets_trae_ts",
+      "target": "mitm_types_mitmtarget",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\targets\\trae.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_targets_trae_ts",
+      "target": "targets_trae_trae_target",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\targets\\trae.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_usage_flatrateproviders_ts",
+      "label": "flatRateProviders.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\flatRateProviders.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "usage_flatrateproviders_flat_rate_subscription_provider_ids",
+      "label": "FLAT_RATE_SUBSCRIPTION_PROVIDER_IDS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\flatRateProviders.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "usage_flatrateproviders_isflatrateprovider",
+      "label": "isFlatRateProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\flatRateProviders.ts",
+      "source_location": "L53"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_flatrateproviders_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_providers_web_cookie_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\flatRateProviders.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_flatrateproviders_ts",
+      "target": "providers_web_cookie_web_cookie_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\flatRateProviders.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_flatrateproviders_ts",
+      "target": "usage_flatrateproviders_flat_rate_subscription_provider_ids",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\flatRateProviders.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_flatrateproviders_ts",
+      "target": "usage_flatrateproviders_isflatrateprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\flatRateProviders.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "usage_flatrateproviders_isflatrateprovider",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\flatRateProviders.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "usage_flatrateproviders_isflatrateprovider",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\flatRateProviders.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "usage_flatrateproviders_isflatrateprovider",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\flatRateProviders.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "usage_flatrateproviders_isflatrateprovider",
+      "callee": "call",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\flatRateProviders.ts",
+      "source_location": "L58"
+    }
+  ]
+}

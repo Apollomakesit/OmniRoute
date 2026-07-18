@@ -1,0 +1,473 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "label": "chatgptImageCache.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_chatgptimagecache_cachedimage",
+      "label": "CachedImage",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "services_chatgptimagecache_cache",
+      "label": "cache",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "services_chatgptimagecache_configuredmaxbytes",
+      "label": "configuredMaxBytes()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L43"
+    },
+    {
+      "id": "services_chatgptimagecache_chatgptimageconversationcontext",
+      "label": "ChatGptImageConversationContext",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L49"
+    },
+    {
+      "id": "services_chatgptimagecache_deleteentry",
+      "label": "deleteEntry()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L54"
+    },
+    {
+      "id": "services_chatgptimagecache_evictexpired",
+      "label": "evictExpired()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L61"
+    },
+    {
+      "id": "services_chatgptimagecache_evictuntilwithinlimits",
+      "label": "evictUntilWithinLimits()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L67"
+    },
+    {
+      "id": "services_chatgptimagecache_storechatgptimage",
+      "label": "storeChatGptImage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L77"
+    },
+    {
+      "id": "services_chatgptimagecache_getchatgptimage",
+      "label": "getChatGptImage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L98"
+    },
+    {
+      "id": "services_chatgptimagecache_getchatgptimageconversationcontext",
+      "label": "getChatGptImageConversationContext()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L109"
+    },
+    {
+      "id": "services_chatgptimagecache_findchatgptimagebysha256",
+      "label": "findChatGptImageBySha256()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L122"
+    },
+    {
+      "id": "services_chatgptimagecache_resetchatgptimagecachefortesting",
+      "label": "__resetChatGptImageCacheForTesting()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L135"
+    },
+    {
+      "id": "services_chatgptimagecache_getchatgptimagecachebytesfortesting",
+      "label": "__getChatGptImageCacheBytesForTesting()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L141"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "target": "services_chatgptimagecache_cachedimage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "target": "services_chatgptimagecache_cache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "target": "services_chatgptimagecache_configuredmaxbytes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "target": "services_chatgptimagecache_chatgptimageconversationcontext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "target": "services_chatgptimagecache_deleteentry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "target": "services_chatgptimagecache_evictexpired",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "target": "services_chatgptimagecache_evictuntilwithinlimits",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "target": "services_chatgptimagecache_storechatgptimage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "target": "services_chatgptimagecache_getchatgptimage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "target": "services_chatgptimagecache_getchatgptimageconversationcontext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L109",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "target": "services_chatgptimagecache_findchatgptimagebysha256",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "target": "services_chatgptimagecache_resetchatgptimagecachefortesting",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L135",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "target": "services_chatgptimagecache_getchatgptimagecachebytesfortesting",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L141",
+      "weight": 1.0
+    },
+    {
+      "source": "services_chatgptimagecache_evictexpired",
+      "target": "services_chatgptimagecache_deleteentry",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "services_chatgptimagecache_evictuntilwithinlimits",
+      "target": "services_chatgptimagecache_deleteentry",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "services_chatgptimagecache_storechatgptimage",
+      "target": "services_chatgptimagecache_evictexpired",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "services_chatgptimagecache_storechatgptimage",
+      "target": "services_chatgptimagecache_evictuntilwithinlimits",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "services_chatgptimagecache_storechatgptimage",
+      "target": "services_chatgptimagecache_configuredmaxbytes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "services_chatgptimagecache_getchatgptimage",
+      "target": "services_chatgptimagecache_evictexpired",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "services_chatgptimagecache_getchatgptimage",
+      "target": "services_chatgptimagecache_deleteentry",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "services_chatgptimagecache_getchatgptimageconversationcontext",
+      "target": "services_chatgptimagecache_getchatgptimage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "services_chatgptimagecache_findchatgptimagebysha256",
+      "target": "services_chatgptimagecache_evictexpired",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "services_chatgptimagecache_findchatgptimagebysha256",
+      "target": "services_chatgptimagecache_deleteentry",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L128",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_chatgptimagecache_configuredmaxbytes",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_configuredmaxbytes",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_configuredmaxbytes",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_deleteentry",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_deleteentry",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_evictuntilwithinlimits",
+      "callee": "next",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_evictuntilwithinlimits",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_storechatgptimage",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_storechatgptimage",
+      "callee": "randomUUID",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_storechatgptimage",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_storechatgptimage",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_storechatgptimage",
+      "callee": "createHash",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_storechatgptimage",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_storechatgptimage",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_getchatgptimage",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_getchatgptimage",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_findchatgptimagebysha256",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_findchatgptimagebysha256",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_findchatgptimagebysha256",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "services_chatgptimagecache_resetchatgptimagecachefortesting",
+      "callee": "clear",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\chatgptImageCache.ts",
+      "source_location": "L136"
+    }
+  ]
+}

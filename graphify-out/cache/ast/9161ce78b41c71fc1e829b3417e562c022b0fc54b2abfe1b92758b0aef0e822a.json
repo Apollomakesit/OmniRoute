@@ -1,0 +1,201 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_casemapping_ts",
+      "label": "caseMapping.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_casemapping_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "db_casemapping_tosnakecase",
+      "label": "toSnakeCase()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "db_casemapping_tocamelcase",
+      "label": "toCamelCase()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "db_casemapping_objtosnake",
+      "label": "objToSnake()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "db_casemapping_rowtocamel",
+      "label": "rowToCamel()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "db_casemapping_cleannulls",
+      "label": "cleanNulls()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L72"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_casemapping_ts",
+      "target": "db_casemapping_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_casemapping_ts",
+      "target": "db_casemapping_tosnakecase",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_casemapping_ts",
+      "target": "db_casemapping_tocamelcase",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_casemapping_ts",
+      "target": "db_casemapping_objtosnake",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_casemapping_ts",
+      "target": "db_casemapping_rowtocamel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_casemapping_ts",
+      "target": "db_casemapping_cleannulls",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "db_casemapping_objtosnake",
+      "target": "db_casemapping_tosnakecase",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "db_casemapping_rowtocamel",
+      "target": "db_casemapping_tocamelcase",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_casemapping_tosnakecase",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "db_casemapping_tosnakecase",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "db_casemapping_tocamelcase",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "db_casemapping_objtosnake",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "db_casemapping_rowtocamel",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "db_casemapping_rowtocamel",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "db_casemapping_rowtocamel",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "db_casemapping_rowtocamel",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "db_casemapping_rowtocamel",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "db_casemapping_cleannulls",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\caseMapping.ts",
+      "source_location": "L74"
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_check_check_migration_numbering_mjs",
+      "label": "check-migration-numbering.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "check_check_migration_numbering_cwd",
+      "label": "cwd",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L21"
+    },
+    {
+      "id": "check_check_migration_numbering_migrations_dir",
+      "label": "MIGRATIONS_DIR",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L22"
+    },
+    {
+      "id": "check_check_migration_numbering_known_duplicate_versions",
+      "label": "KNOWN_DUPLICATE_VERSIONS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L36"
+    },
+    {
+      "id": "check_check_migration_numbering_known_gaps",
+      "label": "KNOWN_GAPS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L50"
+    },
+    {
+      "id": "check_check_migration_numbering_pad3",
+      "label": "pad3()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L52"
+    },
+    {
+      "id": "check_check_migration_numbering_findmigrationanomalies",
+      "label": "findMigrationAnomalies()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L64"
+    },
+    {
+      "id": "check_check_migration_numbering_listmigrationfilenames",
+      "label": "listMigrationFilenames()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L110"
+    },
+    {
+      "id": "check_check_migration_numbering_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L115"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_migration_numbering_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_migration_numbering_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_migration_numbering_mjs",
+      "target": "node_url",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_migration_numbering_mjs",
+      "target": "e_github_repos_omniroute_scripts_check_lib_allowlist_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_migration_numbering_mjs",
+      "target": "lib_allowlist_assertnostale",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_migration_numbering_mjs",
+      "target": "check_check_migration_numbering_cwd",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_migration_numbering_mjs",
+      "target": "check_check_migration_numbering_migrations_dir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_migration_numbering_mjs",
+      "target": "check_check_migration_numbering_known_duplicate_versions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_migration_numbering_mjs",
+      "target": "check_check_migration_numbering_known_gaps",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_migration_numbering_mjs",
+      "target": "check_check_migration_numbering_pad3",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_migration_numbering_mjs",
+      "target": "check_check_migration_numbering_findmigrationanomalies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_migration_numbering_mjs",
+      "target": "check_check_migration_numbering_listmigrationfilenames",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_migration_numbering_mjs",
+      "target": "check_check_migration_numbering_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L115",
+      "weight": 1.0
+    },
+    {
+      "source": "check_check_migration_numbering_findmigrationanomalies",
+      "target": "check_check_migration_numbering_pad3",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "check_check_migration_numbering_main",
+      "target": "check_check_migration_numbering_listmigrationfilenames",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "check_check_migration_numbering_main",
+      "target": "check_check_migration_numbering_findmigrationanomalies",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L119",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "check_check_migration_numbering_pad3",
+      "callee": "padStart",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_pad3",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_findmigrationanomalies",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_listmigrationfilenames",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_listmigrationfilenames",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_listmigrationfilenames",
+      "callee": "readdirSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_main",
+      "callee": "assertNoStale",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_main",
+      "callee": "assertNoStale",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_main",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_main",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L136"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_main",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L136"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_main",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L139"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_main",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L143"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_main",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L145"
+    },
+    {
+      "caller_nid": "check_check_migration_numbering_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-migration-numbering.mjs",
+      "source_location": "L154"
+    }
+  ]
+}

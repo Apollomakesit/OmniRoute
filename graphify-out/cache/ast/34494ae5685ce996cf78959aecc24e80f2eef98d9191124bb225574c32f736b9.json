@@ -1,0 +1,423 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "background_degradation_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "background_degradation_route_put",
+      "label": "PUT()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "background_degradation_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L75"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_backgroundtaskdetector_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "services_backgroundtaskdetector_getbackgrounddegradationconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "services_backgroundtaskdetector_setbackgrounddegradationconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "services_backgroundtaskdetector_resetstats",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_settings_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "db_settings_updatesettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_schemas_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "validation_schemas_jsonobjectschema",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "validation_schemas_resetstatsactionschema",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_helpers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "validation_helpers_isvalidationfailure",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "validation_helpers_validatebody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_requiremanagementauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "api_requiremanagementauth_requiremanagementauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "background_degradation_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "background_degradation_route_put",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_background_degradation_route_ts",
+      "target": "background_degradation_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L75",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "background_degradation_route_get",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "background_degradation_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "background_degradation_route_get",
+      "callee": "getBackgroundDegradationConfig",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "background_degradation_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "background_degradation_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "background_degradation_route_put",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "background_degradation_route_put",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "background_degradation_route_put",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "background_degradation_route_put",
+      "callee": "validateBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "background_degradation_route_put",
+      "callee": "isValidationFailure",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "background_degradation_route_put",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "background_degradation_route_put",
+      "callee": "setBackgroundDegradationConfig",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "background_degradation_route_put",
+      "callee": "getBackgroundDegradationConfig",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "background_degradation_route_put",
+      "callee": "updateSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "background_degradation_route_put",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "background_degradation_route_put",
+      "callee": "getBackgroundDegradationConfig",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "background_degradation_route_put",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "background_degradation_route_put",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "background_degradation_route_post",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "background_degradation_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "background_degradation_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "background_degradation_route_post",
+      "callee": "validateBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "background_degradation_route_post",
+      "callee": "isValidationFailure",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "background_degradation_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "background_degradation_route_post",
+      "callee": "resetStats",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "background_degradation_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "background_degradation_route_post",
+      "callee": "getBackgroundDegradationConfig",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "background_degradation_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "background_degradation_route_post",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "background_degradation_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\background-degradation\\route.ts",
+      "source_location": "L107"
+    }
+  ]
+}

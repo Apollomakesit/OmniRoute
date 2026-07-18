@@ -87,6 +87,8 @@ export async function PATCH(request, { params }) {
       dailyUsageLimitUsd,
       weeklyUsageLimitUsd,
       chaosModeEnabled,
+      defaultRoute,
+      modelRewrites,
     } = validation.data;
 
     const payload: Parameters<typeof updateApiKeyPermissions>[1] = {};
@@ -114,6 +116,8 @@ export async function PATCH(request, { params }) {
     if (dailyUsageLimitUsd !== undefined) payload.dailyUsageLimitUsd = dailyUsageLimitUsd;
     if (weeklyUsageLimitUsd !== undefined) payload.weeklyUsageLimitUsd = weeklyUsageLimitUsd;
     if (chaosModeEnabled !== undefined) payload.chaosModeEnabled = chaosModeEnabled;
+    if (defaultRoute !== undefined) payload.defaultRoute = defaultRoute;
+    if (modelRewrites !== undefined) payload.modelRewrites = modelRewrites;
 
     const updated = await updateApiKeyPermissions(id, payload);
     if (!updated) {
@@ -148,6 +152,8 @@ export async function PATCH(request, { params }) {
       ...(dailyUsageLimitUsd !== undefined && { dailyUsageLimitUsd }),
       ...(weeklyUsageLimitUsd !== undefined && { weeklyUsageLimitUsd }),
       ...(chaosModeEnabled !== undefined && { chaosModeEnabled }),
+      ...(defaultRoute !== undefined && { defaultRoute }),
+      ...(modelRewrites !== undefined && { modelRewrites }),
     });
   } catch (error) {
     log.error("keys", "Error updating key permissions", error);

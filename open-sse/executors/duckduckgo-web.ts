@@ -8,12 +8,8 @@ import type { Session } from "../services/sessionPool/session.ts";
 import { tryBackedChat } from "../services/browserBackedChat.ts";
 import { sanitizeErrorMessage } from "../utils/error.ts";
 
-export const DUCKDUCKGO_BASE = "https://duckduckgo.com";
-// #4037: the live DuckDuckGo AI Chat backend is served from duckduckgo.com. The
-// status/chat fetches, Origin, and Referer must all use this host so the request's
-// same-origin triplet (host + Origin + Referer) stays consistent with
-// `Sec-Fetch-Site: same-origin`; pointing them at duck.ai produced an inconsistent
-// triplet the backend rejected with HTTP 400.
+export const DUCKDUCKGO_BASE = "https://duck.ai";
+// #4037: Re-mapped to duck.ai natively.
 const AUTH_TOKEN_URL = `${DUCKDUCKGO_BASE}/duckchat/v1/auth/token`;
 const COUNTRY_URL = `${DUCKDUCKGO_BASE}/country.json`;
 export const STATUS_URL = `${DUCKDUCKGO_BASE}/duckchat/v1/status`;

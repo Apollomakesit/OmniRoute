@@ -1,0 +1,175 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_dev_tls_options_mjs",
+      "label": "tls-options.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "dev_tls_options_resolvetlsoptions",
+      "label": "resolveTlsOptions()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L28"
+    },
+    {
+      "id": "dev_tls_options_createserverlistener",
+      "label": "createServerListener()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L76"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_tls_options_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_tls_options_mjs",
+      "target": "node_http",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_tls_options_mjs",
+      "target": "node_https",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_tls_options_mjs",
+      "target": "dev_tls_options_resolvetlsoptions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_tls_options_mjs",
+      "target": "dev_tls_options_createserverlistener",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L76",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "dev_tls_options_resolvetlsoptions",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "dev_tls_options_resolvetlsoptions",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "dev_tls_options_resolvetlsoptions",
+      "callee": "warn",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "dev_tls_options_resolvetlsoptions",
+      "callee": "readFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "dev_tls_options_resolvetlsoptions",
+      "callee": "readFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "dev_tls_options_resolvetlsoptions",
+      "callee": "warn",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "dev_tls_options_resolvetlsoptions",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "dev_tls_options_createserverlistener",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "dev_tls_options_createserverlistener",
+      "callee": "createHttp",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "dev_tls_options_createserverlistener",
+      "callee": "lastIndexOf",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "dev_tls_options_createserverlistener",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "dev_tls_options_createserverlistener",
+      "callee": "isBuffer",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "dev_tls_options_createserverlistener",
+      "callee": "createHttps",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "dev_tls_options_createserverlistener",
+      "callee": "createHttps",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\tls-options.mjs",
+      "source_location": "L91"
+    }
+  ]
+}

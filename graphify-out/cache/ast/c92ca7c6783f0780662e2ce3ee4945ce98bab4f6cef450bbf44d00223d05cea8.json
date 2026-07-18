@@ -1,0 +1,90 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_agent_bridge_dns_route_validation_test_ts",
+      "label": "agent-bridge-dns-route-validation.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\agent-bridge-dns-route-validation.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_agent_bridge_dns_route_validation_test_makerequest",
+      "label": "makeRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\agent-bridge-dns-route-validation.test.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "unit_agent_bridge_dns_route_validation_test_body",
+      "label": "body",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\agent-bridge-dns-route-validation.test.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "unit_agent_bridge_dns_route_validation_test_req",
+      "label": "req",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\agent-bridge-dns-route-validation.test.ts",
+      "source_location": "L45"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_agent_bridge_dns_route_validation_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\agent-bridge-dns-route-validation.test.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_agent_bridge_dns_route_validation_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\agent-bridge-dns-route-validation.test.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_agent_bridge_dns_route_validation_test_ts",
+      "target": "unit_agent_bridge_dns_route_validation_test_makerequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\agent-bridge-dns-route-validation.test.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_agent_bridge_dns_route_validation_test_ts",
+      "target": "unit_agent_bridge_dns_route_validation_test_body",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\agent-bridge-dns-route-validation.test.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_agent_bridge_dns_route_validation_test_ts",
+      "target": "unit_agent_bridge_dns_route_validation_test_req",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\agent-bridge-dns-route-validation.test.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_agent_bridge_dns_route_validation_test_makerequest",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\agent-bridge-dns-route-validation.test.ts",
+      "source_location": "L21"
+    }
+  ]
+}

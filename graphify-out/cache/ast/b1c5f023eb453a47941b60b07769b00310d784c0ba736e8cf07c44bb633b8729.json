@@ -1,0 +1,112 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_codex_tools_ts",
+      "label": "tools.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codex\\tools.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "codex_tools_codex_hosted_tool_types",
+      "label": "CODEX_HOSTED_TOOL_TYPES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codex\\tools.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "codex_tools_iscodexfreeplan",
+      "label": "isCodexFreePlan()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codex\\tools.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "codex_tools_normalizecodextools",
+      "label": "normalizeCodexTools()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codex\\tools.ts",
+      "source_location": "L31"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_codex_tools_ts",
+      "target": "codex_tools_codex_hosted_tool_types",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codex\\tools.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_codex_tools_ts",
+      "target": "codex_tools_iscodexfreeplan",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codex\\tools.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_codex_tools_ts",
+      "target": "codex_tools_normalizecodextools",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codex\\tools.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "codex_tools_iscodexfreeplan",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codex\\tools.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "codex_tools_iscodexfreeplan",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codex\\tools.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "codex_tools_normalizecodextools",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codex\\tools.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "codex_tools_normalizecodextools",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codex\\tools.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "codex_tools_normalizecodextools",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codex\\tools.ts",
+      "source_location": "L153"
+    },
+    {
+      "caller_nid": "codex_tools_normalizecodextools",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codex\\tools.ts",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "codex_tools_normalizecodextools",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codex\\tools.ts",
+      "source_location": "L158"
+    }
+  ]
+}

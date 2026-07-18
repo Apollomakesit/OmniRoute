@@ -1,0 +1,496 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_oneproxy_mjs",
+      "label": "oneproxy.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_oneproxy_fmtts",
+      "label": "fmtTs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L5"
+    },
+    {
+      "id": "commands_oneproxy_mcpcall",
+      "label": "mcpCall()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L10"
+    },
+    {
+      "id": "commands_oneproxy_proxyschema",
+      "label": "proxySchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L22"
+    },
+    {
+      "id": "commands_oneproxy_registeroneproxy",
+      "label": "registerOneProxy()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L36"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_oneproxy_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_api_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_oneproxy_mjs",
+      "target": "cli_api_apifetch",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_oneproxy_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_output_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_oneproxy_mjs",
+      "target": "cli_output_emit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_oneproxy_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_i18n_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_oneproxy_mjs",
+      "target": "cli_i18n_t",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_oneproxy_mjs",
+      "target": "commands_oneproxy_fmtts",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_oneproxy_mjs",
+      "target": "commands_oneproxy_mcpcall",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_oneproxy_mjs",
+      "target": "commands_oneproxy_proxyschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_oneproxy_mjs",
+      "target": "commands_oneproxy_registeroneproxy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L36",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_oneproxy_fmtts",
+      "callee": "toLocaleString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "commands_oneproxy_mcpcall",
+      "callee": "apiFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "commands_oneproxy_mcpcall",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "commands_oneproxy_mcpcall",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "commands_oneproxy_mcpcall",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "commands_oneproxy_registeroneproxy",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\oneproxy.mjs",
+      "source_location": "L110"
+    }
+  ]
+}

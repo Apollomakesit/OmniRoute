@@ -1,0 +1,309 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_settings_components_cachestatscard_tsx",
+      "label": "CacheStatsCard.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_cachestatscard_cachemetrics",
+      "label": "CacheMetrics",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "components_cachestatscard_formatnumbercompact",
+      "label": "formatNumberCompact()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L39"
+    },
+    {
+      "id": "components_cachestatscard_cachestatscard",
+      "label": "CacheStatsCard()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L46"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_settings_components_cachestatscard_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_settings_components_cachestatscard_tsx",
+      "target": "e_github_repos_omniroute_src_shared_components_index_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_settings_components_cachestatscard_tsx",
+      "target": "components_index_card",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_settings_components_cachestatscard_tsx",
+      "target": "next_intl",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_settings_components_cachestatscard_tsx",
+      "target": "components_cachestatscard_cachemetrics",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_settings_components_cachestatscard_tsx",
+      "target": "components_cachestatscard_formatnumbercompact",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_settings_components_cachestatscard_tsx",
+      "target": "components_cachestatscard_cachestatscard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "components_cachestatscard_cachestatscard",
+      "target": "components_cachestatscard_formatnumbercompact",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L127",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "components_cachestatscard_formatnumbercompact",
+      "callee": "format",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "components_cachestatscard_formatnumbercompact",
+      "callee": "NumberFormat",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "useTranslations",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "useCallback",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "useEffect",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L137"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "toFixed",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L151"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L165"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L171"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "toFixed",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L173"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L179"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L183"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L183"
+    },
+    {
+      "caller_nid": "components_cachestatscard_cachestatscard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\settings\\components\\CacheStatsCard.tsx",
+      "source_location": "L219"
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "label": "claude.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "usage_claude_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "usage_claude_claude_config",
+      "label": "CLAUDE_CONFIG",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "usage_claude_getclaudeplanlabel",
+      "label": "getClaudePlanLabel()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "usage_claude_getclaudeusage",
+      "label": "getClaudeUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "usage_claude_getclaudeusagelegacy",
+      "label": "getClaudeUsageLegacy()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L168"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_shared_utils_formatting",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "utils_formatting_safepercentage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_claudeidentity_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "executors_claudeidentity_claude_code_version",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "executors_claudeidentity_fetchclaudebootstrap",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_claudeusagecooldown_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "services_claudeusagecooldown_isclaudeoauthusagecoolingdown",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "services_claudeusagecooldown_markclaudeoauthusage429",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_usage_scalars_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "usage_scalars_torecord",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_usage_quota_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "usage_quota_usagequota",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "usage_quota_parseresettime",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "usage_claude_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "usage_claude_claude_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "usage_claude_getclaudeplanlabel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "usage_claude_getclaudeusage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_claude_ts",
+      "target": "usage_claude_getclaudeusagelegacy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L168",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_claude_getclaudeusage",
+      "target": "usage_claude_getclaudeusagelegacy",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_claude_getclaudeusage",
+      "target": "usage_claude_getclaudeplanlabel",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L130",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "usage_claude_getclaudeplanlabel",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeplanlabel",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeplanlabel",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "fetchClaudeBootstrap",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "isClaudeOauthUsageCoolingDown",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "toRecord",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "toRecord",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "hasUtilization",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "createQuotaObject",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "toRecord",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "hasUtilization",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "createQuotaObject",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "toRecord",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L120"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "hasUtilization",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "createQuotaObject",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "markClaudeOauthUsage429",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusage",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L151"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusagelegacy",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L170"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusagelegacy",
+      "callee": "toRecord",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L179"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusagelegacy",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L179"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusagelegacy",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L184"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusagelegacy",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L185"
+    },
+    {
+      "caller_nid": "usage_claude_getclaudeusagelegacy",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\claude.ts",
+      "source_location": "L196"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_chatgpt_web_image_id_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\chatgpt-web\\image\\[id]\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "id_route_options",
+      "label": "OPTIONS()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\chatgpt-web\\image\\[id]\\route.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "id_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\chatgpt-web\\image\\[id]\\route.ts",
+      "source_location": "L18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_chatgpt_web_image_id_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_cors_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\chatgpt-web\\image\\[id]\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_chatgpt_web_image_id_route_ts",
+      "target": "utils_cors_cors_headers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\chatgpt-web\\image\\[id]\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_chatgpt_web_image_id_route_ts",
+      "target": "utils_cors_handlecorsoptions",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\chatgpt-web\\image\\[id]\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_chatgpt_web_image_id_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\chatgpt-web\\image\\[id]\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_chatgpt_web_image_id_route_ts",
+      "target": "services_chatgptimagecache_getchatgptimage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\chatgpt-web\\image\\[id]\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_chatgpt_web_image_id_route_ts",
+      "target": "id_route_options",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\chatgpt-web\\image\\[id]\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_chatgpt_web_image_id_route_ts",
+      "target": "id_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\chatgpt-web\\image\\[id]\\route.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "id_route_options",
+      "callee": "handleCorsOptions",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\chatgpt-web\\image\\[id]\\route.ts",
+      "source_location": "L5"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "getChatGptImage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\chatgpt-web\\image\\[id]\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\chatgpt-web\\image\\[id]\\route.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\chatgpt-web\\image\\[id]\\route.ts",
+      "source_location": "L38"
+    }
+  ]
+}

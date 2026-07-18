@@ -1,0 +1,54 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_cavemanoutputanalytics_ts",
+      "label": "cavemanOutputAnalytics.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cavemanOutputAnalytics.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_cavemanoutputanalytics_loggerlike",
+      "label": "LoggerLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cavemanOutputAnalytics.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "chatcore_cavemanoutputanalytics_writecavemanoutputanalytics",
+      "label": "writeCavemanOutputAnalytics()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cavemanOutputAnalytics.ts",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_cavemanoutputanalytics_ts",
+      "target": "chatcore_cavemanoutputanalytics_loggerlike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cavemanOutputAnalytics.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_cavemanoutputanalytics_ts",
+      "target": "chatcore_cavemanoutputanalytics_writecavemanoutputanalytics",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cavemanOutputAnalytics.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_cavemanoutputanalytics_writecavemanoutputanalytics",
+      "callee": "(async () => {\n    try {\n      const { insertCompressionAnalyticsRow } = await import(\"@/lib/db/compressionAnalytics\");\n      insertCompressionAnalyticsRow({\n        timestamp: new Date().toISOString(),\n        combo_id: args.comboName ?? null,\n        provider: args.provider ?? null,\n        mode: \"output-caveman\",\n        engine: \"caveman-output\",\n        compression_combo_id: args.compressionComboId ?? null,\n        original_tokens: args.estimatedTokens,\n        compressed_tokens: args.estimatedTokens,\n        tokens_saved: 0,\n        request_id: args.skillRequestId,\n        output_mode: args.cavemanOutputModeIntensity,\n      });\n    } catch (err) {\n      args.log?.debug?.(\n        \"COMPRESSION\",\n        \"Caveman output analytics write skipped: \" +\n          (err instanceof Error ? err.message : String(err))\n      );\n    }\n  })",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cavemanOutputAnalytics.ts",
+      "source_location": "L23"
+    }
+  ]
+}

@@ -10,10 +10,7 @@
       "Exec(rg*)",
       "Exec(cat memories/*)"
     ],
-    "deny": [
-      "Read(.env*)",
-      "Read(**/secrets/**)"
-    ]
+    "deny": ["Read(.env*)", "Read(**/secrets/**)"]
   },
   "read_config_from": {
     "claude": true,

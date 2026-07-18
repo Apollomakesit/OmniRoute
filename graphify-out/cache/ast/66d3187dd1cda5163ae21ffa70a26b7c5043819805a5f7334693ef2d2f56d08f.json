@@ -1,0 +1,678 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "label": "middleware.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_middleware_rowtohookconfig",
+      "label": "rowToHookConfig()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "db_middleware_hookconfigtorow",
+      "label": "hookConfigToRow()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "db_middleware_getallmiddlewarehooks",
+      "label": "getAllMiddlewareHooks()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L54"
+    },
+    {
+      "id": "db_middleware_getenabledmiddlewarehooks",
+      "label": "getEnabledMiddlewareHooks()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L65"
+    },
+    {
+      "id": "db_middleware_getcombomiddlewarehooks",
+      "label": "getComboMiddlewareHooks()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L76"
+    },
+    {
+      "id": "db_middleware_getmiddlewarehook",
+      "label": "getMiddlewareHook()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L89"
+    },
+    {
+      "id": "db_middleware_createmiddlewarehook",
+      "label": "createMiddlewareHook()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L100"
+    },
+    {
+      "id": "db_middleware_updatemiddlewarehook",
+      "label": "updateMiddlewareHook()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L119"
+    },
+    {
+      "id": "db_middleware_deletemiddlewarehook",
+      "label": "deleteMiddlewareHook()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L152"
+    },
+    {
+      "id": "db_middleware_recordhookexecution",
+      "label": "recordHookExecution()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L161"
+    },
+    {
+      "id": "db_middleware_inserthooklog",
+      "label": "insertHookLog()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L179"
+    },
+    {
+      "id": "db_middleware_gethooklogs",
+      "label": "getHookLogs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L201"
+    },
+    {
+      "id": "db_middleware_cleanuphooklogs",
+      "label": "cleanupHookLogs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L226"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "db_core_rowtocamel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "e_github_repos_omniroute_src_lib_middleware_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "middleware_types_hookconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "middleware_types_hookconfigrow",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "middleware_types_hooklogentry",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "middleware_types_hookscope",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "db_middleware_rowtohookconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "db_middleware_hookconfigtorow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "db_middleware_getallmiddlewarehooks",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "db_middleware_getenabledmiddlewarehooks",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "db_middleware_getcombomiddlewarehooks",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "db_middleware_getmiddlewarehook",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "db_middleware_createmiddlewarehook",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "db_middleware_updatemiddlewarehook",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "db_middleware_deletemiddlewarehook",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L152",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "db_middleware_recordhookexecution",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L161",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "db_middleware_inserthooklog",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L179",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "db_middleware_gethooklogs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L201",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_middleware_ts",
+      "target": "db_middleware_cleanuphooklogs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L226",
+      "weight": 1.0
+    },
+    {
+      "source": "db_middleware_getmiddlewarehook",
+      "target": "db_middleware_rowtohookconfig",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "db_middleware_createmiddlewarehook",
+      "target": "db_middleware_hookconfigtorow",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "db_middleware_createmiddlewarehook",
+      "target": "db_middleware_getmiddlewarehook",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "db_middleware_updatemiddlewarehook",
+      "target": "db_middleware_getmiddlewarehook",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "db_middleware_updatemiddlewarehook",
+      "target": "db_middleware_hookconfigtorow",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L127",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_middleware_hookconfigtorow",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "db_middleware_hookconfigtorow",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "db_middleware_getallmiddlewarehooks",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "db_middleware_getallmiddlewarehooks",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "db_middleware_getallmiddlewarehooks",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "db_middleware_getallmiddlewarehooks",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "db_middleware_getenabledmiddlewarehooks",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "db_middleware_getenabledmiddlewarehooks",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "db_middleware_getenabledmiddlewarehooks",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "db_middleware_getenabledmiddlewarehooks",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "db_middleware_getcombomiddlewarehooks",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "db_middleware_getcombomiddlewarehooks",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "db_middleware_getcombomiddlewarehooks",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "db_middleware_getcombomiddlewarehooks",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "db_middleware_getmiddlewarehook",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "db_middleware_getmiddlewarehook",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "db_middleware_getmiddlewarehook",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "db_middleware_createmiddlewarehook",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "db_middleware_createmiddlewarehook",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "db_middleware_createmiddlewarehook",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "db_middleware_createmiddlewarehook",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "db_middleware_updatemiddlewarehook",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "db_middleware_updatemiddlewarehook",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "db_middleware_updatemiddlewarehook",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "db_middleware_updatemiddlewarehook",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "db_middleware_deletemiddlewarehook",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L153"
+    },
+    {
+      "caller_nid": "db_middleware_deletemiddlewarehook",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "db_middleware_deletemiddlewarehook",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "db_middleware_recordhookexecution",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "db_middleware_recordhookexecution",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L164"
+    },
+    {
+      "caller_nid": "db_middleware_recordhookexecution",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L164"
+    },
+    {
+      "caller_nid": "db_middleware_recordhookexecution",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L168"
+    },
+    {
+      "caller_nid": "db_middleware_recordhookexecution",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L168"
+    },
+    {
+      "caller_nid": "db_middleware_inserthooklog",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L180"
+    },
+    {
+      "caller_nid": "db_middleware_inserthooklog",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "db_middleware_inserthooklog",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "db_middleware_gethooklogs",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L202"
+    },
+    {
+      "caller_nid": "db_middleware_gethooklogs",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L205"
+    },
+    {
+      "caller_nid": "db_middleware_gethooklogs",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L205"
+    },
+    {
+      "caller_nid": "db_middleware_gethooklogs",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L209"
+    },
+    {
+      "caller_nid": "db_middleware_gethooklogs",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L209"
+    },
+    {
+      "caller_nid": "db_middleware_gethooklogs",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L211"
+    },
+    {
+      "caller_nid": "db_middleware_cleanuphooklogs",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L227"
+    },
+    {
+      "caller_nid": "db_middleware_cleanuphooklogs",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L229"
+    },
+    {
+      "caller_nid": "db_middleware_cleanuphooklogs",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\middleware.ts",
+      "source_location": "L229"
+    }
+  ]
+}

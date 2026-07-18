@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_models_catalogvision_ts",
+      "label": "catalogVision.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogVision.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "models_catalogvision_getvisioncapabilityfields",
+      "label": "getVisionCapabilityFields()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogVision.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "models_catalogvision_getcustomvisioncapabilityfields",
+      "label": "getCustomVisionCapabilityFields()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogVision.ts",
+      "source_location": "L30"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_models_catalogvision_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_visionmodels_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogVision.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_models_catalogvision_ts",
+      "target": "constants_visionmodels_isvisionmodelid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogVision.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_models_catalogvision_ts",
+      "target": "models_catalogvision_getvisioncapabilityfields",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogVision.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_models_catalogvision_ts",
+      "target": "models_catalogvision_getcustomvisioncapabilityfields",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogVision.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "models_catalogvision_getcustomvisioncapabilityfields",
+      "target": "models_catalogvision_getvisioncapabilityfields",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogVision.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "models_catalogvision_getvisioncapabilityfields",
+      "callee": "isVisionModelId",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogVision.ts",
+      "source_location": "L10"
+    }
+  ]
+}

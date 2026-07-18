@@ -1,0 +1,190 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_eval_judge_ts",
+      "label": "judge.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "eval_judge_buildjudgeprompt",
+      "label": "buildJudgePrompt()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "eval_judge_parsejudgeverdict",
+      "label": "parseJudgeVerdict()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "eval_judge_control_pair",
+      "label": "CONTROL_PAIR",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "eval_judge_selftestresult",
+      "label": "SelfTestResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "eval_judge_runselftest",
+      "label": "runSelfTest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L54"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_judge_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_eval_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_judge_ts",
+      "target": "eval_types_chatturn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_judge_ts",
+      "target": "eval_types_judgeverdict",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_judge_ts",
+      "target": "eval_types_modelclient",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_judge_ts",
+      "target": "eval_judge_buildjudgeprompt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_judge_ts",
+      "target": "eval_judge_parsejudgeverdict",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_judge_ts",
+      "target": "eval_judge_control_pair",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_judge_ts",
+      "target": "eval_judge_selftestresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_judge_ts",
+      "target": "eval_judge_runselftest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "eval_judge_runselftest",
+      "target": "eval_judge_parsejudgeverdict",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "eval_judge_runselftest",
+      "target": "eval_judge_buildjudgeprompt",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "eval_judge_parsejudgeverdict",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "eval_judge_parsejudgeverdict",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "eval_judge_parsejudgeverdict",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "eval_judge_runselftest",
+      "callee": "complete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "eval_judge_runselftest",
+      "callee": "complete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\judge.ts",
+      "source_location": "L59"
+    }
+  ]
+}

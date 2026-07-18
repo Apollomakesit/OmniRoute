@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_services_installers_ninerouter_stub_ts",
+      "label": "ninerouter.stub.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\installers\\ninerouter.stub.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "installers_ninerouter_stub_installninerouter",
+      "label": "installNinerouter()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\installers\\ninerouter.stub.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "installers_ninerouter_stub_resolvespawnargs",
+      "label": "resolveSpawnArgs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\installers\\ninerouter.stub.ts",
+      "source_location": "L15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_installers_ninerouter_stub_ts",
+      "target": "e_github_repos_omniroute_src_lib_build_profile_featuredisabled_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\installers\\ninerouter.stub.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_installers_ninerouter_stub_ts",
+      "target": "build_profile_featuredisabled_featuredisablederror",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\installers\\ninerouter.stub.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_installers_ninerouter_stub_ts",
+      "target": "installers_ninerouter_stub_installninerouter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\installers\\ninerouter.stub.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_installers_ninerouter_stub_ts",
+      "target": "installers_ninerouter_stub_resolvespawnargs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\installers\\ninerouter.stub.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "installers_ninerouter_stub_installninerouter",
+      "callee": "featureDisabledError",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\installers\\ninerouter.stub.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "installers_ninerouter_stub_resolvespawnargs",
+      "callee": "featureDisabledError",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\installers\\ninerouter.stub.ts",
+      "source_location": "L16"
+    }
+  ]
+}

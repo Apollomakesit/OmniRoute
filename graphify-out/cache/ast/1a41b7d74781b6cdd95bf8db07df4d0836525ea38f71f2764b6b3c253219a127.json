@@ -1,0 +1,174 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_services_providerlimitssyncscheduler_ts",
+      "label": "providerLimitsSyncScheduler.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_providerlimitssyncscheduler_runproviderlimitssynccycle",
+      "label": "runProviderLimitsSyncCycle()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "services_providerlimitssyncscheduler_startproviderlimitssyncscheduler",
+      "label": "startProviderLimitsSyncScheduler()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L35"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_providerlimitssyncscheduler_ts",
+      "target": "e_github_repos_omniroute_src_lib_usage_providerlimits_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_providerlimitssyncscheduler_ts",
+      "target": "usage_providerlimits_getlastproviderlimitsautosynctime",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_providerlimitssyncscheduler_ts",
+      "target": "usage_providerlimits_getproviderlimitssyncintervalminutes",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_providerlimitssyncscheduler_ts",
+      "target": "usage_providerlimits_getproviderlimitssyncintervalms",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_providerlimitssyncscheduler_ts",
+      "target": "usage_providerlimits_syncallproviderlimits",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_providerlimitssyncscheduler_ts",
+      "target": "services_providerlimitssyncscheduler_runproviderlimitssynccycle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_providerlimitssyncscheduler_ts",
+      "target": "services_providerlimitssyncscheduler_startproviderlimitssyncscheduler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_providerlimitssyncscheduler_runproviderlimitssynccycle",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "services_providerlimitssyncscheduler_runproviderlimitssynccycle",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "services_providerlimitssyncscheduler_runproviderlimitssynccycle",
+      "callee": "syncAllProviderLimits",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "services_providerlimitssyncscheduler_runproviderlimitssynccycle",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "services_providerlimitssyncscheduler_runproviderlimitssynccycle",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "services_providerlimitssyncscheduler_runproviderlimitssynccycle",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "services_providerlimitssyncscheduler_startproviderlimitssyncscheduler",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "services_providerlimitssyncscheduler_startproviderlimitssyncscheduler",
+      "callee": "getProviderLimitsSyncIntervalMs",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "services_providerlimitssyncscheduler_startproviderlimitssyncscheduler",
+      "callee": "getProviderLimitsSyncIntervalMinutes",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "services_providerlimitssyncscheduler_startproviderlimitssyncscheduler",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "services_providerlimitssyncscheduler_startproviderlimitssyncscheduler",
+      "callee": "(async () => {\n    let initialDelayMs = STARTUP_DELAY_MS;\n    const lastAutoSyncAt = await getLastProviderLimitsAutoSyncTime();\n\n    if (lastAutoSyncAt) {\n      const lastRunMs = Date.parse(lastAutoSyncAt);\n      if (Number.isFinite(lastRunMs)) {\n        const elapsedMs = Date.now() - lastRunMs;\n        if (elapsedMs < intervalMs) {\n          initialDelayMs = Math.max(intervalMs - elapsedMs, STARTUP_DELAY_MS);\n        }\n      }\n    }\n\n    startupTimer = setTimeout(() => {\n      startupTimer = null;\n      void runProviderLimitsSyncCycle();\n\n      schedulerTimer = setInterval(() => {\n        void runProviderLimitsSyncCycle();\n      }, intervalMs);\n      schedulerTimer.unref?.();\n    }, initialDelayMs);\n\n    startupTimer.unref?.();\n  })",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\providerLimitsSyncScheduler.ts",
+      "source_location": "L46"
+    }
+  ]
+}

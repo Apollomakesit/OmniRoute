@@ -1,0 +1,94 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_sockettimeouts_ts",
+      "label": "socketTimeouts.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\socketTimeouts.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "mitm_sockettimeouts_parseenvnumber",
+      "label": "parseEnvNumber()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\socketTimeouts.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "mitm_sockettimeouts_mitm_idle_timeout_ms",
+      "label": "MITM_IDLE_TIMEOUT_MS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\socketTimeouts.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "mitm_sockettimeouts_applyidletimeout",
+      "label": "applyIdleTimeout()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\socketTimeouts.ts",
+      "source_location": "L20"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_sockettimeouts_ts",
+      "target": "node_net",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\socketTimeouts.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_sockettimeouts_ts",
+      "target": "mitm_sockettimeouts_parseenvnumber",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\socketTimeouts.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_sockettimeouts_ts",
+      "target": "mitm_sockettimeouts_mitm_idle_timeout_ms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\socketTimeouts.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_sockettimeouts_ts",
+      "target": "mitm_sockettimeouts_applyidletimeout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\socketTimeouts.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "mitm_sockettimeouts_parseenvnumber",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\socketTimeouts.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "mitm_sockettimeouts_parseenvnumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\socketTimeouts.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "mitm_sockettimeouts_applyidletimeout",
+      "callee": "setTimeout",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\socketTimeouts.ts",
+      "source_location": "L21"
+    }
+  ]
+}

@@ -1,0 +1,811 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "cline_settings_route_cline_data_dir",
+      "label": "CLINE_DATA_DIR",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "cline_settings_route_global_state_path",
+      "label": "GLOBAL_STATE_PATH",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "cline_settings_route_secrets_path",
+      "label": "SECRETS_PATH",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "cline_settings_route_readglobalstate",
+      "label": "readGlobalState()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "cline_settings_route_readsecrets",
+      "label": "readSecrets()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "cline_settings_route_hasomnirouteconfig",
+      "label": "hasOmniRouteConfig()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "cline_settings_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L44"
+    },
+    {
+      "id": "cline_settings_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L95"
+    },
+    {
+      "id": "cline_settings_route_delete",
+      "label": "DELETE()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L191"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "promises",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_requireclitoolsauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "api_requireclitoolsauth_requireclitoolsauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_services_cliruntime_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "services_cliruntime_ensurecliconfigwriteallowed",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "services_cliruntime_getcliruntimestatus",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_services_backupservice_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "services_backupservice_createbackup",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_clitoolstate_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "db_clitoolstate_saveclitoollastconfigured",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "db_clitoolstate_deleteclitoollastconfigured",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_schemas_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "validation_schemas_climodelconfigschema",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_helpers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "validation_helpers_isvalidationfailure",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "validation_helpers_validatebody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_services_apikeyresolver_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "services_apikeyresolver_resolveapikey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "e_github_repos_omniroute_src_app_api_cli_tools_lib_jsoncconfig_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "lib_jsoncconfig_readjsoncconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "cline_settings_route_cline_data_dir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "cline_settings_route_global_state_path",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "cline_settings_route_secrets_path",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "cline_settings_route_readglobalstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "cline_settings_route_readsecrets",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "cline_settings_route_hasomnirouteconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "cline_settings_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "cline_settings_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_cline_settings_route_ts",
+      "target": "cline_settings_route_delete",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L191",
+      "weight": 1.0
+    },
+    {
+      "source": "cline_settings_route_get",
+      "target": "cline_settings_route_readglobalstate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "cline_settings_route_get",
+      "target": "cline_settings_route_readsecrets",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "cline_settings_route_get",
+      "target": "cline_settings_route_hasomnirouteconfig",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L84",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "cline_settings_route_readglobalstate",
+      "callee": "readJsoncConfig",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "cline_settings_route_readsecrets",
+      "callee": "readJsoncConfig",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "cline_settings_route_hasomnirouteconfig",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "cline_settings_route_hasomnirouteconfig",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "cline_settings_route_hasomnirouteconfig",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "cline_settings_route_get",
+      "callee": "requireCliToolsAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "cline_settings_route_get",
+      "callee": "getCliRuntimeStatus",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "cline_settings_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "cline_settings_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "cline_settings_route_get",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "cline_settings_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "requireCliToolsAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "ensureCliConfigWriteAllowed",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "validateBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "isValidationFailure",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "resolveApiKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "mkdir",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "createBackup",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "createBackup",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "readFile",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L140"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "writeFile",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "readFile",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "writeFile",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L170"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L170"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "saveCliToolLastConfigured",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L174"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L179"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L185"
+    },
+    {
+      "caller_nid": "cline_settings_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L186"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "requireCliToolsAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L192"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "ensureCliConfigWriteAllowed",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L196"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L198"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "createBackup",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L202"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "createBackup",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L203"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "readFile",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L208"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L209"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L212"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "writeFile",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L227"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L227"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "readFile",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L232"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L233"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "writeFile",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L239"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L239"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "deleteCliToolLastConfigured",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L243"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L248"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L253"
+    },
+    {
+      "caller_nid": "cline_settings_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\cline-settings\\route.ts",
+      "source_location": "L254"
+    }
+  ]
+}

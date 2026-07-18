@@ -1,0 +1,155 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_oauth_providers_grok_cli_ts",
+      "label": "grok-cli.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "providers_grok_cli_grokcliauthinfo",
+      "label": "GrokCliAuthInfo",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "providers_grok_cli_parsejwtpayload",
+      "label": "parseJwtPayload()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "providers_grok_cli_extracttokenandrefresh",
+      "label": "extractTokenAndRefresh()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L62"
+    },
+    {
+      "id": "providers_grok_cli_grokcli",
+      "label": "grokCli",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L115"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_providers_grok_cli_ts",
+      "target": "e_github_repos_omniroute_src_lib_oauth_constants_oauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_providers_grok_cli_ts",
+      "target": "constants_oauth_grok_cli_config",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_providers_grok_cli_ts",
+      "target": "providers_grok_cli_grokcliauthinfo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_providers_grok_cli_ts",
+      "target": "providers_grok_cli_parsejwtpayload",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_providers_grok_cli_ts",
+      "target": "providers_grok_cli_extracttokenandrefresh",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_providers_grok_cli_ts",
+      "target": "providers_grok_cli_grokcli",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L115",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "providers_grok_cli_parsejwtpayload",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "providers_grok_cli_parsejwtpayload",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "providers_grok_cli_parsejwtpayload",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "providers_grok_cli_parsejwtpayload",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "providers_grok_cli_parsejwtpayload",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "providers_grok_cli_parsejwtpayload",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "providers_grok_cli_extracttokenandrefresh",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "providers_grok_cli_extracttokenandrefresh",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\grok-cli.ts",
+      "source_location": "L89"
+    }
+  ]
+}

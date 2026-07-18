@@ -1,0 +1,107 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_dev_peer_stamp_mjs",
+      "label": "peer-stamp.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\peer-stamp.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "dev_peer_stamp_ensurepeerstamptoken",
+      "label": "ensurePeerStampToken()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\peer-stamp.mjs",
+      "source_location": "L39"
+    },
+    {
+      "id": "dev_peer_stamp_stamppeerip",
+      "label": "stampPeerIp()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\peer-stamp.mjs",
+      "source_location": "L48"
+    },
+    {
+      "id": "dev_peer_stamp_wraprequestlistenerwithpeerstamp",
+      "label": "wrapRequestListenerWithPeerStamp()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\peer-stamp.mjs",
+      "source_location": "L71"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_peer_stamp_mjs",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\peer-stamp.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_peer_stamp_mjs",
+      "target": "dev_peer_stamp_ensurepeerstamptoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\peer-stamp.mjs",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_peer_stamp_mjs",
+      "target": "dev_peer_stamp_stamppeerip",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\peer-stamp.mjs",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_peer_stamp_mjs",
+      "target": "dev_peer_stamp_wraprequestlistenerwithpeerstamp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\peer-stamp.mjs",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "dev_peer_stamp_stamppeerip",
+      "target": "dev_peer_stamp_ensurepeerstamptoken",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\peer-stamp.mjs",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "dev_peer_stamp_wraprequestlistenerwithpeerstamp",
+      "target": "dev_peer_stamp_stamppeerip",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\peer-stamp.mjs",
+      "source_location": "L73",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "dev_peer_stamp_ensurepeerstamptoken",
+      "callee": "randomUUID",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\peer-stamp.mjs",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "dev_peer_stamp_wraprequestlistenerwithpeerstamp",
+      "callee": "call",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\peer-stamp.mjs",
+      "source_location": "L74"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_gitlabresponses_ts",
+      "label": "gitlabResponses.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "executors_gitlabresponses_buildssechunk",
+      "label": "buildSseChunk()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "executors_gitlabresponses_buildstreamingresponse",
+      "label": "buildStreamingResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "executors_gitlabresponses_buildjsoncompletion",
+      "label": "buildJsonCompletion()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L68"
+    },
+    {
+      "id": "executors_gitlabresponses_buildtooljsoncompletion",
+      "label": "buildToolJsonCompletion()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L101"
+    },
+    {
+      "id": "executors_gitlabresponses_buildtoolstreamingresponse",
+      "label": "buildToolStreamingResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L136"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_gitlabresponses_ts",
+      "target": "executors_gitlabresponses_buildssechunk",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_gitlabresponses_ts",
+      "target": "executors_gitlabresponses_buildstreamingresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_gitlabresponses_ts",
+      "target": "executors_gitlabresponses_buildjsoncompletion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_gitlabresponses_ts",
+      "target": "executors_gitlabresponses_buildtooljsoncompletion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_gitlabresponses_ts",
+      "target": "executors_gitlabresponses_buildtoolstreamingresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L136",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "executors_gitlabresponses_buildssechunk",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "executors_gitlabresponses_buildjsoncompletion",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "executors_gitlabresponses_buildjsoncompletion",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "executors_gitlabresponses_buildjsoncompletion",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "executors_gitlabresponses_buildtooljsoncompletion",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "executors_gitlabresponses_buildtooljsoncompletion",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "executors_gitlabresponses_buildtooljsoncompletion",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\gitlabResponses.ts",
+      "source_location": "L111"
+    }
+  ]
+}

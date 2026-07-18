@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_outbound_url_guard_feature_flag_test_ts",
+      "label": "outbound-url-guard-feature-flag.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\outbound-url-guard-feature-flag.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_outbound_url_guard_feature_flag_test_withenv",
+      "label": "withEnv()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\outbound-url-guard-feature-flag.test.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "unit_outbound_url_guard_feature_flag_test_withdboverride",
+      "label": "withDbOverride()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\outbound-url-guard-feature-flag.test.ts",
+      "source_location": "L23"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_outbound_url_guard_feature_flag_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\outbound-url-guard-feature-flag.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_outbound_url_guard_feature_flag_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\outbound-url-guard-feature-flag.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_outbound_url_guard_feature_flag_test_ts",
+      "target": "unit_outbound_url_guard_feature_flag_test_withenv",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\outbound-url-guard-feature-flag.test.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_outbound_url_guard_feature_flag_test_ts",
+      "target": "unit_outbound_url_guard_feature_flag_test_withdboverride",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\outbound-url-guard-feature-flag.test.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "unit_outbound_url_guard_feature_flag_test_withdboverride",
+      "target": "e_github_repos_omniroute_src_lib_db_featureflags_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\outbound-url-guard-feature-flag.test.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_outbound_url_guard_feature_flag_test_withenv",
+      "callee": "fn",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\outbound-url-guard-feature-flag.test.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "unit_outbound_url_guard_feature_flag_test_withdboverride",
+      "callee": "removeFeatureFlagOverride",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\outbound-url-guard-feature-flag.test.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "unit_outbound_url_guard_feature_flag_test_withdboverride",
+      "callee": "setFeatureFlagOverride",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\outbound-url-guard-feature-flag.test.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "unit_outbound_url_guard_feature_flag_test_withdboverride",
+      "callee": "fn",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\outbound-url-guard-feature-flag.test.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "unit_outbound_url_guard_feature_flag_test_withdboverride",
+      "callee": "removeFeatureFlagOverride",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\outbound-url-guard-feature-flag.test.ts",
+      "source_location": "L34"
+    }
+  ]
+}

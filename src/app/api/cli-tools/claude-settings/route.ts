@@ -1,5 +1,3 @@
-"use server";
-
 import { NextResponse } from "next/server";
 import fs from "fs/promises";
 import path from "path";
@@ -185,6 +183,7 @@ const RESET_ENV_KEYS = [
   "ANTHROPIC_DEFAULT_OPUS_MODEL",
   "ANTHROPIC_DEFAULT_SONNET_MODEL",
   "ANTHROPIC_DEFAULT_HAIKU_MODEL",
+  "ANTHROPIC_DEFAULT_OPUS_PLAN_MODEL",
   "API_TIMEOUT_MS",
 ];
 

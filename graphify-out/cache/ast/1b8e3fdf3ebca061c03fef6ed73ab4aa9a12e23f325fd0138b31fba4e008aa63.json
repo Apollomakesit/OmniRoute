@@ -1,0 +1,178 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_agent_skills_components_coveragebar_tsx",
+      "label": "CoverageBar.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_coveragebar_coveragebarprops",
+      "label": "CoverageBarProps",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L6"
+    },
+    {
+      "id": "components_coveragebar_barcolor",
+      "label": "barColor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L10"
+    },
+    {
+      "id": "components_coveragebar_trackcolor",
+      "label": "trackColor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L17"
+    },
+    {
+      "id": "components_coveragebar_coveragebar",
+      "label": "CoverageBar()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L24"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_agent_skills_components_coveragebar_tsx",
+      "target": "next_intl",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_agent_skills_components_coveragebar_tsx",
+      "target": "e_github_repos_omniroute_src_lib_agentskills_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_agent_skills_components_coveragebar_tsx",
+      "target": "agentskills_types_skillcoverage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_agent_skills_components_coveragebar_tsx",
+      "target": "components_coveragebar_coveragebarprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_agent_skills_components_coveragebar_tsx",
+      "target": "components_coveragebar_barcolor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_agent_skills_components_coveragebar_tsx",
+      "target": "components_coveragebar_trackcolor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_agent_skills_components_coveragebar_tsx",
+      "target": "components_coveragebar_coveragebar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "components_coveragebar_coveragebar",
+      "target": "components_coveragebar_trackcolor",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "components_coveragebar_coveragebar",
+      "target": "components_coveragebar_barcolor",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L43",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "components_coveragebar_coveragebar",
+      "callee": "useTranslations",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "components_coveragebar_coveragebar",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "components_coveragebar_coveragebar",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "components_coveragebar_coveragebar",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "components_coveragebar_coveragebar",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "components_coveragebar_coveragebar",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "components_coveragebar_coveragebar",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\agent-skills\\components\\CoverageBar.tsx",
+      "source_location": "L70"
+    }
+  ]
+}

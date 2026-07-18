@@ -1,0 +1,135 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_jobs_reasoningcachecleanupjob_ts",
+      "label": "reasoningCacheCleanupJob.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\reasoningCacheCleanupJob.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "jobs_reasoningcachecleanupjob_getintervalms",
+      "label": "getIntervalMs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\reasoningCacheCleanupJob.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "jobs_reasoningcachecleanupjob_startreasoningcachecleanupjob",
+      "label": "startReasoningCacheCleanupJob()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\reasoningCacheCleanupJob.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "jobs_reasoningcachecleanupjob_stopreasoningcachecleanupjob",
+      "label": "stopReasoningCacheCleanupJob()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\reasoningCacheCleanupJob.ts",
+      "source_location": "L35"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_jobs_reasoningcachecleanupjob_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_reasoningcache_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\reasoningCacheCleanupJob.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_jobs_reasoningcachecleanupjob_ts",
+      "target": "services_reasoningcache_cleanupreasoningcache",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\reasoningCacheCleanupJob.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_jobs_reasoningcachecleanupjob_ts",
+      "target": "jobs_reasoningcachecleanupjob_getintervalms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\reasoningCacheCleanupJob.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_jobs_reasoningcachecleanupjob_ts",
+      "target": "jobs_reasoningcachecleanupjob_startreasoningcachecleanupjob",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\reasoningCacheCleanupJob.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_jobs_reasoningcachecleanupjob_ts",
+      "target": "jobs_reasoningcachecleanupjob_stopreasoningcachecleanupjob",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\reasoningCacheCleanupJob.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "jobs_reasoningcachecleanupjob_startreasoningcachecleanupjob",
+      "target": "jobs_reasoningcachecleanupjob_getintervalms",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\reasoningCacheCleanupJob.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "jobs_reasoningcachecleanupjob_getintervalms",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\reasoningCacheCleanupJob.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "jobs_reasoningcachecleanupjob_getintervalms",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\reasoningCacheCleanupJob.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "jobs_reasoningcachecleanupjob_startreasoningcachecleanupjob",
+      "callee": "run",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\reasoningCacheCleanupJob.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "jobs_reasoningcachecleanupjob_startreasoningcachecleanupjob",
+      "callee": "setInterval",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\reasoningCacheCleanupJob.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "jobs_reasoningcachecleanupjob_startreasoningcachecleanupjob",
+      "callee": "unref",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\reasoningCacheCleanupJob.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "jobs_reasoningcachecleanupjob_stopreasoningcachecleanupjob",
+      "callee": "clearInterval",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\reasoningCacheCleanupJob.ts",
+      "source_location": "L37"
+    }
+  ]
+}

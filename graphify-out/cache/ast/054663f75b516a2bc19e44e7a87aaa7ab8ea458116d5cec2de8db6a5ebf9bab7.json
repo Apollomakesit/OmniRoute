@@ -1,0 +1,918 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "label": "tokenLimits.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_tokenlimits_tokenlimitscopetype",
+      "label": "TokenLimitScopeType",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "db_tokenlimits_tokenlimit",
+      "label": "TokenLimit",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "db_tokenlimits_upserttokenlimitinput",
+      "label": "UpsertTokenLimitInput",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "db_tokenlimits_tokenwindowstate",
+      "label": "TokenWindowState",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L44"
+    },
+    {
+      "id": "db_tokenlimits_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L51"
+    },
+    {
+      "id": "db_tokenlimits_asrecord",
+      "label": "asRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L55"
+    },
+    {
+      "id": "db_tokenlimits_tonumber",
+      "label": "toNumber()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L59"
+    },
+    {
+      "id": "db_tokenlimits_normalizescopetype",
+      "label": "normalizeScopeType()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L68"
+    },
+    {
+      "id": "db_tokenlimits_normalizeresetinterval",
+      "label": "normalizeResetInterval()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L73"
+    },
+    {
+      "id": "db_tokenlimits_ensureschema",
+      "label": "ensureSchema()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L78"
+    },
+    {
+      "id": "db_tokenlimits_rowtotokenlimit",
+      "label": "rowToTokenLimit()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L117"
+    },
+    {
+      "id": "db_tokenlimits_upserttokenlimit",
+      "label": "upsertTokenLimit()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L139"
+    },
+    {
+      "id": "db_tokenlimits_listtokenlimits",
+      "label": "listTokenLimits()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L172"
+    },
+    {
+      "id": "db_tokenlimits_gettokenlimitsforrequest",
+      "label": "getTokenLimitsForRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L190"
+    },
+    {
+      "id": "db_tokenlimits_deletetokenlimit",
+      "label": "deleteTokenLimit()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L213"
+    },
+    {
+      "id": "db_tokenlimits_resetwindowifelapsed",
+      "label": "resetWindowIfElapsed()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L230"
+    },
+    {
+      "id": "db_tokenlimits_getwindowusage",
+      "label": "getWindowUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L245"
+    },
+    {
+      "id": "db_tokenlimits_incrementwindowtokens",
+      "label": "incrementWindowTokens()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L262"
+    },
+    {
+      "id": "db_tokenlimits_logtokenlimitreset",
+      "label": "logTokenLimitReset()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L284"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "e_github_repos_omniroute_src_domain_costrules_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "domain_costrules_getbudgetwindow",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "domain_costrules_budgetresetinterval",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_tokenlimitscopetype",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_tokenlimit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_upserttokenlimitinput",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_tokenwindowstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_asrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_tonumber",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_normalizescopetype",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_normalizeresetinterval",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_ensureschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_rowtotokenlimit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_upserttokenlimit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L139",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_listtokenlimits",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L172",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_gettokenlimitsforrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L190",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_deletetokenlimit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L213",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_resetwindowifelapsed",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L230",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_getwindowusage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L245",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_incrementwindowtokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L262",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_tokenlimits_ts",
+      "target": "db_tokenlimits_logtokenlimitreset",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L284",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_rowtotokenlimit",
+      "target": "db_tokenlimits_asrecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_rowtotokenlimit",
+      "target": "db_tokenlimits_normalizescopetype",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_rowtotokenlimit",
+      "target": "db_tokenlimits_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L124",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_rowtotokenlimit",
+      "target": "db_tokenlimits_normalizeresetinterval",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_upserttokenlimit",
+      "target": "db_tokenlimits_ensureschema",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_upserttokenlimit",
+      "target": "db_tokenlimits_normalizescopetype",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L142",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_upserttokenlimit",
+      "target": "db_tokenlimits_normalizeresetinterval",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L144",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_upserttokenlimit",
+      "target": "db_tokenlimits_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L148",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_upserttokenlimit",
+      "target": "db_tokenlimits_rowtotokenlimit",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L168",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_listtokenlimits",
+      "target": "db_tokenlimits_ensureschema",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L173",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_gettokenlimitsforrequest",
+      "target": "db_tokenlimits_ensureschema",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_deletetokenlimit",
+      "target": "db_tokenlimits_ensureschema",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L214",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_getwindowusage",
+      "target": "db_tokenlimits_ensureschema",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L246",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_getwindowusage",
+      "target": "db_tokenlimits_resetwindowifelapsed",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L248",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_getwindowusage",
+      "target": "db_tokenlimits_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L254",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_getwindowusage",
+      "target": "db_tokenlimits_asrecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L254",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_incrementwindowtokens",
+      "target": "db_tokenlimits_ensureschema",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L267",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_incrementwindowtokens",
+      "target": "db_tokenlimits_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L269",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_incrementwindowtokens",
+      "target": "db_tokenlimits_asrecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L280",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_logtokenlimitreset",
+      "target": "db_tokenlimits_ensureschema",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L289",
+      "weight": 1.0
+    },
+    {
+      "source": "db_tokenlimits_logtokenlimitreset",
+      "target": "db_tokenlimits_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L294",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_tokenlimits_asrecord",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "db_tokenlimits_tonumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "db_tokenlimits_tonumber",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "db_tokenlimits_tonumber",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "db_tokenlimits_tonumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "db_tokenlimits_ensureschema",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "db_tokenlimits_ensureschema",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "db_tokenlimits_upserttokenlimit",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "db_tokenlimits_upserttokenlimit",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L143"
+    },
+    {
+      "caller_nid": "db_tokenlimits_upserttokenlimit",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "db_tokenlimits_upserttokenlimit",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "db_tokenlimits_upserttokenlimit",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "db_tokenlimits_upserttokenlimit",
+      "callee": "randomUUID",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "db_tokenlimits_upserttokenlimit",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L151"
+    },
+    {
+      "caller_nid": "db_tokenlimits_upserttokenlimit",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L151"
+    },
+    {
+      "caller_nid": "db_tokenlimits_upserttokenlimit",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "db_tokenlimits_upserttokenlimit",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "db_tokenlimits_listtokenlimits",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L174"
+    },
+    {
+      "caller_nid": "db_tokenlimits_listtokenlimits",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L175"
+    },
+    {
+      "caller_nid": "db_tokenlimits_listtokenlimits",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L175"
+    },
+    {
+      "caller_nid": "db_tokenlimits_listtokenlimits",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L175"
+    },
+    {
+      "caller_nid": "db_tokenlimits_gettokenlimitsforrequest",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L196"
+    },
+    {
+      "caller_nid": "db_tokenlimits_gettokenlimitsforrequest",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L197"
+    },
+    {
+      "caller_nid": "db_tokenlimits_gettokenlimitsforrequest",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L197"
+    },
+    {
+      "caller_nid": "db_tokenlimits_gettokenlimitsforrequest",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L197"
+    },
+    {
+      "caller_nid": "db_tokenlimits_deletetokenlimit",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L215"
+    },
+    {
+      "caller_nid": "db_tokenlimits_deletetokenlimit",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L217"
+    },
+    {
+      "caller_nid": "db_tokenlimits_deletetokenlimit",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L217"
+    },
+    {
+      "caller_nid": "db_tokenlimits_deletetokenlimit",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L218"
+    },
+    {
+      "caller_nid": "db_tokenlimits_deletetokenlimit",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L218"
+    },
+    {
+      "caller_nid": "db_tokenlimits_deletetokenlimit",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L219"
+    },
+    {
+      "caller_nid": "db_tokenlimits_deletetokenlimit",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L219"
+    },
+    {
+      "caller_nid": "db_tokenlimits_resetwindowifelapsed",
+      "callee": "getBudgetWindow",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L231"
+    },
+    {
+      "caller_nid": "db_tokenlimits_resetwindowifelapsed",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L232"
+    },
+    {
+      "caller_nid": "db_tokenlimits_getwindowusage",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L247"
+    },
+    {
+      "caller_nid": "db_tokenlimits_getwindowusage",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L249"
+    },
+    {
+      "caller_nid": "db_tokenlimits_getwindowusage",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L249"
+    },
+    {
+      "caller_nid": "db_tokenlimits_incrementwindowtokens",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L268"
+    },
+    {
+      "caller_nid": "db_tokenlimits_incrementwindowtokens",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L269"
+    },
+    {
+      "caller_nid": "db_tokenlimits_incrementwindowtokens",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L269"
+    },
+    {
+      "caller_nid": "db_tokenlimits_incrementwindowtokens",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L270"
+    },
+    {
+      "caller_nid": "db_tokenlimits_incrementwindowtokens",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L270"
+    },
+    {
+      "caller_nid": "db_tokenlimits_logtokenlimitreset",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L290"
+    },
+    {
+      "caller_nid": "db_tokenlimits_logtokenlimitreset",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L291"
+    },
+    {
+      "caller_nid": "db_tokenlimits_logtokenlimitreset",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L291"
+    },
+    {
+      "caller_nid": "db_tokenlimits_logtokenlimitreset",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L294"
+    },
+    {
+      "caller_nid": "db_tokenlimits_logtokenlimitreset",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\tokenLimits.ts",
+      "source_location": "L294"
+    }
+  ]
+}

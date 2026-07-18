@@ -1,0 +1,161 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_ultraheuristic_ts",
+      "label": "ultraHeuristic.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "compression_ultraheuristic_stopwords",
+      "label": "STOPWORDS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "compression_ultraheuristic_scoretoken",
+      "label": "scoreToken()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L107"
+    },
+    {
+      "id": "compression_ultraheuristic_prunebyscore",
+      "label": "pruneByScore()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L123"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_ultraheuristic_ts",
+      "target": "compression_ultraheuristic_stopwords",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_ultraheuristic_ts",
+      "target": "compression_ultraheuristic_scoretoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_ultraheuristic_ts",
+      "target": "compression_ultraheuristic_prunebyscore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L123",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "compression_ultraheuristic_scoretoken",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L108"
+    },
+    {
+      "caller_nid": "compression_ultraheuristic_scoretoken",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "compression_ultraheuristic_scoretoken",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "compression_ultraheuristic_scoretoken",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "compression_ultraheuristic_prunebyscore",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "compression_ultraheuristic_prunebyscore",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "compression_ultraheuristic_prunebyscore",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "compression_ultraheuristic_prunebyscore",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "compression_ultraheuristic_prunebyscore",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "compression_ultraheuristic_prunebyscore",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L140"
+    },
+    {
+      "caller_nid": "compression_ultraheuristic_prunebyscore",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "compression_ultraheuristic_prunebyscore",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "compression_ultraheuristic_prunebyscore",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "compression_ultraheuristic_prunebyscore",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\ultraHeuristic.ts",
+      "source_location": "L147"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_codebuddy_cn_ts",
+      "label": "codebuddy-cn.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codebuddy-cn.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "executors_codebuddy_cn_codebuddycnexecutor",
+      "label": "CodeBuddyCnExecutor",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codebuddy-cn.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "executors_codebuddy_cn_codebuddycnexecutor_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codebuddy-cn.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "executors_codebuddy_cn_codebuddycnexecutor_transformrequest",
+      "label": ".transformRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codebuddy-cn.ts",
+      "source_location": "L24"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_codebuddy_cn_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_default_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codebuddy-cn.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_codebuddy_cn_ts",
+      "target": "executors_default_defaultexecutor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codebuddy-cn.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_codebuddy_cn_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_base_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codebuddy-cn.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_codebuddy_cn_ts",
+      "target": "executors_base_providercredentials",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codebuddy-cn.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_codebuddy_cn_ts",
+      "target": "executors_codebuddy_cn_codebuddycnexecutor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codebuddy-cn.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_codebuddy_cn_codebuddycnexecutor",
+      "target": "executors_codebuddy_cn_codebuddycnexecutor_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codebuddy-cn.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_codebuddy_cn_codebuddycnexecutor",
+      "target": "executors_codebuddy_cn_codebuddycnexecutor_transformrequest",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codebuddy-cn.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "executors_codebuddy_cn_codebuddycnexecutor_constructor",
+      "callee": "super",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codebuddy-cn.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "executors_codebuddy_cn_codebuddycnexecutor_transformrequest",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\codebuddy-cn.ts",
+      "source_location": "L31"
+    }
+  ]
+}

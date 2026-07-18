@@ -1,0 +1,183 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_combo_contextrequirements_ts",
+      "label": "contextRequirements.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "combo_contextrequirements_contextrequirements",
+      "label": "ContextRequirements",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "combo_contextrequirements_gettargetcontextwindow",
+      "label": "getTargetContextWindow()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "combo_contextrequirements_applycontextrequirements",
+      "label": "applyContextRequirements()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L43"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_contextrequirements_ts",
+      "target": "e_github_repos_omniroute_src_lib_modelcapabilities_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_contextrequirements_ts",
+      "target": "lib_modelcapabilities_getmodelcontextlimit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_contextrequirements_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_combo_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_contextrequirements_ts",
+      "target": "combo_types_combologger",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_contextrequirements_ts",
+      "target": "combo_types_resolvedcombotarget",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_contextrequirements_ts",
+      "target": "combo_contextrequirements_contextrequirements",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_contextrequirements_ts",
+      "target": "combo_contextrequirements_gettargetcontextwindow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_contextrequirements_ts",
+      "target": "combo_contextrequirements_applycontextrequirements",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "combo_contextrequirements_gettargetcontextwindow",
+      "callee": "getModelContextLimit",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "combo_contextrequirements_applycontextrequirements",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "combo_contextrequirements_applycontextrequirements",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "combo_contextrequirements_applycontextrequirements",
+      "callee": "debug",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "combo_contextrequirements_applycontextrequirements",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "combo_contextrequirements_applycontextrequirements",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "combo_contextrequirements_applycontextrequirements",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "combo_contextrequirements_applycontextrequirements",
+      "callee": "debug",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "combo_contextrequirements_applycontextrequirements",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "combo_contextrequirements_applycontextrequirements",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\contextRequirements.ts",
+      "source_location": "L95"
+    }
+  ]
+}

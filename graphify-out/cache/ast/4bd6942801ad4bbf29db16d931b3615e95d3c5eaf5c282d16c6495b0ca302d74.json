@@ -1,0 +1,164 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_derivedefaultplan_ts",
+      "label": "deriveDefaultPlan.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "compression_derivedefaultplan_single_mode_of",
+      "label": "SINGLE_MODE_OF",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "compression_derivedefaultplan_compressionsource",
+      "label": "CompressionSource",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "compression_derivedefaultplan_derivedplan",
+      "label": "DerivedPlan",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "compression_derivedefaultplan_derivedefaultplan",
+      "label": "deriveDefaultPlan()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L38"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_derivedefaultplan_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_enginecatalog_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_derivedefaultplan_ts",
+      "target": "compression_enginecatalog_engine_catalog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_derivedefaultplan_ts",
+      "target": "compression_enginecatalog_enginemeta",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_derivedefaultplan_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_derivedefaultplan_ts",
+      "target": "compression_types_enginetoggle",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_derivedefaultplan_ts",
+      "target": "compression_derivedefaultplan_single_mode_of",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_derivedefaultplan_ts",
+      "target": "compression_derivedefaultplan_compressionsource",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_derivedefaultplan_ts",
+      "target": "compression_derivedefaultplan_derivedplan",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_derivedefaultplan_ts",
+      "target": "compression_derivedefaultplan_derivedefaultplan",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "compression_derivedefaultplan_derivedefaultplan",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "compression_derivedefaultplan_derivedefaultplan",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "compression_derivedefaultplan_derivedefaultplan",
+      "callee": "engineMeta",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "compression_derivedefaultplan_derivedefaultplan",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "compression_derivedefaultplan_derivedefaultplan",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\deriveDefaultPlan.ts",
+      "source_location": "L54"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_managed_model_import_test_ts",
+      "label": "managed-model-import.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_managed_model_import_test_test_data_dir",
+      "label": "TEST_DATA_DIR",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "unit_managed_model_import_test_resetstorage",
+      "label": "resetStorage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "unit_managed_model_import_test_db",
+      "label": "db",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L89"
+    },
+    {
+      "id": "unit_managed_model_import_test_ids",
+      "label": "ids",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L119"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_managed_model_import_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_managed_model_import_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_managed_model_import_test_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_managed_model_import_test_ts",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_managed_model_import_test_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_managed_model_import_test_ts",
+      "target": "unit_managed_model_import_test_test_data_dir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_managed_model_import_test_ts",
+      "target": "unit_managed_model_import_test_resetstorage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_managed_model_import_test_ts",
+      "target": "unit_managed_model_import_test_db",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_managed_model_import_test_ts",
+      "target": "unit_managed_model_import_test_ids",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_managed_model_import_test_ts",
+      "target": "unit_managed_model_import_test_db",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L126",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_managed_model_import_test_resetstorage",
+      "callee": "resetDbInstance",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "unit_managed_model_import_test_resetstorage",
+      "callee": "rmSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "unit_managed_model_import_test_resetstorage",
+      "callee": "mkdirSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\managed-model-import.test.ts",
+      "source_location": "L18"
+    }
+  ]
+}

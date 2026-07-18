@@ -1,0 +1,100 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_statereset_ts",
+      "label": "stateReset.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stateReset.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_statereset_dbstateresetter",
+      "label": "DbStateResetter",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stateReset.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "db_statereset_resetters",
+      "label": "resetters",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stateReset.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "db_statereset_registerdbstateresetter",
+      "label": "registerDbStateResetter()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stateReset.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "db_statereset_resetalldbmodulestate",
+      "label": "resetAllDbModuleState()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stateReset.ts",
+      "source_location": "L22"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_statereset_ts",
+      "target": "db_statereset_dbstateresetter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stateReset.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_statereset_ts",
+      "target": "db_statereset_resetters",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stateReset.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_statereset_ts",
+      "target": "db_statereset_registerdbstateresetter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stateReset.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_statereset_ts",
+      "target": "db_statereset_resetalldbmodulestate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stateReset.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_statereset_registerdbstateresetter",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stateReset.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "db_statereset_resetalldbmodulestate",
+      "callee": "resetter",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stateReset.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "db_statereset_resetalldbmodulestate",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stateReset.ts",
+      "source_location": "L27"
+    }
+  ]
+}

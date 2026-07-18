@@ -1,0 +1,479 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "label": "bootstrap.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_bootstrap_ninerouter_port",
+      "label": "NINEROUTER_PORT",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "services_bootstrap_cliproxy_port",
+      "label": "CLIPROXY_PORT",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "services_bootstrap_mux_port",
+      "label": "MUX_PORT",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "services_bootstrap_bifrost_port",
+      "label": "BIFROST_PORT",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "services_bootstrap_serviceentry",
+      "label": "ServiceEntry",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "services_bootstrap_services",
+      "label": "SERVICES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "services_bootstrap_buildspawnargsfactory",
+      "label": "buildSpawnArgsFactory()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L73"
+    },
+    {
+      "id": "services_bootstrap_bootstrapembeddedservices",
+      "label": "bootstrapEmbeddedServices()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L89"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_versionmanager_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "db_versionmanager_getversionmanagertool",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_servicemodels_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "db_servicemodels_markallunavailable",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_registry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "services_registry_registersupervisor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "services_registry_getsupervisor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_servicesupervisor_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "services_servicesupervisor_servicesupervisor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_installers_ninerouter_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "installers_ninerouter_resolvespawnargs",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_installers_cliproxy_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "installers_cliproxy_resolvespawnargs",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "installers_cliproxy_cliproxy_default_port",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_installers_mux_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "installers_mux_resolvespawnargs",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "installers_mux_mux_default_port",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_installers_bifrost_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "installers_bifrost_resolvespawnargs",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "installers_bifrost_bifrost_default_port",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_apikey_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "services_apikey_getorcreateapikey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_modelsync_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "services_modelsync_scheduleservicemodelsync",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "services_modelsync_stopservicemodelsync",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "services_types_servicestatus",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "services_bootstrap_ninerouter_port",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "services_bootstrap_cliproxy_port",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "services_bootstrap_mux_port",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "services_bootstrap_bifrost_port",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "services_bootstrap_serviceentry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "services_bootstrap_services",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "services_bootstrap_buildspawnargsfactory",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_bootstrap_ts",
+      "target": "services_bootstrap_bootstrapembeddedservices",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "services_bootstrap_bootstrapembeddedservices",
+      "target": "services_bootstrap_buildspawnargsfactory",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L103",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_bootstrap_bootstrapembeddedservices",
+      "callee": "getSupervisor",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "services_bootstrap_bootstrapembeddedservices",
+      "callee": "getVersionManagerTool",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "services_bootstrap_bootstrapembeddedservices",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "services_bootstrap_bootstrapembeddedservices",
+      "callee": "getOrCreateApiKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "services_bootstrap_bootstrapembeddedservices",
+      "callee": "registerSupervisor",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "services_bootstrap_bootstrapembeddedservices",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "services_bootstrap_bootstrapembeddedservices",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "services_bootstrap_bootstrapembeddedservices",
+      "callee": "start",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\bootstrap.ts",
+      "source_location": "L127"
+    }
+  ]
+}

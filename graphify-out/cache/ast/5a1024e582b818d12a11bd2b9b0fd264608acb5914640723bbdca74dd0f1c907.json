@@ -1,0 +1,174 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_toollatencytracker_ts",
+      "label": "toolLatencyTracker.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_toollatencytracker_toollatencyentry",
+      "label": "ToolLatencyEntry",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "services_toollatencytracker_metrics",
+      "label": "metrics",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "services_toollatencytracker_recordtoollatency",
+      "label": "recordToolLatency()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "services_toollatencytracker_gettoollatencybyprovider",
+      "label": "getToolLatencyByProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "services_toollatencytracker_recordtoolttft",
+      "label": "recordToolTtft()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L68"
+    },
+    {
+      "id": "services_toollatencytracker_resettoollatency",
+      "label": "resetToolLatency()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L87"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_toollatencytracker_ts",
+      "target": "services_toollatencytracker_toollatencyentry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_toollatencytracker_ts",
+      "target": "services_toollatencytracker_metrics",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_toollatencytracker_ts",
+      "target": "services_toollatencytracker_recordtoollatency",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_toollatencytracker_ts",
+      "target": "services_toollatencytracker_gettoollatencybyprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_toollatencytracker_ts",
+      "target": "services_toollatencytracker_recordtoolttft",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_toollatencytracker_ts",
+      "target": "services_toollatencytracker_resettoollatency",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L87",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_toollatencytracker_recordtoollatency",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "services_toollatencytracker_recordtoollatency",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "services_toollatencytracker_recordtoollatency",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "services_toollatencytracker_gettoollatencybyprovider",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "services_toollatencytracker_gettoollatencybyprovider",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "services_toollatencytracker_recordtoolttft",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "services_toollatencytracker_recordtoolttft",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "services_toollatencytracker_recordtoolttft",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "services_toollatencytracker_resettoollatency",
+      "callee": "clear",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\toolLatencyTracker.ts",
+      "source_location": "L88"
+    }
+  ]
+}

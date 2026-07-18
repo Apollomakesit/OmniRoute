@@ -1,0 +1,54 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_compressioncachestats_ts",
+      "label": "compressionCacheStats.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionCacheStats.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_compressioncachestats_loggerlike",
+      "label": "LoggerLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionCacheStats.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "chatcore_compressioncachestats_recordcompressioncachestats",
+      "label": "recordCompressionCacheStats()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionCacheStats.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_compressioncachestats_ts",
+      "target": "chatcore_compressioncachestats_loggerlike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionCacheStats.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_compressioncachestats_ts",
+      "target": "chatcore_compressioncachestats_recordcompressioncachestats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionCacheStats.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_compressioncachestats_recordcompressioncachestats",
+      "callee": "(async () => {\n    try {\n      const { detectCachingContext } = await import(\"../../services/compression/cachingAware.ts\");\n      const { recordCacheStats } = await import(\"@/lib/db/compressionCacheStats\");\n      const cacheContext = detectCachingContext(args.compressionInputBody, {\n        provider: args.provider,\n        targetFormat: args.targetFormat,\n        model: args.effectiveModel,\n      });\n      const tokensSavedCompression = Math.max(\n        0,\n        args.stats.originalTokens - args.stats.compressedTokens\n      );\n      recordCacheStats({\n        provider: cacheContext.provider ?? args.provider ?? \"unknown\",\n        model: args.effectiveModel ?? \"\",\n        compressionMode: args.mode,\n        cacheControlPresent: cacheContext.hasCacheControl,\n        estimatedCacheHit: cacheContext.hasCacheControl && cacheContext.isCachingProvider,\n        tokensSavedCompression,\n        tokensSavedCaching: 0,\n        netSavings: tokensSavedCompression,\n      });\n    } catch (err) {\n      args.log?.debug?.(\n        \"COMPRESSION\",\n        \"Compression cache stats write skipped: \" +\n          (err instanceof Error ? err.message : String(err))\n      );\n    }\n  })",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionCacheStats.ts",
+      "source_location": "L22"
+    }
+  ]
+}

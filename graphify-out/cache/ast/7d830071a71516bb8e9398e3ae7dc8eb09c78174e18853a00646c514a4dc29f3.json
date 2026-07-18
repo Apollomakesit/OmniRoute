@@ -1,0 +1,199 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_datadir_ts",
+      "label": "dataDir.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "mitm_datadir_fallbackhomedir",
+      "label": "fallbackHomeDir()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "mitm_datadir_safehomedir",
+      "label": "safeHomeDir()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "mitm_datadir_normalizeconfiguredpath",
+      "label": "normalizeConfiguredPath()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "mitm_datadir_resolvemitmdatadir",
+      "label": "resolveMitmDataDir()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L25"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_datadir_ts",
+      "target": "os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_datadir_ts",
+      "target": "path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_datadir_ts",
+      "target": "mitm_datadir_fallbackhomedir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_datadir_ts",
+      "target": "mitm_datadir_safehomedir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_datadir_ts",
+      "target": "mitm_datadir_normalizeconfiguredpath",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_datadir_ts",
+      "target": "mitm_datadir_resolvemitmdatadir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "mitm_datadir_safehomedir",
+      "target": "mitm_datadir_fallbackhomedir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "mitm_datadir_resolvemitmdatadir",
+      "target": "mitm_datadir_normalizeconfiguredpath",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "mitm_datadir_resolvemitmdatadir",
+      "target": "mitm_datadir_safehomedir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "mitm_datadir_fallbackhomedir",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "mitm_datadir_fallbackhomedir",
+      "callee": "resolve",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "mitm_datadir_fallbackhomedir",
+      "callee": "tmpdir",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "mitm_datadir_safehomedir",
+      "callee": "homedir",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "mitm_datadir_normalizeconfiguredpath",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "mitm_datadir_normalizeconfiguredpath",
+      "callee": "resolve",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "mitm_datadir_resolvemitmdatadir",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "mitm_datadir_resolvemitmdatadir",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "mitm_datadir_resolvemitmdatadir",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "mitm_datadir_resolvemitmdatadir",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\dataDir.ts",
+      "source_location": "L40"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_zed_oauth_dockerdetect_ts",
+      "label": "dockerDetect.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\dockerDetect.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "zed_oauth_dockerdetect_dockerdetectdeps",
+      "label": "DockerDetectDeps",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\dockerDetect.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "zed_oauth_dockerdetect_defaultdeps",
+      "label": "defaultDeps",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\dockerDetect.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "zed_oauth_dockerdetect_isrunningindocker",
+      "label": "isRunningInDocker()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\dockerDetect.ts",
+      "source_location": "L25"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_zed_oauth_dockerdetect_ts",
+      "target": "fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\dockerDetect.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_zed_oauth_dockerdetect_ts",
+      "target": "zed_oauth_dockerdetect_dockerdetectdeps",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\dockerDetect.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_zed_oauth_dockerdetect_ts",
+      "target": "zed_oauth_dockerdetect_defaultdeps",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\dockerDetect.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_zed_oauth_dockerdetect_ts",
+      "target": "zed_oauth_dockerdetect_isrunningindocker",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\dockerDetect.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "zed_oauth_dockerdetect_isrunningindocker",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\dockerDetect.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "zed_oauth_dockerdetect_isrunningindocker",
+      "callee": "readFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\dockerDetect.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "zed_oauth_dockerdetect_isrunningindocker",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\dockerDetect.ts",
+      "source_location": "L33"
+    }
+  ]
+}

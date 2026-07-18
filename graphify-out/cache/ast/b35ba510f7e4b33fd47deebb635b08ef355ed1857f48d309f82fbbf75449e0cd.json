@@ -1,0 +1,226 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_services_loginshellpath_ts",
+      "label": "loginShellPath.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_loginshellpath_mergeshellpath",
+      "label": "mergeShellPath()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "services_loginshellpath_parseshellpathoutput",
+      "label": "parseShellPathOutput()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "services_loginshellpath_loginshellpathoptions",
+      "label": "LoginShellPathOptions",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L44"
+    },
+    {
+      "id": "services_loginshellpath_getloginshellpath",
+      "label": "getLoginShellPath()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L60"
+    },
+    {
+      "id": "services_loginshellpath_getcachedloginshellpath",
+      "label": "getCachedLoginShellPath()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L84"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_loginshellpath_ts",
+      "target": "node_child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_loginshellpath_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_loginshellpath_ts",
+      "target": "services_loginshellpath_mergeshellpath",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_loginshellpath_ts",
+      "target": "services_loginshellpath_parseshellpathoutput",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_loginshellpath_ts",
+      "target": "services_loginshellpath_loginshellpathoptions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_loginshellpath_ts",
+      "target": "services_loginshellpath_getloginshellpath",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_loginshellpath_ts",
+      "target": "services_loginshellpath_getcachedloginshellpath",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "services_loginshellpath_getloginshellpath",
+      "target": "services_loginshellpath_parseshellpathoutput",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "services_loginshellpath_getcachedloginshellpath",
+      "target": "services_loginshellpath_getloginshellpath",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L85",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_loginshellpath_mergeshellpath",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "services_loginshellpath_mergeshellpath",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "services_loginshellpath_mergeshellpath",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "services_loginshellpath_mergeshellpath",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "services_loginshellpath_mergeshellpath",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "services_loginshellpath_mergeshellpath",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "services_loginshellpath_mergeshellpath",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "services_loginshellpath_parseshellpathoutput",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "services_loginshellpath_parseshellpathoutput",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "services_loginshellpath_parseshellpathoutput",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "services_loginshellpath_parseshellpathoutput",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "services_loginshellpath_getloginshellpath",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "services_loginshellpath_getloginshellpath",
+      "callee": "run",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\loginShellPath.ts",
+      "source_location": "L74"
+    }
+  ]
+}

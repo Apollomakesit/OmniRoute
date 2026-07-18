@@ -135,7 +135,7 @@ const nextConfig = {
       },
     ],
   },
-  output: "standalone",
+  output: process.env.OMNIROUTE_DISABLE_STANDALONE === "1" ? undefined : "standalone",
   compress: true,
   productionBrowserSourceMaps: false,
   // OmniRoute is a proxy for AI APIs — request bodies routinely include
@@ -266,6 +266,9 @@ const nextConfig = {
     ignoreBuildErrors: true,
   },
   webpack(config, { webpack }) {
+    if (process.env.OMNIROUTE_DISABLE_CACHE === "1") {
+      config.cache = false;
+    }
     config.ignoreWarnings = [
       ...(config.ignoreWarnings || []),
       isNextIntlExtractorDynamicImportWarning,

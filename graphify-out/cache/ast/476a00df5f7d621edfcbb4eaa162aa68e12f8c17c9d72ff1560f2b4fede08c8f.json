@@ -1,0 +1,167 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_keys_id_reveal_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "reveal_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L8"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_keys_id_reveal_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_keys_id_reveal_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_keys_id_reveal_route_ts",
+      "target": "lib_localdb_getapikeybyid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_keys_id_reveal_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_apikeyexposure_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_keys_id_reveal_route_ts",
+      "target": "lib_apikeyexposure_isapikeyrevealenabled",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_keys_id_reveal_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_requiremanagementauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_keys_id_reveal_route_ts",
+      "target": "api_requiremanagementauth_requiremanagementauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_keys_id_reveal_route_ts",
+      "target": "e_github_repos_omniroute_src_sse_utils_logger_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_keys_id_reveal_route_ts",
+      "target": "reveal_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "reveal_route_get",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "reveal_route_get",
+      "callee": "isApiKeyRevealEnabled",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "reveal_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "reveal_route_get",
+      "callee": "getApiKeyById",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "reveal_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "reveal_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "reveal_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "reveal_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\keys\\[id]\\reveal\\route.ts",
+      "source_location": "L27"
+    }
+  ]
+}

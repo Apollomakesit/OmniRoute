@@ -1,0 +1,177 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_components_notificationtoast_tsx",
+      "label": "NotificationToast.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_notificationtoast_icons",
+      "label": "ICONS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L15"
+    },
+    {
+      "id": "components_notificationtoast_totoasttext",
+      "label": "toToastText()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L29"
+    },
+    {
+      "id": "components_notificationtoast_colors",
+      "label": "COLORS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L46"
+    },
+    {
+      "id": "components_notificationtoast_toast",
+      "label": "Toast()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L69"
+    },
+    {
+      "id": "components_notificationtoast_notificationtoast",
+      "label": "NotificationToast()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L167"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_notificationtoast_tsx",
+      "target": "e_github_repos_omniroute_src_store_notificationstore_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_notificationtoast_tsx",
+      "target": "store_notificationstore_usenotificationstore",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_notificationtoast_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_notificationtoast_tsx",
+      "target": "components_notificationtoast_icons",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_notificationtoast_tsx",
+      "target": "components_notificationtoast_totoasttext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_notificationtoast_tsx",
+      "target": "components_notificationtoast_colors",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_notificationtoast_tsx",
+      "target": "components_notificationtoast_toast",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_notificationtoast_tsx",
+      "target": "components_notificationtoast_notificationtoast",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L167",
+      "weight": 1.0
+    },
+    {
+      "source": "components_notificationtoast_toast",
+      "target": "components_notificationtoast_totoasttext",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L126",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "components_notificationtoast_totoasttext",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "components_notificationtoast_totoasttext",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "components_notificationtoast_totoasttext",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "components_notificationtoast_toast",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "components_notificationtoast_notificationtoast",
+      "callee": "useNotificationStore",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L168"
+    },
+    {
+      "caller_nid": "components_notificationtoast_notificationtoast",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\NotificationToast.tsx",
+      "source_location": "L198"
+    }
+  ]
+}

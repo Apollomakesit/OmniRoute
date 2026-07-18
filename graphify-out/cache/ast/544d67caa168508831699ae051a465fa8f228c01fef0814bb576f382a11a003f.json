@@ -1,0 +1,246 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_providerdefaultratelimit_ts",
+      "label": "providerDefaultRateLimit.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_providerdefaultratelimit_provider_default_rate_limits",
+      "label": "PROVIDER_DEFAULT_RATE_LIMITS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "services_providerdefaultratelimit_limiter",
+      "label": "limiter",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "services_providerdefaultratelimit_setproviderdefaultratelimitsfortests",
+      "label": "__setProviderDefaultRateLimitsForTests()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "services_providerdefaultratelimit_getproviderdefaultratelimit",
+      "label": "getProviderDefaultRateLimit()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "services_providerdefaultratelimit_acquireproviderdefaultslot",
+      "label": "acquireProviderDefaultSlot()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "services_providerdefaultratelimit_sleeporabort",
+      "label": "sleepOrAbort()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "services_providerdefaultratelimit_awaitproviderdefaultslot",
+      "label": "awaitProviderDefaultSlot()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L78"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providerdefaultratelimit_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_slidingwindowlimiter_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providerdefaultratelimit_ts",
+      "target": "services_slidingwindowlimiter_slidingwindowlimiter",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providerdefaultratelimit_ts",
+      "target": "services_slidingwindowlimiter_ratelimitwindow",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providerdefaultratelimit_ts",
+      "target": "services_providerdefaultratelimit_provider_default_rate_limits",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providerdefaultratelimit_ts",
+      "target": "services_providerdefaultratelimit_limiter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providerdefaultratelimit_ts",
+      "target": "services_providerdefaultratelimit_setproviderdefaultratelimitsfortests",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providerdefaultratelimit_ts",
+      "target": "services_providerdefaultratelimit_getproviderdefaultratelimit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providerdefaultratelimit_ts",
+      "target": "services_providerdefaultratelimit_acquireproviderdefaultslot",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providerdefaultratelimit_ts",
+      "target": "services_providerdefaultratelimit_sleeporabort",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providerdefaultratelimit_ts",
+      "target": "services_providerdefaultratelimit_awaitproviderdefaultslot",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "services_providerdefaultratelimit_acquireproviderdefaultslot",
+      "target": "services_providerdefaultratelimit_getproviderdefaultratelimit",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "services_providerdefaultratelimit_awaitproviderdefaultslot",
+      "target": "services_providerdefaultratelimit_getproviderdefaultratelimit",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "services_providerdefaultratelimit_awaitproviderdefaultslot",
+      "target": "services_providerdefaultratelimit_acquireproviderdefaultslot",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "services_providerdefaultratelimit_awaitproviderdefaultslot",
+      "target": "services_providerdefaultratelimit_sleeporabort",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L92",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_providerdefaultratelimit_setproviderdefaultratelimitsfortests",
+      "callee": "reset",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "services_providerdefaultratelimit_acquireproviderdefaultslot",
+      "callee": "tryAcquire",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "services_providerdefaultratelimit_acquireproviderdefaultslot",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "services_providerdefaultratelimit_awaitproviderdefaultslot",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "services_providerdefaultratelimit_awaitproviderdefaultslot",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "services_providerdefaultratelimit_awaitproviderdefaultslot",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "services_providerdefaultratelimit_awaitproviderdefaultslot",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerDefaultRateLimit.ts",
+      "source_location": "L92"
+    }
+  ]
+}

@@ -325,6 +325,7 @@ export function parseSSEToClaudeResponse(rawSSE, fallbackModel) {
   let stopReason = "end_turn";
   let stopSequence = null;
   let sawClaudeEvent = false;
+  let sawUpstreamError = false;
 
   const mergeUsage = (incoming) => {
     const usageRecord = toRecord(incoming);
@@ -443,6 +444,14 @@ export function parseSSEToClaudeResponse(rawSSE, fallbackModel) {
       continue;
     }
 
+    if (eventType === "error") {
+      // Anthropic can abort a stream mid-flight with an in-stream error event (e.g.
+      // "Claude returned an empty response (no content block)" on Fable 5 OAuth).
+      // Remember it so a partial aggregate is not passed off as a successful message.
+      sawUpstreamError = true;
+      continue;
+    }
+
     if (eventType === "message_delta") {
       sawClaudeEvent = true;
       const delta = toRecord(payload.delta);
@@ -478,6 +487,15 @@ export function parseSSEToClaudeResponse(rawSSE, fallbackModel) {
 
     const input = block.inputJson.trim().length > 0 ? tryParseJson(block.inputJson) : block.input;
     content.push({ type: "tool_use", id: block.id, name: block.name, input });
+  }
+
+  // A stream the upstream aborted with an error event and that never produced a text or
+  // tool_use block is a failed response, not a thinking-only success — the leftover
+  // thinking block (often signature-only on OAuth, where thinking content is withheld)
+  // would otherwise mask the failure as a blank 200. Empty content lets the caller's
+  // empty-content detection retry/fall back instead.
+  if (sawUpstreamError && !content.some((b) => b.type === "text" || b.type === "tool_use")) {
+    content.length = 0;
   }
 
   return {

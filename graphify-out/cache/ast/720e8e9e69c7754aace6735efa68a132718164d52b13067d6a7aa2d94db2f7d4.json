@@ -1,0 +1,616 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "label": "tlsCapture.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "tproxy_tlscapture_istlsclienthello",
+      "label": "isTlsClientHello()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L44"
+    },
+    {
+      "id": "tproxy_tlscapture_resolvecapturehost",
+      "label": "resolveCaptureHost()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L52"
+    },
+    {
+      "id": "tproxy_tlscapture_decrypteddest",
+      "label": "DecryptedDest",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L65"
+    },
+    {
+      "id": "tproxy_tlscapture_forwardinit",
+      "label": "ForwardInit",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L72"
+    },
+    {
+      "id": "tproxy_tlscapture_forwardresult",
+      "label": "ForwardResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L79"
+    },
+    {
+      "id": "tproxy_tlscapture_tlscapturedeps",
+      "label": "TlsCaptureDeps",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L85"
+    },
+    {
+      "id": "tproxy_tlscapture_defaultdeps",
+      "label": "defaultDeps()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L96"
+    },
+    {
+      "id": "tproxy_tlscapture_readbody",
+      "label": "readBody()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L106"
+    },
+    {
+      "id": "tproxy_tlscapture_buildforwardheaders",
+      "label": "buildForwardHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L119"
+    },
+    {
+      "id": "tproxy_tlscapture_handledecryptedrequest",
+      "label": "handleDecryptedRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L153"
+    },
+    {
+      "id": "tproxy_tlscapture_tlscaptureserver",
+      "label": "TlsCaptureServer",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L228"
+    },
+    {
+      "id": "tproxy_tlscapture_createtlscaptureserver",
+      "label": "createTlsCaptureServer()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L241"
+    },
+    {
+      "id": "tproxy_tlscapture_createforward",
+      "label": "createForward()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L302"
+    },
+    {
+      "id": "tproxy_tlscapture_realforward",
+      "label": "realForward",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L366"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "node_http",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "node_https",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "node_net",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "node_tls",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "e_github_repos_omniroute_src_mitm_sanitizeheaders_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "mitm_sanitizeheaders_sanitizeheaders",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "e_github_repos_omniroute_src_mitm_masksecrets_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "mitm_masksecrets_masksecret",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "e_github_repos_omniroute_src_mitm_sockettimeouts_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "mitm_sockettimeouts_mitm_idle_timeout_ms",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "e_github_repos_omniroute_src_mitm_inspector_buffer_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "inspector_buffer_globaltrafficbuffer",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "e_github_repos_omniroute_src_mitm_inspector_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "inspector_types_interceptedrequest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "e_github_repos_omniroute_src_mitm_tproxy_dynamiccert_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "tproxy_dynamiccert_dynamiccertstore",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "e_github_repos_omniroute_src_mitm_tproxy_transparentsocket_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "tproxy_transparentsocket_connectmarked",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "tproxy_tlscapture_istlsclienthello",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "tproxy_tlscapture_resolvecapturehost",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "tproxy_tlscapture_decrypteddest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "tproxy_tlscapture_forwardinit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "tproxy_tlscapture_forwardresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "tproxy_tlscapture_tlscapturedeps",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "tproxy_tlscapture_defaultdeps",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "tproxy_tlscapture_readbody",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "tproxy_tlscapture_buildforwardheaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "tproxy_tlscapture_handledecryptedrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "tproxy_tlscapture_tlscaptureserver",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L228",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "tproxy_tlscapture_createtlscaptureserver",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L241",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "tproxy_tlscapture_createforward",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L302",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_tlscapture_ts",
+      "target": "tproxy_tlscapture_realforward",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L366",
+      "weight": 1.0
+    },
+    {
+      "source": "tproxy_tlscapture_handledecryptedrequest",
+      "target": "tproxy_tlscapture_resolvecapturehost",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L162",
+      "weight": 1.0
+    },
+    {
+      "source": "tproxy_tlscapture_createtlscaptureserver",
+      "target": "tproxy_tlscapture_defaultdeps",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L245",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "tproxy_tlscapture_resolvecapturehost",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_resolvecapturehost",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_resolvecapturehost",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_readbody",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_readbody",
+      "callee": "isBuffer",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_readbody",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_readbody",
+      "callee": "concat",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_buildforwardheaders",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_buildforwardheaders",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_buildforwardheaders",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_buildforwardheaders",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_buildforwardheaders",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_handledecryptedrequest",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_handledecryptedrequest",
+      "callee": "randomId",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L166"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_handledecryptedrequest",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L168"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_handledecryptedrequest",
+      "callee": "sanitizeHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L172"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_handledecryptedrequest",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_handledecryptedrequest",
+      "callee": "(async () => {\n    try {\n      const body = await readBody(req);\n      intercepted.requestSize = body.length;\n      intercepted.requestBody = body.length > 0 ? maskSecret(body.toString(\"utf8\")) : null;\n\n      const result = await deps.forward(\n        { ip: dest.ip, port: dest.port, sni },\n        { method: req.method ?? \"GET\", path, headers: buildForwardHeaders(req.headers, host), body }\n      );\n\n      const totalLatencyMs = deps.now() - startedAt;\n      intercepted.responseHeaders = sanitizeHeaders(result.headers);\n      intercepted.responseBody = maskSecret(result.body.toString(\"utf8\"));\n      intercepted.responseSize = result.body.length;\n      intercepted.status = result.status;\n      intercepted.totalLatencyMs = totalLatencyMs;\n      intercepted.upstreamLatencyMs = totalLatencyMs;\n      intercepted.proxyLatencyMs = 0;\n\n      const safeRespHeaders: Record<string, string> = {};\n      for (const [k, v] of Object.entries(result.headers)) {\n        const lk = k.toLowerCase();\n        if (lk === \"content-length\" || lk === \"transfer-encoding\") continue;\n        safeRespHeaders[k] = v;\n      }\n      res.writeHead(result.status, safeRespHeaders);\n      res.end(result.body);\n\n      deps.buffer.update(intercepted.id, intercepted);\n    } catch (err) {\n      intercepted.status = \"error\";\n      intercepted.error = sanitizeErrorMessage(err);\n      intercepted.totalLatencyMs = deps.now() - startedAt;\n      deps.buffer.update(intercepted.id, intercepted);\n      if (!res.headersSent) {\n        res.writeHead(502, { \"content-type\": \"text/plain\" });\n        res.end(\"Bad Gateway\");\n      } else {\n        res.end();\n      }\n    }\n  })",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L183"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_createtlscaptureserver",
+      "callee": "createServer",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L247"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_createtlscaptureserver",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L254"
+    },
+    {
+      "caller_nid": "tproxy_tlscapture_createtlscaptureserver",
+      "callee": "createSNICallback",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\tlsCapture.ts",
+      "source_location": "L259"
+    }
+  ]
+}

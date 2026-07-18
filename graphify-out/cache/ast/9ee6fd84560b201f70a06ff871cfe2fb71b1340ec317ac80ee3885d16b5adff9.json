@@ -1,0 +1,353 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "label": "public-origin.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "authz_public_origin_test_original_env",
+      "label": "ORIGINAL_ENV",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "authz_public_origin_test_restoreenv",
+      "label": "restoreEnv()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "authz_public_origin_test_clearpublicoriginenv",
+      "label": "clearPublicOriginEnv()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "authz_public_origin_test_stampedpeer",
+      "label": "stampedPeer()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L36"
+    },
+    {
+      "id": "authz_public_origin_test_request",
+      "label": "request",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L53"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "e_github_repos_omniroute_src_server_authz_headers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_headers_peer_ip_header",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "e_github_repos_omniroute_src_server_origin_publicorigin_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "origin_publicorigin_getpublicorigincandidates",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "origin_publicorigin_resolvepublicorigin",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "origin_publicorigin_trustsforwardedheaders",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "origin_publicorigin_validatebrowsermutationorigin",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_original_env",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_restoreenv",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_clearpublicoriginenv",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_stampedpeer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L124",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L139",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L155",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L175",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L209",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L226",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L246",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L261",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L281",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L295",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_authz_public_origin_test_ts",
+      "target": "authz_public_origin_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L308",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "authz_public_origin_test_restoreenv",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "authz_public_origin_test_stampedpeer",
+      "callee": "randomUUID",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\authz\\public-origin.test.ts",
+      "source_location": "L37"
+    }
+  ]
+}

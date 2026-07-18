@@ -1,0 +1,229 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_config_contextediting_ts",
+      "label": "contextEditing.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "config_contextediting_contexteditingedit",
+      "label": "ContextEditingEdit",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "config_contextediting_applycontexteditingtobody",
+      "label": "applyContextEditingToBody()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L48"
+    },
+    {
+      "id": "config_contextediting_contexteditingtelemetry",
+      "label": "ContextEditingTelemetry",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L91"
+    },
+    {
+      "id": "config_contextediting_toclearedint",
+      "label": "toClearedInt()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L101"
+    },
+    {
+      "id": "config_contextediting_getnested",
+      "label": "getNested()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L111"
+    },
+    {
+      "id": "config_contextediting_extractcontexteditingtelemetry",
+      "label": "extractContextEditingTelemetry()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L132"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_contextediting_ts",
+      "target": "config_contextediting_contexteditingedit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_contextediting_ts",
+      "target": "config_contextediting_applycontexteditingtobody",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_contextediting_ts",
+      "target": "config_contextediting_contexteditingtelemetry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_contextediting_ts",
+      "target": "config_contextediting_toclearedint",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_contextediting_ts",
+      "target": "config_contextediting_getnested",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_contextediting_ts",
+      "target": "config_contextediting_extractcontexteditingtelemetry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "config_contextediting_extractcontexteditingtelemetry",
+      "target": "config_contextediting_getnested",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L138",
+      "weight": 1.0
+    },
+    {
+      "source": "config_contextediting_extractcontexteditingtelemetry",
+      "target": "config_contextediting_toclearedint",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L150",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "config_contextediting_applycontexteditingtobody",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "config_contextediting_applycontexteditingtobody",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "config_contextediting_applycontexteditingtobody",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "config_contextediting_applycontexteditingtobody",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "config_contextediting_toclearedint",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "config_contextediting_toclearedint",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "config_contextediting_toclearedint",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "config_contextediting_toclearedint",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "config_contextediting_toclearedint",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "config_contextediting_toclearedint",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "config_contextediting_toclearedint",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "config_contextediting_toclearedint",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "config_contextediting_extractcontexteditingtelemetry",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L142"
+    },
+    {
+      "caller_nid": "config_contextediting_extractcontexteditingtelemetry",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\contextEditing.ts",
+      "source_location": "L143"
+    }
+  ]
+}

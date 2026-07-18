@@ -1,0 +1,714 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "label": "kiro.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "executors_kiro_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "executors_kiro_usagesummary",
+      "label": "UsageSummary",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "executors_kiro_kirostreamstate",
+      "label": "KiroStreamState",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "executors_kiro_flushbufferedtoolargs",
+      "label": "flushBufferedToolArgs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L68"
+    },
+    {
+      "id": "executors_kiro_buildkirofinishchunk",
+      "label": "buildKiroFinishChunk()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L105"
+    },
+    {
+      "id": "executors_kiro_ensurekirousage",
+      "label": "ensureKiroUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L133"
+    },
+    {
+      "id": "executors_kiro_resolvekiroregion",
+      "label": "resolveKiroRegion()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L167"
+    },
+    {
+      "id": "executors_kiro_kiroexecutor",
+      "label": "KiroExecutor",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L183"
+    },
+    {
+      "id": "executors_kiro_kiroexecutor_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L184"
+    },
+    {
+      "id": "executors_kiro_kiroexecutor_buildheaders",
+      "label": ".buildHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L188"
+    },
+    {
+      "id": "executors_kiro_kiroexecutor_transformrequest",
+      "label": ".transformRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L226"
+    },
+    {
+      "id": "executors_kiro_kiroexecutor_execute",
+      "label": ".execute()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L257"
+    },
+    {
+      "id": "executors_kiro_kiroexecutor_transformeventstreamtosse",
+      "label": ".transformEventStreamToSSE()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L327"
+    },
+    {
+      "id": "executors_kiro_kiroexecutor_refreshcredentials",
+      "label": ".refreshCredentials()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L802"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_base_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "executors_base_baseexecutor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "executors_base_mergeupstreamextraheaders",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "executors_base_executeinput",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "executors_base_executorlog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "executors_base_providercredentials",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_constants_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "config_constants_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "uuid",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_tokenrefresh_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "services_tokenrefresh_refreshkirotoken",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_kiroexternalidp_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "services_kiroexternalidp_isexternalidpauthmethod",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "services_kiroexternalidp_kiro_external_idp_token_type_header",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "services_kiroexternalidp_kiro_external_idp_token_type_value",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_kirothinking_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "executors_kirothinking_splitinlinethinking",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "executors_kirothinking_flushpendingthinking",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "executors_kirothinking_kirothinkingstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_kiro_eventstream_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "kiro_eventstream_bytequeue",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "kiro_eventstream_text_encoder",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "kiro_eventstream_parseeventframe",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_kiroregion_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "services_kiroregion_kiroruntimehost",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "services_kiroregion_resolvekiroruntimeregion",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "executors_kiro_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "executors_kiro_usagesummary",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "executors_kiro_kirostreamstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "executors_kiro_flushbufferedtoolargs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "executors_kiro_buildkirofinishchunk",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "executors_kiro_ensurekirousage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "executors_kiro_resolvekiroregion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L167",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kiro_ts",
+      "target": "executors_kiro_kiroexecutor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L183",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kiro_kiroexecutor",
+      "target": "executors_kiro_kiroexecutor_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L184",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kiro_kiroexecutor",
+      "target": "executors_kiro_kiroexecutor_buildheaders",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L188",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kiro_kiroexecutor",
+      "target": "executors_kiro_kiroexecutor_transformrequest",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L226",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kiro_kiroexecutor",
+      "target": "executors_kiro_kiroexecutor_execute",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L257",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kiro_kiroexecutor",
+      "target": "executors_kiro_kiroexecutor_transformeventstreamtosse",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L327",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kiro_kiroexecutor",
+      "target": "executors_kiro_kiroexecutor_refreshcredentials",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L802",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kiro_kiroexecutor_execute",
+      "target": "executors_kiro_resolvekiroregion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L269",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kiro_kiroexecutor_execute",
+      "target": "executors_kiro_kiroexecutor_buildheaders",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L271",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kiro_kiroexecutor_execute",
+      "target": "executors_kiro_kiroexecutor_transformrequest",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L273",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kiro_kiroexecutor_execute",
+      "target": "executors_kiro_kiroexecutor_transformeventstreamtosse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L306",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "executors_kiro_flushbufferedtoolargs",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "executors_kiro_flushbufferedtoolargs",
+      "callee": "enqueue",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "executors_kiro_flushbufferedtoolargs",
+      "callee": "encode",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "executors_kiro_flushbufferedtoolargs",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "executors_kiro_flushbufferedtoolargs",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "executors_kiro_flushbufferedtoolargs",
+      "callee": "clear",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "executors_kiro_ensurekirousage",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "executors_kiro_ensurekirousage",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "executors_kiro_ensurekirousage",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L143"
+    },
+    {
+      "caller_nid": "executors_kiro_resolvekiroregion",
+      "callee": "resolveKiroRuntimeRegion",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L170"
+    },
+    {
+      "caller_nid": "executors_kiro_kiroexecutor_constructor",
+      "callee": "super",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L185"
+    },
+    {
+      "caller_nid": "executors_kiro_kiroexecutor_buildheaders",
+      "callee": "uuidv4",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L193"
+    },
+    {
+      "caller_nid": "executors_kiro_kiroexecutor_buildheaders",
+      "callee": "isExternalIdpAuthMethod",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L218"
+    },
+    {
+      "caller_nid": "executors_kiro_kiroexecutor_execute",
+      "callee": "kiroRuntimeHost",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L270"
+    },
+    {
+      "caller_nid": "executors_kiro_kiroexecutor_execute",
+      "callee": "mergeUpstreamExtraHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L272"
+    },
+    {
+      "caller_nid": "executors_kiro_kiroexecutor_execute",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L275"
+    },
+    {
+      "caller_nid": "executors_kiro_kiroexecutor_execute",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L278"
+    },
+    {
+      "caller_nid": "executors_kiro_kiroexecutor_execute",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L305"
+    },
+    {
+      "caller_nid": "executors_kiro_kiroexecutor_transformeventstreamtosse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L335"
+    },
+    {
+      "caller_nid": "executors_kiro_kiroexecutor_transformeventstreamtosse",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L336"
+    },
+    {
+      "caller_nid": "executors_kiro_kiroexecutor_transformeventstreamtosse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L336"
+    },
+    {
+      "caller_nid": "executors_kiro_kiroexecutor_transformeventstreamtosse",
+      "callee": "pipeThrough",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L789"
+    },
+    {
+      "caller_nid": "executors_kiro_kiroexecutor_refreshcredentials",
+      "callee": "refreshKiroToken",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L808"
+    },
+    {
+      "caller_nid": "executors_kiro_kiroexecutor_refreshcredentials",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L835"
+    },
+    {
+      "caller_nid": "executors_kiro_kiroexecutor_refreshcredentials",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kiro.ts",
+      "source_location": "L836"
+    }
+  ]
+}

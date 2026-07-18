@@ -1,0 +1,72 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_chatcore_plugin_onresponse_test_ts",
+      "label": "chatcore-plugin-onresponse.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-plugin-onresponse.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_chatcore_plugin_onresponse_test_waitfor",
+      "label": "waitFor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-plugin-onresponse.test.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_chatcore_plugin_onresponse_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-plugin-onresponse.test.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_chatcore_plugin_onresponse_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-plugin-onresponse.test.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_chatcore_plugin_onresponse_test_ts",
+      "target": "unit_chatcore_plugin_onresponse_test_waitfor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-plugin-onresponse.test.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_chatcore_plugin_onresponse_test_waitfor",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-plugin-onresponse.test.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "unit_chatcore_plugin_onresponse_test_waitfor",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-plugin-onresponse.test.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "unit_chatcore_plugin_onresponse_test_waitfor",
+      "callee": "pred",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-plugin-onresponse.test.ts",
+      "source_location": "L15"
+    }
+  ]
+}

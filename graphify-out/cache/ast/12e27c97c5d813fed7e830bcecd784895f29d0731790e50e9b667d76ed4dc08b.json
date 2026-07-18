@@ -1,0 +1,259 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_servicemodels_ts",
+      "label": "serviceModels.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_servicemodels_servicemodel",
+      "label": "ServiceModel",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "db_servicemodels_getservicemodels",
+      "label": "getServiceModels()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "db_servicemodels_saveservicemodels",
+      "label": "saveServiceModels()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "db_servicemodels_markallunavailable",
+      "label": "markAllUnavailable()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L69"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_servicemodels_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_servicemodels_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_servicemodels_ts",
+      "target": "db_servicemodels_servicemodel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_servicemodels_ts",
+      "target": "db_servicemodels_getservicemodels",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_servicemodels_ts",
+      "target": "db_servicemodels_saveservicemodels",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_servicemodels_ts",
+      "target": "db_servicemodels_markallunavailable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "db_servicemodels_saveservicemodels",
+      "target": "db_servicemodels_getservicemodels",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "db_servicemodels_markallunavailable",
+      "target": "db_servicemodels_getservicemodels",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L70",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_servicemodels_getservicemodels",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "db_servicemodels_getservicemodels",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "db_servicemodels_getservicemodels",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "db_servicemodels_getservicemodels",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "db_servicemodels_getservicemodels",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "db_servicemodels_saveservicemodels",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "db_servicemodels_saveservicemodels",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "db_servicemodels_saveservicemodels",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "db_servicemodels_saveservicemodels",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "db_servicemodels_saveservicemodels",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "db_servicemodels_saveservicemodels",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "db_servicemodels_saveservicemodels",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "db_servicemodels_saveservicemodels",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "db_servicemodels_saveservicemodels",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "db_servicemodels_saveservicemodels",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "db_servicemodels_markallunavailable",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "db_servicemodels_markallunavailable",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "db_servicemodels_markallunavailable",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "db_servicemodels_markallunavailable",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "db_servicemodels_markallunavailable",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\serviceModels.ts",
+      "source_location": "L77"
+    }
+  ]
+}

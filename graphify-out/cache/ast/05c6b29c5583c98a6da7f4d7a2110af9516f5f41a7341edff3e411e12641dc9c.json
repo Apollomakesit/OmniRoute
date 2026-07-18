@@ -1,0 +1,124 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_internal_codex_responses_ws_modelresolution_ts",
+      "label": "modelResolution.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\internal\\codex-responses-ws\\modelResolution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "codex_responses_ws_modelresolution_resolvedmodelinfo",
+      "label": "ResolvedModelInfo",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\internal\\codex-responses-ws\\modelResolution.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "codex_responses_ws_modelresolution_modelresolver",
+      "label": "ModelResolver",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\internal\\codex-responses-ws\\modelResolution.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "codex_responses_ws_modelresolution_resolvecodexwsmodelinfo",
+      "label": "resolveCodexWsModelInfo()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\internal\\codex-responses-ws\\modelResolution.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "codex_responses_ws_modelresolution_resolveresponsesapimodel",
+      "label": "resolveResponsesApiModel()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\internal\\codex-responses-ws\\modelResolution.ts",
+      "source_location": "L66"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_internal_codex_responses_ws_modelresolution_ts",
+      "target": "codex_responses_ws_modelresolution_resolvedmodelinfo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\internal\\codex-responses-ws\\modelResolution.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_internal_codex_responses_ws_modelresolution_ts",
+      "target": "codex_responses_ws_modelresolution_modelresolver",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\internal\\codex-responses-ws\\modelResolution.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_internal_codex_responses_ws_modelresolution_ts",
+      "target": "codex_responses_ws_modelresolution_resolvecodexwsmodelinfo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\internal\\codex-responses-ws\\modelResolution.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_internal_codex_responses_ws_modelresolution_ts",
+      "target": "codex_responses_ws_modelresolution_resolveresponsesapimodel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\internal\\codex-responses-ws\\modelResolution.ts",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "codex_responses_ws_modelresolution_resolveresponsesapimodel",
+      "target": "codex_responses_ws_modelresolution_resolvecodexwsmodelinfo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\internal\\codex-responses-ws\\modelResolution.ts",
+      "source_location": "L95",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "codex_responses_ws_modelresolution_resolvecodexwsmodelinfo",
+      "callee": "resolve",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\internal\\codex-responses-ws\\modelResolution.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "codex_responses_ws_modelresolution_resolvecodexwsmodelinfo",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\internal\\codex-responses-ws\\modelResolution.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "codex_responses_ws_modelresolution_resolvecodexwsmodelinfo",
+      "callee": "resolve",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\internal\\codex-responses-ws\\modelResolution.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "codex_responses_ws_modelresolution_resolveresponsesapimodel",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\internal\\codex-responses-ws\\modelResolution.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "codex_responses_ws_modelresolution_resolveresponsesapimodel",
+      "callee": "isCombo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\internal\\codex-responses-ws\\modelResolution.ts",
+      "source_location": "L88"
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_domain_policyengine_ts",
+      "label": "policyEngine.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "domain_policyengine_policyrequest",
+      "label": "PolicyRequest",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "domain_policyengine_policyverdict",
+      "label": "PolicyVerdict",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "domain_policyengine_policy",
+      "label": "Policy",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "domain_policyengine_evaluaterequest",
+      "label": "evaluateRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "domain_policyengine_evaluatefirstallowed",
+      "label": "evaluateFirstAllowed()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L90"
+    },
+    {
+      "id": "domain_policyengine_globmatch",
+      "label": "globMatch()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L105"
+    },
+    {
+      "id": "domain_policyengine_policyengine",
+      "label": "PolicyEngine",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L110"
+    },
+    {
+      "id": "domain_policyengine_policyengine_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L113"
+    },
+    {
+      "id": "domain_policyengine_policyengine_loadpolicies",
+      "label": ".loadPolicies()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L117"
+    },
+    {
+      "id": "domain_policyengine_policyengine_addpolicy",
+      "label": ".addPolicy()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L121"
+    },
+    {
+      "id": "domain_policyengine_policyengine_removepolicy",
+      "label": ".removePolicy()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L125"
+    },
+    {
+      "id": "domain_policyengine_policyengine_getpolicies",
+      "label": ".getPolicies()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L129"
+    },
+    {
+      "id": "domain_policyengine_policyengine_evaluate",
+      "label": ".evaluate()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L133"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_domain_policyengine_ts",
+      "target": "e_github_repos_omniroute_src_domain_lockoutpolicy_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_policyengine_ts",
+      "target": "domain_lockoutpolicy_checklockout",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_policyengine_ts",
+      "target": "e_github_repos_omniroute_src_domain_costrules_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_policyengine_ts",
+      "target": "domain_costrules_checkbudget",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_policyengine_ts",
+      "target": "e_github_repos_omniroute_src_domain_fallbackpolicy_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_policyengine_ts",
+      "target": "domain_fallbackpolicy_resolvefallbackchain",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_policyengine_ts",
+      "target": "domain_policyengine_policyrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_policyengine_ts",
+      "target": "domain_policyengine_policyverdict",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_policyengine_ts",
+      "target": "domain_policyengine_policy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_policyengine_ts",
+      "target": "domain_policyengine_evaluaterequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_policyengine_ts",
+      "target": "domain_policyengine_evaluatefirstallowed",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_policyengine_ts",
+      "target": "domain_policyengine_globmatch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_policyengine_ts",
+      "target": "domain_policyengine_policyengine",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "domain_policyengine_policyengine",
+      "target": "domain_policyengine_policyengine_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "domain_policyengine_policyengine",
+      "target": "domain_policyengine_policyengine_loadpolicies",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "domain_policyengine_policyengine",
+      "target": "domain_policyengine_policyengine_addpolicy",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "domain_policyengine_policyengine",
+      "target": "domain_policyengine_policyengine_removepolicy",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "domain_policyengine_policyengine",
+      "target": "domain_policyengine_policyengine_getpolicies",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L129",
+      "weight": 1.0
+    },
+    {
+      "source": "domain_policyengine_policyengine",
+      "target": "domain_policyengine_policyengine_evaluate",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "domain_policyengine_evaluatefirstallowed",
+      "target": "domain_policyengine_evaluaterequest",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "domain_policyengine_policyengine_evaluate",
+      "target": "domain_policyengine_globmatch",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L155",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "domain_policyengine_evaluaterequest",
+      "callee": "checkLockout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "domain_policyengine_evaluaterequest",
+      "callee": "checkBudget",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "domain_policyengine_evaluaterequest",
+      "callee": "resolveFallbackChain",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "domain_policyengine_globmatch",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "domain_policyengine_globmatch",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "domain_policyengine_globmatch",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "domain_policyengine_policyengine_addpolicy",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "domain_policyengine_policyengine_removepolicy",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "domain_policyengine_policyengine_evaluate",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "domain_policyengine_policyengine_evaluate",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "domain_policyengine_policyengine_evaluate",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L164"
+    },
+    {
+      "caller_nid": "domain_policyengine_policyengine_evaluate",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L166"
+    },
+    {
+      "caller_nid": "domain_policyengine_policyengine_evaluate",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L171"
+    },
+    {
+      "caller_nid": "domain_policyengine_policyengine_evaluate",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "domain_policyengine_policyengine_evaluate",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "domain_policyengine_policyengine_evaluate",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\policyEngine.ts",
+      "source_location": "L188"
+    }
+  ]
+}

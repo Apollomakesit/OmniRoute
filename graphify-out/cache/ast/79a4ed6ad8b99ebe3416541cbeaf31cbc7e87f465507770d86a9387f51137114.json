@@ -1,0 +1,121 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_quota_planresolver_ts",
+      "label": "planResolver.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planResolver.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "quota_planresolver_runtimesignals",
+      "label": "RuntimeSignals",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planResolver.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "quota_planresolver_resolveplan",
+      "label": "resolvePlan()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planResolver.ts",
+      "source_location": "L40"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_planresolver_ts",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planResolver.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_planresolver_ts",
+      "target": "lib_localdb_getproviderplan",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planResolver.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_planresolver_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_planregistry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planResolver.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_planresolver_ts",
+      "target": "quota_planregistry_getknownplan",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planResolver.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_planresolver_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_dimensions_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planResolver.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_planresolver_ts",
+      "target": "quota_dimensions_providerplan",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planResolver.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_planresolver_ts",
+      "target": "quota_planresolver_runtimesignals",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planResolver.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_planresolver_ts",
+      "target": "quota_planresolver_resolveplan",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planResolver.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "quota_planresolver_resolveplan",
+      "callee": "getProviderPlan",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planResolver.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "quota_planresolver_resolveplan",
+      "callee": "getKnownPlan",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planResolver.ts",
+      "source_location": "L61"
+    }
+  ]
+}

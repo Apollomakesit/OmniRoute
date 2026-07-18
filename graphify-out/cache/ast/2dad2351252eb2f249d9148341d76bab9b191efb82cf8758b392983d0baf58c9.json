@@ -1,0 +1,472 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_stop_mjs",
+      "label": "stop.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_stop_execfileasync",
+      "label": "execFileAsync",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L12"
+    },
+    {
+      "id": "commands_stop_registerstop",
+      "label": "registerStop()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L14"
+    },
+    {
+      "id": "commands_stop_runstopcommand",
+      "label": "runStopCommand()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L24"
+    },
+    {
+      "id": "commands_stop_killbyport",
+      "label": "killByPort()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L69"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_stop_mjs",
+      "target": "node_child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_stop_mjs",
+      "target": "node_util",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_stop_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_utils_pid_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_stop_mjs",
+      "target": "utils_pid_readpidfile",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_stop_mjs",
+      "target": "utils_pid_ispidrunning",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_stop_mjs",
+      "target": "utils_pid_cleanuppidfile",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_stop_mjs",
+      "target": "utils_pid_killallsubprocesses",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_stop_mjs",
+      "target": "utils_pid_sleep",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_stop_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_i18n_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_stop_mjs",
+      "target": "cli_i18n_t",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_stop_mjs",
+      "target": "commands_stop_execfileasync",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_stop_mjs",
+      "target": "commands_stop_registerstop",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_stop_mjs",
+      "target": "commands_stop_runstopcommand",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_stop_mjs",
+      "target": "commands_stop_killbyport",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_stop_runstopcommand",
+      "target": "commands_stop_killbyport",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_stop_killbyport",
+      "target": "commands_stop_execfileasync",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L72",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_stop_registerstop",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "commands_stop_registerstop",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "commands_stop_registerstop",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "commands_stop_registerstop",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "readPidFile",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "isPidRunning",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "kill",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "isPidRunning",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "sleep",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "isPidRunning",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "kill",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "sleep",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "killAllSubprocesses",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "cleanupPidFile",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "killAllSubprocesses",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "cleanupPidFile",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "commands_stop_runstopcommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "commands_stop_killbyport",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "commands_stop_killbyport",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "commands_stop_killbyport",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "commands_stop_killbyport",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "commands_stop_killbyport",
+      "callee": "kill",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "commands_stop_killbyport",
+      "callee": "sleep",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "commands_stop_killbyport",
+      "callee": "isPidRunning",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "commands_stop_killbyport",
+      "callee": "kill",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\stop.mjs",
+      "source_location": "L89"
+    }
+  ]
+}

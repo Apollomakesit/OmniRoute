@@ -1,0 +1,272 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_utils_flattentoolhistory_ts",
+      "label": "flattenToolHistory.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_flattentoolhistory_contentblock",
+      "label": "ContentBlock",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "utils_flattentoolhistory_toolcall",
+      "label": "ToolCall",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "utils_flattentoolhistory_message",
+      "label": "Message",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "utils_flattentoolhistory_ismessage",
+      "label": "isMessage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "utils_flattentoolhistory_flattentoolhistory",
+      "label": "flattenToolHistory()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L46"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_flattentoolhistory_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_helpers_geminihelper_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_flattentoolhistory_ts",
+      "target": "helpers_geminihelper_extracttextcontent",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_flattentoolhistory_ts",
+      "target": "utils_flattentoolhistory_contentblock",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_flattentoolhistory_ts",
+      "target": "utils_flattentoolhistory_toolcall",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_flattentoolhistory_ts",
+      "target": "utils_flattentoolhistory_message",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_flattentoolhistory_ts",
+      "target": "utils_flattentoolhistory_ismessage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_flattentoolhistory_ts",
+      "target": "utils_flattentoolhistory_flattentoolhistory",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_flattentoolhistory_flattentoolhistory",
+      "target": "utils_flattentoolhistory_ismessage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "extractTextContent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "extractTextContent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "extractTextContent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L108"
+    },
+    {
+      "caller_nid": "utils_flattentoolhistory_flattentoolhistory",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\flattenToolHistory.ts",
+      "source_location": "L113"
+    }
+  ]
+}

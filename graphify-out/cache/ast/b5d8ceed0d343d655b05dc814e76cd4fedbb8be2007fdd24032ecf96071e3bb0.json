@@ -1,0 +1,266 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_settings_favicon_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "favicon_route_allowed_image_types",
+      "label": "ALLOWED_IMAGE_TYPES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "favicon_route_validateimagedata",
+      "label": "validateImageData()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "favicon_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L37"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_favicon_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_favicon_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_settings_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_favicon_route_ts",
+      "target": "db_settings_getsettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_favicon_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_network_safeoutboundfetch_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_favicon_route_ts",
+      "target": "network_safeoutboundfetch_safe_outbound_fetch_presets",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_favicon_route_ts",
+      "target": "network_safeoutboundfetch_safeoutboundfetch",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_favicon_route_ts",
+      "target": "favicon_route_allowed_image_types",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_favicon_route_ts",
+      "target": "favicon_route_validateimagedata",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_favicon_route_ts",
+      "target": "favicon_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "favicon_route_get",
+      "target": "favicon_route_validateimagedata",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "favicon_route_validateimagedata",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "favicon_route_validateimagedata",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "favicon_route_validateimagedata",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "favicon_route_validateimagedata",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "favicon_route_validateimagedata",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "favicon_route_get",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "favicon_route_get",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "favicon_route_get",
+      "callee": "safeOutboundFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "favicon_route_get",
+      "callee": "arrayBuffer",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "favicon_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "favicon_route_get",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "favicon_route_get",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "favicon_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "favicon_route_get",
+      "callee": "redirect",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "favicon_route_get",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "favicon_route_get",
+      "callee": "redirect",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "favicon_route_get",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "favicon_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "favicon_route_get",
+      "callee": "redirect",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\favicon\\route.ts",
+      "source_location": "L106"
+    }
+  ]
+}

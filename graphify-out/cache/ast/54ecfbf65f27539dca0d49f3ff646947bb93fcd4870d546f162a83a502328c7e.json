@@ -1,0 +1,449 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "label": "openai-to-claude.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "response_openai_to_claude_stopthinkingblock",
+      "label": "stopThinkingBlock()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "response_openai_to_claude_stoptextblock",
+      "label": "stopTextBlock()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "response_openai_to_claude_openaitoclauderesponse",
+      "label": "openaiToClaudeResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "response_openai_to_claude_convertfinishreason",
+      "label": "convertFinishReason()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L308"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_registry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "translator_registry_register",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_formats_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "translator_formats_formats",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_request_openai_to_claude_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "request_openai_to_claude_claude_oauth_tool_prefix",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_helpers_toolcallshim_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "helpers_toolcallshim_hastoolcallshim",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "helpers_toolcallshim_applytoolcallshimtobuffer",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_toolcallarguments_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "utils_toolcallarguments_appendtoolcallargumentdelta",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_finishreason_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "utils_finishreason_isabortfinishreason",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "response_openai_to_claude_stopthinkingblock",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "response_openai_to_claude_stoptextblock",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "response_openai_to_claude_openaitoclauderesponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_claude_ts",
+      "target": "response_openai_to_claude_convertfinishreason",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L308",
+      "weight": 1.0
+    },
+    {
+      "source": "response_openai_to_claude_openaitoclauderesponse",
+      "target": "response_openai_to_claude_stoptextblock",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "response_openai_to_claude_openaitoclauderesponse",
+      "target": "response_openai_to_claude_stopthinkingblock",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "response_openai_to_claude_openaitoclauderesponse",
+      "target": "response_openai_to_claude_convertfinishreason",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L298",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "response_openai_to_claude_stopthinkingblock",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_stoptextblock",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L139"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L146"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "(() => {\n        let n = tc.function?.name || \"\";\n        if (n.startsWith(CLAUDE_OAUTH_TOOL_PREFIX)) n = n.slice(CLAUDE_OAUTH_TOOL_PREFIX.length);\n        return n;\n      })",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L170"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L174"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "hasToolCallShim",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L180"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L186"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "hasToolCallShim",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L192"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L200"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "appendToolCallArgumentDelta",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L218"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L219"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L239"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L267"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "applyToolCallShimToBuffer",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L277"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L278"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L285"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L296"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_openaitoclauderesponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L301"
+    },
+    {
+      "caller_nid": "response_openai_to_claude_convertfinishreason",
+      "callee": "isAbortFinishReason",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-claude.ts",
+      "source_location": "L326"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_messagecontent_ts",
+      "label": "messageContent.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "compression_messagecontent_textblock",
+      "label": "TextBlock",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "compression_messagecontent_chatmessagelike",
+      "label": "ChatMessageLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "compression_messagecontent_istextblock",
+      "label": "isTextBlock()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "compression_messagecontent_extracttextcontent",
+      "label": "extractTextContent()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "compression_messagecontent_maptextcontent",
+      "label": "mapTextContent()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "compression_messagecontent_replacetextcontent",
+      "label": "replaceTextContent()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L61"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_messagecontent_ts",
+      "target": "compression_messagecontent_textblock",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_messagecontent_ts",
+      "target": "compression_messagecontent_chatmessagelike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_messagecontent_ts",
+      "target": "compression_messagecontent_istextblock",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_messagecontent_ts",
+      "target": "compression_messagecontent_extracttextcontent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_messagecontent_ts",
+      "target": "compression_messagecontent_maptextcontent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_messagecontent_ts",
+      "target": "compression_messagecontent_replacetextcontent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "compression_messagecontent_extracttextcontent",
+      "target": "compression_messagecontent_istextblock",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "compression_messagecontent_extracttextcontent",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "compression_messagecontent_extracttextcontent",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "compression_messagecontent_extracttextcontent",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "compression_messagecontent_maptextcontent",
+      "callee": "transform",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "compression_messagecontent_maptextcontent",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "compression_messagecontent_maptextcontent",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "compression_messagecontent_replacetextcontent",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "compression_messagecontent_replacetextcontent",
+      "callee": "flatMap",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\messageContent.ts",
+      "source_location": "L73"
+    }
+  ]
+}

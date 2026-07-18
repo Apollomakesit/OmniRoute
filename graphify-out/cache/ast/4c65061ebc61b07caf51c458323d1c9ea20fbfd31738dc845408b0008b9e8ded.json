@@ -1,0 +1,129 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_open_mjs",
+      "label": "open.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\open.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_open_resources",
+      "label": "RESOURCES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\open.mjs",
+      "source_location": "L4"
+    },
+    {
+      "id": "commands_open_registeropen",
+      "label": "registerOpen()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\open.mjs",
+      "source_location": "L23"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_open_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_utils_environment_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\open.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_open_mjs",
+      "target": "utils_environment_detectrestrictedenvironment",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\open.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_open_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_i18n_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\open.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_open_mjs",
+      "target": "cli_i18n_t",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\open.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_open_mjs",
+      "target": "commands_open_resources",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\open.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_open_mjs",
+      "target": "commands_open_registeropen",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\open.mjs",
+      "source_location": "L23",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_open_registeropen",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\open.mjs",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "commands_open_registeropen",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\open.mjs",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "commands_open_registeropen",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\open.mjs",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "commands_open_registeropen",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\open.mjs",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "commands_open_registeropen",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\open.mjs",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "commands_open_registeropen",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\open.mjs",
+      "source_location": "L27"
+    }
+  ]
+}

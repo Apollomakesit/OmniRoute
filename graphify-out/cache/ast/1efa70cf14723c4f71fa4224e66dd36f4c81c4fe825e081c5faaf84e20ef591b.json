@@ -1,0 +1,38 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_streamfinalizer_ts",
+      "label": "streamFinalizer.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\streamFinalizer.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "completions_streamfinalizer_finalizereadablestream",
+      "label": "finalizeReadableStream()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\streamFinalizer.ts",
+      "source_location": "L1"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_streamfinalizer_ts",
+      "target": "completions_streamfinalizer_finalizereadablestream",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\streamFinalizer.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "completions_streamfinalizer_finalizereadablestream",
+      "callee": "getReader",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\streamFinalizer.ts",
+      "source_location": "L5"
+    }
+  ]
+}

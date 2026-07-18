@@ -1,0 +1,654 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "label": "enforce.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "quota_enforce_saturation_threshold",
+      "label": "SATURATION_THRESHOLD",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "quota_enforce_countable_units",
+      "label": "COUNTABLE_UNITS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L46"
+    },
+    {
+      "id": "quota_enforce_enforcequotashare",
+      "label": "enforceQuotaShare()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L62"
+    },
+    {
+      "id": "quota_enforce_recordconsumption",
+      "label": "recordConsumption()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L292"
+    },
+    {
+      "id": "quota_enforce_messageforreason",
+      "label": "messageForReason()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L374"
+    },
+    {
+      "id": "quota_enforce_costforunit",
+      "label": "costForUnit()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L387"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "quota_types_enforcedecision",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "quota_types_enforceinput",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "quota_types_recordconsumptioninput",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_dimensions_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "quota_dimensions_quotaunit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_dimensions_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "quota_dimensions_dimensionkeytostring",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_fairshare_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "quota_fairshare_decidefairshare",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_planresolver_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "quota_planresolver_resolveplan",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_saturationsignals_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "quota_saturationsignals_getsaturation",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_quotastore_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "quota_quotastore_getquotastore",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_quotapools_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "db_quotapools_listallocationsforapikey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "db_quotapools_getpool",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_quotamodelcaps_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "db_quotamodelcaps_getmodelcap",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "quota_enforce_saturation_threshold",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "quota_enforce_countable_units",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "quota_enforce_enforcequotashare",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "quota_enforce_recordconsumption",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L292",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "quota_enforce_messageforreason",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L374",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_enforce_ts",
+      "target": "quota_enforce_costforunit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L387",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_enforce_enforcequotashare",
+      "target": "e_github_repos_omniroute_src_lib_db_quotapools_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_enforce_enforcequotashare",
+      "target": "e_github_repos_omniroute_src_lib_db_quotamodelcaps_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_enforce_enforcequotashare",
+      "target": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L148",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_enforce_enforcequotashare",
+      "target": "e_github_repos_omniroute_src_lib_quota_dimensions_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L183",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_enforce_enforcequotashare",
+      "target": "quota_enforce_messageforreason",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L271",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_enforce_recordconsumption",
+      "target": "e_github_repos_omniroute_src_lib_db_quotapools_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L295",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_enforce_recordconsumption",
+      "target": "quota_enforce_costforunit",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L334",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_enforce_recordconsumption",
+      "target": "e_github_repos_omniroute_src_lib_db_quotamodelcaps_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L347",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "listAllocationsForApiKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "getPool",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "getQuotaStore",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "resolvePlan",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "getModelCap",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L145"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "peek",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L145"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "notifyWebhookEvent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "dimensionKeyToString",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L199"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L201"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "peek",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L201"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L205"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "getSaturation",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L205"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L221"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L223"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "poolConsumedTotal",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L223"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L229"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L241"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "reduce",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L242"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L244"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "decideFairShare",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L248"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "notifyWebhookEvent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L259"
+    },
+    {
+      "caller_nid": "quota_enforce_enforcequotashare",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L274"
+    },
+    {
+      "caller_nid": "quota_enforce_recordconsumption",
+      "callee": "listAllocationsForApiKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L298"
+    },
+    {
+      "caller_nid": "quota_enforce_recordconsumption",
+      "callee": "getPool",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L310"
+    },
+    {
+      "caller_nid": "quota_enforce_recordconsumption",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L317"
+    },
+    {
+      "caller_nid": "quota_enforce_recordconsumption",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L318"
+    },
+    {
+      "caller_nid": "quota_enforce_recordconsumption",
+      "callee": "resolvePlan",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L328"
+    },
+    {
+      "caller_nid": "quota_enforce_recordconsumption",
+      "callee": "getQuotaStore",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L329"
+    },
+    {
+      "caller_nid": "quota_enforce_recordconsumption",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L336"
+    },
+    {
+      "caller_nid": "quota_enforce_recordconsumption",
+      "callee": "consume",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L336"
+    },
+    {
+      "caller_nid": "quota_enforce_recordconsumption",
+      "callee": "getModelCap",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L349"
+    },
+    {
+      "caller_nid": "quota_enforce_recordconsumption",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L362"
+    },
+    {
+      "caller_nid": "quota_enforce_recordconsumption",
+      "callee": "consume",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\enforce.ts",
+      "source_location": "L362"
+    }
+  ]
+}

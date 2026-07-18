@@ -1,0 +1,365 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "label": "quotaExhaustionCutoff.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "combo_quotaexhaustioncutoff_asthresholdmap",
+      "label": "asThresholdMap()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "combo_quotaexhaustioncutoff_quotawindowlookupnames",
+      "label": "quotaWindowLookupNames()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L40"
+    },
+    {
+      "id": "combo_quotaexhaustioncutoff_buildautoquotathresholds",
+      "label": "buildAutoQuotaThresholds()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L52"
+    },
+    {
+      "id": "combo_quotaexhaustioncutoff_resolvequotaexhaustioncutofffortarget",
+      "label": "resolveQuotaExhaustionCutoffForTarget()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L94"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_quotapreflight_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "services_quotapreflight_evaluatequotacutoff",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "services_quotapreflight_getquotafetcher",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "services_quotapreflight_preflightquotathresholds",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "services_quotapreflight_quotainfo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_providers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "db_providers_getproviderconnectionbyid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "e_github_repos_omniroute_src_lib_resilience_settings_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "resilience_settings_resolveresiliencesettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "resilience_settings_resiliencesettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_combo_quotastrategies_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "combo_quotastrategies_fetchresetawarequotawithcache",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_combo_quotascoring_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "combo_quotascoring_resetwindowconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "combo_quotaexhaustioncutoff_asthresholdmap",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "combo_quotaexhaustioncutoff_quotawindowlookupnames",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "combo_quotaexhaustioncutoff_buildautoquotathresholds",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_quotaexhaustioncutoff_ts",
+      "target": "combo_quotaexhaustioncutoff_resolvequotaexhaustioncutofffortarget",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "combo_quotaexhaustioncutoff_buildautoquotathresholds",
+      "target": "combo_quotaexhaustioncutoff_asthresholdmap",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "combo_quotaexhaustioncutoff_resolvequotaexhaustioncutofffortarget",
+      "target": "combo_quotaexhaustioncutoff_buildautoquotathresholds",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L130",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_asthresholdmap",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_asthresholdmap",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_asthresholdmap",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_asthresholdmap",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_quotawindowlookupnames",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_quotawindowlookupnames",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_quotawindowlookupnames",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_quotawindowlookupnames",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_quotawindowlookupnames",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_quotawindowlookupnames",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_quotawindowlookupnames",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_quotawindowlookupnames",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_buildautoquotathresholds",
+      "callee": "resolveResilienceSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_resolvequotaexhaustioncutofffortarget",
+      "callee": "resolveResilienceSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_resolvequotaexhaustioncutofffortarget",
+      "callee": "getQuotaFetcher",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_resolvequotaexhaustioncutofffortarget",
+      "callee": "getProviderConnectionById",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_resolvequotaexhaustioncutofffortarget",
+      "callee": "fetchResetAwareQuotaWithCache",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "combo_quotaexhaustioncutoff_resolvequotaexhaustioncutofffortarget",
+      "callee": "evaluateQuotaCutoff",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\quotaExhaustionCutoff.ts",
+      "source_location": "L128"
+    }
+  ]
+}

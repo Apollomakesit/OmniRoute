@@ -1,0 +1,125 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_tunnels_tailscale_install_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tunnels\\tailscale\\install\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "install_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tunnels\\tailscale\\install\\route.ts",
+      "source_location": "L7"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tunnels_tailscale_install_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tunnels\\tailscale\\install\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tunnels_tailscale_install_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_tailscaletunnel_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tunnels\\tailscale\\install\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tunnels_tailscale_install_route_ts",
+      "target": "lib_tailscaletunnel_gettailscaletunnelstatus",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tunnels\\tailscale\\install\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tunnels_tailscale_install_route_ts",
+      "target": "lib_tailscaletunnel_installtailscale",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tunnels\\tailscale\\install\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tunnels_tailscale_install_route_ts",
+      "target": "e_github_repos_omniroute_src_app_api_tunnels_tailscale_routeutils_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tunnels\\tailscale\\install\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tunnels_tailscale_install_route_ts",
+      "target": "tailscale_routeutils_parseoptionaljsonbody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tunnels\\tailscale\\install\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tunnels_tailscale_install_route_ts",
+      "target": "tailscale_routeutils_requiretailscaleauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tunnels\\tailscale\\install\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tunnels_tailscale_install_route_ts",
+      "target": "tailscale_routeutils_tailscalesudoschema",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tunnels\\tailscale\\install\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tunnels_tailscale_install_route_ts",
+      "target": "install_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tunnels\\tailscale\\install\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "install_route_post",
+      "callee": "requireTailscaleAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tunnels\\tailscale\\install\\route.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "install_route_post",
+      "callee": "parseOptionalJsonBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tunnels\\tailscale\\install\\route.ts",
+      "source_location": "L11"
+    }
+  ]
+}

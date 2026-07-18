@@ -1,0 +1,190 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_services_components_nineroutermodellist_tsx",
+      "label": "NinerouterModelList.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_nineroutermodellist_servicemodel",
+      "label": "ServiceModel",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L14"
+    },
+    {
+      "id": "components_nineroutermodellist_paginatemodels",
+      "label": "paginateModels()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L25"
+    },
+    {
+      "id": "components_nineroutermodellist_nineroutermodellist",
+      "label": "NinerouterModelList()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L36"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_services_components_nineroutermodellist_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_services_components_nineroutermodellist_tsx",
+      "target": "e_github_repos_omniroute_src_shared_components_index_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_services_components_nineroutermodellist_tsx",
+      "target": "components_index_card",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_services_components_nineroutermodellist_tsx",
+      "target": "components_index_button",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_services_components_nineroutermodellist_tsx",
+      "target": "components_nineroutermodellist_servicemodel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_services_components_nineroutermodellist_tsx",
+      "target": "components_nineroutermodellist_paginatemodels",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_services_components_nineroutermodellist_tsx",
+      "target": "components_nineroutermodellist_nineroutermodellist",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "components_nineroutermodellist_nineroutermodellist",
+      "target": "components_nineroutermodellist_paginatemodels",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L71",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "components_nineroutermodellist_paginatemodels",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "components_nineroutermodellist_nineroutermodellist",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "components_nineroutermodellist_nineroutermodellist",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "components_nineroutermodellist_nineroutermodellist",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "components_nineroutermodellist_nineroutermodellist",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "components_nineroutermodellist_nineroutermodellist",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "components_nineroutermodellist_nineroutermodellist",
+      "callee": "useCallback",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "components_nineroutermodellist_nineroutermodellist",
+      "callee": "useEffect",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "components_nineroutermodellist_nineroutermodellist",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "components_nineroutermodellist_nineroutermodellist",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "components_nineroutermodellist_nineroutermodellist",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\NinerouterModelList.tsx",
+      "source_location": "L124"
+    }
+  ]
+}

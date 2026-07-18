@@ -1,0 +1,214 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_slidingwindowlimiter_ts",
+      "label": "slidingWindowLimiter.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_slidingwindowlimiter_ratelimitwindow",
+      "label": "RateLimitWindow",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "services_slidingwindowlimiter_acquireresult",
+      "label": "AcquireResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "services_slidingwindowlimiter_slidingwindowlimiter",
+      "label": "SlidingWindowLimiter",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "services_slidingwindowlimiter_slidingwindowlimiter_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "services_slidingwindowlimiter_slidingwindowlimiter_tryacquire",
+      "label": ".tryAcquire()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "services_slidingwindowlimiter_slidingwindowlimiter_reset",
+      "label": ".reset()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L71"
+    },
+    {
+      "id": "services_slidingwindowlimiter_slidingwindowlimiter_set",
+      "label": ".set()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L76"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_slidingwindowlimiter_ts",
+      "target": "services_slidingwindowlimiter_ratelimitwindow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_slidingwindowlimiter_ts",
+      "target": "services_slidingwindowlimiter_acquireresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_slidingwindowlimiter_ts",
+      "target": "services_slidingwindowlimiter_slidingwindowlimiter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "services_slidingwindowlimiter_slidingwindowlimiter",
+      "target": "services_slidingwindowlimiter_slidingwindowlimiter_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "services_slidingwindowlimiter_slidingwindowlimiter",
+      "target": "services_slidingwindowlimiter_slidingwindowlimiter_tryacquire",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "services_slidingwindowlimiter_slidingwindowlimiter",
+      "target": "services_slidingwindowlimiter_slidingwindowlimiter_reset",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "services_slidingwindowlimiter_slidingwindowlimiter",
+      "target": "services_slidingwindowlimiter_slidingwindowlimiter_set",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "services_slidingwindowlimiter_slidingwindowlimiter_tryacquire",
+      "target": "services_slidingwindowlimiter_slidingwindowlimiter_set",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L61",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_slidingwindowlimiter_slidingwindowlimiter_tryacquire",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "services_slidingwindowlimiter_slidingwindowlimiter_tryacquire",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "services_slidingwindowlimiter_slidingwindowlimiter_tryacquire",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "services_slidingwindowlimiter_slidingwindowlimiter_tryacquire",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "services_slidingwindowlimiter_slidingwindowlimiter_tryacquire",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "services_slidingwindowlimiter_slidingwindowlimiter_reset",
+      "callee": "clear",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "services_slidingwindowlimiter_slidingwindowlimiter_reset",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "services_slidingwindowlimiter_slidingwindowlimiter_set",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "services_slidingwindowlimiter_slidingwindowlimiter_set",
+      "callee": "next",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "services_slidingwindowlimiter_slidingwindowlimiter_set",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "services_slidingwindowlimiter_slidingwindowlimiter_set",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\slidingWindowLimiter.ts",
+      "source_location": "L80"
+    }
+  ]
+}

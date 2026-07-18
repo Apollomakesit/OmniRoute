@@ -1,0 +1,154 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_a2a_routinglogger_ts",
+      "label": "routingLogger.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "a2a_routinglogger_routingfactor",
+      "label": "RoutingFactor",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "a2a_routinglogger_fallbackentry",
+      "label": "FallbackEntry",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "a2a_routinglogger_routingdecision",
+      "label": "RoutingDecision",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "a2a_routinglogger_decisions",
+      "label": "decisions",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "a2a_routinglogger_logroutingdecision",
+      "label": "logRoutingDecision()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L46"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_routinglogger_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_routinglogger_ts",
+      "target": "a2a_routinglogger_routingfactor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_routinglogger_ts",
+      "target": "a2a_routinglogger_fallbackentry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_routinglogger_ts",
+      "target": "a2a_routinglogger_routingdecision",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_routinglogger_ts",
+      "target": "a2a_routinglogger_decisions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_routinglogger_ts",
+      "target": "a2a_routinglogger_logroutingdecision",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "a2a_routinglogger_logroutingdecision",
+      "callee": "randomUUID",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "a2a_routinglogger_logroutingdecision",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "a2a_routinglogger_logroutingdecision",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "a2a_routinglogger_logroutingdecision",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "a2a_routinglogger_logroutingdecision",
+      "callee": "findIndex",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "a2a_routinglogger_logroutingdecision",
+      "callee": "splice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "a2a_routinglogger_logroutingdecision",
+      "callee": "splice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\routingLogger.ts",
+      "source_location": "L63"
+    }
+  ]
+}

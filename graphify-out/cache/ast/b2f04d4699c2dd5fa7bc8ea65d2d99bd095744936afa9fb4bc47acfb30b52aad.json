@@ -1,0 +1,88 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_cli_tools_lib_jsoncconfig_ts",
+      "label": "jsoncConfig.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\_lib\\jsoncConfig.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_jsoncconfig_parsejsoncornull",
+      "label": "parseJsoncOrNull()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\_lib\\jsoncConfig.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "lib_jsoncconfig_readjsoncconfig",
+      "label": "readJsoncConfig()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\_lib\\jsoncConfig.ts",
+      "source_location": "L39"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_lib_jsoncconfig_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\_lib\\jsoncConfig.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_lib_jsoncconfig_ts",
+      "target": "lib_jsoncconfig_parsejsoncornull",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\_lib\\jsoncConfig.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_lib_jsoncconfig_ts",
+      "target": "lib_jsoncconfig_readjsoncconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\_lib\\jsoncConfig.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_jsoncconfig_readjsoncconfig",
+      "target": "lib_jsoncconfig_parsejsoncornull",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\_lib\\jsoncConfig.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_jsoncconfig_parsejsoncornull",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\_lib\\jsoncConfig.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "lib_jsoncconfig_parsejsoncornull",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\_lib\\jsoncConfig.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "lib_jsoncconfig_readjsoncconfig",
+      "callee": "readFile",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\_lib\\jsoncConfig.ts",
+      "source_location": "L45"
+    }
+  ]
+}

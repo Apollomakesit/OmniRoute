@@ -1,0 +1,113 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_qwenthinking_ts",
+      "label": "qwenThinking.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\qwenThinking.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_qwenthinking_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\qwenThinking.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_qwenthinking_isqwenthinkingactive",
+      "label": "isQwenThinkingActive()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\qwenThinking.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "services_qwenthinking_isqwenthinkingtoolchoiceincompatible",
+      "label": "isQwenThinkingToolChoiceIncompatible()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\qwenThinking.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "services_qwenthinking_sanitizeqwenthinkingtoolchoice",
+      "label": "sanitizeQwenThinkingToolChoice()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\qwenThinking.ts",
+      "source_location": "L22"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_qwenthinking_ts",
+      "target": "services_qwenthinking_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\qwenThinking.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_qwenthinking_ts",
+      "target": "services_qwenthinking_isqwenthinkingactive",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\qwenThinking.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_qwenthinking_ts",
+      "target": "services_qwenthinking_isqwenthinkingtoolchoiceincompatible",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\qwenThinking.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_qwenthinking_ts",
+      "target": "services_qwenthinking_sanitizeqwenthinkingtoolchoice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\qwenThinking.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "services_qwenthinking_sanitizeqwenthinkingtoolchoice",
+      "target": "services_qwenthinking_isqwenthinkingactive",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\qwenThinking.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "services_qwenthinking_sanitizeqwenthinkingtoolchoice",
+      "target": "services_qwenthinking_isqwenthinkingtoolchoiceincompatible",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\qwenThinking.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_qwenthinking_isqwenthinkingactive",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\qwenThinking.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "services_qwenthinking_sanitizeqwenthinkingtoolchoice",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\qwenThinking.ts",
+      "source_location": "L36"
+    }
+  ]
+}

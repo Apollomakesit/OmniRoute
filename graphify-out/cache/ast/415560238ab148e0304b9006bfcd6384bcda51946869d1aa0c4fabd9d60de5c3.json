@@ -1,0 +1,298 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_eval_report_ts",
+      "label": "report.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "eval_report_fmtdelta",
+      "label": "fmtDelta()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "eval_report_kindrow",
+      "label": "kindRow()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "eval_report_formatreport",
+      "label": "formatReport()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_report_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_eval_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_report_ts",
+      "target": "eval_types_evalreport",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_report_ts",
+      "target": "eval_types_kindsummary",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_report_ts",
+      "target": "eval_report_fmtdelta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_report_ts",
+      "target": "eval_report_kindrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_report_ts",
+      "target": "eval_report_formatreport",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "eval_report_kindrow",
+      "target": "eval_report_fmtdelta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "eval_report_formatreport",
+      "target": "eval_report_fmtdelta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "eval_report_formatreport",
+      "target": "eval_report_kindrow",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "eval_report_formatreport",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\report.ts",
+      "source_location": "L43"
+    }
+  ]
+}

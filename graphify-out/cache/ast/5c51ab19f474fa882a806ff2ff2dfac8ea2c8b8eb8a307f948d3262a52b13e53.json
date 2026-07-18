@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_helpers_propertyconfig_ts",
+      "label": "propertyConfig.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\propertyConfig.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "helpers_propertyconfig_configureproperties",
+      "label": "configureProperties()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\propertyConfig.ts",
+      "source_location": "L11"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_propertyconfig_ts",
+      "target": "fast_check",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\propertyConfig.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_propertyconfig_ts",
+      "target": "e_github_repos_omniroute_scripts_quality_property_seed_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\propertyConfig.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_propertyconfig_ts",
+      "target": "quality_property_seed_property_seed",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\propertyConfig.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_propertyconfig_ts",
+      "target": "quality_property_seed_property_num_runs",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\propertyConfig.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_propertyconfig_ts",
+      "target": "helpers_propertyconfig_configureproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\propertyConfig.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "helpers_propertyconfig_configureproperties",
+      "callee": "configureGlobal",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\propertyConfig.ts",
+      "source_location": "L12"
+    }
+  ]
+}

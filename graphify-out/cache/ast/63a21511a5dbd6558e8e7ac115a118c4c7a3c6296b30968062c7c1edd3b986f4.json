@@ -1,0 +1,229 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_plugins_logger_ts",
+      "label": "logger.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "plugins_logger_pluginlogger",
+      "label": "PluginLogger",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "plugins_logger_pluginlogger_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "plugins_logger_pluginlogger_write",
+      "label": ".write()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "plugins_logger_pluginlogger_info",
+      "label": ".info()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "plugins_logger_pluginlogger_error",
+      "label": ".error()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "plugins_logger_pluginlogger_warn",
+      "label": ".warn()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L43"
+    },
+    {
+      "id": "plugins_logger_pluginlogger_debug",
+      "label": ".debug()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L47"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_logger_ts",
+      "target": "fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_logger_ts",
+      "target": "path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_logger_ts",
+      "target": "plugins_logger_pluginlogger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "plugins_logger_pluginlogger",
+      "target": "plugins_logger_pluginlogger_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "plugins_logger_pluginlogger",
+      "target": "plugins_logger_pluginlogger_write",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "plugins_logger_pluginlogger",
+      "target": "plugins_logger_pluginlogger_info",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "plugins_logger_pluginlogger",
+      "target": "plugins_logger_pluginlogger_error",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "plugins_logger_pluginlogger",
+      "target": "plugins_logger_pluginlogger_warn",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "plugins_logger_pluginlogger",
+      "target": "plugins_logger_pluginlogger_debug",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "plugins_logger_pluginlogger_info",
+      "target": "plugins_logger_pluginlogger_write",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "plugins_logger_pluginlogger_error",
+      "target": "plugins_logger_pluginlogger_write",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "plugins_logger_pluginlogger_warn",
+      "target": "plugins_logger_pluginlogger_write",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "plugins_logger_pluginlogger_debug",
+      "target": "plugins_logger_pluginlogger_write",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "plugins_logger_pluginlogger_constructor",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "plugins_logger_pluginlogger_write",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "plugins_logger_pluginlogger_write",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "plugins_logger_pluginlogger_write",
+      "callee": "mkdirSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "plugins_logger_pluginlogger_write",
+      "callee": "dirname",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "plugins_logger_pluginlogger_write",
+      "callee": "appendFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\logger.ts",
+      "source_location": "L29"
+    }
+  ]
+}

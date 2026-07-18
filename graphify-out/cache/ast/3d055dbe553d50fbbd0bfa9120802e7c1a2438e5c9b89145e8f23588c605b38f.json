@@ -1,0 +1,353 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_usage_cursor_ts",
+      "label": "cursor.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "usage_cursor_cursor_usage_config",
+      "label": "CURSOR_USAGE_CONFIG",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "usage_cursor_decodecursorjwtsub",
+      "label": "decodeCursorJwtSub()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "usage_cursor_getcursorusage",
+      "label": "getCursorUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L50"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_cursor_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_usage_scalars_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_cursor_ts",
+      "target": "usage_scalars_torecord",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_cursor_ts",
+      "target": "usage_scalars_tonumber",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_cursor_ts",
+      "target": "usage_scalars_clamppercentage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_cursor_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_usage_quota_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_cursor_ts",
+      "target": "usage_quota_usagequota",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_cursor_ts",
+      "target": "usage_quota_parseresettime",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_cursor_ts",
+      "target": "usage_cursor_cursor_usage_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_cursor_ts",
+      "target": "usage_cursor_decodecursorjwtsub",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_cursor_ts",
+      "target": "usage_cursor_getcursorusage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_cursor_getcursorusage",
+      "target": "usage_cursor_decodecursorjwtsub",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L59",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "usage_cursor_decodecursorjwtsub",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "usage_cursor_decodecursorjwtsub",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "usage_cursor_decodecursorjwtsub",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "usage_cursor_decodecursorjwtsub",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "usage_cursor_decodecursorjwtsub",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "usage_cursor_decodecursorjwtsub",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "(() => {\n    const raw = toRecord(providerSpecificData).userId;\n    return typeof raw === \"string\" && raw.length > 0 ? raw : null;\n  })",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "toRecord",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "toRecord",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "toNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "toNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "clampPercentage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "toNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "clampPercentage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "toNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "clampPercentage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L118"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "toNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L118"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "toNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "parseResetTime",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "toDollars",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "buildWindow",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L146"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "buildWindow",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "usage_cursor_getcursorusage",
+      "callee": "buildWindow",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\cursor.ts",
+      "source_location": "L148"
+    }
+  ]
+}

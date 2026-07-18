@@ -1,0 +1,168 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_oauth_utils_pkce_ts",
+      "label": "pkce.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_pkce_generatecodeverifier",
+      "label": "generateCodeVerifier()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "utils_pkce_generatecodechallenge",
+      "label": "generateCodeChallenge()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "utils_pkce_generatestate",
+      "label": "generateState()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "utils_pkce_generatepkce",
+      "label": "generatePKCE()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L27"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_utils_pkce_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_utils_pkce_ts",
+      "target": "utils_pkce_generatecodeverifier",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_utils_pkce_ts",
+      "target": "utils_pkce_generatecodechallenge",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_utils_pkce_ts",
+      "target": "utils_pkce_generatestate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_utils_pkce_ts",
+      "target": "utils_pkce_generatepkce",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_pkce_generatepkce",
+      "target": "utils_pkce_generatecodeverifier",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_pkce_generatepkce",
+      "target": "utils_pkce_generatecodechallenge",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_pkce_generatepkce",
+      "target": "utils_pkce_generatestate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_pkce_generatecodeverifier",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "utils_pkce_generatecodeverifier",
+      "callee": "randomBytes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "utils_pkce_generatecodechallenge",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "utils_pkce_generatecodechallenge",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "utils_pkce_generatecodechallenge",
+      "callee": "createHash",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "utils_pkce_generatestate",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "utils_pkce_generatestate",
+      "callee": "randomBytes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\pkce.ts",
+      "source_location": "L21"
+    }
+  ]
+}

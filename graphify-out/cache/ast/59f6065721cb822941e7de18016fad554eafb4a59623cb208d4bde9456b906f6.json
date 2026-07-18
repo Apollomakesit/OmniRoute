@@ -1,0 +1,188 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_search_analytics_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "analytics_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_search_analytics_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_search_analytics_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_searchregistry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_search_analytics_route_ts",
+      "target": "config_searchregistry_search_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_search_analytics_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_apikeypolicy_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_search_analytics_route_ts",
+      "target": "utils_apikeypolicy_enforceapikeypolicy",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_search_analytics_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_calllogstats_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_search_analytics_route_ts",
+      "target": "db_calllogstats_getsearchaggregatestats",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_search_analytics_route_ts",
+      "target": "db_calllogstats_getsearchprovidercounts",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_search_analytics_route_ts",
+      "target": "analytics_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "analytics_route_get",
+      "callee": "enforceApiKeyPolicy",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "analytics_route_get",
+      "callee": "setUTCHours",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "analytics_route_get",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "analytics_route_get",
+      "callee": "getSearchAggregateStats",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "analytics_route_get",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "analytics_route_get",
+      "callee": "getSearchProviderCounts",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "analytics_route_get",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "analytics_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "analytics_route_get",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "analytics_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "analytics_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\search\\analytics\\route.ts",
+      "source_location": "L59"
+    }
+  ]
+}

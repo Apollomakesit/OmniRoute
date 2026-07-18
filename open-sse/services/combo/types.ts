@@ -97,6 +97,8 @@ export type HandleComboChatOptions = {
   signal?: AbortSignal | null;
   apiKeyAllowedConnections?: string[] | null;
   nesting?: ComboNestingContext | null;
+  /** Client dialect for synthesized fusion progress streams ("openai" | "claude"). */
+  clientDialect?: string | null;
 };
 
 export type HandleRoundRobinOptions = Omit<

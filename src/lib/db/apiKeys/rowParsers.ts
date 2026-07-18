@@ -163,3 +163,26 @@ export function parseIsBanned(value: unknown): boolean {
 export function parseStreamDefaultMode(value: unknown): "legacy" | "json" {
   return value === "json" ? "json" : "legacy";
 }
+
+export function parseDefaultRoute(value: unknown): string | null {
+  if (typeof value !== "string") return null;
+  const trimmed = value.trim();
+  return trimmed === "" ? null : trimmed;
+}
+
+export function parseModelRewrites(value: unknown): Record<string, string> | null {
+  if (!value || typeof value !== "string" || value.trim() === "") return null;
+  try {
+    const parsed: unknown = JSON.parse(value);
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return null;
+    const out: Record<string, string> = {};
+    for (const [pattern, target] of Object.entries(parsed as Record<string, unknown>)) {
+      if (typeof target === "string" && pattern.trim() !== "" && target.trim() !== "") {
+        out[pattern.trim()] = target.trim();
+      }
+    }
+    return Object.keys(out).length > 0 ? out : null;
+  } catch {
+    return null;
+  }
+}

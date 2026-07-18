@@ -1,0 +1,158 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_cli_serve_stop_command_test_ts",
+      "label": "cli-serve-stop-command.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_cli_serve_stop_command_test_createtempdatadir",
+      "label": "createTempDataDir()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "unit_cli_serve_stop_command_test_withenv",
+      "label": "withEnv()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "unit_cli_serve_stop_command_test_pidpath",
+      "label": "pidPath",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L46"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_cli_serve_stop_command_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_cli_serve_stop_command_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_cli_serve_stop_command_test_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_cli_serve_stop_command_test_ts",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_cli_serve_stop_command_test_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_cli_serve_stop_command_test_ts",
+      "target": "unit_cli_serve_stop_command_test_createtempdatadir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_cli_serve_stop_command_test_ts",
+      "target": "unit_cli_serve_stop_command_test_withenv",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_cli_serve_stop_command_test_ts",
+      "target": "unit_cli_serve_stop_command_test_pidpath",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "unit_cli_serve_stop_command_test_withenv",
+      "target": "unit_cli_serve_stop_command_test_createtempdatadir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_cli_serve_stop_command_test_createtempdatadir",
+      "callee": "mkdtempSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "unit_cli_serve_stop_command_test_createtempdatadir",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "unit_cli_serve_stop_command_test_createtempdatadir",
+      "callee": "tmpdir",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "unit_cli_serve_stop_command_test_withenv",
+      "callee": "fn",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "unit_cli_serve_stop_command_test_withenv",
+      "callee": "rmSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-serve-stop-command.test.ts",
+      "source_location": "L29"
+    }
+  ]
+}

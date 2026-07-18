@@ -1,0 +1,130 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_middleware_correlationid_ts",
+      "label": "correlationId.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\correlationId.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "middleware_correlationid_correlationstore",
+      "label": "correlationStore",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\correlationId.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "middleware_correlationid_generatecorrelationid",
+      "label": "generateCorrelationId()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\correlationId.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "middleware_correlationid_getcorrelationid",
+      "label": "getCorrelationId()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\correlationId.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "middleware_correlationid_runwithcorrelation",
+      "label": "runWithCorrelation()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\correlationId.ts",
+      "source_location": "L40"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_correlationid_ts",
+      "target": "node_async_hooks",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\correlationId.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_correlationid_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\correlationId.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_correlationid_ts",
+      "target": "middleware_correlationid_correlationstore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\correlationId.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_correlationid_ts",
+      "target": "middleware_correlationid_generatecorrelationid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\correlationId.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_correlationid_ts",
+      "target": "middleware_correlationid_getcorrelationid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\correlationId.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_correlationid_ts",
+      "target": "middleware_correlationid_runwithcorrelation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\correlationId.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "middleware_correlationid_runwithcorrelation",
+      "target": "middleware_correlationid_generatecorrelationid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\correlationId.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "middleware_correlationid_generatecorrelationid",
+      "callee": "randomUUID",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\correlationId.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "middleware_correlationid_getcorrelationid",
+      "callee": "getStore",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\correlationId.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "middleware_correlationid_runwithcorrelation",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\correlationId.ts",
+      "source_location": "L42"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_docs_codex_cli_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\docs\\codex-cli\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "codex_cli_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\docs\\codex-cli\\route.ts",
+      "source_location": "L5"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_docs_codex_cli_route_ts",
+      "target": "promises",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\docs\\codex-cli\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_docs_codex_cli_route_ts",
+      "target": "path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\docs\\codex-cli\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_docs_codex_cli_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\docs\\codex-cli\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_docs_codex_cli_route_ts",
+      "target": "codex_cli_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\docs\\codex-cli\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "codex_cli_route_get",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\docs\\codex-cli\\route.ts",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "codex_cli_route_get",
+      "callee": "cwd",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\docs\\codex-cli\\route.ts",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "codex_cli_route_get",
+      "callee": "readFile",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\docs\\codex-cli\\route.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "codex_cli_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\docs\\codex-cli\\route.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "codex_cli_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\docs\\codex-cli\\route.ts",
+      "source_location": "L11"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_id_components_passthroughalias_ts",
+      "label": "passthroughAlias.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_passthroughalias_generateuniquemodelalias",
+      "label": "generateUniqueModelAlias()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "components_passthroughalias_istaken",
+      "label": "isTaken()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "components_passthroughalias_nextnumeric",
+      "label": "nextNumeric()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L43"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_id_components_passthroughalias_ts",
+      "target": "components_passthroughalias_generateuniquemodelalias",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_id_components_passthroughalias_ts",
+      "target": "components_passthroughalias_istaken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_id_components_passthroughalias_ts",
+      "target": "components_passthroughalias_nextnumeric",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "components_passthroughalias_generateuniquemodelalias",
+      "target": "components_passthroughalias_istaken",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "components_passthroughalias_generateuniquemodelalias",
+      "target": "components_passthroughalias_nextnumeric",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "components_passthroughalias_nextnumeric",
+      "target": "components_passthroughalias_istaken",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "components_passthroughalias_generateuniquemodelalias",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "components_passthroughalias_generateuniquemodelalias",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "components_passthroughalias_generateuniquemodelalias",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "components_passthroughalias_generateuniquemodelalias",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "components_passthroughalias_generateuniquemodelalias",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "components_passthroughalias_generateuniquemodelalias",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "components_passthroughalias_generateuniquemodelalias",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "components_passthroughalias_istaken",
+      "callee": "call",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\[id]\\components\\passthroughAlias.ts",
+      "source_location": "L40"
+    }
+  ]
+}

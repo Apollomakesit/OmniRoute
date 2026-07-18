@@ -1,0 +1,90 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_cli_helper_doctor_checks_ts",
+      "label": "checks.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\doctor\\checks.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "doctor_checks_doctorcheckresult",
+      "label": "DoctorCheckResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\doctor\\checks.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "doctor_checks_collectclitoolchecks",
+      "label": "collectCliToolChecks()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\doctor\\checks.ts",
+      "source_location": "L11"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_doctor_checks_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\doctor\\checks.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_doctor_checks_ts",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\doctor\\checks.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_doctor_checks_ts",
+      "target": "doctor_checks_doctorcheckresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\doctor\\checks.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_doctor_checks_ts",
+      "target": "doctor_checks_collectclitoolchecks",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\doctor\\checks.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "doctor_checks_collectclitoolchecks",
+      "target": "e_github_repos_omniroute_src_lib_cli_helper_tool_detector_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\doctor\\checks.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "doctor_checks_collectclitoolchecks",
+      "callee": "detectAllTools",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\doctor\\checks.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "doctor_checks_collectclitoolchecks",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\doctor\\checks.ts",
+      "source_location": "L15"
+    }
+  ]
+}

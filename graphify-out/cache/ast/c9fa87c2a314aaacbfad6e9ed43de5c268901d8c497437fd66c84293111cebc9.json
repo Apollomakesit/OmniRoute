@@ -1,0 +1,154 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_turkishtext_ts",
+      "label": "turkishText.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_turkishtext_tr_fold",
+      "label": "TR_FOLD",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "utils_turkishtext_normalizeforsearch",
+      "label": "normalizeForSearch()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "utils_turkishtext_matchessearch",
+      "label": "matchesSearch()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "utils_turkishtext_trcollator",
+      "label": "trCollator",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "utils_turkishtext_comparetr",
+      "label": "compareTr()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L64"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_turkishtext_ts",
+      "target": "utils_turkishtext_tr_fold",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_turkishtext_ts",
+      "target": "utils_turkishtext_normalizeforsearch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_turkishtext_ts",
+      "target": "utils_turkishtext_matchessearch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_turkishtext_ts",
+      "target": "utils_turkishtext_trcollator",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_turkishtext_ts",
+      "target": "utils_turkishtext_comparetr",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_turkishtext_matchessearch",
+      "target": "utils_turkishtext_normalizeforsearch",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_turkishtext_normalizeforsearch",
+      "callee": "toLocaleLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "utils_turkishtext_normalizeforsearch",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "utils_turkishtext_normalizeforsearch",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "utils_turkishtext_normalizeforsearch",
+      "callee": "normalize",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "utils_turkishtext_normalizeforsearch",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "utils_turkishtext_matchessearch",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "utils_turkishtext_comparetr",
+      "callee": "compare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\turkishText.ts",
+      "source_location": "L65"
+    }
+  ]
+}

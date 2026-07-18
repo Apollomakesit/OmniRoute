@@ -1,0 +1,155 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_config_musicregistry_ts",
+      "label": "musicRegistry.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "config_musicregistry_musicmodel",
+      "label": "MusicModel",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "config_musicregistry_musicprovider",
+      "label": "MusicProvider",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "config_musicregistry_music_providers",
+      "label": "MUSIC_PROVIDERS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "config_musicregistry_getmusicprovider",
+      "label": "getMusicProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L99"
+    },
+    {
+      "id": "config_musicregistry_parsemusicmodel",
+      "label": "parseMusicModel()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L106"
+    },
+    {
+      "id": "config_musicregistry_getallmusicmodels",
+      "label": "getAllMusicModels()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L113"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_musicregistry_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_registryutils_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_musicregistry_ts",
+      "target": "config_registryutils_parsemodelfromregistry",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_musicregistry_ts",
+      "target": "config_registryutils_getallmodelsfromregistry",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_musicregistry_ts",
+      "target": "config_musicregistry_musicmodel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_musicregistry_ts",
+      "target": "config_musicregistry_musicprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_musicregistry_ts",
+      "target": "config_musicregistry_music_providers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_musicregistry_ts",
+      "target": "config_musicregistry_getmusicprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_musicregistry_ts",
+      "target": "config_musicregistry_parsemusicmodel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_musicregistry_ts",
+      "target": "config_musicregistry_getallmusicmodels",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L113",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "config_musicregistry_parsemusicmodel",
+      "callee": "parseModelFromRegistry",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "config_musicregistry_getallmusicmodels",
+      "callee": "getAllModelsFromRegistry",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\musicRegistry.ts",
+      "source_location": "L114"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_start_ws_server_mjs",
+      "label": "start-ws-server.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "scripts_start_ws_server_resolvepackageroot",
+      "label": "resolvePackageRoot()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L27"
+    },
+    {
+      "id": "scripts_start_ws_server_buildsidecarspawn",
+      "label": "buildSidecarSpawn()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L40"
+    },
+    {
+      "id": "scripts_start_ws_server_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L61"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_start_ws_server_mjs",
+      "target": "node_child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_start_ws_server_mjs",
+      "target": "node_url",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_start_ws_server_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_start_ws_server_mjs",
+      "target": "scripts_start_ws_server_resolvepackageroot",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_start_ws_server_mjs",
+      "target": "scripts_start_ws_server_buildsidecarspawn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_start_ws_server_mjs",
+      "target": "scripts_start_ws_server_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_start_ws_server_buildsidecarspawn",
+      "target": "scripts_start_ws_server_resolvepackageroot",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_start_ws_server_main",
+      "target": "scripts_start_ws_server_buildsidecarspawn",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_start_ws_server_main",
+      "target": "e_github_repos_omniroute_src_server_ws_liveserver_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L86",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "scripts_start_ws_server_resolvepackageroot",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_resolvepackageroot",
+      "callee": "dirname",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_resolvepackageroot",
+      "callee": "fileURLToPath",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_buildsidecarspawn",
+      "callee": "fileURLToPath",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_main",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_main",
+      "callee": "spawnSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_main",
+      "callee": "kill",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_main",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_main",
+      "callee": "startLiveDashboardServer",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_main",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "scripts_start_ws_server_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\start-ws-server.mjs",
+      "source_location": "L100"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_utils_thinkclosemarker_ts",
+      "label": "thinkCloseMarker.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\thinkCloseMarker.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_thinkclosemarker_suppress_think_close_ua_markers",
+      "label": "SUPPRESS_THINK_CLOSE_UA_MARKERS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\thinkCloseMarker.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "utils_thinkclosemarker_shouldsuppressthinkclosemarker",
+      "label": "shouldSuppressThinkCloseMarker()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\thinkCloseMarker.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "utils_thinkclosemarker_thinkingmarkerheadersignal",
+      "label": "thinkingMarkerHeaderSignal()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\thinkCloseMarker.ts",
+      "source_location": "L53"
+    },
+    {
+      "id": "utils_thinkclosemarker_resolvesuppressthinkclose",
+      "label": "resolveSuppressThinkClose()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\thinkCloseMarker.ts",
+      "source_location": "L70"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_thinkclosemarker_ts",
+      "target": "utils_thinkclosemarker_suppress_think_close_ua_markers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\thinkCloseMarker.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_thinkclosemarker_ts",
+      "target": "utils_thinkclosemarker_shouldsuppressthinkclosemarker",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\thinkCloseMarker.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_thinkclosemarker_ts",
+      "target": "utils_thinkclosemarker_thinkingmarkerheadersignal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\thinkCloseMarker.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_thinkclosemarker_ts",
+      "target": "utils_thinkclosemarker_resolvesuppressthinkclose",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\thinkCloseMarker.ts",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_thinkclosemarker_resolvesuppressthinkclose",
+      "target": "utils_thinkclosemarker_thinkingmarkerheadersignal",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\thinkCloseMarker.ts",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_thinkclosemarker_resolvesuppressthinkclose",
+      "target": "utils_thinkclosemarker_shouldsuppressthinkclosemarker",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\thinkCloseMarker.ts",
+      "source_location": "L76",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_thinkclosemarker_shouldsuppressthinkclosemarker",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\thinkCloseMarker.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "utils_thinkclosemarker_shouldsuppressthinkclosemarker",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\thinkCloseMarker.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "utils_thinkclosemarker_thinkingmarkerheadersignal",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\thinkCloseMarker.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "utils_thinkclosemarker_thinkingmarkerheadersignal",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\thinkCloseMarker.ts",
+      "source_location": "L57"
+    }
+  ]
+}

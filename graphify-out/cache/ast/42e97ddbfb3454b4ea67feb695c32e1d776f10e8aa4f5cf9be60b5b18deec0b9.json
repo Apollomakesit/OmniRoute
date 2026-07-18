@@ -1,0 +1,64 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_tlsclientproxy_ts",
+      "label": "tlsClientProxy.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\tlsClientProxy.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_tlsclientproxy_resolveproxyforrequest",
+      "label": "ResolveProxyForRequest",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\tlsClientProxy.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_tlsclientproxy_resolvetlsclientproxyurl",
+      "label": "resolveTlsClientProxyUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\tlsClientProxy.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_tlsclientproxy_ts",
+      "target": "services_tlsclientproxy_resolveproxyforrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\tlsClientProxy.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_tlsclientproxy_ts",
+      "target": "services_tlsclientproxy_resolvetlsclientproxyurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\tlsClientProxy.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "services_tlsclientproxy_resolvetlsclientproxyurl",
+      "target": "services_tlsclientproxy_resolveproxyforrequest",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\tlsClientProxy.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_tlsclientproxy_resolvetlsclientproxyurl",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\tlsClientProxy.ts",
+      "source_location": "L25"
+    }
+  ]
+}

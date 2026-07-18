@@ -1,0 +1,581 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_route_customagentbodyschema",
+      "label": "customAgentBodySchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "agents_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "agents_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L58"
+    },
+    {
+      "id": "agents_route_delete",
+      "label": "DELETE()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L134"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "zod",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_acp_registry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "acp_registry_cliagentinfo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "acp_registry_detectinstalledagents",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "acp_registry_refreshagentcache",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "acp_registry_resolveversionprobe",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "acp_registry_setcustomagents",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "acp_registry_customagentdef",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_settings_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "db_settings_getsettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "db_settings_updatesettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_helpers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "validation_helpers_isvalidationfailure",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "validation_helpers_validatebody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_apiauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "utils_apiauth_isauthenticated",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "agents_route_customagentbodyschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "agents_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "agents_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_acp_agents_route_ts",
+      "target": "agents_route_delete",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_route_delete",
+      "target": "agents_route_get",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L141",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "agents_route_get",
+      "callee": "isAuthenticated",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "agents_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "agents_route_get",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "agents_route_get",
+      "callee": "setCustomAgents",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "agents_route_get",
+      "callee": "detectInstalledAgents",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "agents_route_get",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "agents_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "agents_route_get",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "agents_route_get",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "agents_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "agents_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "isAuthenticated",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "validateBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "isValidationFailure",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "refreshAgentCache",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "resolveVersionProbe",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "updateSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "setCustomAgents",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "refreshAgentCache",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "agents_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "agents_route_delete",
+      "callee": "isAuthenticated",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "agents_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L136"
+    },
+    {
+      "caller_nid": "agents_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "agents_route_delete",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "agents_route_delete",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "agents_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L152"
+    },
+    {
+      "caller_nid": "agents_route_delete",
+      "callee": "updateSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L158"
+    },
+    {
+      "caller_nid": "agents_route_delete",
+      "callee": "setCustomAgents",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "agents_route_delete",
+      "callee": "refreshAgentCache",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L160"
+    },
+    {
+      "caller_nid": "agents_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "agents_route_delete",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L164"
+    },
+    {
+      "caller_nid": "agents_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\acp\\agents\\route.ts",
+      "source_location": "L165"
+    }
+  ]
+}

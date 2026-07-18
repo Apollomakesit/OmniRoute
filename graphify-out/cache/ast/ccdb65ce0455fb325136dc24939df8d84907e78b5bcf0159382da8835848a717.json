@@ -1,0 +1,180 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_inspector_kinddetector_ts",
+      "label": "kindDetector.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "inspector_kinddetector_llm_host_patterns",
+      "label": "LLM_HOST_PATTERNS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "inspector_kinddetector_llm_path_patterns",
+      "label": "LLM_PATH_PATTERNS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "inspector_kinddetector_bodyshape",
+      "label": "BodyShape",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "inspector_kinddetector_llm_body_shapes",
+      "label": "LLM_BODY_SHAPES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "inspector_kinddetector_matchesshape",
+      "label": "matchesShape()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "inspector_kinddetector_detectkind",
+      "label": "detectKind()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L60"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_kinddetector_ts",
+      "target": "e_github_repos_omniroute_src_mitm_inspector_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_kinddetector_ts",
+      "target": "inspector_types_interceptedrequest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_kinddetector_ts",
+      "target": "inspector_kinddetector_llm_host_patterns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_kinddetector_ts",
+      "target": "inspector_kinddetector_llm_path_patterns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_kinddetector_ts",
+      "target": "inspector_kinddetector_bodyshape",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_kinddetector_ts",
+      "target": "inspector_kinddetector_llm_body_shapes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_kinddetector_ts",
+      "target": "inspector_kinddetector_matchesshape",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_kinddetector_ts",
+      "target": "inspector_kinddetector_detectkind",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L60",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "inspector_kinddetector_matchesshape",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "inspector_kinddetector_detectkind",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "inspector_kinddetector_detectkind",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "inspector_kinddetector_detectkind",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "inspector_kinddetector_detectkind",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "inspector_kinddetector_detectkind",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "inspector_kinddetector_detectkind",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\kindDetector.ts",
+      "source_location": "L80"
+    }
+  ]
+}

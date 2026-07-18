@@ -1,0 +1,177 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_chatgptwebtools_ts",
+      "label": "chatgptWebTools.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "executors_chatgptwebtools_sse_headers",
+      "label": "SSE_HEADERS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "executors_chatgptwebtools_ssechunk",
+      "label": "sseChunk()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "executors_chatgptwebtools_applytoolcallstojsonresponse",
+      "label": "applyToolCallsToJsonResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "executors_chatgptwebtools_toolcompletiontossestream",
+      "label": "toolCompletionToSseStream()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L70"
+    },
+    {
+      "id": "executors_chatgptwebtools_buildtoolmoderesponse",
+      "label": "buildToolModeResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L110"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgptwebtools_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_webtools_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgptwebtools_ts",
+      "target": "translator_webtools_buildtoolawareresult",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgptwebtools_ts",
+      "target": "executors_chatgptwebtools_sse_headers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgptwebtools_ts",
+      "target": "executors_chatgptwebtools_ssechunk",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgptwebtools_ts",
+      "target": "executors_chatgptwebtools_applytoolcallstojsonresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgptwebtools_ts",
+      "target": "executors_chatgptwebtools_toolcompletiontossestream",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgptwebtools_ts",
+      "target": "executors_chatgptwebtools_buildtoolmoderesponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_chatgptwebtools_buildtoolmoderesponse",
+      "target": "executors_chatgptwebtools_applytoolcallstojsonresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_chatgptwebtools_buildtoolmoderesponse",
+      "target": "executors_chatgptwebtools_toolcompletiontossestream",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L123",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "executors_chatgptwebtools_ssechunk",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "executors_chatgptwebtools_applytoolcallstojsonresponse",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "executors_chatgptwebtools_applytoolcallstojsonresponse",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "executors_chatgptwebtools_applytoolcallstojsonresponse",
+      "callee": "buildToolAwareResult",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "executors_chatgptwebtools_applytoolcallstojsonresponse",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "executors_chatgptwebtools_buildtoolmoderesponse",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgptWebTools.ts",
+      "source_location": "L122"
+    }
+  ]
+}

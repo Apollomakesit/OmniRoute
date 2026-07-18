@@ -1,0 +1,143 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_sessions_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sessions\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "sessions_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sessions\\route.ts",
+      "source_location": "L9"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sessions_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sessions\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sessions_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_sessionmanager_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sessions\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sessions_route_ts",
+      "target": "services_sessionmanager_getactivesessions",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sessions\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sessions_route_ts",
+      "target": "services_sessionmanager_getactivesessioncount",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sessions\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sessions_route_ts",
+      "target": "services_sessionmanager_getallactivesessioncountsbykey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sessions\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sessions_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sessions\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sessions_route_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sessions\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sessions_route_ts",
+      "target": "sessions_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sessions\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "sessions_route_get",
+      "callee": "getActiveSessions",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sessions\\route.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "sessions_route_get",
+      "callee": "getActiveSessionCount",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sessions\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "sessions_route_get",
+      "callee": "getAllActiveSessionCountsByKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sessions\\route.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "sessions_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sessions\\route.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "sessions_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sessions\\route.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "sessions_route_get",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sessions\\route.ts",
+      "source_location": "L16"
+    }
+  ]
+}

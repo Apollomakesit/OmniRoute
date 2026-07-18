@@ -112,6 +112,17 @@ export const updateKeyPermissionsSchema = z
     dailyUsageLimitUsd: z.coerce.number().min(0).optional().nullable(),
     weeklyUsageLimitUsd: z.coerce.number().min(0).optional().nullable(),
     chaosModeEnabled: z.boolean().optional(),
+    defaultRoute: z.string().trim().max(200).nullable().optional(),
+    modelRewrites: z
+      .union([
+        z
+          .record(z.string().trim().min(1).max(200), z.string().trim().min(1).max(200))
+          .refine((map) => Object.keys(map).length <= 100, {
+            message: "modelRewrites may contain at most 100 entries",
+          }),
+        z.null(),
+      ])
+      .optional(),
   })
   .superRefine((value, ctx) => {
     if (
@@ -136,7 +147,9 @@ export const updateKeyPermissionsSchema = z
       value.usageLimitEnabled === undefined &&
       value.dailyUsageLimitUsd === undefined &&
       value.weeklyUsageLimitUsd === undefined &&
-      value.chaosModeEnabled === undefined
+      value.chaosModeEnabled === undefined &&
+      value.defaultRoute === undefined &&
+      value.modelRewrites === undefined
     ) {
       ctx.addIssue({
         code: z.ZodIssueCode.custom,

@@ -1,0 +1,419 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_chatgptweb_ts",
+      "label": "chatgptWeb.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "providers_chatgptweb_extractmarkdownimageurls",
+      "label": "extractMarkdownImageUrls()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "providers_chatgptweb_buildchatgptwebimageprompt",
+      "label": "buildChatGptWebImagePrompt()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "label": "handleChatGptWebImageGeneration()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L38"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_chatgptweb_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_chatgpt_web_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_chatgptweb_ts",
+      "target": "executors_chatgpt_web_chatgptwebexecutor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_chatgptweb_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_chatgptimagecache_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_chatgptweb_ts",
+      "target": "services_chatgptimagecache_getchatgptimage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_chatgptweb_ts",
+      "target": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_chatgptweb_ts",
+      "target": "handlers_imagegeneration_saveimageerrorresult",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_chatgptweb_ts",
+      "target": "handlers_imagegeneration_saveimagesuccessresult",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_chatgptweb_ts",
+      "target": "providers_chatgptweb_extractmarkdownimageurls",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_chatgptweb_ts",
+      "target": "providers_chatgptweb_buildchatgptwebimageprompt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_chatgptweb_ts",
+      "target": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "target": "providers_chatgptweb_buildchatgptwebimageprompt",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "target": "providers_chatgptweb_extractmarkdownimageurls",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L139",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "providers_chatgptweb_extractmarkdownimageurls",
+      "callee": "matchAll",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_extractmarkdownimageurls",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_buildchatgptwebimageprompt",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_buildchatgptwebimageprompt",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_buildchatgptwebimageprompt",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_buildchatgptwebimageprompt",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_buildchatgptwebimageprompt",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_buildchatgptwebimageprompt",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_buildchatgptwebimageprompt",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_buildchatgptwebimageprompt",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_buildchatgptwebimageprompt",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_buildchatgptwebimageprompt",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_buildchatgptwebimageprompt",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_buildchatgptwebimageprompt",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "saveImageErrorResult",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "saveImageErrorResult",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "isInteger",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "saveImageErrorResult",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "executorFactory",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "execute",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "saveImageErrorResult",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L146"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "saveImageErrorResult",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L160"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "getChatGptImage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L164"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "saveImageErrorResult",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L166"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L175"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L175"
+    },
+    {
+      "caller_nid": "providers_chatgptweb_handlechatgptwebimagegeneration",
+      "callee": "saveImageSuccessResult",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\chatgptWeb.ts",
+      "source_location": "L179"
+    }
+  ]
+}

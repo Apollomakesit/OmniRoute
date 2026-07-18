@@ -1,0 +1,207 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_sse_utils_backpressure_ts",
+      "label": "backpressure.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_backpressure_capacityok",
+      "label": "CapacityOk",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "utils_backpressure_capacityexceeded",
+      "label": "CapacityExceeded",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "utils_backpressure_capacityresult",
+      "label": "CapacityResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "utils_backpressure_evalcapacity",
+      "label": "evalCapacity()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "utils_backpressure_readcap",
+      "label": "readCap()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L54"
+    },
+    {
+      "id": "utils_backpressure_checkconnectioncapacity",
+      "label": "checkConnectionCapacity()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L65"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_sse_utils_backpressure_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_sessionmanager_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_utils_backpressure_ts",
+      "target": "services_sessionmanager_getactivesessioncount",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_utils_backpressure_ts",
+      "target": "utils_backpressure_capacityok",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_utils_backpressure_ts",
+      "target": "utils_backpressure_capacityexceeded",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_utils_backpressure_ts",
+      "target": "utils_backpressure_capacityresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_utils_backpressure_ts",
+      "target": "utils_backpressure_evalcapacity",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_utils_backpressure_ts",
+      "target": "utils_backpressure_readcap",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_utils_backpressure_ts",
+      "target": "utils_backpressure_checkconnectioncapacity",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_backpressure_checkconnectioncapacity",
+      "target": "utils_backpressure_evalcapacity",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_backpressure_checkconnectioncapacity",
+      "target": "utils_backpressure_readcap",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L66",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_backpressure_evalcapacity",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "utils_backpressure_evalcapacity",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "utils_backpressure_evalcapacity",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "utils_backpressure_evalcapacity",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "utils_backpressure_evalcapacity",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "utils_backpressure_readcap",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "utils_backpressure_readcap",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "utils_backpressure_checkconnectioncapacity",
+      "callee": "getActiveSessionCount",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\utils\\backpressure.ts",
+      "source_location": "L66"
+    }
+  ]
+}

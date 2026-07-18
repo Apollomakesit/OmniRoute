@@ -1,0 +1,412 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "label": "check-openapi-routes.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "check_check_openapi_routes_root",
+      "label": "ROOT",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L16"
+    },
+    {
+      "id": "check_check_openapi_routes_openapi_path",
+      "label": "OPENAPI_PATH",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L17"
+    },
+    {
+      "id": "check_check_openapi_routes_known_stale_spec",
+      "label": "KNOWN_STALE_SPEC",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L20"
+    },
+    {
+      "id": "check_check_openapi_routes_normalizeparams",
+      "label": "normalizeParams()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L26"
+    },
+    {
+      "id": "check_check_openapi_routes_findspecpathswithoutroute",
+      "label": "findSpecPathsWithoutRoute()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L31"
+    },
+    {
+      "id": "check_check_openapi_routes_runopenapiroutescheck",
+      "label": "runOpenapiRoutesCheck()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L40"
+    },
+    {
+      "id": "check_check_openapi_routes_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L91"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "target": "node_url",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "target": "js_yaml",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "target": "e_github_repos_omniroute_scripts_check_lib_allowlist_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "target": "lib_allowlist_reportstaleentries",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "target": "e_github_repos_omniroute_scripts_check_lib_apiroutes_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "target": "lib_apiroutes_apiroot",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "target": "lib_apiroutes_collectapirouteurlpaths",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "target": "check_check_openapi_routes_root",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "target": "check_check_openapi_routes_openapi_path",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "target": "check_check_openapi_routes_known_stale_spec",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "target": "check_check_openapi_routes_normalizeparams",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "target": "check_check_openapi_routes_findspecpathswithoutroute",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "target": "check_check_openapi_routes_runopenapiroutescheck",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "target": "check_check_openapi_routes_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "check_check_openapi_routes_runopenapiroutescheck",
+      "target": "check_check_openapi_routes_findspecpathswithoutroute",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "check_check_openapi_routes_main",
+      "target": "check_check_openapi_routes_runopenapiroutescheck",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L94",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "check_check_openapi_routes_normalizeparams",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_findspecpathswithoutroute",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_findspecpathswithoutroute",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "apiRoot",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "apiRoot",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "load",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "readFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "collectApiRouteUrlPaths",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "reportStaleEntries",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_runopenapiroutescheck",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_main",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "check_check_openapi_routes_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-openapi-routes.mjs",
+      "source_location": "L97"
+    }
+  ]
+}

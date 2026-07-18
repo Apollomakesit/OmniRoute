@@ -1,0 +1,94 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_cachecontrolsettings_ts",
+      "label": "cacheControlSettings.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cacheControlSettings.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_cachecontrolsettings_getcachecontrolsettings",
+      "label": "getCacheControlSettings()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cacheControlSettings.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "lib_cachecontrolsettings_invalidatecachecontrolsettingscache",
+      "label": "invalidateCacheControlSettingsCache()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cacheControlSettings.ts",
+      "source_location": "L23"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_cachecontrolsettings_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_settings_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cacheControlSettings.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cachecontrolsettings_ts",
+      "target": "db_settings_getsettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cacheControlSettings.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cachecontrolsettings_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_cachecontrolpolicy_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cacheControlSettings.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cachecontrolsettings_ts",
+      "target": "utils_cachecontrolpolicy_cachecontrolmode",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cacheControlSettings.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cachecontrolsettings_ts",
+      "target": "lib_cachecontrolsettings_getcachecontrolsettings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cacheControlSettings.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cachecontrolsettings_ts",
+      "target": "lib_cachecontrolsettings_invalidatecachecontrolsettingscache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cacheControlSettings.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_cachecontrolsettings_getcachecontrolsettings",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cacheControlSettings.ts",
+      "source_location": "L18"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_config_oci_ts",
+      "label": "oci.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "config_oci_normalizeocibaseurl",
+      "label": "normalizeOciBaseUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "config_oci_buildocichaturl",
+      "label": "buildOciChatUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "config_oci_buildocimodelsurl",
+      "label": "buildOciModelsUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L42"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_oci_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_urlsanitize_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_oci_ts",
+      "target": "utils_urlsanitize_striptrailingslashes",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_oci_ts",
+      "target": "utils_urlsanitize_normalizebaseurl",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_oci_ts",
+      "target": "config_oci_normalizeocibaseurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_oci_ts",
+      "target": "config_oci_buildocichaturl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_oci_ts",
+      "target": "config_oci_buildocimodelsurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "config_oci_buildocichaturl",
+      "target": "config_oci_normalizeocibaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "config_oci_buildocimodelsurl",
+      "target": "config_oci_normalizeocibaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "config_oci_normalizeocibaseurl",
+      "callee": "normalizeBaseUrl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "config_oci_normalizeocibaseurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "config_oci_normalizeocibaseurl",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "config_oci_normalizeocibaseurl",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "config_oci_normalizeocibaseurl",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "config_oci_normalizeocibaseurl",
+      "callee": "stripTrailingSlashes",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "config_oci_normalizeocibaseurl",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\oci.ts",
+      "source_location": "L29"
+    }
+  ]
+}

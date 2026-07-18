@@ -1,0 +1,142 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_ad_hoc_diag_trae_auth_mjs",
+      "label": "diag-trae-auth.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "ad_hoc_diag_trae_auth_token",
+      "label": "token",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L11"
+    },
+    {
+      "id": "ad_hoc_diag_trae_auth_commonheaders",
+      "label": "commonHeaders",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L21"
+    },
+    {
+      "id": "ad_hoc_diag_trae_auth_variants",
+      "label": "variants",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L33"
+    },
+    {
+      "id": "ad_hoc_diag_trae_auth_probe",
+      "label": "probe()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L45"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_diag_trae_auth_mjs",
+      "target": "ad_hoc_diag_trae_auth_token",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_diag_trae_auth_mjs",
+      "target": "ad_hoc_diag_trae_auth_commonheaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_diag_trae_auth_mjs",
+      "target": "ad_hoc_diag_trae_auth_variants",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_diag_trae_auth_mjs",
+      "target": "ad_hoc_diag_trae_auth_probe",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L45",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "ad_hoc_diag_trae_auth_probe",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "ad_hoc_diag_trae_auth_probe",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "ad_hoc_diag_trae_auth_probe",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "ad_hoc_diag_trae_auth_probe",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "ad_hoc_diag_trae_auth_probe",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "ad_hoc_diag_trae_auth_probe",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "ad_hoc_diag_trae_auth_probe",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "ad_hoc_diag_trae_auth_probe",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "ad_hoc_diag_trae_auth_probe",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\diag-trae-auth.mjs",
+      "source_location": "L61"
+    }
+  ]
+}

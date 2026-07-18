@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_config_watsonx_ts",
+      "label": "watsonx.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "config_watsonx_normalizewatsonxbaseurl",
+      "label": "normalizeWatsonxBaseUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "config_watsonx_buildwatsonxchaturl",
+      "label": "buildWatsonxChatUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "config_watsonx_buildwatsonxmodelsurl",
+      "label": "buildWatsonxModelsUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L41"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_watsonx_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_urlsanitize_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_watsonx_ts",
+      "target": "utils_urlsanitize_striptrailingslashes",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_watsonx_ts",
+      "target": "utils_urlsanitize_normalizebaseurl",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_watsonx_ts",
+      "target": "config_watsonx_normalizewatsonxbaseurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_watsonx_ts",
+      "target": "config_watsonx_buildwatsonxchaturl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_watsonx_ts",
+      "target": "config_watsonx_buildwatsonxmodelsurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "config_watsonx_buildwatsonxchaturl",
+      "target": "config_watsonx_normalizewatsonxbaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "config_watsonx_buildwatsonxmodelsurl",
+      "target": "config_watsonx_normalizewatsonxbaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "config_watsonx_normalizewatsonxbaseurl",
+      "callee": "normalizeBaseUrl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "config_watsonx_normalizewatsonxbaseurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "config_watsonx_normalizewatsonxbaseurl",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "config_watsonx_normalizewatsonxbaseurl",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "config_watsonx_normalizewatsonxbaseurl",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "config_watsonx_normalizewatsonxbaseurl",
+      "callee": "stripTrailingSlashes",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "config_watsonx_normalizewatsonxbaseurl",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\watsonx.ts",
+      "source_location": "L31"
+    }
+  ]
+}

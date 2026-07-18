@@ -1,0 +1,140 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_translator_request_openai_to_claude_thinkingbudget_ts",
+      "label": "thinkingBudget.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "openai_to_claude_thinkingbudget_safecapmaxoutputtokens",
+      "label": "safeCapMaxOutputTokens()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "openai_to_claude_thinkingbudget_fitthinkingtomaxtokens",
+      "label": "fitThinkingToMaxTokens()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L42"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_request_openai_to_claude_thinkingbudget_ts",
+      "target": "e_github_repos_omniroute_src_lib_modelcapabilities_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_request_openai_to_claude_thinkingbudget_ts",
+      "target": "lib_modelcapabilities_capmaxoutputtokens",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_request_openai_to_claude_thinkingbudget_ts",
+      "target": "openai_to_claude_thinkingbudget_safecapmaxoutputtokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_request_openai_to_claude_thinkingbudget_ts",
+      "target": "openai_to_claude_thinkingbudget_fitthinkingtomaxtokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "openai_to_claude_thinkingbudget_fitthinkingtomaxtokens",
+      "target": "openai_to_claude_thinkingbudget_safecapmaxoutputtokens",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "openai_to_claude_thinkingbudget_safecapmaxoutputtokens",
+      "callee": "capMaxOutputTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "openai_to_claude_thinkingbudget_fitthinkingtomaxtokens",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "openai_to_claude_thinkingbudget_fitthinkingtomaxtokens",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "openai_to_claude_thinkingbudget_fitthinkingtomaxtokens",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "openai_to_claude_thinkingbudget_fitthinkingtomaxtokens",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "openai_to_claude_thinkingbudget_fitthinkingtomaxtokens",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "openai_to_claude_thinkingbudget_fitthinkingtomaxtokens",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "openai_to_claude_thinkingbudget_fitthinkingtomaxtokens",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "openai_to_claude_thinkingbudget_fitthinkingtomaxtokens",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-claude\\thinkingBudget.ts",
+      "source_location": "L81"
+    }
+  ]
+}

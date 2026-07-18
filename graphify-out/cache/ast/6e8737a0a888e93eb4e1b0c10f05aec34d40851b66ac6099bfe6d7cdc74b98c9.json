@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_proxy_ts",
+      "label": "proxy.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\proxy.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_proxy_proxy",
+      "label": "proxy()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\proxy.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "src_proxy_config",
+      "label": "config",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\proxy.ts",
+      "source_location": "L8"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_proxy_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\proxy.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_proxy_ts",
+      "target": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\proxy.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_proxy_ts",
+      "target": "authz_pipeline_runauthzpipeline",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\proxy.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_proxy_ts",
+      "target": "src_proxy_proxy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\proxy.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_proxy_ts",
+      "target": "src_proxy_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\proxy.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "src_proxy_proxy",
+      "callee": "runAuthzPipeline",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\proxy.ts",
+      "source_location": "L5"
+    }
+  ]
+}

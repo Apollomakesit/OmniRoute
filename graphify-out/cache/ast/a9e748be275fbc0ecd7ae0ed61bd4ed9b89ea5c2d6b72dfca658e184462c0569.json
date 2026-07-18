@@ -1,0 +1,144 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_plugins_devmode_ts",
+      "label": "devMode.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "plugins_devmode_log",
+      "label": "log",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "plugins_devmode_reloadfn",
+      "label": "ReloadFn",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "plugins_devmode_startdevmode",
+      "label": "startDevMode()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "plugins_devmode_stopdevmode",
+      "label": "stopDevMode()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L55"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_devmode_ts",
+      "target": "fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_devmode_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_logger_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_devmode_ts",
+      "target": "utils_logger_logger",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_devmode_ts",
+      "target": "plugins_devmode_log",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_devmode_ts",
+      "target": "plugins_devmode_reloadfn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_devmode_ts",
+      "target": "plugins_devmode_startdevmode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_devmode_ts",
+      "target": "plugins_devmode_stopdevmode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L55",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "plugins_devmode_startdevmode",
+      "callee": "watch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "plugins_devmode_startdevmode",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "plugins_devmode_stopdevmode",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "plugins_devmode_stopdevmode",
+      "callee": "close",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "plugins_devmode_stopdevmode",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\devMode.ts",
+      "source_location": "L64"
+    }
+  ]
+}

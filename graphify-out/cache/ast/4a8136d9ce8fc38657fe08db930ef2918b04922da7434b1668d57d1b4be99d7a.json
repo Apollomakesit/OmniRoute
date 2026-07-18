@@ -1,0 +1,169 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_local_redis_redisruntime_ts",
+      "label": "redisRuntime.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "redis_redisruntime_runtime_preference",
+      "label": "RUNTIME_PREFERENCE",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "redis_redisruntime_execfileasync",
+      "label": "ExecFileAsync",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "redis_redisruntime_detectrediscontainerruntime",
+      "label": "detectRedisContainerRuntime()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "redis_redisruntime_redisruntimeunavailableresponse",
+      "label": "redisRuntimeUnavailableResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "redis_redisruntime_runredisruntimecommand",
+      "label": "runRedisRuntimeCommand()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L38"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_redisruntime_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_redisruntime_ts",
+      "target": "node_child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_redisruntime_ts",
+      "target": "node_util",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_redisruntime_ts",
+      "target": "redis_redisruntime_runtime_preference",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_redisruntime_ts",
+      "target": "redis_redisruntime_execfileasync",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_redisruntime_ts",
+      "target": "redis_redisruntime_execfileasync",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_redisruntime_ts",
+      "target": "redis_redisruntime_detectrediscontainerruntime",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_redisruntime_ts",
+      "target": "redis_redisruntime_redisruntimeunavailableresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_redisruntime_ts",
+      "target": "redis_redisruntime_runredisruntimecommand",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "redis_redisruntime_detectrediscontainerruntime",
+      "callee": "runCommand",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "redis_redisruntime_redisruntimeunavailableresponse",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "redis_redisruntime_runredisruntimecommand",
+      "callee": "runCommand",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "redis_redisruntime_runredisruntimecommand",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "redis_redisruntime_runredisruntimecommand",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\redisRuntime.ts",
+      "source_location": "L45"
+    }
+  ]
+}

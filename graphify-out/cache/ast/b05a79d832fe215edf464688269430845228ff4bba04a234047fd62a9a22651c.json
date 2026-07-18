@@ -1,0 +1,434 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "label": "crofUsageFetcher.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_crofusagefetcher_crofquota",
+      "label": "CrofQuota",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L40"
+    },
+    {
+      "id": "services_crofusagefetcher_cacheentry",
+      "label": "CacheEntry",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "services_crofusagefetcher_quotacache",
+      "label": "quotaCache",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L52"
+    },
+    {
+      "id": "services_crofusagefetcher_cachecleanup",
+      "label": "_cacheCleanup",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L54"
+    },
+    {
+      "id": "services_crofusagefetcher_tonumber",
+      "label": "toNumber()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L69"
+    },
+    {
+      "id": "services_crofusagefetcher_torecord",
+      "label": "toRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L78"
+    },
+    {
+      "id": "services_crofusagefetcher_getapikey",
+      "label": "getApiKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L84"
+    },
+    {
+      "id": "services_crofusagefetcher_parsecrofusageresponse",
+      "label": "parseCrofUsageResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L92"
+    },
+    {
+      "id": "services_crofusagefetcher_fetchcrofusage",
+      "label": "fetchCrofUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L125"
+    },
+    {
+      "id": "services_crofusagefetcher_invalidatecrofusagecache",
+      "label": "invalidateCrofUsageCache()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L172"
+    },
+    {
+      "id": "services_crofusagefetcher_registercrofusagefetcher",
+      "label": "registerCrofUsageFetcher()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L182"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_quotapreflight_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "services_quotapreflight_registerquotafetcher",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "services_quotapreflight_quotainfo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_quotamonitor_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "services_quotamonitor_registermonitorfetcher",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_quotafetchthrottle_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "services_quotafetchthrottle_throttlequotafetch",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "services_crofusagefetcher_crofquota",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "services_crofusagefetcher_cacheentry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "services_crofusagefetcher_quotacache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "services_crofusagefetcher_cachecleanup",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "services_crofusagefetcher_tonumber",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "services_crofusagefetcher_torecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "services_crofusagefetcher_getapikey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "services_crofusagefetcher_parsecrofusageresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "services_crofusagefetcher_fetchcrofusage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "services_crofusagefetcher_invalidatecrofusagecache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L172",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_crofusagefetcher_ts",
+      "target": "services_crofusagefetcher_registercrofusagefetcher",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L182",
+      "weight": 1.0
+    },
+    {
+      "source": "services_crofusagefetcher_parsecrofusageresponse",
+      "target": "services_crofusagefetcher_torecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "services_crofusagefetcher_parsecrofusageresponse",
+      "target": "services_crofusagefetcher_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "services_crofusagefetcher_fetchcrofusage",
+      "target": "services_crofusagefetcher_getapikey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "services_crofusagefetcher_fetchcrofusage",
+      "target": "services_crofusagefetcher_parsecrofusageresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L160",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_crofusagefetcher_tonumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_tonumber",
+      "callee": "parseFloat",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_tonumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_torecord",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_getapikey",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_getapikey",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_parsecrofusageresponse",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_fetchcrofusage",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_fetchcrofusage",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_fetchcrofusage",
+      "callee": "throttleQuotaFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L142"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_fetchcrofusage",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L143"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_fetchcrofusage",
+      "callee": "timeout",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_fetchcrofusage",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_fetchcrofusage",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_fetchcrofusage",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_fetchcrofusage",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_invalidatecrofusagecache",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L173"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_registercrofusagefetcher",
+      "callee": "registerQuotaFetcher",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L183"
+    },
+    {
+      "caller_nid": "services_crofusagefetcher_registercrofusagefetcher",
+      "callee": "registerMonitorFetcher",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\crofUsageFetcher.ts",
+      "source_location": "L184"
+    }
+  ]
+}

@@ -236,12 +236,12 @@ const RAW_CONFIGS: TokenExtractionConfig[] = [
   config(
     "duckduckgo-web",
     "DuckDuckGo AI Chat",
-    "https://duckduckgo.com/?q=DuckDuckGo+AI+Chat&ia=chat&duckai=1",
-    "https://duckduckgo.com",
-    [{ type: "cookie", name: "duckai", domain: ".duckduckgo.com" }],
+    "https://duck.ai",
+    "https://duck.ai",
+    [{ type: "cookie", name: "duckai", domain: ".duck.ai" }],
     "Open DuckDuckGo AI Chat. Some models may require a free account. The duckai cookie will be extracted.",
     {
-      cookieDomain: ".duckduckgo.com",
+      cookieDomain: ".duck.ai",
       pollingConfig: QUICK_POLLING,
     }
   ),

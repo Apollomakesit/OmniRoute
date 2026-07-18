@@ -1,0 +1,158 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_dev_run_standalone_mjs",
+      "label": "run-standalone.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "dev_run_standalone_env",
+      "label": "env",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L12"
+    },
+    {
+      "id": "dev_run_standalone_runtimeports",
+      "label": "runtimePorts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L13"
+    },
+    {
+      "id": "dev_run_standalone_childenv",
+      "label": "childEnv",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L14"
+    },
+    {
+      "id": "dev_run_standalone_maxoldspacemb",
+      "label": "maxOldSpaceMb",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L20"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_standalone_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_standalone_mjs",
+      "target": "e_github_repos_omniroute_scripts_build_runtime_env_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_standalone_mjs",
+      "target": "build_runtime_env_resolveruntimeports",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_standalone_mjs",
+      "target": "build_runtime_env_withruntimeportenv",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_standalone_mjs",
+      "target": "build_runtime_env_resolvemaxoldspacemb",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_standalone_mjs",
+      "target": "build_runtime_env_spawnwithforwardedsignals",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_standalone_mjs",
+      "target": "e_github_repos_omniroute_scripts_build_bootstrap_env_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_standalone_mjs",
+      "target": "build_bootstrap_env_bootstrapenv",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_standalone_mjs",
+      "target": "dev_run_standalone_env",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_standalone_mjs",
+      "target": "dev_run_standalone_runtimeports",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_standalone_mjs",
+      "target": "dev_run_standalone_childenv",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_standalone_mjs",
+      "target": "dev_run_standalone_maxoldspacemb",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-standalone.mjs",
+      "source_location": "L20",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

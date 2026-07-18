@@ -1,0 +1,596 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_simulate_mjs",
+      "label": "simulate.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_simulate_simulateschema",
+      "label": "simulateSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L6"
+    },
+    {
+      "id": "commands_simulate_registersimulate",
+      "label": "registerSimulate()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L16"
+    },
+    {
+      "id": "commands_simulate_runsimulatecommand",
+      "label": "runSimulateCommand()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L29"
+    },
+    {
+      "id": "commands_simulate_normalizecombos",
+      "label": "normalizeCombos()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L106"
+    },
+    {
+      "id": "commands_simulate_getcombomodels",
+      "label": "getComboModels()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L113"
+    },
+    {
+      "id": "commands_simulate_toarray",
+      "label": "toArray()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L122"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_simulate_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_simulate_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_api_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_simulate_mjs",
+      "target": "cli_api_apifetch",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_simulate_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_output_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_simulate_mjs",
+      "target": "cli_output_emit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_simulate_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_i18n_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_simulate_mjs",
+      "target": "cli_i18n_t",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_simulate_mjs",
+      "target": "commands_simulate_simulateschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_simulate_mjs",
+      "target": "commands_simulate_registersimulate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_simulate_mjs",
+      "target": "commands_simulate_runsimulatecommand",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_simulate_mjs",
+      "target": "commands_simulate_normalizecombos",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_simulate_mjs",
+      "target": "commands_simulate_getcombomodels",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_simulate_mjs",
+      "target": "commands_simulate_toarray",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_simulate_runsimulatecommand",
+      "target": "commands_simulate_normalizecombos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_simulate_runsimulatecommand",
+      "target": "commands_simulate_getcombomodels",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_simulate_runsimulatecommand",
+      "target": "commands_simulate_toarray",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L71",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_simulate_registersimulate",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "commands_simulate_registersimulate",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "commands_simulate_registersimulate",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "commands_simulate_registersimulate",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "commands_simulate_registersimulate",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "commands_simulate_registersimulate",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "commands_simulate_registersimulate",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "commands_simulate_registersimulate",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "commands_simulate_registersimulate",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "commands_simulate_registersimulate",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "commands_simulate_registersimulate",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "commands_simulate_registersimulate",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "commands_simulate_registersimulate",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "commands_simulate_registersimulate",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "commands_simulate_registersimulate",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "commands_simulate_registersimulate",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "optsWithGlobals",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "readFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "allSettled",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "then",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "apiFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "then",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "apiFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "then",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "apiFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "emit",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "toFixed",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "toFixed",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "commands_simulate_runsimulatecommand",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "commands_simulate_normalizecombos",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "commands_simulate_normalizecombos",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L108"
+    },
+    {
+      "caller_nid": "commands_simulate_normalizecombos",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "commands_simulate_getcombomodels",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "commands_simulate_toarray",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\simulate.mjs",
+      "source_location": "L123"
+    }
+  ]
+}

@@ -1,0 +1,627 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "simulate_route_route_simulaterequest",
+      "label": "SimulateRequest",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "simulate_route_route_targetsimulation",
+      "label": "TargetSimulation",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "simulate_route_route_simulateresponse",
+      "label": "SimulateResponse",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "simulate_route_route_simulaterequestschema",
+      "label": "simulateRequestSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L52"
+    },
+    {
+      "id": "simulate_route_route_estimatecost",
+      "label": "estimateCost()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L77"
+    },
+    {
+      "id": "simulate_route_route_estimatelatency",
+      "label": "estimateLatency()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L106"
+    },
+    {
+      "id": "simulate_route_route_estimatecontextwindow",
+      "label": "estimateContextWindow()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L122"
+    },
+    {
+      "id": "simulate_route_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L131"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "zod",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_combos_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "db_combos_getcombos",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_providers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "db_providers_getproviderconnections",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_helpers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "validation_helpers_isvalidationfailure",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "validation_helpers_validatebody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "simulate_route_route_simulaterequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "simulate_route_route_targetsimulation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "simulate_route_route_simulateresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "simulate_route_route_simulaterequestschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "simulate_route_route_estimatecost",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "simulate_route_route_estimatelatency",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "simulate_route_route_estimatecontextwindow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_playground_simulate_route_route_ts",
+      "target": "simulate_route_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L131",
+      "weight": 1.0
+    },
+    {
+      "source": "simulate_route_route_post",
+      "target": "simulate_route_route_estimatecost",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L177",
+      "weight": 1.0
+    },
+    {
+      "source": "simulate_route_route_post",
+      "target": "simulate_route_route_estimatelatency",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L178",
+      "weight": 1.0
+    },
+    {
+      "source": "simulate_route_route_post",
+      "target": "simulate_route_route_estimatecontextwindow",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L200",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "simulate_route_route_estimatecost",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecost",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecost",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecost",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecost",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecost",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecost",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecost",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecost",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecost",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecost",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecost",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatelatency",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatelatency",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L108"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatelatency",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatelatency",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatelatency",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatelatency",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatelatency",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatelatency",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatelatency",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatelatency",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatelatency",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatelatency",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L118"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecontextwindow",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecontextwindow",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecontextwindow",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecontextwindow",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecontextwindow",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecontextwindow",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecontextwindow",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecontextwindow",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "simulate_route_route_estimatecontextwindow",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "validateBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "isValidationFailure",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L136"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "getCombos",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L150"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L152"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L153"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L160"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "getProviderConnections",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L170"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L174"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L186"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L189"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L192"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L206"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L221"
+    },
+    {
+      "caller_nid": "simulate_route_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\playground\\simulate-route\\route.ts",
+      "source_location": "L224"
+    }
+  ]
+}

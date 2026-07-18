@@ -1,0 +1,616 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "label": "scheduler.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "proxyhealth_scheduler_getfailuremap",
+      "label": "getFailureMap()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "proxyhealth_scheduler_isenabled",
+      "label": "isEnabled()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L48"
+    },
+    {
+      "id": "proxyhealth_scheduler_getintervalms",
+      "label": "getIntervalMs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L52"
+    },
+    {
+      "id": "proxyhealth_scheduler_isautoremoveenabled",
+      "label": "isAutoRemoveEnabled()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L57"
+    },
+    {
+      "id": "proxyhealth_scheduler_getremoveafter",
+      "label": "getRemoveAfter()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L61"
+    },
+    {
+      "id": "proxyhealth_scheduler_isbuildprocess",
+      "label": "isBuildProcess()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L66"
+    },
+    {
+      "id": "proxyhealth_scheduler_isbackgroundservicesdisabled",
+      "label": "isBackgroundServicesDisabled()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L70"
+    },
+    {
+      "id": "proxyhealth_scheduler_testoneproxy",
+      "label": "testOneProxy()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L85"
+    },
+    {
+      "id": "proxyhealth_scheduler_sweep",
+      "label": "sweep()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L114"
+    },
+    {
+      "id": "proxyhealth_scheduler_schedulesweep",
+      "label": "scheduleSweep()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L175"
+    },
+    {
+      "id": "proxyhealth_scheduler_initproxyhealthcheck",
+      "label": "initProxyHealthCheck()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L184"
+    },
+    {
+      "id": "proxyhealth_scheduler_stopproxyhealthcheck",
+      "label": "stopProxyHealthCheck()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L195"
+    },
+    {
+      "id": "proxyhealth_scheduler_forceproxyhealthsweep",
+      "label": "forceProxyHealthSweep()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L202"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "lib_localdb_deleteproxybyid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "lib_localdb_listproxies",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "lib_localdb_updateproxy",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_proxydispatcher_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "utils_proxydispatcher_createproxydispatcher",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "utils_proxydispatcher_cleardispatchercache",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "undici",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "e_github_repos_omniroute_src_lib_proxyhealth_decision_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "proxyhealth_decision_decideproxyhealthaction",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "proxyhealth_decision_proxyprobeoutcome",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "proxyhealth_scheduler_getfailuremap",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "proxyhealth_scheduler_isenabled",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "proxyhealth_scheduler_getintervalms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "proxyhealth_scheduler_isautoremoveenabled",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "proxyhealth_scheduler_getremoveafter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "proxyhealth_scheduler_isbuildprocess",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "proxyhealth_scheduler_isbackgroundservicesdisabled",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "proxyhealth_scheduler_testoneproxy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "proxyhealth_scheduler_sweep",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "proxyhealth_scheduler_schedulesweep",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L175",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "proxyhealth_scheduler_initproxyhealthcheck",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L184",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "proxyhealth_scheduler_stopproxyhealthcheck",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_scheduler_ts",
+      "target": "proxyhealth_scheduler_forceproxyhealthsweep",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L202",
+      "weight": 1.0
+    },
+    {
+      "source": "proxyhealth_scheduler_sweep",
+      "target": "proxyhealth_scheduler_getfailuremap",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "proxyhealth_scheduler_sweep",
+      "target": "proxyhealth_scheduler_getremoveafter",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "proxyhealth_scheduler_sweep",
+      "target": "proxyhealth_scheduler_isautoremoveenabled",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "proxyhealth_scheduler_schedulesweep",
+      "target": "proxyhealth_scheduler_getintervalms",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L176",
+      "weight": 1.0
+    },
+    {
+      "source": "proxyhealth_scheduler_initproxyhealthcheck",
+      "target": "proxyhealth_scheduler_isenabled",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L185",
+      "weight": 1.0
+    },
+    {
+      "source": "proxyhealth_scheduler_initproxyhealthcheck",
+      "target": "proxyhealth_scheduler_isbuildprocess",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L185",
+      "weight": 1.0
+    },
+    {
+      "source": "proxyhealth_scheduler_initproxyhealthcheck",
+      "target": "proxyhealth_scheduler_isbackgroundservicesdisabled",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L185",
+      "weight": 1.0
+    },
+    {
+      "source": "proxyhealth_scheduler_forceproxyhealthsweep",
+      "target": "proxyhealth_scheduler_sweep",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L203",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "proxyhealth_scheduler_getintervalms",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_getintervalms",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_getremoveafter",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_getremoveafter",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_isbackgroundservicesdisabled",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_isbackgroundservicesdisabled",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_isbackgroundservicesdisabled",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_testoneproxy",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_testoneproxy",
+      "callee": "createProxyDispatcher",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_testoneproxy",
+      "callee": "undiciFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_testoneproxy",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_sweep",
+      "callee": "listProxies",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_sweep",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_sweep",
+      "callee": "allSettled",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_sweep",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_sweep",
+      "callee": "decideProxyHealthAction",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L143"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_sweep",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L145"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_sweep",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L150"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_sweep",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L151"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_sweep",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_sweep",
+      "callee": "updateProxy",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_sweep",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_sweep",
+      "callee": "deleteProxyById",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_sweep",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_sweep",
+      "callee": "clearDispatcherCache",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L164"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_sweep",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L170"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_schedulesweep",
+      "callee": "setInterval",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_initproxyhealthcheck",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L188"
+    },
+    {
+      "caller_nid": "proxyhealth_scheduler_stopproxyhealthcheck",
+      "callee": "clearInterval",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\scheduler.ts",
+      "source_location": "L197"
+    }
+  ]
+}

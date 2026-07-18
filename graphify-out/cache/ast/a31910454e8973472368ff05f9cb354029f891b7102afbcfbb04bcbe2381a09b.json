@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_store_emailprivacystore_ts",
+      "label": "emailPrivacyStore.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\store\\emailPrivacyStore.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "store_emailprivacystore_emailprivacystate",
+      "label": "EmailPrivacyState",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\store\\emailPrivacyStore.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "store_emailprivacystore_useemailprivacystore",
+      "label": "useEmailPrivacyStore",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\store\\emailPrivacyStore.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_store_emailprivacystore_ts",
+      "target": "zustand",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\store\\emailPrivacyStore.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_store_emailprivacystore_ts",
+      "target": "middleware",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\store\\emailPrivacyStore.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_store_emailprivacystore_ts",
+      "target": "store_emailprivacystore_emailprivacystate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\store\\emailPrivacyStore.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_store_emailprivacystore_ts",
+      "target": "store_emailprivacystore_useemailprivacystore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\store\\emailPrivacyStore.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

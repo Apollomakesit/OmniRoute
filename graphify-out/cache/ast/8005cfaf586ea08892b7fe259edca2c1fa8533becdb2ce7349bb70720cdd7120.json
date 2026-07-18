@@ -1,0 +1,163 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_usage_combo_forecast_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "combo_forecast_route_queryschema",
+      "label": "querySchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "combo_forecast_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L16"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_combo_forecast_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_combo_forecast_route_ts",
+      "target": "zod",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_combo_forecast_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_requiremanagementauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_combo_forecast_route_ts",
+      "target": "api_requiremanagementauth_requiremanagementauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_combo_forecast_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_usage_comboforecast_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_combo_forecast_route_ts",
+      "target": "usage_comboforecast_buildcomboforecastresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_combo_forecast_route_ts",
+      "target": "combo_forecast_route_queryschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_combo_forecast_route_ts",
+      "target": "combo_forecast_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "combo_forecast_route_get",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "combo_forecast_route_get",
+      "callee": "safeParse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "combo_forecast_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "combo_forecast_route_get",
+      "callee": "buildComboForecastResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "combo_forecast_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "combo_forecast_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "combo_forecast_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "combo_forecast_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\combo-forecast\\route.ts",
+      "source_location": "L43"
+    }
+  ]
+}

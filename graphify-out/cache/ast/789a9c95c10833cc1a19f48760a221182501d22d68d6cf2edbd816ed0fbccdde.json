@@ -1,0 +1,130 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_cli_helper_config_generator_continue_ts",
+      "label": "continue.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\continue.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "config_generator_continue_loadyaml",
+      "label": "loadYaml()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\continue.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "config_generator_continue_config_path",
+      "label": "CONFIG_PATH",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\continue.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "config_generator_continue_generatecontinueconfig",
+      "label": "generateContinueConfig()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\continue.ts",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_config_generator_continue_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\continue.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_config_generator_continue_ts",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\continue.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_config_generator_continue_ts",
+      "target": "config_generator_continue_loadyaml",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\continue.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_config_generator_continue_ts",
+      "target": "config_generator_continue_config_path",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\continue.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_config_generator_continue_ts",
+      "target": "config_generator_continue_generatecontinueconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\continue.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "config_generator_continue_loadyaml",
+      "target": "js_yaml",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\continue.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "config_generator_continue_generatecontinueconfig",
+      "target": "config_generator_continue_loadyaml",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\continue.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "config_generator_continue_generatecontinueconfig",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\continue.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "config_generator_continue_generatecontinueconfig",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\continue.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "config_generator_continue_generatecontinueconfig",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\continue.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "config_generator_continue_generatecontinueconfig",
+      "callee": "dump",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\continue.ts",
+      "source_location": "L36"
+    }
+  ]
+}

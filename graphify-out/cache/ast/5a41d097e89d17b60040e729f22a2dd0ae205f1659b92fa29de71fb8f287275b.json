@@ -1,0 +1,289 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_testgreen_ts",
+      "label": "testGreen.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "renderers_testgreen_rendertestgreen",
+      "label": "renderTestGreen()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "renderers_testgreen_extractsummaryline",
+      "label": "extractSummaryLine()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L46"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_testgreen_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_testgreen_ts",
+      "target": "renderers_types_renderresult",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_testgreen_ts",
+      "target": "renderers_types_commanddetectionresult",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_testgreen_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_testgreen_ts",
+      "target": "renderers_types_no_render",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_testgreen_ts",
+      "target": "renderers_testgreen_rendertestgreen",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_testgreen_ts",
+      "target": "renderers_testgreen_extractsummaryline",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "renderers_testgreen_rendertestgreen",
+      "target": "renderers_testgreen_extractsummaryline",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "renderers_testgreen_rendertestgreen",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "renderers_testgreen_rendertestgreen",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "renderers_testgreen_rendertestgreen",
+      "callee": "NO_RENDER",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "renderers_testgreen_rendertestgreen",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "renderers_testgreen_rendertestgreen",
+      "callee": "NO_RENDER",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "renderers_testgreen_rendertestgreen",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "renderers_testgreen_rendertestgreen",
+      "callee": "NO_RENDER",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "renderers_testgreen_rendertestgreen",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "renderers_testgreen_rendertestgreen",
+      "callee": "NO_RENDER",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "renderers_testgreen_rendertestgreen",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "renderers_testgreen_rendertestgreen",
+      "callee": "NO_RENDER",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "renderers_testgreen_rendertestgreen",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "renderers_testgreen_rendertestgreen",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "renderers_testgreen_rendertestgreen",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "renderers_testgreen_rendertestgreen",
+      "callee": "NO_RENDER",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "renderers_testgreen_rendertestgreen",
+      "callee": "NO_RENDER",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "renderers_testgreen_extractsummaryline",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "renderers_testgreen_extractsummaryline",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "renderers_testgreen_extractsummaryline",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "renderers_testgreen_extractsummaryline",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "renderers_testgreen_extractsummaryline",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "renderers_testgreen_extractsummaryline",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "renderers_testgreen_extractsummaryline",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "renderers_testgreen_extractsummaryline",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "renderers_testgreen_extractsummaryline",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "renderers_testgreen_extractsummaryline",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\testGreen.ts",
+      "source_location": "L65"
+    }
+  ]
+}

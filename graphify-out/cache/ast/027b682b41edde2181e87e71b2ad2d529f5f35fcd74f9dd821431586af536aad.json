@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_config_searchregistry_ts",
+      "label": "searchRegistry.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "config_searchregistry_searchproviderconfig",
+      "label": "SearchProviderConfig",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "config_searchregistry_search_providers",
+      "label": "SEARCH_PROVIDERS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "config_searchregistry_search_credential_fallbacks",
+      "label": "SEARCH_CREDENTIAL_FALLBACKS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L253"
+    },
+    {
+      "id": "config_searchregistry_getsearchprovider",
+      "label": "getSearchProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L262"
+    },
+    {
+      "id": "config_searchregistry_supportssearchtype",
+      "label": "supportsSearchType()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L266"
+    },
+    {
+      "id": "config_searchregistry_getallsearchproviders",
+      "label": "getAllSearchProviders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L279"
+    },
+    {
+      "id": "config_searchregistry_selectprovider",
+      "label": "selectProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L296"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_searchregistry_ts",
+      "target": "config_searchregistry_searchproviderconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_searchregistry_ts",
+      "target": "config_searchregistry_search_providers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_searchregistry_ts",
+      "target": "config_searchregistry_search_credential_fallbacks",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L253",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_searchregistry_ts",
+      "target": "config_searchregistry_getsearchprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L262",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_searchregistry_ts",
+      "target": "config_searchregistry_supportssearchtype",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L266",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_searchregistry_ts",
+      "target": "config_searchregistry_getallsearchproviders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L279",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_searchregistry_ts",
+      "target": "config_searchregistry_selectprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L296",
+      "weight": 1.0
+    },
+    {
+      "source": "config_searchregistry_supportssearchtype",
+      "target": "config_searchregistry_getsearchprovider",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L271",
+      "weight": 1.0
+    },
+    {
+      "source": "config_searchregistry_selectprovider",
+      "target": "config_searchregistry_supportssearchtype",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L303",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "config_searchregistry_supportssearchtype",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L273"
+    },
+    {
+      "caller_nid": "config_searchregistry_getallsearchproviders",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L284"
+    },
+    {
+      "caller_nid": "config_searchregistry_getallsearchproviders",
+      "callee": "values",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L284"
+    },
+    {
+      "caller_nid": "config_searchregistry_selectprovider",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L310"
+    },
+    {
+      "caller_nid": "config_searchregistry_selectprovider",
+      "callee": "values",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L310"
+    },
+    {
+      "caller_nid": "config_searchregistry_selectprovider",
+      "callee": "reduce",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\searchRegistry.ts",
+      "source_location": "L316"
+    }
+  ]
+}

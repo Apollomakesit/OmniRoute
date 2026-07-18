@@ -1,0 +1,219 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_compressionruntelemetry_ts",
+      "label": "compressionRunTelemetry.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_compressionruntelemetry_compressionruntelemetryinput",
+      "label": "CompressionRunTelemetryInput",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "db_compressionruntelemetry_compressionruntelemetrysummary",
+      "label": "CompressionRunTelemetrySummary",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "db_compressionruntelemetry_ensurecompressionruntelemetrytable",
+      "label": "ensureCompressionRunTelemetryTable()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "db_compressionruntelemetry_insertcompressionruntelemetryrow",
+      "label": "insertCompressionRunTelemetryRow()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L54"
+    },
+    {
+      "id": "db_compressionruntelemetry_getcompressionruntelemetrysummary",
+      "label": "getCompressionRunTelemetrySummary()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L83"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionruntelemetry_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionruntelemetry_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionruntelemetry_ts",
+      "target": "db_compressionruntelemetry_compressionruntelemetryinput",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionruntelemetry_ts",
+      "target": "db_compressionruntelemetry_compressionruntelemetrysummary",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionruntelemetry_ts",
+      "target": "db_compressionruntelemetry_ensurecompressionruntelemetrytable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionruntelemetry_ts",
+      "target": "db_compressionruntelemetry_insertcompressionruntelemetryrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionruntelemetry_ts",
+      "target": "db_compressionruntelemetry_getcompressionruntelemetrysummary",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "db_compressionruntelemetry_insertcompressionruntelemetryrow",
+      "target": "db_compressionruntelemetry_ensurecompressionruntelemetrytable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "db_compressionruntelemetry_getcompressionruntelemetrysummary",
+      "target": "db_compressionruntelemetry_ensurecompressionruntelemetrytable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L85",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_compressionruntelemetry_ensurecompressionruntelemetrytable",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "db_compressionruntelemetry_ensurecompressionruntelemetrytable",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "db_compressionruntelemetry_insertcompressionruntelemetryrow",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "db_compressionruntelemetry_insertcompressionruntelemetryrow",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "db_compressionruntelemetry_insertcompressionruntelemetryrow",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "db_compressionruntelemetry_insertcompressionruntelemetryrow",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "db_compressionruntelemetry_insertcompressionruntelemetryrow",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "db_compressionruntelemetry_getcompressionruntelemetrysummary",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "db_compressionruntelemetry_getcompressionruntelemetrysummary",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "db_compressionruntelemetry_getcompressionruntelemetrysummary",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "db_compressionruntelemetry_getcompressionruntelemetrysummary",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "db_compressionruntelemetry_getcompressionruntelemetrysummary",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionRunTelemetry.ts",
+      "source_location": "L115"
+    }
+  ]
+}

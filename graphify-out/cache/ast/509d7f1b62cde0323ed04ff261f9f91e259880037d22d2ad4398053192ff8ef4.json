@@ -1,0 +1,793 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "label": "chat.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_chat_resolvehistorypath",
+      "label": "resolveHistoryPath()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L8"
+    },
+    {
+      "id": "commands_chat_registerchat",
+      "label": "registerChat()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L12"
+    },
+    {
+      "id": "commands_chat_runchatcommand",
+      "label": "runChatCommand()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L32"
+    },
+    {
+      "id": "commands_chat_resolveprompt",
+      "label": "resolvePrompt()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L102"
+    },
+    {
+      "id": "commands_chat_readstdin",
+      "label": "readStdin()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L108"
+    },
+    {
+      "id": "commands_chat_extracttext",
+      "label": "extractText()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L117"
+    },
+    {
+      "id": "commands_chat_streamhandle",
+      "label": "streamHandle()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L124"
+    },
+    {
+      "id": "commands_chat_appendhistory",
+      "label": "appendHistory()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L153"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_api_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "cli_api_apifetch",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_output_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "cli_output_emit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_i18n_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "cli_i18n_t",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_data_dir_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "cli_data_dir_resolvedatadir",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "commands_chat_resolvehistorypath",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "commands_chat_registerchat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "commands_chat_runchatcommand",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "commands_chat_resolveprompt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "commands_chat_readstdin",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "commands_chat_extracttext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "commands_chat_streamhandle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L124",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_chat_mjs",
+      "target": "commands_chat_appendhistory",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_chat_runchatcommand",
+      "target": "commands_chat_resolveprompt",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_chat_runchatcommand",
+      "target": "commands_chat_streamhandle",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_chat_runchatcommand",
+      "target": "commands_chat_extracttext",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_chat_runchatcommand",
+      "target": "commands_chat_appendhistory",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_chat_resolveprompt",
+      "target": "commands_chat_readstdin",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_chat_appendhistory",
+      "target": "commands_chat_resolvehistorypath",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L156",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_chat_resolvehistorypath",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "commands_chat_resolvehistorypath",
+      "callee": "resolveDataDir",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "commands_chat_registerchat",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "optsWithGlobals",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "apiFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "emit",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "commands_chat_runchatcommand",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "commands_chat_resolveprompt",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "commands_chat_resolveprompt",
+      "callee": "readFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "commands_chat_resolveprompt",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "commands_chat_streamhandle",
+      "callee": "getReader",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "commands_chat_streamhandle",
+      "callee": "read",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "commands_chat_streamhandle",
+      "callee": "decode",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "commands_chat_streamhandle",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "commands_chat_streamhandle",
+      "callee": "pop",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "commands_chat_streamhandle",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L137"
+    },
+    {
+      "caller_nid": "commands_chat_streamhandle",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "commands_chat_streamhandle",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "commands_chat_streamhandle",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L140"
+    },
+    {
+      "caller_nid": "commands_chat_streamhandle",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "commands_chat_streamhandle",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L146"
+    },
+    {
+      "caller_nid": "commands_chat_streamhandle",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L150"
+    },
+    {
+      "caller_nid": "commands_chat_appendhistory",
+      "callee": "appendFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_chat_appendhistory",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "commands_chat_appendhistory",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\chat.mjs",
+      "source_location": "L157"
+    }
+  ]
+}

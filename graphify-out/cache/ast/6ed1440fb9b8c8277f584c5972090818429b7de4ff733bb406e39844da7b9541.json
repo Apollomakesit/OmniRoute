@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_providers_id_models_discoveryconfig_ts",
+      "label": "discoveryConfig.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\discoveryConfig.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "models_discoveryconfig_deriveconfigfromregistrymodelsurl",
+      "label": "deriveConfigFromRegistryModelsUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\discoveryConfig.ts",
+      "source_location": "L12"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_models_discoveryconfig_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_providerregistry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\discoveryConfig.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_models_discoveryconfig_ts",
+      "target": "config_providerregistry_getregistryentry",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\discoveryConfig.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_models_discoveryconfig_ts",
+      "target": "e_github_repos_omniroute_src_app_api_providers_id_models_discovery_providermodelsconfig_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\discoveryConfig.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_models_discoveryconfig_ts",
+      "target": "discovery_providermodelsconfig_providermodelsconfigentry",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\discoveryConfig.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_models_discoveryconfig_ts",
+      "target": "models_discoveryconfig_deriveconfigfromregistrymodelsurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\discoveryConfig.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "models_discoveryconfig_deriveconfigfromregistrymodelsurl",
+      "callee": "getRegistryEntry",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\discoveryConfig.ts",
+      "source_location": "L15"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_helpers_translationfixtures_ts",
+      "label": "translationFixtures.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "helpers_translationfixtures_dir",
+      "label": "DIR",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "helpers_translationfixtures_translationcase",
+      "label": "TranslationCase",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "helpers_translationfixtures_ssesequence",
+      "label": "SseSequence",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "helpers_translationfixtures_loadtranslationfixtures",
+      "label": "loadTranslationFixtures()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "helpers_translationfixtures_loadssesequences",
+      "label": "loadSseSequences()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L27"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_translationfixtures_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_translationfixtures_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_translationfixtures_ts",
+      "target": "node_url",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_translationfixtures_ts",
+      "target": "helpers_translationfixtures_dir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_translationfixtures_ts",
+      "target": "helpers_translationfixtures_translationcase",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_translationfixtures_ts",
+      "target": "helpers_translationfixtures_ssesequence",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_translationfixtures_ts",
+      "target": "helpers_translationfixtures_loadtranslationfixtures",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_translationfixtures_ts",
+      "target": "helpers_translationfixtures_loadssesequences",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "helpers_translationfixtures_loadtranslationfixtures",
+      "callee": "flatMap",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "helpers_translationfixtures_loadssesequences",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "helpers_translationfixtures_loadssesequences",
+      "callee": "readFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "helpers_translationfixtures_loadssesequences",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\translationFixtures.ts",
+      "source_location": "L29"
+    }
+  ]
+}

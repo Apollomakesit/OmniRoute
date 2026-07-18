@@ -1,0 +1,190 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_a2a_tasks_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "tasks_route_valid_task_states",
+      "label": "VALID_TASK_STATES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "tasks_route_parseintparam",
+      "label": "parseIntParam()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "tasks_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L19"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_a2a_tasks_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_a2a_tasks_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_a2a_taskmanager_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_a2a_tasks_route_ts",
+      "target": "a2a_taskmanager_gettaskmanager",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_a2a_tasks_route_ts",
+      "target": "a2a_taskmanager_taskstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_a2a_tasks_route_ts",
+      "target": "tasks_route_valid_task_states",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_a2a_tasks_route_ts",
+      "target": "tasks_route_parseintparam",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_a2a_tasks_route_ts",
+      "target": "tasks_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "tasks_route_get",
+      "target": "tasks_route_parseintparam",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "tasks_route_parseintparam",
+      "callee": "parseInt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "tasks_route_parseintparam",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "tasks_route_get",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "tasks_route_get",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "tasks_route_get",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "tasks_route_get",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "tasks_route_get",
+      "callee": "getTaskManager",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "tasks_route_get",
+      "callee": "countTasks",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "tasks_route_get",
+      "callee": "listTasks",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "tasks_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "tasks_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\a2a\\tasks\\route.ts",
+      "source_location": "L44"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_config_freetiercatalog_ts",
+      "label": "freeTierCatalog.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "config_freetiercatalog_tosverdict",
+      "label": "TosVerdict",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "config_freetiercatalog_free_tier_budgets",
+      "label": "FREE_TIER_BUDGETS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "config_freetiercatalog_free_tier_tos",
+      "label": "FREE_TIER_TOS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "config_freetiercatalog_freetiertotals",
+      "label": "FreeTierTotals",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L62"
+    },
+    {
+      "id": "config_freetiercatalog_billions",
+      "label": "billions()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L69"
+    },
+    {
+      "id": "config_freetiercatalog_computefreetiertotals",
+      "label": "computeFreeTierTotals()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L83"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_freetiercatalog_ts",
+      "target": "config_freetiercatalog_tosverdict",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_freetiercatalog_ts",
+      "target": "config_freetiercatalog_free_tier_budgets",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_freetiercatalog_ts",
+      "target": "config_freetiercatalog_free_tier_tos",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_freetiercatalog_ts",
+      "target": "config_freetiercatalog_freetiertotals",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_freetiercatalog_ts",
+      "target": "config_freetiercatalog_billions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_freetiercatalog_ts",
+      "target": "config_freetiercatalog_computefreetiertotals",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "config_freetiercatalog_computefreetiertotals",
+      "target": "config_freetiercatalog_billions",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L98",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "config_freetiercatalog_billions",
+      "callee": "toFixed",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "config_freetiercatalog_billions",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "config_freetiercatalog_computefreetiertotals",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "config_freetiercatalog_computefreetiertotals",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "config_freetiercatalog_computefreetiertotals",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "config_freetiercatalog_computefreetiertotals",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "config_freetiercatalog_computefreetiertotals",
+      "callee": "reduce",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\freeTierCatalog.ts",
+      "source_location": "L93"
+    }
+  ]
+}

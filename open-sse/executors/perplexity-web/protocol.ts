@@ -50,6 +50,8 @@ export const MODEL_MAP: Record<string, [string, string]> = {
   "pplx-sonar": ["search", "experimental"],
   "pplx-gpt-5.4": ["search", "gpt54"],
   "pplx-gpt": ["search", "gpt55"],
+  "pplx-gpt-5.6-tera": ["search", "gpt56_tera"],
+  "pplx-grok-4.5": ["search", "grok45"],
   "pplx-gemini": ["search", "gemini31pro_high"],
   "pplx-sonnet": ["search", "claude50sonnet"],
   "pplx-opus": ["search", "claude48opus"],

@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useMemo, useCallback, memo, useRef, useId } from "react";
 import { Card, Button, Input, Modal, CardSkeleton } from "@/shared/components";
+import ModelSelectModal from "@/shared/components/ModelSelectModal";
 import { useCopyToClipboard } from "@/shared/hooks/useCopyToClipboard";
 import { useLocale, useTranslations } from "next-intl";
 import { getProviderDisplayName } from "@/lib/display/names";
@@ -132,6 +133,8 @@ interface ApiKey {
   dailyUsageLimitUsd?: number | null;
   weeklyUsageLimitUsd?: number | null;
   allowedQuotas?: string[] | null;
+  defaultRoute?: string | null;
+  modelRewrites?: Record<string, string> | null;
   createdAt: string;
 }
 
@@ -796,7 +799,9 @@ export default function ApiManagerPageClient() {
     dailyUsageLimitUsd: number | null,
     weeklyUsageLimitUsd: number | null,
     blockedModels: string[],
-    chaosModeEnabled: boolean
+    chaosModeEnabled: boolean,
+    defaultRoute: string | null,
+    modelRewrites: Record<string, string> | null
   ) => {
     if (!editingKey || !editingKey.id) return;
 
@@ -868,6 +873,8 @@ export default function ApiManagerPageClient() {
           dailyUsageLimitUsd,
           weeklyUsageLimitUsd,
           chaosModeEnabled,
+          defaultRoute,
+          modelRewrites,
         }),
       });
 
@@ -1652,7 +1659,9 @@ const PermissionsModal = memo(function PermissionsModal({
     dailyUsageLimitUsd: number | null,
     weeklyUsageLimitUsd: number | null,
     blockedModels: string[],
-    chaosModeEnabled: boolean
+    chaosModeEnabled: boolean,
+    defaultRoute: string | null,
+    modelRewrites: Record<string, string> | null
   ) => void;
 }) {
   const t = useTranslations("apiManager");
@@ -1739,6 +1748,14 @@ const PermissionsModal = memo(function PermissionsModal({
     apiKey?.allowUsageCommand === true
   );
   const [chaosModeEnabled, setChaosModeEnabled] = useState(apiKey?.chaosModeEnabled === true);
+  const [defaultRoute, setDefaultRoute] = useState(apiKey?.defaultRoute ?? "");
+  const [routeModalOpen, setRouteModalOpen] = useState(false);
+  const [rewriteRules, setRewriteRules] = useState<Array<{ pattern: string; target: string }>>(
+    () =>
+      apiKey?.modelRewrites && typeof apiKey.modelRewrites === "object"
+        ? Object.entries(apiKey.modelRewrites).map(([pattern, target]) => ({ pattern, target }))
+        : []
+  );
   const [usageLimitEnabled, setUsageLimitEnabled] = useState(apiKey?.usageLimitEnabled === true);
   const [dailyUsageLimitUsd, setDailyUsageLimitUsd] = useState(
     typeof apiKey?.dailyUsageLimitUsd === "number" && apiKey.dailyUsageLimitUsd > 0
@@ -1944,7 +1961,17 @@ const PermissionsModal = memo(function PermissionsModal({
       parseUsdLimitInput(dailyUsageLimitUsd),
       parseUsdLimitInput(weeklyUsageLimitUsd),
       blockedModels,
-      chaosModeEnabled
+      chaosModeEnabled,
+      defaultRoute.trim() !== "" ? defaultRoute.trim() : null,
+      (() => {
+        const map: Record<string, string> = {};
+        for (const rule of rewriteRules) {
+          const pattern = rule.pattern.trim();
+          const target = rule.target.trim();
+          if (pattern && target) map[pattern] = target;
+        }
+        return Object.keys(map).length > 0 ? map : null;
+      })()
     );
   }, [
     onSave,
@@ -1984,6 +2011,8 @@ const PermissionsModal = memo(function PermissionsModal({
     blockedClaudeCodeFamilies,
     initialBlockedModels,
     chaosModeEnabled,
+    defaultRoute,
+    rewriteRules,
     apiKey?.scopes,
     t,
   ]);
@@ -2419,6 +2448,92 @@ const PermissionsModal = memo(function PermissionsModal({
             >
               <span className="material-symbols-outlined text-[14px]">data_object</span>
               {t("streamDefaultJson")}
+            </button>
+          </div>
+        </div>
+
+        {/* Default Route + Model Rewrites (per-key routing binding) */}
+        <div className="flex flex-col gap-3 p-3 rounded-lg border border-border bg-surface/40">
+          <div className="flex flex-col gap-1">
+            <p className="text-sm font-medium text-text-main">Default route</p>
+            <p className="text-xs text-text-muted">
+              Route every request on this key to a combo or model, regardless of the model the
+              client asks for. Rewrite rules below override the default for matching models
+              (wildcards supported; target &quot;passthrough&quot; keeps the client&apos;s model).
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => setRouteModalOpen(true)}
+            className="flex items-center justify-between w-full px-3 py-2 rounded-md border border-border bg-surface text-sm text-text-main text-left min-h-[38px] hover:bg-surface-hover transition-colors"
+          >
+            <span className={!defaultRoute ? "text-text-muted" : "font-medium"}>
+              {defaultRoute ? defaultRoute : "— none (use client model) —"}
+            </span>
+            <span className="material-symbols-outlined text-[18px] text-text-muted">
+              unfold_more
+            </span>
+          </button>
+          <ModelSelectModal
+            isOpen={routeModalOpen}
+            onClose={() => setRouteModalOpen(false)}
+            onSelect={(val: any) => {
+              const str = typeof val === "string" ? val : val?.value || val?.id || val?.name || "";
+              setDefaultRoute(str);
+              setRouteModalOpen(false);
+            }}
+            selectedModel={defaultRoute}
+            title="Select Default Route"
+            showCombos={true}
+            alwaysIncludeProviders={allConnections.map((c) => c.provider)}
+          />
+          <div className="flex flex-col gap-2">
+            {rewriteRules.map((rule, index) => (
+              <div key={index} className="flex items-center gap-2">
+                <input
+                  type="text"
+                  value={rule.pattern}
+                  onChange={(e) =>
+                    setRewriteRules((prev) =>
+                      prev.map((r, i) => (i === index ? { ...r, pattern: e.target.value } : r))
+                    )
+                  }
+                  placeholder="pattern (e.g. gpt-4* )"
+                  className="flex-1 min-w-0 px-2.5 py-1.5 rounded-md border border-border bg-surface text-xs text-text-main font-mono"
+                />
+                <span className="text-xs text-text-muted shrink-0">→</span>
+                <input
+                  type="text"
+                  value={rule.target}
+                  onChange={(e) =>
+                    setRewriteRules((prev) =>
+                      prev.map((r, i) => (i === index ? { ...r, target: e.target.value } : r))
+                    )
+                  }
+                  placeholder="target model/combo or passthrough"
+                  className="flex-1 min-w-0 px-2.5 py-1.5 rounded-md border border-border bg-surface text-xs text-text-main font-mono"
+                />
+                <button
+                  type="button"
+                  onClick={() => setRewriteRules((prev) => prev.filter((_, i) => i !== index))}
+                  className="shrink-0 p-1 rounded text-text-muted hover:text-red-500"
+                  aria-label="Remove rewrite rule"
+                >
+                  <span className="material-symbols-outlined text-[16px]">close</span>
+                </button>
+              </div>
+            ))}
+            <button
+              type="button"
+              onClick={() =>
+                setRewriteRules((prev) =>
+                  prev.length >= 100 ? prev : [...prev, { pattern: "", target: "" }]
+                )
+              }
+              className="self-start inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md text-xs font-semibold border border-border text-text-muted hover:bg-black/5 dark:hover:bg-white/5"
+            >
+              <span className="material-symbols-outlined text-[14px]">add</span>
+              Add rewrite rule
             </button>
           </div>
         </div>

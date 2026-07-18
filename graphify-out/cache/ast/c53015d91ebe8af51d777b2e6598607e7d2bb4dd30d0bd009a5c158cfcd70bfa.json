@@ -1,0 +1,349 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_batches_validatejsonl_ts",
+      "label": "validateJsonl.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "batches_validatejsonl_openai_like",
+      "label": "OPENAI_LIKE",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "batches_validatejsonl_lineresult",
+      "label": "LineResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "batches_validatejsonl_validateoneline",
+      "label": "validateOneLine()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "batches_validatejsonl_validatejsonl",
+      "label": "validateJsonl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L92"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_validatejsonl_ts",
+      "target": "e_github_repos_omniroute_src_lib_batches_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_validatejsonl_ts",
+      "target": "batches_types_jsonllineerror",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_validatejsonl_ts",
+      "target": "batches_types_validationresult",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_validatejsonl_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_batchendpoints_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_validatejsonl_ts",
+      "target": "constants_batchendpoints_supportedbatchendpoint",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_validatejsonl_ts",
+      "target": "batches_validatejsonl_openai_like",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_validatejsonl_ts",
+      "target": "batches_validatejsonl_lineresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_validatejsonl_ts",
+      "target": "batches_validatejsonl_validateoneline",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_validatejsonl_ts",
+      "target": "batches_validatejsonl_validatejsonl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "batches_validatejsonl_validatejsonl",
+      "target": "batches_validatejsonl_validateoneline",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L123",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "batches_validatejsonl_validateoneline",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validateoneline",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validateoneline",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validateoneline",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validateoneline",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validateoneline",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validateoneline",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validateoneline",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validateoneline",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validateoneline",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validateoneline",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "at",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "pop",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "encode",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L142"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "batches_validatejsonl_validatejsonl",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\validateJsonl.ts",
+      "source_location": "L149"
+    }
+  ]
+}

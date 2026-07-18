@@ -1,0 +1,142 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_e2e_a11y_spec_ts",
+      "label": "a11y.spec.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "e2e_a11y_spec_violation_baselines",
+      "label": "VIOLATION_BASELINES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L72"
+    },
+    {
+      "id": "e2e_a11y_spec_axeviolation",
+      "label": "AxeViolation",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L83"
+    },
+    {
+      "id": "e2e_a11y_spec_runaxe",
+      "label": "runAxe()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L90"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_e2e_a11y_spec_ts",
+      "target": "test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_e2e_a11y_spec_ts",
+      "target": "e_github_repos_omniroute_tests_e2e_helpers_dashboardauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_e2e_a11y_spec_ts",
+      "target": "helpers_dashboardauth_gotodashboardroute",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_e2e_a11y_spec_ts",
+      "target": "e2e_a11y_spec_violation_baselines",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_e2e_a11y_spec_ts",
+      "target": "e2e_a11y_spec_axeviolation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_e2e_a11y_spec_ts",
+      "target": "e2e_a11y_spec_runaxe",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L90",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "e2e_a11y_spec_runaxe",
+      "callee": "analyze",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "e2e_a11y_spec_runaxe",
+      "callee": "exclude",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "e2e_a11y_spec_runaxe",
+      "callee": "withTags",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "e2e_a11y_spec_runaxe",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "e2e_a11y_spec_runaxe",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "e2e_a11y_spec_runaxe",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "e2e_a11y_spec_runaxe",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\e2e\\a11y.spec.ts",
+      "source_location": "L110"
+    }
+  ]
+}

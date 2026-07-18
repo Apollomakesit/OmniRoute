@@ -1,0 +1,141 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_oauth_providers_gitlab_duo_ts",
+      "label": "gitlab-duo.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\gitlab-duo.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "providers_gitlab_duo_getgitlabuseremail",
+      "label": "getGitLabUserEmail()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\gitlab-duo.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "providers_gitlab_duo_getgitlabusername",
+      "label": "getGitLabUserName()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\gitlab-duo.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "providers_gitlab_duo_gitlabduo",
+      "label": "gitlabDuo",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\gitlab-duo.ts",
+      "source_location": "L24"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_providers_gitlab_duo_ts",
+      "target": "e_github_repos_omniroute_src_lib_oauth_constants_oauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\gitlab-duo.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_providers_gitlab_duo_ts",
+      "target": "constants_oauth_gitlab_duo_config",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\gitlab-duo.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_providers_gitlab_duo_ts",
+      "target": "e_github_repos_omniroute_src_lib_oauth_gitlab_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\gitlab-duo.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_providers_gitlab_duo_ts",
+      "target": "oauth_gitlab_buildgitlaboauthendpoints",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\gitlab-duo.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_providers_gitlab_duo_ts",
+      "target": "oauth_gitlab_parsegitlabdirectaccessdetails",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\gitlab-duo.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_providers_gitlab_duo_ts",
+      "target": "providers_gitlab_duo_getgitlabuseremail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\gitlab-duo.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_providers_gitlab_duo_ts",
+      "target": "providers_gitlab_duo_getgitlabusername",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\gitlab-duo.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_providers_gitlab_duo_ts",
+      "target": "providers_gitlab_duo_gitlabduo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\gitlab-duo.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "providers_gitlab_duo_getgitlabuseremail",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\gitlab-duo.ts",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "providers_gitlab_duo_getgitlabuseremail",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\gitlab-duo.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "providers_gitlab_duo_getgitlabusername",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\gitlab-duo.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "providers_gitlab_duo_getgitlabusername",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\providers\\gitlab-duo.ts",
+      "source_location": "L18"
+    }
+  ]
+}

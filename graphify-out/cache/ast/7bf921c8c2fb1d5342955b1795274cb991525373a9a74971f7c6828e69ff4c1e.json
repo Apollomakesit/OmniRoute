@@ -1,0 +1,245 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_provider_metrics_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "provider_metrics_route_logger",
+      "label": "logger",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "provider_metrics_route_tonumber",
+      "label": "toNumber()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "provider_metrics_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L23"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_metrics_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_metrics_route_ts",
+      "target": "pino",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_metrics_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_metrics_route_ts",
+      "target": "utils_error_builderrorbody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_metrics_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_calllogstats_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_metrics_route_ts",
+      "target": "db_calllogstats_getprovidermetrics",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_metrics_route_ts",
+      "target": "provider_metrics_route_logger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_metrics_route_ts",
+      "target": "provider_metrics_route_tonumber",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_metrics_route_ts",
+      "target": "provider_metrics_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "provider_metrics_route_get",
+      "target": "provider_metrics_route_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "provider_metrics_route_tonumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "provider_metrics_route_tonumber",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "provider_metrics_route_tonumber",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "provider_metrics_route_tonumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "provider_metrics_route_get",
+      "callee": "getProviderMetrics",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "provider_metrics_route_get",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "provider_metrics_route_get",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "provider_metrics_route_get",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "provider_metrics_route_get",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "provider_metrics_route_get",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "provider_metrics_route_get",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "provider_metrics_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "provider_metrics_route_get",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "provider_metrics_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "provider_metrics_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "provider_metrics_route_get",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-metrics\\route.ts",
+      "source_location": "L96"
+    }
+  ]
+}

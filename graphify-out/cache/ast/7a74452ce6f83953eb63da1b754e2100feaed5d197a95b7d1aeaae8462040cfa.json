@@ -1,0 +1,305 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_quality_run_all_gates_mjs",
+      "label": "run-all-gates.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "quality_run_all_gates_fast_only",
+      "label": "FAST_ONLY",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L17"
+    },
+    {
+      "id": "quality_run_all_gates_gates",
+      "label": "GATES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L22"
+    },
+    {
+      "id": "quality_run_all_gates_rungate",
+      "label": "runGate()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L60"
+    },
+    {
+      "id": "quality_run_all_gates_runwithpool",
+      "label": "runWithPool()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L97"
+    },
+    {
+      "id": "quality_run_all_gates_formattable",
+      "label": "formatTable()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L114"
+    },
+    {
+      "id": "quality_run_all_gates_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L141"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_quality_run_all_gates_mjs",
+      "target": "node_child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_quality_run_all_gates_mjs",
+      "target": "node_url",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_quality_run_all_gates_mjs",
+      "target": "quality_run_all_gates_fast_only",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_quality_run_all_gates_mjs",
+      "target": "quality_run_all_gates_gates",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_quality_run_all_gates_mjs",
+      "target": "quality_run_all_gates_rungate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_quality_run_all_gates_mjs",
+      "target": "quality_run_all_gates_runwithpool",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_quality_run_all_gates_mjs",
+      "target": "quality_run_all_gates_formattable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_quality_run_all_gates_mjs",
+      "target": "quality_run_all_gates_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L141",
+      "weight": 1.0
+    },
+    {
+      "source": "quality_run_all_gates_main",
+      "target": "quality_run_all_gates_runwithpool",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L147",
+      "weight": 1.0
+    },
+    {
+      "source": "quality_run_all_gates_main",
+      "target": "quality_run_all_gates_formattable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L153",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "quality_run_all_gates_runwithpool",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_runwithpool",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_runwithpool",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_formattable",
+      "callee": "padEnd",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_formattable",
+      "callee": "padEnd",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_formattable",
+      "callee": "padEnd",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_formattable",
+      "callee": "repeat",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_formattable",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_formattable",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_main",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L142"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_main",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L145"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_main",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_main",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L150"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_main",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L151"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L153"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_main",
+      "callee": "toFixed",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L156"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_main",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L160"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_main",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L164"
+    },
+    {
+      "caller_nid": "quality_run_all_gates_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\quality\\run-all-gates.mjs",
+      "source_location": "L167"
+    }
+  ]
+}

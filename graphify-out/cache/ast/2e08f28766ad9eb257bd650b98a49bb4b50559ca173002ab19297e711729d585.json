@@ -1,0 +1,168 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_skills_custom_ts",
+      "label": "custom.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "skills_custom_registercustomskill",
+      "label": "registerCustomSkill()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "skills_custom_validatecustomskill",
+      "label": "validateCustomSkill()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "skills_custom_listcustomskills",
+      "label": "listCustomSkills()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "skills_custom_deletecustomskill",
+      "label": "deleteCustomSkill()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L37"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_custom_ts",
+      "target": "e_github_repos_omniroute_src_lib_skills_registry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_custom_ts",
+      "target": "skills_registry_skillregistry",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_custom_ts",
+      "target": "e_github_repos_omniroute_src_lib_skills_schemas_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_custom_ts",
+      "target": "skills_schemas_skillcreateinputschema",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_custom_ts",
+      "target": "skills_custom_registercustomskill",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_custom_ts",
+      "target": "skills_custom_validatecustomskill",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_custom_ts",
+      "target": "skills_custom_listcustomskills",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_custom_ts",
+      "target": "skills_custom_deletecustomskill",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "skills_custom_registercustomskill",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "skills_custom_registercustomskill",
+      "callee": "register",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "skills_custom_validatecustomskill",
+      "callee": "safeParse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "skills_custom_validatecustomskill",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "skills_custom_listcustomskills",
+      "callee": "list",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "skills_custom_deletecustomskill",
+      "callee": "getSkill",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "skills_custom_deletecustomskill",
+      "callee": "unregister",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\custom.ts",
+      "source_location": "L40"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_runtime_ports_ts",
+      "label": "ports.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\runtime\\ports.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "runtime_ports_parseport",
+      "label": "parsePort()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\runtime\\ports.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "runtime_ports_runtimeports",
+      "label": "RuntimePorts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\runtime\\ports.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "runtime_ports_getruntimeports",
+      "label": "getRuntimePorts()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\runtime\\ports.ts",
+      "source_location": "L18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_runtime_ports_ts",
+      "target": "runtime_ports_parseport",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\runtime\\ports.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_runtime_ports_ts",
+      "target": "runtime_ports_runtimeports",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\runtime\\ports.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_runtime_ports_ts",
+      "target": "runtime_ports_getruntimeports",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\runtime\\ports.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "runtime_ports_getruntimeports",
+      "target": "runtime_ports_parseport",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\runtime\\ports.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "runtime_ports_parseport",
+      "callee": "parseInt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\runtime\\ports.ts",
+      "source_location": "L5"
+    },
+    {
+      "caller_nid": "runtime_ports_parseport",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\runtime\\ports.ts",
+      "source_location": "L5"
+    },
+    {
+      "caller_nid": "runtime_ports_parseport",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\runtime\\ports.ts",
+      "source_location": "L6"
+    }
+  ]
+}

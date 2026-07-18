@@ -1,0 +1,173 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_services_9router_provider_expose_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "provider_expose_route_bodyschema",
+      "label": "BodySchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "provider_expose_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L20"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_provider_expose_route_ts",
+      "target": "zod",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_provider_expose_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_versionmanager_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_provider_expose_route_ts",
+      "target": "db_versionmanager_updateservicefield",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_provider_expose_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_errorresponse_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_provider_expose_route_ts",
+      "target": "api_errorresponse_createerrorresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_provider_expose_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_provider_expose_route_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_provider_expose_route_ts",
+      "target": "provider_expose_route_bodyschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_provider_expose_route_ts",
+      "target": "provider_expose_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "provider_expose_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "provider_expose_route_post",
+      "callee": "createErrorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "provider_expose_route_post",
+      "callee": "safeParse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "provider_expose_route_post",
+      "callee": "createErrorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "provider_expose_route_post",
+      "callee": "updateServiceField",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "provider_expose_route_post",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "provider_expose_route_post",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "provider_expose_route_post",
+      "callee": "createErrorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\provider-expose\\route.ts",
+      "source_location": "L38"
+    }
+  ]
+}

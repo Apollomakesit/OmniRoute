@@ -1,0 +1,165 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_claudeclassifiercompat_ts",
+      "label": "claudeClassifierCompat.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_claudeclassifiercompat_claudeclassifiercompatmode",
+      "label": "ClaudeClassifierCompatMode",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "chatcore_claudeclassifiercompat_extractsystemtexts",
+      "label": "extractSystemTexts()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "chatcore_claudeclassifiercompat_shoulddefaultallowclassifier",
+      "label": "shouldDefaultAllowClassifier()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "chatcore_claudeclassifiercompat_builddefaultallowclaudemessage",
+      "label": "buildDefaultAllowClaudeMessage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L74"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_claudeclassifiercompat_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_formats_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_claudeclassifiercompat_ts",
+      "target": "translator_formats_formats",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_claudeclassifiercompat_ts",
+      "target": "chatcore_claudeclassifiercompat_claudeclassifiercompatmode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_claudeclassifiercompat_ts",
+      "target": "chatcore_claudeclassifiercompat_extractsystemtexts",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_claudeclassifiercompat_ts",
+      "target": "chatcore_claudeclassifiercompat_shoulddefaultallowclassifier",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_claudeclassifiercompat_ts",
+      "target": "chatcore_claudeclassifiercompat_builddefaultallowclaudemessage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_claudeclassifiercompat_shoulddefaultallowclassifier",
+      "target": "chatcore_claudeclassifiercompat_extractsystemtexts",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_claudeclassifiercompat_extractsystemtexts",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "chatcore_claudeclassifiercompat_extractsystemtexts",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "chatcore_claudeclassifiercompat_extractsystemtexts",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "chatcore_claudeclassifiercompat_shoulddefaultallowclassifier",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "chatcore_claudeclassifiercompat_shoulddefaultallowclassifier",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "chatcore_claudeclassifiercompat_shoulddefaultallowclassifier",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "chatcore_claudeclassifiercompat_builddefaultallowclaudemessage",
+      "callee": "randomUUID",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "chatcore_claudeclassifiercompat_builddefaultallowclaudemessage",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeClassifierCompat.ts",
+      "source_location": "L91"
+    }
+  ]
+}

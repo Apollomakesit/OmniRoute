@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_antigravityheaderscrub_ts",
+      "label": "antigravityHeaderScrub.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityHeaderScrub.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_antigravityheaderscrub_headers_to_remove",
+      "label": "HEADERS_TO_REMOVE",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityHeaderScrub.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "services_antigravityheaderscrub_scrubproxyandfingerprintheaders",
+      "label": "scrubProxyAndFingerprintHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityHeaderScrub.ts",
+      "source_location": "L50"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_antigravityheaderscrub_ts",
+      "target": "services_antigravityheaderscrub_headers_to_remove",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityHeaderScrub.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_antigravityheaderscrub_ts",
+      "target": "services_antigravityheaderscrub_scrubproxyandfingerprintheaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityHeaderScrub.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_antigravityheaderscrub_scrubproxyandfingerprintheaders",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityHeaderScrub.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "services_antigravityheaderscrub_scrubproxyandfingerprintheaders",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityHeaderScrub.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "services_antigravityheaderscrub_scrubproxyandfingerprintheaders",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityHeaderScrub.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "services_antigravityheaderscrub_scrubproxyandfingerprintheaders",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityHeaderScrub.ts",
+      "source_location": "L57"
+    }
+  ]
+}

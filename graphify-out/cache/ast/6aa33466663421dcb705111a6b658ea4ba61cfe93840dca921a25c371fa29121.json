@@ -1,0 +1,254 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_config_datarobot_ts",
+      "label": "datarobot.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "config_datarobot_normalizedatarobotbaseurl",
+      "label": "normalizeDataRobotBaseUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "config_datarobot_isdatarobotdeploymenturl",
+      "label": "isDataRobotDeploymentUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "config_datarobot_builddatarobotchaturl",
+      "label": "buildDataRobotChatUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "config_datarobot_builddatarobotcatalogurl",
+      "label": "buildDataRobotCatalogUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L45"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_datarobot_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_urlsanitize_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_datarobot_ts",
+      "target": "utils_urlsanitize_striptrailingslashes",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_datarobot_ts",
+      "target": "utils_urlsanitize_normalizebaseurl",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_datarobot_ts",
+      "target": "config_datarobot_normalizedatarobotbaseurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_datarobot_ts",
+      "target": "config_datarobot_isdatarobotdeploymenturl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_datarobot_ts",
+      "target": "config_datarobot_builddatarobotchaturl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_datarobot_ts",
+      "target": "config_datarobot_builddatarobotcatalogurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "config_datarobot_isdatarobotdeploymenturl",
+      "target": "config_datarobot_normalizedatarobotbaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "config_datarobot_builddatarobotchaturl",
+      "target": "config_datarobot_normalizedatarobotbaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "config_datarobot_builddatarobotcatalogurl",
+      "target": "config_datarobot_normalizedatarobotbaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "config_datarobot_builddatarobotcatalogurl",
+      "target": "config_datarobot_isdatarobotdeploymenturl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "config_datarobot_normalizedatarobotbaseurl",
+      "callee": "normalizeBaseUrl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "config_datarobot_isdatarobotdeploymenturl",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "config_datarobot_builddatarobotchaturl",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "config_datarobot_builddatarobotchaturl",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "config_datarobot_builddatarobotchaturl",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "config_datarobot_builddatarobotchaturl",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "config_datarobot_builddatarobotchaturl",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "config_datarobot_builddatarobotcatalogurl",
+      "callee": "stripTrailingSlashes",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "config_datarobot_builddatarobotcatalogurl",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "config_datarobot_builddatarobotcatalogurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "config_datarobot_builddatarobotcatalogurl",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "config_datarobot_builddatarobotcatalogurl",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "config_datarobot_builddatarobotcatalogurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "config_datarobot_builddatarobotcatalogurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "config_datarobot_builddatarobotcatalogurl",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\datarobot.ts",
+      "source_location": "L68"
+    }
+  ]
+}

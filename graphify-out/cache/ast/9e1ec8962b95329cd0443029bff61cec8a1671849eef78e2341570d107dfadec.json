@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_config_providerpluginmanifesturl_ts",
+      "label": "providerPluginManifestUrl.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerPluginManifestUrl.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "config_providerpluginmanifesturl_trimtrailingslash",
+      "label": "trimTrailingSlash()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerPluginManifestUrl.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "config_providerpluginmanifesturl_resolveproviderpluginmanifesturl",
+      "label": "resolveProviderPluginManifestUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerPluginManifestUrl.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "config_providerpluginmanifesturl_getproviderpluginmanifestheader",
+      "label": "getProviderPluginManifestHeader()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerPluginManifestUrl.ts",
+      "source_location": "L22"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_providerpluginmanifesturl_ts",
+      "target": "config_providerpluginmanifesturl_trimtrailingslash",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerPluginManifestUrl.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_providerpluginmanifesturl_ts",
+      "target": "config_providerpluginmanifesturl_resolveproviderpluginmanifesturl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerPluginManifestUrl.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_providerpluginmanifesturl_ts",
+      "target": "config_providerpluginmanifesturl_getproviderpluginmanifestheader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerPluginManifestUrl.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "config_providerpluginmanifesturl_resolveproviderpluginmanifesturl",
+      "target": "config_providerpluginmanifesturl_trimtrailingslash",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerPluginManifestUrl.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "config_providerpluginmanifesturl_getproviderpluginmanifestheader",
+      "target": "config_providerpluginmanifesturl_resolveproviderpluginmanifesturl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerPluginManifestUrl.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "config_providerpluginmanifesturl_trimtrailingslash",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerPluginManifestUrl.ts",
+      "source_location": "L5"
+    },
+    {
+      "caller_nid": "config_providerpluginmanifesturl_resolveproviderpluginmanifesturl",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerPluginManifestUrl.ts",
+      "source_location": "L9"
+    }
+  ]
+}

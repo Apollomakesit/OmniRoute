@@ -1,0 +1,110 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_resolvecompressionplan_ts",
+      "label": "resolveCompressionPlan.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\resolveCompressionPlan.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "compression_resolvecompressionplan_resolvectx",
+      "label": "ResolveCtx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\resolveCompressionPlan.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "compression_resolvecompressionplan_resolvecompressionplan",
+      "label": "resolveCompressionPlan()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\resolveCompressionPlan.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "compression_resolvecompressionplan_modetoplan",
+      "label": "modeToPlan()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\resolveCompressionPlan.ts",
+      "source_location": "L24"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_resolvecompressionplan_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_derivedefaultplan_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\resolveCompressionPlan.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_resolvecompressionplan_ts",
+      "target": "compression_derivedefaultplan_derivedefaultplan",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\resolveCompressionPlan.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_resolvecompressionplan_ts",
+      "target": "compression_derivedefaultplan_derivedplan",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\resolveCompressionPlan.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_resolvecompressionplan_ts",
+      "target": "compression_resolvecompressionplan_resolvectx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\resolveCompressionPlan.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_resolvecompressionplan_ts",
+      "target": "compression_resolvecompressionplan_resolvecompressionplan",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\resolveCompressionPlan.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_resolvecompressionplan_ts",
+      "target": "compression_resolvecompressionplan_modetoplan",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\resolveCompressionPlan.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "compression_resolvecompressionplan_resolvecompressionplan",
+      "target": "compression_resolvecompressionplan_modetoplan",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\resolveCompressionPlan.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "compression_resolvecompressionplan_resolvecompressionplan",
+      "callee": "deriveDefaultPlan",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\resolveCompressionPlan.ts",
+      "source_location": "L21"
+    }
+  ]
+}

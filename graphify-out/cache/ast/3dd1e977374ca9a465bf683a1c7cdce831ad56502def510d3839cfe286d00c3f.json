@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_stagetrace_ts",
+      "label": "stageTrace.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\stageTrace.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_stagetrace_loggerlike",
+      "label": "LoggerLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\stageTrace.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "chatcore_stagetrace_stagetrace",
+      "label": "stageTrace()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\stageTrace.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_stagetrace_ts",
+      "target": "chatcore_stagetrace_loggerlike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\stageTrace.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_stagetrace_ts",
+      "target": "chatcore_stagetrace_stagetrace",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\stageTrace.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_stagetrace_stagetrace",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\stageTrace.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "chatcore_stagetrace_stagetrace",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\stageTrace.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "chatcore_stagetrace_stagetrace",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\stageTrace.ts",
+      "source_location": "L29"
+    }
+  ]
+}

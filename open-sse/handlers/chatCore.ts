@@ -1330,7 +1330,15 @@ export async function handleChatCore({
           supportsVision: isVisionModelId(effectiveModel),
           // Rota direta oficial ('anthropic') vs agregadores: o engine omniglyph
           // exige 'direct' — agregadores redimensionam imagens (medido 2026-07-06).
-          providerTransport: provider === "anthropic" ? "direct" : "aggregator",
+          // A conexão OAuth do Claude Pro ('claude') fala direto com
+          // api.anthropic.com/v1/messages (registry/claude/index.ts) — sem agregador
+          // que redimensione imagens — então também é rota 'direct', mas apenas para
+          // Fable 5 (única família Claude na allowlist medida do omniglyph).
+          providerTransport:
+            provider === "anthropic" ||
+            (provider === "claude" && effectiveModel.includes("fable-5"))
+              ? "direct"
+              : "aggregator",
           config: compressionConfig,
           cachingContext: cacheCtx,
           principalId: apiKeyInfo?.id ? String(apiKeyInfo.id) : undefined,
@@ -3719,44 +3727,57 @@ export async function handleChatCore({
       });
       persistFailureUsage(HTTP_STATUS.BAD_GATEWAY, "empty_content");
 
-      // Trigger non-recursive fallback for empty content
+      // Trigger non-recursive fallback for empty content. Try the SAME model once
+      // first: the Anthropic OAuth track intermittently aborts a Fable/Opus stream
+      // mid-flight with "Claude returned an empty response (no content block)" — a
+      // transient failure where a fresh attempt usually succeeds, so the client keeps
+      // the model it asked for instead of being silently served the family fallback.
       const nextModel = getNextFamilyFallback(currentModel, triedModels);
-      if (nextModel) {
-        triedModels.add(nextModel);
-        currentModel = nextModel;
-        translatedBody.model = nextModel;
+      const fallbackCandidates = [currentModel, ...(nextModel ? [nextModel] : [])];
+      let recoveredFromEmptyContent = false;
+      for (const candidateModel of fallbackCandidates) {
+        const isSameModelRetry = candidateModel === currentModel;
+        if (!isSameModelRetry) {
+          triedModels.add(candidateModel);
+          currentModel = candidateModel;
+          translatedBody.model = candidateModel;
+        }
         log?.info?.(
           "EMPTY_CONTENT_FALLBACK",
-          `${model} returned empty content → trying ${nextModel}`
+          isSameModelRetry
+            ? `${model} returned empty content → retrying ${candidateModel} once`
+            : `${model} returned empty content → trying ${candidateModel}`
         );
         try {
-          const fallbackResult = await executeProviderRequest(nextModel, false);
-          if (fallbackResult.response.ok) {
-            const fallbackRaw = await withBodyTimeout<string>(fallbackResult.response.text());
-            try {
-              responseBody = fallbackRaw ? JSON.parse(fallbackRaw) : {};
-              providerUrl = fallbackResult.url;
-              providerHeaders = fallbackResult.headers;
-              finalBody = providerRequestCapture.body(fallbackResult.transformedBody);
-              reqLogger.logTargetRequest(providerUrl, providerHeaders, finalBody);
-              log?.info?.(
-                "EMPTY_CONTENT_FALLBACK",
-                `Serving ${nextModel} as fallback for ${model}`
-              );
-              // Fall through — continue processing with the new responseBody
-            } catch {
-              trackPendingRequest(model, provider, connectionId, false);
-              return createErrorResult(HTTP_STATUS.BAD_GATEWAY, emptyContentMessage);
-            }
-          } else {
-            trackPendingRequest(model, provider, connectionId, false);
-            return createErrorResult(HTTP_STATUS.BAD_GATEWAY, emptyContentMessage);
+          const fallbackResult = await executeProviderRequest(candidateModel, false);
+          if (!fallbackResult.response.ok) continue;
+          const fallbackRaw = await withBodyTimeout<string>(fallbackResult.response.text());
+          let fallbackBody: unknown;
+          try {
+            fallbackBody = fallbackRaw ? JSON.parse(fallbackRaw) : {};
+          } catch {
+            continue;
           }
+          if (isEmptyContentResponse(fallbackBody)) continue;
+          responseBody = fallbackBody;
+          providerUrl = fallbackResult.url;
+          providerHeaders = fallbackResult.headers;
+          finalBody = providerRequestCapture.body(fallbackResult.transformedBody);
+          reqLogger.logTargetRequest(providerUrl, providerHeaders, finalBody);
+          log?.info?.(
+            "EMPTY_CONTENT_FALLBACK",
+            isSameModelRetry
+              ? `Same-model retry succeeded for ${model}`
+              : `Serving ${candidateModel} as fallback for ${model}`
+          );
+          recoveredFromEmptyContent = true;
+          break;
+          // Fall through — continue processing with the new responseBody
         } catch {
-          trackPendingRequest(model, provider, connectionId, false);
-          return createErrorResult(HTTP_STATUS.BAD_GATEWAY, emptyContentMessage);
+          continue;
         }
-      } else {
+      }
+      if (!recoveredFromEmptyContent) {
         trackPendingRequest(model, provider, connectionId, false);
         return createErrorResult(HTTP_STATUS.BAD_GATEWAY, emptyContentMessage);
       }

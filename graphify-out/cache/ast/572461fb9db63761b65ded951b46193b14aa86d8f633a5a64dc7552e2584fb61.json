@@ -1,0 +1,211 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_context_rtk_learn_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "learn_route_parselimit",
+      "label": "parseLimit()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "learn_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L23"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_context_rtk_learn_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_context_rtk_learn_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_index_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_context_rtk_learn_route_ts",
+      "target": "rtk_index_suggestfilter",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_context_rtk_learn_route_ts",
+      "target": "rtk_index_commandtoid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_context_rtk_learn_route_ts",
+      "target": "rtk_index_listrtkcommandsamples",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_context_rtk_learn_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_requiremanagementauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_context_rtk_learn_route_ts",
+      "target": "api_requiremanagementauth_requiremanagementauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_context_rtk_learn_route_ts",
+      "target": "learn_route_parselimit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_context_rtk_learn_route_ts",
+      "target": "learn_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "learn_route_get",
+      "target": "learn_route_parselimit",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "learn_route_parselimit",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "learn_route_parselimit",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "learn_route_parselimit",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "learn_route_parselimit",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "learn_route_get",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "learn_route_get",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "learn_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "learn_route_get",
+      "callee": "commandToId",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "learn_route_get",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "learn_route_get",
+      "callee": "listRtkCommandSamples",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "learn_route_get",
+      "callee": "suggestFilter",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "learn_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\context\\rtk\\learn\\route.ts",
+      "source_location": "L43"
+    }
+  ]
+}

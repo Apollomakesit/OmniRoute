@@ -1,0 +1,636 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "label": "sessionAffinityPin.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_sessionaffinitypin_affinitypinconnection",
+      "label": "AffinityPinConnection",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "services_sessionaffinitypin_sessionaffinityconnection",
+      "label": "SessionAffinityConnection",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "services_sessionaffinitypin_formatsessionkeyforlog",
+      "label": "formatSessionKeyForLog()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L57"
+    },
+    {
+      "id": "services_sessionaffinitypin_comparelruconnections",
+      "label": "compareLruConnections()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L61"
+    },
+    {
+      "id": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "label": "selectSessionAffinityConnection()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L79"
+    },
+    {
+      "id": "services_sessionaffinitypin_affinitypinoptions",
+      "label": "AffinityPinOptions",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L131"
+    },
+    {
+      "id": "services_sessionaffinitypin_affinitypinsettings",
+      "label": "AffinityPinSettings",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L140"
+    },
+    {
+      "id": "services_sessionaffinitypin_resolvesessionaffinityttlms",
+      "label": "resolveSessionAffinityTtlMs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L150"
+    },
+    {
+      "id": "services_sessionaffinitypin_affinitypinpredicates",
+      "label": "AffinityPinPredicates",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L167"
+    },
+    {
+      "id": "services_sessionaffinitypin_applysessionaffinitypinparams",
+      "label": "ApplySessionAffinityPinParams",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L179"
+    },
+    {
+      "id": "services_sessionaffinitypin_isconnectioneligibleforaffinitypin",
+      "label": "isConnectionEligibleForAffinityPin()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L194"
+    },
+    {
+      "id": "services_sessionaffinitypin_applysessionaffinitypin",
+      "label": "applySessionAffinityPin()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L229"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "db_sessionaccountaffinity_getsessionaccountaffinity",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "db_sessionaccountaffinity_upsertsessionaccountaffinity",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "db_sessionaccountaffinity_touchsessionaccountaffinity",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "db_sessionaccountaffinity_deletesessionaccountaffinity",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_providers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "db_providers_updateproviderconnection",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "e_github_repos_omniroute_src_domain_connectionmodelrules_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "domain_connectionmodelrules_ismodelexcludedbyconnection",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "e_github_repos_omniroute_src_domain_quotacache_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "domain_quotacache_isaccountquotaexhausted",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_accountfallback_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "services_accountfallback_isaccountunavailable",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "services_accountfallback_ismodellocked",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "e_github_repos_omniroute_src_sse_utils_logger_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "services_sessionaffinitypin_affinitypinconnection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "services_sessionaffinitypin_sessionaffinityconnection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "services_sessionaffinitypin_formatsessionkeyforlog",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "services_sessionaffinitypin_comparelruconnections",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "services_sessionaffinitypin_affinitypinoptions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L131",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "services_sessionaffinitypin_affinitypinsettings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "services_sessionaffinitypin_resolvesessionaffinityttlms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L150",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "services_sessionaffinitypin_affinitypinpredicates",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L167",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "services_sessionaffinitypin_applysessionaffinitypinparams",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L179",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "services_sessionaffinitypin_isconnectioneligibleforaffinitypin",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L194",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_services_sessionaffinitypin_ts",
+      "target": "services_sessionaffinitypin_applysessionaffinitypin",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L229",
+      "weight": 1.0
+    },
+    {
+      "source": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "target": "services_sessionaffinitypin_formatsessionkeyforlog",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "services_sessionaffinitypin_applysessionaffinitypin",
+      "target": "services_sessionaffinitypin_isconnectioneligibleforaffinitypin",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L238",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_sessionaffinitypin_formatsessionkeyforlog",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_comparelruconnections",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_comparelruconnections",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "getSessionAccountAffinity",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "touchSessionAccountAffinity",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "updateProviderConnection",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "deleteSessionAccountAffinity",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "upsertSessionAccountAffinity",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "updateProviderConnection",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L118"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_selectsessionaffinityconnection",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_resolvesessionaffinityttlms",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L156"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_resolvesessionaffinityttlms",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_resolvesessionaffinityttlms",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L158"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_resolvesessionaffinityttlms",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_isconnectioneligibleforaffinitypin",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L201"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_isconnectioneligibleforaffinitypin",
+      "callee": "isModelExcludedByConnection",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L204"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_isconnectioneligibleforaffinitypin",
+      "callee": "isAccountUnavailable",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L209"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_isconnectioneligibleforaffinitypin",
+      "callee": "isTerminalConnectionStatus",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L210"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_isconnectioneligibleforaffinitypin",
+      "callee": "isCodexScopeUnavailable",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L211"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_isconnectioneligibleforaffinitypin",
+      "callee": "isModelLocked",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L214"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_isconnectioneligibleforaffinitypin",
+      "callee": "isAccountQuotaExhausted",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L216"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_isconnectioneligibleforaffinitypin",
+      "callee": "isQuotaPolicyBlocked",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L217"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_applysessionaffinitypin",
+      "callee": "getSessionAccountAffinity",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L234"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_applysessionaffinitypin",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L237"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_applysessionaffinitypin",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L242"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_applysessionaffinitypin",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L244"
+    },
+    {
+      "caller_nid": "services_sessionaffinitypin_applysessionaffinitypin",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\services\\sessionAffinityPin.ts",
+      "source_location": "L244"
+    }
+  ]
+}

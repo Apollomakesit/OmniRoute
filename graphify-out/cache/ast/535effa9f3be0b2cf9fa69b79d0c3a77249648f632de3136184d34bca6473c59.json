@@ -1,0 +1,107 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_claudeusagecooldown_ts",
+      "label": "claudeUsageCooldown.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeUsageCooldown.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_claudeusagecooldown_oauthcooldown",
+      "label": "oauthCooldown",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeUsageCooldown.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "services_claudeusagecooldown_isclaudeoauthusagecoolingdown",
+      "label": "isClaudeOauthUsageCoolingDown()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeUsageCooldown.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "services_claudeusagecooldown_markclaudeoauthusage429",
+      "label": "markClaudeOauthUsage429()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeUsageCooldown.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "services_claudeusagecooldown_resetclaudeoauthusagecooldown",
+      "label": "_resetClaudeOauthUsageCooldown()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeUsageCooldown.ts",
+      "source_location": "L49"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudeusagecooldown_ts",
+      "target": "services_claudeusagecooldown_oauthcooldown",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeUsageCooldown.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudeusagecooldown_ts",
+      "target": "services_claudeusagecooldown_isclaudeoauthusagecoolingdown",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeUsageCooldown.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudeusagecooldown_ts",
+      "target": "services_claudeusagecooldown_markclaudeoauthusage429",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeUsageCooldown.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudeusagecooldown_ts",
+      "target": "services_claudeusagecooldown_resetclaudeoauthusagecooldown",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeUsageCooldown.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_claudeusagecooldown_isclaudeoauthusagecoolingdown",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeUsageCooldown.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "services_claudeusagecooldown_isclaudeoauthusagecoolingdown",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeUsageCooldown.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "services_claudeusagecooldown_markclaudeoauthusage429",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeUsageCooldown.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "services_claudeusagecooldown_resetclaudeoauthusagecooldown",
+      "callee": "clear",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeUsageCooldown.ts",
+      "source_location": "L50"
+    }
+  ]
+}

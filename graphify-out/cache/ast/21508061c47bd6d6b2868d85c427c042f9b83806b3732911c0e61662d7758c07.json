@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_combomanifestmetrics_ts",
+      "label": "comboManifestMetrics.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\comboManifestMetrics.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_combomanifestmetrics_recordcombointentwithspecificity",
+      "label": "recordComboIntentWithSpecificity()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\comboManifestMetrics.ts",
+      "source_location": "L3"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combomanifestmetrics_ts",
+      "target": "log_wrapper",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\comboManifestMetrics.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combomanifestmetrics_ts",
+      "target": "services_combomanifestmetrics_recordcombointentwithspecificity",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\comboManifestMetrics.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_combomanifestmetrics_recordcombointentwithspecificity",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\comboManifestMetrics.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "services_combomanifestmetrics_recordcombointentwithspecificity",
+      "callee": "getLogger",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\comboManifestMetrics.ts",
+      "source_location": "L9"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_quantumlock_quantumlock_ts",
+      "label": "quantumLock.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\quantumLock\\quantumLock.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "quantumlock_quantumlock_prioritizedspan",
+      "label": "PrioritizedSpan",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\quantumLock\\quantumLock.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "quantumlock_quantumlock_detectvolatilespans",
+      "label": "detectVolatileSpans()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\quantumLock\\quantumLock.ts",
+      "source_location": "L20"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_quantumlock_quantumlock_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_quantumlock_quantumpatterns_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\quantumLock\\quantumLock.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_quantumlock_quantumlock_ts",
+      "target": "quantumlock_quantumpatterns_quantum_patterns",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\quantumLock\\quantumLock.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_quantumlock_quantumlock_ts",
+      "target": "quantumlock_quantumpatterns_quantumlockconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\quantumLock\\quantumLock.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_quantumlock_quantumlock_ts",
+      "target": "quantumlock_quantumpatterns_volatilespan",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\quantumLock\\quantumLock.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_quantumlock_quantumlock_ts",
+      "target": "quantumlock_quantumlock_prioritizedspan",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\quantumLock\\quantumLock.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_quantumlock_quantumlock_ts",
+      "target": "quantumlock_quantumlock_detectvolatilespans",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\quantumLock\\quantumLock.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "quantumlock_quantumlock_detectvolatilespans",
+      "callee": "forEach",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\quantumLock\\quantumLock.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "quantumlock_quantumlock_detectvolatilespans",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\quantumLock\\quantumLock.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "quantumlock_quantumlock_detectvolatilespans",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\quantumLock\\quantumLock.ts",
+      "source_location": "L53"
+    }
+  ]
+}

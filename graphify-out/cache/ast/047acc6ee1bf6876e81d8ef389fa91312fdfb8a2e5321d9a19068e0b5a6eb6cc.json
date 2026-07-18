@@ -1,0 +1,296 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_cli_helper_codexprofileautosync_ts",
+      "label": "codexProfileAutoSync.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "cli_helper_codexprofileautosync_syncresult",
+      "label": "SyncResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "cli_helper_codexprofileautosync_isautosyncenabled",
+      "label": "isAutoSyncEnabled()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "cli_helper_codexprofileautosync_forwardauthheaders",
+      "label": "forwardAuthHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "cli_helper_codexprofileautosync_autosynccodexprofilesfromlivecatalog",
+      "label": "autoSyncCodexProfilesFromLiveCatalog()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L39"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_codexprofileautosync_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_codexprofileautosync_ts",
+      "target": "e_github_repos_omniroute_src_shared_services_cliruntime_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_codexprofileautosync_ts",
+      "target": "services_cliruntime_ensurecliconfigwriteallowed",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_codexprofileautosync_ts",
+      "target": "services_cliruntime_getcliconfigpaths",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_codexprofileautosync_ts",
+      "target": "e_github_repos_omniroute_src_shared_services_modelsyncscheduler_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_codexprofileautosync_ts",
+      "target": "services_modelsyncscheduler_fetchmodelsyncinternal",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_codexprofileautosync_ts",
+      "target": "services_modelsyncscheduler_getmodelsyncinternalbaseurl",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_codexprofileautosync_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_featureflags_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_codexprofileautosync_ts",
+      "target": "utils_featureflags_isfeatureflagenabled",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_codexprofileautosync_ts",
+      "target": "cli_helper_codexprofileautosync_syncresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_codexprofileautosync_ts",
+      "target": "cli_helper_codexprofileautosync_isautosyncenabled",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_codexprofileautosync_ts",
+      "target": "cli_helper_codexprofileautosync_forwardauthheaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_codexprofileautosync_ts",
+      "target": "cli_helper_codexprofileautosync_autosynccodexprofilesfromlivecatalog",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_helper_codexprofileautosync_autosynccodexprofilesfromlivecatalog",
+      "target": "cli_helper_codexprofileautosync_isautosyncenabled",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_helper_codexprofileautosync_autosynccodexprofilesfromlivecatalog",
+      "target": "cli_helper_codexprofileautosync_forwardauthheaders",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_helper_codexprofileautosync_autosynccodexprofilesfromlivecatalog",
+      "target": "e_github_repos_omniroute_bin_cli_commands_setup_codex_mjs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L75",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "cli_helper_codexprofileautosync_isautosyncenabled",
+      "callee": "isFeatureFlagEnabled",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "cli_helper_codexprofileautosync_forwardauthheaders",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "cli_helper_codexprofileautosync_forwardauthheaders",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "cli_helper_codexprofileautosync_autosynccodexprofilesfromlivecatalog",
+      "callee": "ensureCliConfigWriteAllowed",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "cli_helper_codexprofileautosync_autosynccodexprofilesfromlivecatalog",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "cli_helper_codexprofileautosync_autosynccodexprofilesfromlivecatalog",
+      "callee": "getModelSyncInternalBaseUrl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "cli_helper_codexprofileautosync_autosynccodexprofilesfromlivecatalog",
+      "callee": "fetchModelSyncInternal",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "cli_helper_codexprofileautosync_autosynccodexprofilesfromlivecatalog",
+      "callee": "timeout",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "cli_helper_codexprofileautosync_autosynccodexprofilesfromlivecatalog",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "cli_helper_codexprofileautosync_autosynccodexprofilesfromlivecatalog",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "cli_helper_codexprofileautosync_autosynccodexprofilesfromlivecatalog",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "cli_helper_codexprofileautosync_autosynccodexprofilesfromlivecatalog",
+      "callee": "getCliConfigPaths",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "cli_helper_codexprofileautosync_autosynccodexprofilesfromlivecatalog",
+      "callee": "dirname",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "cli_helper_codexprofileautosync_autosynccodexprofilesfromlivecatalog",
+      "callee": "syncCodexProfilesFromModels",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\codexProfileAutoSync.ts",
+      "source_location": "L76"
+    }
+  ]
+}

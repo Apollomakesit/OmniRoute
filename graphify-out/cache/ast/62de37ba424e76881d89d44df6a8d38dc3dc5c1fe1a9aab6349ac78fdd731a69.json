@@ -1,0 +1,91 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_benchmarks_ts",
+      "label": "benchmarks.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\benchmarks.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_benchmarks_benchmarkresult",
+      "label": "BenchmarkResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\benchmarks.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_benchmarks_runbenchmarks",
+      "label": "runBenchmarks()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\benchmarks.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "lib_benchmarks_formatbenchmarkreport",
+      "label": "formatBenchmarkReport()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\benchmarks.ts",
+      "source_location": "L31"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_benchmarks_ts",
+      "target": "lib_benchmarks_benchmarkresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\benchmarks.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_benchmarks_ts",
+      "target": "lib_benchmarks_runbenchmarks",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\benchmarks.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_benchmarks_ts",
+      "target": "lib_benchmarks_formatbenchmarkreport",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\benchmarks.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_benchmarks_runbenchmarks",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\benchmarks.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "lib_benchmarks_runbenchmarks",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\benchmarks.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "lib_benchmarks_formatbenchmarkreport",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\benchmarks.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "lib_benchmarks_formatbenchmarkreport",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\benchmarks.ts",
+      "source_location": "L32"
+    }
+  ]
+}

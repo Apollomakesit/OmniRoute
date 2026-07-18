@@ -1,0 +1,163 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_agent_bridge_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "agent_bridge_page_agentbridgepage",
+      "label": "AgentBridgePage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L11"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_agent_bridge_page_tsx",
+      "target": "e_github_repos_omniroute_src_lib_db_providers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_agent_bridge_page_tsx",
+      "target": "db_providers_getproviderconnections",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_agent_bridge_page_tsx",
+      "target": "e_github_repos_omniroute_src_mitm_targets_index_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_agent_bridge_page_tsx",
+      "target": "targets_index_all_targets",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_agent_bridge_page_tsx",
+      "target": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_agent_bridge_agentbridgepageclient_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_agent_bridge_page_tsx",
+      "target": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_agent_bridge_agentbridgepageclient_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_agent_bridge_page_tsx",
+      "target": "agent_bridge_agentbridgepageclient_agentbridgepagedata",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_agent_bridge_page_tsx",
+      "target": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_agent_bridge_normalizestate_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_agent_bridge_page_tsx",
+      "target": "agent_bridge_normalizestate_normalizeagentbridgestate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_agent_bridge_page_tsx",
+      "target": "agent_bridge_page_agentbridgepage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "agent_bridge_page_agentbridgepage",
+      "callee": "getProviderConnections",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "agent_bridge_page_agentbridgepage",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "agent_bridge_page_agentbridgepage",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "agent_bridge_page_agentbridgepage",
+      "callee": "normalizeAgentBridgeState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "agent_bridge_page_agentbridgepage",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "agent_bridge_page_agentbridgepage",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\agent-bridge\\page.tsx",
+      "source_location": "L62"
+    }
+  ]
+}

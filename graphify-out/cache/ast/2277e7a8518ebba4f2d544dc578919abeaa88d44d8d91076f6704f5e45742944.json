@@ -1,0 +1,312 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_structuredtable_ts",
+      "label": "structuredTable.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "renderers_structuredtable_priority_keys",
+      "label": "PRIORITY_KEYS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "renderers_structuredtable_renderstructuredtable",
+      "label": "renderStructuredTable()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "renderers_structuredtable_tryparse",
+      "label": "tryParse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L79"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_structuredtable_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_structuredtable_ts",
+      "target": "renderers_types_renderresult",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_structuredtable_ts",
+      "target": "renderers_types_commanddetectionresult",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_structuredtable_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_structuredtable_ts",
+      "target": "renderers_types_no_render",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_structuredtable_ts",
+      "target": "renderers_structuredtable_priority_keys",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_structuredtable_ts",
+      "target": "renderers_structuredtable_renderstructuredtable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_rtk_renderers_structuredtable_ts",
+      "target": "renderers_structuredtable_tryparse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "renderers_structuredtable_renderstructuredtable",
+      "target": "renderers_structuredtable_tryparse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "NO_RENDER",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "NO_RENDER",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "every",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "NO_RENDER",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "NO_RENDER",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "NO_RENDER",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_renderstructuredtable",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_tryparse",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_tryparse",
+      "callee": "indexOf",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_tryparse",
+      "callee": "lastIndexOf",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_tryparse",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "renderers_structuredtable_tryparse",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\rtk\\renderers\\structuredTable.ts",
+      "source_location": "L89"
+    }
+  ]
+}

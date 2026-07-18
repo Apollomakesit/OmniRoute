@@ -1,0 +1,54 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_translator_request_openai_to_kiro_adaptivethinking_ts",
+      "label": "adaptiveThinking.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-kiro\\adaptiveThinking.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "openai_to_kiro_adaptivethinking_kiro_adaptive_thinking_models",
+      "label": "KIRO_ADAPTIVE_THINKING_MODELS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-kiro\\adaptiveThinking.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "openai_to_kiro_adaptivethinking_supportskiroadaptivethinking",
+      "label": "supportsKiroAdaptiveThinking()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-kiro\\adaptiveThinking.ts",
+      "source_location": "L17"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_request_openai_to_kiro_adaptivethinking_ts",
+      "target": "openai_to_kiro_adaptivethinking_kiro_adaptive_thinking_models",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-kiro\\adaptiveThinking.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_request_openai_to_kiro_adaptivethinking_ts",
+      "target": "openai_to_kiro_adaptivethinking_supportskiroadaptivethinking",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-kiro\\adaptiveThinking.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "openai_to_kiro_adaptivethinking_supportskiroadaptivethinking",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\request\\openai-to-kiro\\adaptiveThinking.ts",
+      "source_location": "L18"
+    }
+  ]
+}

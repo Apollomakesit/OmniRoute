@@ -1,0 +1,142 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_services_9router_lib_ts",
+      "label": "_lib.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\_lib.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "9router_lib_getorinitsupervisor",
+      "label": "getOrInitSupervisor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\_lib.ts",
+      "source_location": "L20"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_lib_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_registry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\_lib.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_lib_ts",
+      "target": "services_registry_getsupervisor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\_lib.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_lib_ts",
+      "target": "services_registry_registersupervisor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\_lib.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_lib_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_servicesupervisor_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\_lib.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_lib_ts",
+      "target": "services_servicesupervisor_servicesupervisor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\_lib.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_lib_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_installers_ninerouter_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\_lib.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_lib_ts",
+      "target": "installers_ninerouter_resolvespawnargs",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\_lib.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_lib_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_apikey_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\_lib.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_lib_ts",
+      "target": "services_apikey_getorcreateapikey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\_lib.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_9router_lib_ts",
+      "target": "9router_lib_getorinitsupervisor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\_lib.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "9router_lib_getorinitsupervisor",
+      "callee": "getSupervisor",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\_lib.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "9router_lib_getorinitsupervisor",
+      "callee": "finally",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\_lib.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "9router_lib_getorinitsupervisor",
+      "callee": "(async () => {\n    // Double-check after entering the in-flight branch \u2014 a competing caller\n    // may have completed initialization while we awaited the lock check.\n    const racy = getSupervisor(TOOL);\n    if (racy) return racy;\n\n    const apiKey = await getOrCreateApiKey(TOOL);\n\n    const sup = new ServiceSupervisor({\n      tool: TOOL,\n      port: PORT,\n      spawnArgs: () => resolveSpawnArgs(apiKey, PORT),\n      healthUrl: () => `http://127.0.0.1:${PORT}/api/health`,\n      healthIntervalMs: 2_000,\n      stopTimeoutMs: 15_000,\n      logsBufferBytes: 5_242_880,\n    });\n\n    registerSupervisor(sup);\n    return sup;\n  })",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\9router\\_lib.ts",
+      "source_location": "L26"
+    }
+  ]
+}

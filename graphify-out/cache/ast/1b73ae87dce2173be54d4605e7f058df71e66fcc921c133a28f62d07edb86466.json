@@ -1,0 +1,163 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_batch_components_expirationbadge_tsx",
+      "label": "ExpirationBadge.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_expirationbadge_props",
+      "label": "Props",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L6"
+    },
+    {
+      "id": "components_expirationbadge_formatremaining",
+      "label": "formatRemaining()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L11"
+    },
+    {
+      "id": "components_expirationbadge_expirationbadge",
+      "label": "ExpirationBadge()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L21"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_batch_components_expirationbadge_tsx",
+      "target": "next_intl",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_batch_components_expirationbadge_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_batch_components_expirationbadge_tsx",
+      "target": "components_expirationbadge_props",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_batch_components_expirationbadge_tsx",
+      "target": "components_expirationbadge_formatremaining",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_batch_components_expirationbadge_tsx",
+      "target": "components_expirationbadge_expirationbadge",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "components_expirationbadge_expirationbadge",
+      "target": "components_expirationbadge_formatremaining",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L50",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "components_expirationbadge_formatremaining",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "components_expirationbadge_formatremaining",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "components_expirationbadge_formatremaining",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "components_expirationbadge_expirationbadge",
+      "callee": "useTranslations",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "components_expirationbadge_expirationbadge",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "components_expirationbadge_expirationbadge",
+      "callee": "useEffect",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "components_expirationbadge_expirationbadge",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "components_expirationbadge_expirationbadge",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "components_expirationbadge_expirationbadge",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "components_expirationbadge_expirationbadge",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\batch\\components\\ExpirationBadge.tsx",
+      "source_location": "L48"
+    }
+  ]
+}

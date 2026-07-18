@@ -1,0 +1,216 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_models_catalogrequest_ts",
+      "label": "catalogRequest.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "models_catalogrequest_validatecatalogapikey",
+      "label": "validateCatalogApiKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "models_catalogrequest_getmodelcatalogauthrejection",
+      "label": "getModelCatalogAuthRejection()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "models_catalogrequest_iscodexmodelcatalogclient",
+      "label": "isCodexModelCatalogClient()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L62"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_models_catalogrequest_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_apiauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_models_catalogrequest_ts",
+      "target": "utils_apiauth_isauthrequired",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_models_catalogrequest_ts",
+      "target": "utils_apiauth_isdashboardsessionauthenticated",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_models_catalogrequest_ts",
+      "target": "e_github_repos_omniroute_src_sse_services_auth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_models_catalogrequest_ts",
+      "target": "services_auth_extractapikey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_models_catalogrequest_ts",
+      "target": "models_catalogrequest_validatecatalogapikey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_models_catalogrequest_ts",
+      "target": "models_catalogrequest_getmodelcatalogauthrejection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_models_catalogrequest_ts",
+      "target": "models_catalogrequest_iscodexmodelcatalogclient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "models_catalogrequest_validatecatalogapikey",
+      "target": "e_github_repos_omniroute_src_lib_db_apikeys_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "models_catalogrequest_getmodelcatalogauthrejection",
+      "target": "models_catalogrequest_validatecatalogapikey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "models_catalogrequest_validatecatalogapikey",
+      "callee": "validateApiKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "models_catalogrequest_getmodelcatalogauthrejection",
+      "callee": "isAuthRequired",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "models_catalogrequest_getmodelcatalogauthrejection",
+      "callee": "extractApiKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "models_catalogrequest_getmodelcatalogauthrejection",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "models_catalogrequest_getmodelcatalogauthrejection",
+      "callee": "isDashboardSessionAuthenticated",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "models_catalogrequest_getmodelcatalogauthrejection",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "models_catalogrequest_iscodexmodelcatalogclient",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "models_catalogrequest_iscodexmodelcatalogclient",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "models_catalogrequest_iscodexmodelcatalogclient",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "models_catalogrequest_iscodexmodelcatalogclient",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "models_catalogrequest_iscodexmodelcatalogclient",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "models_catalogrequest_iscodexmodelcatalogclient",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\models\\catalogRequest.ts",
+      "source_location": "L67"
+    }
+  ]
+}

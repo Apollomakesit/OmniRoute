@@ -1,0 +1,373 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_memoryextraction_ts",
+      "label": "memoryExtraction.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_memoryextraction_extractmemorytextfromresponse",
+      "label": "extractMemoryTextFromResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "label": "extractMemoryTextFromRequestBody()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "chatcore_memoryextraction_resolvememoryownerid",
+      "label": "resolveMemoryOwnerId()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L125"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_memoryextraction_ts",
+      "target": "e_github_repos_omniroute_open_sse_handlers_chatcore_logtruncation_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_memoryextraction_ts",
+      "target": "chatcore_logtruncation_capmemoryextractiontext",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_memoryextraction_ts",
+      "target": "chatcore_logtruncation_memory_extraction_text_limit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_memoryextraction_ts",
+      "target": "chatcore_memoryextraction_extractmemorytextfromresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_memoryextraction_ts",
+      "target": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_memoryextraction_ts",
+      "target": "chatcore_memoryextraction_resolvememoryownerid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L125",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromresponse",
+      "callee": "capMemoryExtractionText",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromresponse",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromresponse",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromresponse",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromresponse",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromresponse",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromresponse",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromresponse",
+      "callee": "capMemoryExtractionText",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromresponse",
+      "callee": "capMemoryExtractionText",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromresponse",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "capMemoryExtractionText",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "capMemoryExtractionText",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "capMemoryExtractionText",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "capMemoryExtractionText",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "(() => {\n        const role = typeof item?.role === \"string\" ? item.role.trim().toLowerCase() : \"\";\n        const itemType = typeof item?.type === \"string\" ? item.type.trim().toLowerCase() : \"\";\n        if (role && role !== \"user\") return \"\";\n        if (itemType && itemType !== \"message\") return \"\";\n\n        if (typeof item?.content === \"string\") return item.content.trim();\n        if (Array.isArray(item?.content)) {\n          return item.content\n            .map((part: Record<string, unknown>) => {\n              if (typeof part?.text === \"string\") return part.text.trim();\n              if (part?.type === \"input_text\" && typeof part?.text === \"string\")\n                return part.text.trim();\n              return \"\";\n            })\n            .filter(Boolean)\n            .join(\"\\n\")\n            .trim();\n        }\n        return \"\";\n      })",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "unshift",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L118"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L118"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_extractmemorytextfromrequestbody",
+      "callee": "capMemoryExtractionText",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "chatcore_memoryextraction_resolvememoryownerid",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\memoryExtraction.ts",
+      "source_location": "L127"
+    }
+  ]
+}

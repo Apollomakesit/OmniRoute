@@ -1,0 +1,106 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_quota_planregistry_ts",
+      "label": "planRegistry.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planRegistry.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "quota_planregistry_knownplanshape",
+      "label": "KnownPlanShape",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planRegistry.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "quota_planregistry_known_plans",
+      "label": "KNOWN_PLANS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planRegistry.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "quota_planregistry_getknownplan",
+      "label": "getKnownPlan()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planRegistry.ts",
+      "source_location": "L101"
+    },
+    {
+      "id": "quota_planregistry_knownproviders",
+      "label": "knownProviders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planRegistry.ts",
+      "source_location": "L105"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_planregistry_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_dimensions_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planRegistry.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_planregistry_ts",
+      "target": "quota_dimensions_quotadimension",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planRegistry.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_planregistry_ts",
+      "target": "quota_planregistry_knownplanshape",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planRegistry.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_planregistry_ts",
+      "target": "quota_planregistry_known_plans",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planRegistry.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_planregistry_ts",
+      "target": "quota_planregistry_getknownplan",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planRegistry.ts",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_planregistry_ts",
+      "target": "quota_planregistry_knownproviders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planRegistry.ts",
+      "source_location": "L105",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "quota_planregistry_knownproviders",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\planRegistry.ts",
+      "source_location": "L106"
+    }
+  ]
+}

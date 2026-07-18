@@ -1,0 +1,85 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_shared_clipboard_test_tsx",
+      "label": "shared-clipboard.test.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\shared-clipboard.test.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_shared_clipboard_test_result",
+      "label": "result",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\shared-clipboard.test.tsx",
+      "source_location": "L20"
+    },
+    {
+      "id": "unit_shared_clipboard_test_writetext",
+      "label": "writeText",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\shared-clipboard.test.tsx",
+      "source_location": "L25"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_shared_clipboard_test_tsx",
+      "target": "vitest",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\shared-clipboard.test.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_shared_clipboard_test_tsx",
+      "target": "e_github_repos_omniroute_src_shared_utils_clipboard_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\shared-clipboard.test.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_shared_clipboard_test_tsx",
+      "target": "utils_clipboard_copytoclipboard",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\shared-clipboard.test.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_shared_clipboard_test_tsx",
+      "target": "unit_shared_clipboard_test_result",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\shared-clipboard.test.tsx",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_shared_clipboard_test_tsx",
+      "target": "unit_shared_clipboard_test_writetext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\shared-clipboard.test.tsx",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_shared_clipboard_test_tsx",
+      "target": "unit_shared_clipboard_test_writetext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\shared-clipboard.test.tsx",
+      "source_location": "L39",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

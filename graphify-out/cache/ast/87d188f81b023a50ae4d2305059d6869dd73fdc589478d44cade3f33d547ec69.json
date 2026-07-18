@@ -1,0 +1,161 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_mcp_server_mcpcalleridentity_ts",
+      "label": "mcpCallerIdentity.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "mcp_server_mcpcalleridentity_apikeylookup",
+      "label": "ApiKeyLookup",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "mcp_server_mcpcalleridentity_resolveprincipalfromheaders",
+      "label": "resolvePrincipalFromHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "mcp_server_mcpcalleridentity_resolvemcpcallerapikeyid",
+      "label": "resolveMcpCallerApiKeyId()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L51"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_mcpcalleridentity_ts",
+      "target": "e_github_repos_omniroute_open_sse_mcp_server_httpauthcontext_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_mcpcalleridentity_ts",
+      "target": "mcp_server_httpauthcontext_getmcphttpauthheadersforinternalfetch",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_mcpcalleridentity_ts",
+      "target": "e_github_repos_omniroute_src_sse_services_auth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_mcpcalleridentity_ts",
+      "target": "services_auth_extractapikey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_mcpcalleridentity_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_apikeys_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_mcpcalleridentity_ts",
+      "target": "db_apikeys_getapikeymetadata",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_mcpcalleridentity_ts",
+      "target": "mcp_server_mcpcalleridentity_apikeylookup",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_mcpcalleridentity_ts",
+      "target": "mcp_server_mcpcalleridentity_resolveprincipalfromheaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_mcpcalleridentity_ts",
+      "target": "mcp_server_mcpcalleridentity_resolvemcpcallerapikeyid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "mcp_server_mcpcalleridentity_resolvemcpcallerapikeyid",
+      "target": "mcp_server_mcpcalleridentity_resolveprincipalfromheaders",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "mcp_server_mcpcalleridentity_resolveprincipalfromheaders",
+      "callee": "extractApiKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "mcp_server_mcpcalleridentity_resolveprincipalfromheaders",
+      "callee": "lookup",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "mcp_server_mcpcalleridentity_resolveprincipalfromheaders",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "mcp_server_mcpcalleridentity_resolvemcpcallerapikeyid",
+      "callee": "getMcpHttpAuthHeadersForInternalFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\mcpCallerIdentity.ts",
+      "source_location": "L52"
+    }
+  ]
+}

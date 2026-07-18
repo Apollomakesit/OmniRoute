@@ -1,0 +1,168 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_no_src_open_sse_alias_test_ts",
+      "label": "no-src-open-sse-alias.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_no_src_open_sse_alias_test_srcroot",
+      "label": "srcRoot",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "unit_no_src_open_sse_alias_test_walk",
+      "label": "walk()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "unit_no_src_open_sse_alias_test_offenders",
+      "label": "offenders",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "unit_no_src_open_sse_alias_test_src",
+      "label": "src",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L39"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_no_src_open_sse_alias_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_no_src_open_sse_alias_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_no_src_open_sse_alias_test_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_no_src_open_sse_alias_test_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_no_src_open_sse_alias_test_ts",
+      "target": "unit_no_src_open_sse_alias_test_srcroot",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_no_src_open_sse_alias_test_ts",
+      "target": "unit_no_src_open_sse_alias_test_walk",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_no_src_open_sse_alias_test_ts",
+      "target": "unit_no_src_open_sse_alias_test_offenders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_no_src_open_sse_alias_test_ts",
+      "target": "unit_no_src_open_sse_alias_test_src",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_no_src_open_sse_alias_test_walk",
+      "callee": "readdirSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "unit_no_src_open_sse_alias_test_walk",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "unit_no_src_open_sse_alias_test_walk",
+      "callee": "isDirectory",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "unit_no_src_open_sse_alias_test_walk",
+      "callee": "statSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "unit_no_src_open_sse_alias_test_walk",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "unit_no_src_open_sse_alias_test_walk",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "unit_no_src_open_sse_alias_test_walk",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\no-src-open-sse-alias.test.ts",
+      "source_location": "L30"
+    }
+  ]
+}

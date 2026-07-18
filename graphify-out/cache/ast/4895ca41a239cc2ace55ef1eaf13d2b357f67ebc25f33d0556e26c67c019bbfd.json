@@ -1,0 +1,525 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "label": "format.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "calllogs_format_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "calllogs_format_asrecord",
+      "label": "asRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "calllogs_format_tonumber",
+      "label": "toNumber()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "calllogs_format_tostringornull",
+      "label": "toStringOrNull()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "calllogs_format_truncatetext",
+      "label": "truncateText()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "calllogs_format_parseinlineerror",
+      "label": "parseInlineError()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "calllogs_format_normalizedetailstate",
+      "label": "normalizeDetailState()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "calllogs_format_sanitizeerrorforlog",
+      "label": "sanitizeErrorForLog()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "calllogs_format_tostorederrorsummary",
+      "label": "toStoredErrorSummary()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L63"
+    },
+    {
+      "id": "calllogs_format_protectpipelinepayloads",
+      "label": "protectPipelinePayloads()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L78"
+    },
+    {
+      "id": "calllogs_format_buildrequestsummary",
+      "label": "buildRequestSummary()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L106"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_requestlogger_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "utils_requestlogger_requestpipelinepayloads",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "lib_piisanitizer_sanitizepii",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "e_github_repos_omniroute_src_lib_logpayloads_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "lib_logpayloads_protectpayloadforlog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "e_github_repos_omniroute_src_lib_usage_calllogartifacts_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "usage_calllogartifacts_calllogdetailstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "calllogs_format_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "calllogs_format_asrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "calllogs_format_tonumber",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "calllogs_format_tostringornull",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "calllogs_format_truncatetext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "calllogs_format_parseinlineerror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "calllogs_format_normalizedetailstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "calllogs_format_sanitizeerrorforlog",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "calllogs_format_tostorederrorsummary",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "calllogs_format_protectpipelinepayloads",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_calllogs_format_ts",
+      "target": "calllogs_format_buildrequestsummary",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "calllogs_format_tostorederrorsummary",
+      "target": "calllogs_format_sanitizeerrorforlog",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "calllogs_format_tostorederrorsummary",
+      "target": "calllogs_format_truncatetext",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "calllogs_format_buildrequestsummary",
+      "target": "calllogs_format_asrecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L112",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "calllogs_format_asrecord",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "calllogs_format_tonumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "calllogs_format_tonumber",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "calllogs_format_tonumber",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "calllogs_format_tonumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "calllogs_format_tostringornull",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "calllogs_format_truncatetext",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "calllogs_format_parseinlineerror",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "calllogs_format_parseinlineerror",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "calllogs_format_sanitizeerrorforlog",
+      "callee": "sanitizePII",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "calllogs_format_sanitizeerrorforlog",
+      "callee": "sanitizePII",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "calllogs_format_sanitizeerrorforlog",
+      "callee": "sanitizePII",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "calllogs_format_sanitizeerrorforlog",
+      "callee": "protectPayloadForLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "calllogs_format_tostorederrorsummary",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "calllogs_format_tostorederrorsummary",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "calllogs_format_protectpipelinepayloads",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "calllogs_format_protectpipelinepayloads",
+      "callee": "fromEntries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "calllogs_format_protectpipelinepayloads",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "calllogs_format_protectpipelinepayloads",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "calllogs_format_protectpipelinepayloads",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "calllogs_format_protectpipelinepayloads",
+      "callee": "protectPayloadForLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "calllogs_format_protectpipelinepayloads",
+      "callee": "protectPayloadForLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "calllogs_format_protectpipelinepayloads",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "calllogs_format_buildrequestsummary",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "calllogs_format_buildrequestsummary",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "calllogs_format_buildrequestsummary",
+      "callee": "sanitizePII",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "calllogs_format_buildrequestsummary",
+      "callee": "fromEntries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L120"
+    },
+    {
+      "caller_nid": "calllogs_format_buildrequestsummary",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "calllogs_format_buildrequestsummary",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "calllogs_format_buildrequestsummary",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "calllogs_format_buildrequestsummary",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "calllogs_format_buildrequestsummary",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\callLogs\\format.ts",
+      "source_location": "L128"
+    }
+  ]
+}

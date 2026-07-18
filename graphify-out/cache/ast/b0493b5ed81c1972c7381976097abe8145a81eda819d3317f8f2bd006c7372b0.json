@@ -1,0 +1,91 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_vscode_token_api_version_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\api\\version\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "version_route_options",
+      "label": "OPTIONS()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\api\\version\\route.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "version_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\api\\version\\route.ts",
+      "source_location": "L9"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_vscode_token_api_version_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_cors_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\api\\version\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_vscode_token_api_version_route_ts",
+      "target": "utils_cors_cors_headers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\api\\version\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_vscode_token_api_version_route_ts",
+      "target": "utils_cors_handlecorsoptions",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\api\\version\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_vscode_token_api_version_route_ts",
+      "target": "version_route_options",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\api\\version\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_vscode_token_api_version_route_ts",
+      "target": "version_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\api\\version\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "version_route_options",
+      "callee": "handleCorsOptions",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\api\\version\\route.ts",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "version_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\vscode\\[token]\\api\\version\\route.ts",
+      "source_location": "L10"
+    }
+  ]
+}

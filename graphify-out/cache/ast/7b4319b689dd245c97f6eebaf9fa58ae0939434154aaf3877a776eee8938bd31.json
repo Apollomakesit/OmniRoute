@@ -1,0 +1,268 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_settings_cachemetrics_ts",
+      "label": "cacheMetrics.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "settings_cachemetrics_getcachemetrics",
+      "label": "getCacheMetrics()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "settings_cachemetrics_updatecachemetrics",
+      "label": "updateCacheMetrics()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L171"
+    },
+    {
+      "id": "settings_cachemetrics_cachetrendpoint",
+      "label": "CacheTrendPoint",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L177"
+    },
+    {
+      "id": "settings_cachemetrics_getcachetrend",
+      "label": "getCacheTrend()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L186"
+    },
+    {
+      "id": "settings_cachemetrics_resetcachemetrics",
+      "label": "resetCacheMetrics()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L229"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_settings_cachemetrics_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_settings_cachemetrics_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_settings_cachemetrics_ts",
+      "target": "settings_cachemetrics_getcachemetrics",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_settings_cachemetrics_ts",
+      "target": "settings_cachemetrics_updatecachemetrics",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L171",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_settings_cachemetrics_ts",
+      "target": "settings_cachemetrics_cachetrendpoint",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L177",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_settings_cachemetrics_ts",
+      "target": "settings_cachemetrics_getcachetrend",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L186",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_settings_cachemetrics_ts",
+      "target": "settings_cachemetrics_resetcachemetrics",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L229",
+      "weight": 1.0
+    },
+    {
+      "source": "settings_cachemetrics_updatecachemetrics",
+      "target": "settings_cachemetrics_getcachemetrics",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L174",
+      "weight": 1.0
+    },
+    {
+      "source": "settings_cachemetrics_resetcachemetrics",
+      "target": "settings_cachemetrics_getcachemetrics",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L234",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "settings_cachemetrics_getcachemetrics",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachemetrics",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachemetrics",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachemetrics",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachemetrics",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachemetrics",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachemetrics",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachemetrics",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachemetrics",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachemetrics",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachemetrics",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L152"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachemetrics",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachemetrics",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L166"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachetrend",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L187"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachetrend",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L190"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachetrend",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L190"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachetrend",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L215"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_getcachetrend",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L224"
+    },
+    {
+      "caller_nid": "settings_cachemetrics_resetcachemetrics",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\settings\\cacheMetrics.ts",
+      "source_location": "L231"
+    }
+  ]
+}

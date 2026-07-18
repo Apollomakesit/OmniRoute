@@ -1,0 +1,102 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_combos_live_fleetaggregation_ts",
+      "label": "fleetAggregation.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\combos\\live\\fleetAggregation.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "live_fleetaggregation_fleetsets",
+      "label": "FleetSets",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\combos\\live\\fleetAggregation.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "live_fleetaggregation_aggregatecomboeventstosets",
+      "label": "aggregateComboEventsToSets()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\combos\\live\\fleetAggregation.ts",
+      "source_location": "L42"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_combos_live_fleetaggregation_ts",
+      "target": "e_github_repos_omniroute_src_app_dashboard_dashboard_combos_live_comboflowmodel_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\combos\\live\\fleetAggregation.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_combos_live_fleetaggregation_ts",
+      "target": "live_comboflowmodel_comboeventinput",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\combos\\live\\fleetAggregation.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_combos_live_fleetaggregation_ts",
+      "target": "live_fleetaggregation_fleetsets",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\combos\\live\\fleetAggregation.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_combos_live_fleetaggregation_ts",
+      "target": "live_fleetaggregation_aggregatecomboeventstosets",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\combos\\live\\fleetAggregation.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "live_fleetaggregation_aggregatecomboeventstosets",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\combos\\live\\fleetAggregation.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "live_fleetaggregation_aggregatecomboeventstosets",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\combos\\live\\fleetAggregation.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "live_fleetaggregation_aggregatecomboeventstosets",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\combos\\live\\fleetAggregation.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "live_fleetaggregation_aggregatecomboeventstosets",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\combos\\live\\fleetAggregation.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "live_fleetaggregation_aggregatecomboeventstosets",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\combos\\live\\fleetAggregation.ts",
+      "source_location": "L71"
+    }
+  ]
+}

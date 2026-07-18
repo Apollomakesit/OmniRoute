@@ -1,0 +1,119 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_passthrough_ts",
+      "label": "passthrough.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\passthrough.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "mitm_passthrough_default_bypass_patterns",
+      "label": "DEFAULT_BYPASS_PATTERNS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\passthrough.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "mitm_passthrough_globmatch",
+      "label": "globMatch()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\passthrough.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "mitm_passthrough_shouldbypass",
+      "label": "shouldBypass()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\passthrough.ts",
+      "source_location": "L70"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_passthrough_ts",
+      "target": "mitm_passthrough_default_bypass_patterns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\passthrough.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_passthrough_ts",
+      "target": "mitm_passthrough_globmatch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\passthrough.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_passthrough_ts",
+      "target": "mitm_passthrough_shouldbypass",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\passthrough.ts",
+      "source_location": "L70",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "mitm_passthrough_globmatch",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\passthrough.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "mitm_passthrough_globmatch",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\passthrough.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "mitm_passthrough_globmatch",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\passthrough.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "mitm_passthrough_globmatch",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\passthrough.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "mitm_passthrough_globmatch",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\passthrough.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "mitm_passthrough_globmatch",
+      "callee": "indexOf",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\passthrough.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "mitm_passthrough_shouldbypass",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\passthrough.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "mitm_passthrough_shouldbypass",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\passthrough.ts",
+      "source_location": "L75"
+    }
+  ]
+}

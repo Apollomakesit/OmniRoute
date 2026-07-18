@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_mimothinking_ts",
+      "label": "mimoThinking.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\mimoThinking.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_mimothinking_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\mimoThinking.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_mimothinking_asrecord",
+      "label": "asRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\mimoThinking.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "services_mimothinking_normalizemimothinking",
+      "label": "normalizeMimoThinking()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\mimoThinking.ts",
+      "source_location": "L38"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_mimothinking_ts",
+      "target": "services_mimothinking_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\mimoThinking.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_mimothinking_ts",
+      "target": "services_mimothinking_asrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\mimoThinking.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_mimothinking_ts",
+      "target": "services_mimothinking_normalizemimothinking",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\mimoThinking.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "services_mimothinking_normalizemimothinking",
+      "target": "services_mimothinking_asrecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\mimoThinking.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_mimothinking_asrecord",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\mimoThinking.ts",
+      "source_location": "L4"
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingresponseparse_ts",
+      "label": "nonStreamingResponseParse.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_nonstreamingresponseparse_loggerlike",
+      "label": "LoggerLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "chatcore_nonstreamingresponseparse_nonstreamingparseresult",
+      "label": "NonStreamingParseResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "label": "parseNonStreamingResponseBody()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L53"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingresponseparse_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_logpayloads",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingresponseparse_ts",
+      "target": "lib_logpayloads_normalizepayloadforlog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingresponseparse_ts",
+      "target": "e_github_repos_omniroute_open_sse_handlers_sseparser_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingresponseparse_ts",
+      "target": "handlers_sseparser_extractsseerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingresponseparse_ts",
+      "target": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingresponsebody_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingresponseparse_ts",
+      "target": "chatcore_nonstreamingresponsebody_readnonstreamingresponsebody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingresponseparse_ts",
+      "target": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingsse_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingresponseparse_ts",
+      "target": "chatcore_nonstreamingsse_normalizenonstreamingeventpayload",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingresponseparse_ts",
+      "target": "chatcore_nonstreamingsse_parsenonstreamingssepayload",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingresponseparse_ts",
+      "target": "chatcore_nonstreamingsse_shouldtreatbufferedeventresponseasexpected",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingresponseparse_ts",
+      "target": "chatcore_nonstreamingresponseparse_loggerlike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingresponseparse_ts",
+      "target": "chatcore_nonstreamingresponseparse_nonstreamingparseresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingresponseparse_ts",
+      "target": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "readNonStreamingResponseBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "normalizePayloadForLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "normalizeNonStreamingEventPayload",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "shouldTreatBufferedEventResponseAsExpected",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "debug",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "parseNonStreamingSSEPayload",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "extractSSEErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingresponseparse_parsenonstreamingresponsebody",
+      "callee": "substring",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingResponseParse.ts",
+      "source_location": "L125"
+    }
+  ]
+}

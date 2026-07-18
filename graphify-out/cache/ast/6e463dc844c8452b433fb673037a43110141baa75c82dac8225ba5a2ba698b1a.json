@@ -1,0 +1,282 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_gamification_invites_ts",
+      "label": "invites.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "gamification_invites_generateinvitecode",
+      "label": "generateInviteCode()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "gamification_invites_hashtoken",
+      "label": "hashToken()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "gamification_invites_createinvite",
+      "label": "createInvite()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "gamification_invites_redeeminvite",
+      "label": "redeemInvite()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L51"
+    },
+    {
+      "id": "gamification_invites_listinvites",
+      "label": "listInvites()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L89"
+    },
+    {
+      "id": "gamification_invites_revokeinvite",
+      "label": "revokeInvite()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L123"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_invites_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_invites_ts",
+      "target": "gamification_invites_generateinvitecode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_invites_ts",
+      "target": "gamification_invites_hashtoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_invites_ts",
+      "target": "gamification_invites_createinvite",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_invites_ts",
+      "target": "gamification_invites_redeeminvite",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_invites_ts",
+      "target": "gamification_invites_listinvites",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_invites_ts",
+      "target": "gamification_invites_revokeinvite",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_invites_createinvite",
+      "target": "gamification_invites_generateinvitecode",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_invites_createinvite",
+      "target": "gamification_invites_hashtoken",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_invites_createinvite",
+      "target": "e_github_repos_omniroute_src_lib_db_gamification_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_invites_redeeminvite",
+      "target": "e_github_repos_omniroute_src_lib_db_gamification_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_invites_listinvites",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_invites_revokeinvite",
+      "target": "e_github_repos_omniroute_src_lib_db_gamification_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L124",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "gamification_invites_generateinvitecode",
+      "callee": "randomInt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "gamification_invites_hashtoken",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "gamification_invites_hashtoken",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "gamification_invites_hashtoken",
+      "callee": "createHash",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "gamification_invites_createinvite",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "gamification_invites_createinvite",
+      "callee": "randomBytes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "gamification_invites_createinvite",
+      "callee": "randomUUID",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "gamification_invites_createinvite",
+      "callee": "createInviteToken",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "gamification_invites_redeeminvite",
+      "callee": "getInviteByCode",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "gamification_invites_redeeminvite",
+      "callee": "dbRedeem",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "gamification_invites_listinvites",
+      "callee": "getDbInstance",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "gamification_invites_listinvites",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "gamification_invites_listinvites",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "gamification_invites_listinvites",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L108"
+    },
+    {
+      "caller_nid": "gamification_invites_revokeinvite",
+      "callee": "dbRevoke",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\invites.ts",
+      "source_location": "L125"
+    }
+  ]
+}

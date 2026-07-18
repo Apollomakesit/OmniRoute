@@ -1,0 +1,410 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_copilot_engine_ts",
+      "label": "engine.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "copilot_engine_copilotmessage",
+      "label": "CopilotMessage",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "copilot_engine_copilotrequest",
+      "label": "CopilotRequest",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "copilot_engine_copilotresponse",
+      "label": "CopilotResponse",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "copilot_engine_tool_names",
+      "label": "TOOL_NAMES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "copilot_engine_getknowledgeresponse",
+      "label": "getKnowledgeResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "copilot_engine_intent_patterns",
+      "label": "INTENT_PATTERNS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L132"
+    },
+    {
+      "id": "copilot_engine_classifyintent",
+      "label": "classifyIntent()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L234"
+    },
+    {
+      "id": "copilot_engine_gethelpresponse",
+      "label": "getHelpResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L246"
+    },
+    {
+      "id": "copilot_engine_processcopilotchat",
+      "label": "processCopilotChat()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L279"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_copilot_engine_ts",
+      "target": "e_github_repos_omniroute_src_lib_copilot_systemprompt_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_copilot_engine_ts",
+      "target": "copilot_systemprompt_getcopilotsystemprompt",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_copilot_engine_ts",
+      "target": "e_github_repos_omniroute_src_lib_copilot_tools_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_copilot_engine_ts",
+      "target": "copilot_tools_copilot_tools",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_copilot_engine_ts",
+      "target": "copilot_tools_getcopilottool",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_copilot_engine_ts",
+      "target": "copilot_tools_getcopilottooldescriptions",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_copilot_engine_ts",
+      "target": "copilot_engine_copilotmessage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_copilot_engine_ts",
+      "target": "copilot_engine_copilotrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_copilot_engine_ts",
+      "target": "copilot_engine_copilotresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_copilot_engine_ts",
+      "target": "copilot_engine_tool_names",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_copilot_engine_ts",
+      "target": "copilot_engine_getknowledgeresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_copilot_engine_ts",
+      "target": "copilot_engine_intent_patterns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_copilot_engine_ts",
+      "target": "copilot_engine_classifyintent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L234",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_copilot_engine_ts",
+      "target": "copilot_engine_gethelpresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L246",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_copilot_engine_ts",
+      "target": "copilot_engine_processcopilotchat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L279",
+      "weight": 1.0
+    },
+    {
+      "source": "copilot_engine_processcopilotchat",
+      "target": "copilot_engine_classifyintent",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L291",
+      "weight": 1.0
+    },
+    {
+      "source": "copilot_engine_processcopilotchat",
+      "target": "copilot_engine_getknowledgeresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L295",
+      "weight": 1.0
+    },
+    {
+      "source": "copilot_engine_processcopilotchat",
+      "target": "copilot_engine_gethelpresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L301",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "copilot_engine_getknowledgeresponse",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "copilot_engine_getknowledgeresponse",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "copilot_engine_getknowledgeresponse",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "copilot_engine_getknowledgeresponse",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "copilot_engine_getknowledgeresponse",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "copilot_engine_getknowledgeresponse",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "copilot_engine_getknowledgeresponse",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "copilot_engine_getknowledgeresponse",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "copilot_engine_getknowledgeresponse",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "copilot_engine_classifyintent",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L236"
+    },
+    {
+      "caller_nid": "copilot_engine_classifyintent",
+      "callee": "extractArgs",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L238"
+    },
+    {
+      "caller_nid": "copilot_engine_gethelpresponse",
+      "callee": "getCopilotToolDescriptions",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L274"
+    },
+    {
+      "caller_nid": "copilot_engine_processcopilotchat",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L285"
+    },
+    {
+      "caller_nid": "copilot_engine_processcopilotchat",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L311"
+    },
+    {
+      "caller_nid": "copilot_engine_processcopilotchat",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L311"
+    },
+    {
+      "caller_nid": "copilot_engine_processcopilotchat",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L326"
+    },
+    {
+      "caller_nid": "copilot_engine_processcopilotchat",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L330"
+    },
+    {
+      "caller_nid": "copilot_engine_processcopilotchat",
+      "callee": "getCopilotTool",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L333"
+    },
+    {
+      "caller_nid": "copilot_engine_processcopilotchat",
+      "callee": "handler",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L336"
+    },
+    {
+      "caller_nid": "copilot_engine_processcopilotchat",
+      "callee": "getCopilotTool",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L350"
+    },
+    {
+      "caller_nid": "copilot_engine_processcopilotchat",
+      "callee": "handler",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L353"
+    },
+    {
+      "caller_nid": "copilot_engine_processcopilotchat",
+      "callee": "getCopilotTool",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L361"
+    },
+    {
+      "caller_nid": "copilot_engine_processcopilotchat",
+      "callee": "handler",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\copilot\\engine.ts",
+      "source_location": "L367"
+    }
+  ]
+}

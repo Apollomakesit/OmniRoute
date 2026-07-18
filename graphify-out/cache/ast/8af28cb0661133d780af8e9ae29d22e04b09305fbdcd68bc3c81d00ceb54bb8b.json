@@ -1,0 +1,320 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_comfyui_ts",
+      "label": "comfyUI.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "providers_comfyui_handlecomfyuiimagegeneration",
+      "label": "handleComfyUIImageGeneration()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_comfyui_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_comfyui_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_usagedb",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_comfyui_ts",
+      "target": "lib_usagedb_savecalllog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_comfyui_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_comfyui_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_comfyui_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_comfyuiclient_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_comfyui_ts",
+      "target": "utils_comfyuiclient_submitcomfyworkflow",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_comfyui_ts",
+      "target": "utils_comfyuiclient_pollcomfyresult",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_comfyui_ts",
+      "target": "utils_comfyuiclient_fetchcomfyoutput",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_comfyui_ts",
+      "target": "utils_comfyuiclient_extractcomfyoutputfiles",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_providers_comfyui_ts",
+      "target": "providers_comfyui_handlecomfyuiimagegeneration",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "substring",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "randomUUID",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "submitComfyWorkflow",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "pollComfyResult",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "extractComfyOutputFiles",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "fetchComfyOutput",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "saveCallLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "saveCallLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "providers_comfyui_handlecomfyuiimagegeneration",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\imageGeneration\\providers\\comfyUI.ts",
+      "source_location": "L112"
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_check_check_test_runner_api_mjs",
+      "label": "check-test-runner-api.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "check_check_test_runner_api_vitest_only_dirs",
+      "label": "VITEST_ONLY_DIRS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L6"
+    },
+    {
+      "id": "check_check_test_runner_api_walk",
+      "label": "walk()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L12"
+    },
+    {
+      "id": "check_check_test_runner_api_isvitestonly",
+      "label": "isVitestOnly()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L28"
+    },
+    {
+      "id": "check_check_test_runner_api_findrunnermismatches",
+      "label": "findRunnerMismatches()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L35"
+    },
+    {
+      "id": "check_check_test_runner_api_root",
+      "label": "root",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L51"
+    },
+    {
+      "id": "check_check_test_runner_api_bad",
+      "label": "bad",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L52"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_test_runner_api_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_test_runner_api_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_test_runner_api_mjs",
+      "target": "check_check_test_runner_api_vitest_only_dirs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_test_runner_api_mjs",
+      "target": "check_check_test_runner_api_walk",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_test_runner_api_mjs",
+      "target": "check_check_test_runner_api_isvitestonly",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_test_runner_api_mjs",
+      "target": "check_check_test_runner_api_findrunnermismatches",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_test_runner_api_mjs",
+      "target": "check_check_test_runner_api_root",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_test_runner_api_mjs",
+      "target": "check_check_test_runner_api_bad",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "check_check_test_runner_api_findrunnermismatches",
+      "target": "check_check_test_runner_api_isvitestonly",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L39",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "check_check_test_runner_api_walk",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "check_check_test_runner_api_walk",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "check_check_test_runner_api_walk",
+      "callee": "readdirSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "check_check_test_runner_api_walk",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "check_check_test_runner_api_walk",
+      "callee": "statSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "check_check_test_runner_api_walk",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "check_check_test_runner_api_walk",
+      "callee": "isDirectory",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "check_check_test_runner_api_walk",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "check_check_test_runner_api_walk",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "check_check_test_runner_api_isvitestonly",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "check_check_test_runner_api_isvitestonly",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "check_check_test_runner_api_findrunnermismatches",
+      "callee": "flatMap",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "check_check_test_runner_api_findrunnermismatches",
+      "callee": "readFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "check_check_test_runner_api_findrunnermismatches",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "check_check_test_runner_api_findrunnermismatches",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "check_check_test_runner_api_findrunnermismatches",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "check_check_test_runner_api_findrunnermismatches",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-test-runner-api.mjs",
+      "source_location": "L44"
+    }
+  ]
+}

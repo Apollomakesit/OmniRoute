@@ -65,6 +65,13 @@ export const CLI_TOOLS: Record<string, CliCatalogEntry> = {
         envKey: "ANTHROPIC_DEFAULT_HAIKU_MODEL",
         defaultValue: _cc.haiku ? `cc/${_cc.haiku}` : "cc/claude-haiku-4-5-20251001",
       },
+      {
+        id: "fable",
+        name: "Claude Fable 5",
+        alias: "opusplan",
+        envKey: "ANTHROPIC_DEFAULT_OPUS_PLAN_MODEL",
+        defaultValue: "cc/claude-fable-5",
+      },
     ],
   },
   codex: {

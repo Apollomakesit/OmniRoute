@@ -1,0 +1,135 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_keygroupauth_ts",
+      "label": "keyGroupAuth.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\keyGroupAuth.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_keygroupauth_keygroupauthresult",
+      "label": "KeyGroupAuthResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\keyGroupAuth.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "services_keygroupauth_authorizekeymodelaccess",
+      "label": "authorizeKeyModelAccess()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\keyGroupAuth.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "services_keygroupauth_getkeygroupsummary",
+      "label": "getKeyGroupSummary()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\keyGroupAuth.ts",
+      "source_location": "L75"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_keygroupauth_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_localdb",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\keyGroupAuth.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_keygroupauth_ts",
+      "target": "lib_localdb_checkkeymodelaccess",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\keyGroupAuth.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_keygroupauth_ts",
+      "target": "lib_localdb_getkeygroupsforapikey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\keyGroupAuth.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_keygroupauth_ts",
+      "target": "services_keygroupauth_keygroupauthresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\keyGroupAuth.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_keygroupauth_ts",
+      "target": "services_keygroupauth_authorizekeymodelaccess",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\keyGroupAuth.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_keygroupauth_ts",
+      "target": "services_keygroupauth_getkeygroupsummary",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\keyGroupAuth.ts",
+      "source_location": "L75",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_keygroupauth_authorizekeymodelaccess",
+      "callee": "getKeyGroupsForApiKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\keyGroupAuth.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "services_keygroupauth_authorizekeymodelaccess",
+      "callee": "checkKeyModelAccess",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\keyGroupAuth.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "services_keygroupauth_authorizekeymodelaccess",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\keyGroupAuth.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "services_keygroupauth_authorizekeymodelaccess",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\keyGroupAuth.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "services_keygroupauth_getkeygroupsummary",
+      "callee": "getKeyGroupsForApiKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\keyGroupAuth.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "services_keygroupauth_getkeygroupsummary",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\keyGroupAuth.ts",
+      "source_location": "L81"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_telemetryhelpers_ts",
+      "label": "telemetryHelpers.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_telemetryhelpers_resetlivewsforwardingstate",
+      "label": "__resetLiveWsForwardingState()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "chatcore_telemetryhelpers_forwarddashboardeventtolivews",
+      "label": "forwardDashboardEventToLiveWs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "chatcore_telemetryhelpers_maybesyncclaudeextrausagestate",
+      "label": "maybeSyncClaudeExtraUsageState()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L57"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_telemetryhelpers_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_usage_providerlimits",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_telemetryhelpers_ts",
+      "target": "usage_providerlimits_fetchliveproviderlimits",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_telemetryhelpers_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_providers_claudeextrausage",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_telemetryhelpers_ts",
+      "target": "providers_claudeextrausage_isclaudeextrausageblockenabled",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_telemetryhelpers_ts",
+      "target": "chatcore_telemetryhelpers_resetlivewsforwardingstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_telemetryhelpers_ts",
+      "target": "chatcore_telemetryhelpers_forwarddashboardeventtolivews",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_telemetryhelpers_ts",
+      "target": "chatcore_telemetryhelpers_maybesyncclaudeextrausagestate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_telemetryhelpers_forwarddashboardeventtolivews",
+      "callee": "now",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "chatcore_telemetryhelpers_forwarddashboardeventtolivews",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "chatcore_telemetryhelpers_forwarddashboardeventtolivews",
+      "callee": "fetchImpl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "chatcore_telemetryhelpers_forwarddashboardeventtolivews",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "chatcore_telemetryhelpers_forwarddashboardeventtolivews",
+      "callee": "now",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "chatcore_telemetryhelpers_forwarddashboardeventtolivews",
+      "callee": "now",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "chatcore_telemetryhelpers_forwarddashboardeventtolivews",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "chatcore_telemetryhelpers_maybesyncclaudeextrausagestate",
+      "callee": "isClaudeExtraUsageBlockEnabled",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "chatcore_telemetryhelpers_maybesyncclaudeextrausagestate",
+      "callee": "fetchLiveProviderLimits",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "chatcore_telemetryhelpers_maybesyncclaudeextrausagestate",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "chatcore_telemetryhelpers_maybesyncclaudeextrausagestate",
+      "callee": "debug",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\telemetryHelpers.ts",
+      "source_location": "L76"
+    }
+  ]
+}

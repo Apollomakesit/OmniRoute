@@ -1,0 +1,282 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_services_healthcheck_ts",
+      "label": "healthCheck.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_healthcheck_onhealthchange",
+      "label": "OnHealthChange",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "services_healthcheck_healthchecker",
+      "label": "HealthChecker",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "services_healthcheck_healthchecker_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "services_healthcheck_healthchecker_start",
+      "label": ".start()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "services_healthcheck_healthchecker_stop",
+      "label": ".stop()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "services_healthcheck_healthchecker_gethealth",
+      "label": ".getHealth()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "services_healthcheck_healthchecker_poll",
+      "label": ".poll()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L45"
+    },
+    {
+      "id": "services_healthcheck_healthchecker_recordfailure",
+      "label": ".recordFailure()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L67"
+    },
+    {
+      "id": "services_healthcheck_healthchecker_sethealth",
+      "label": ".setHealth()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L74"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_healthcheck_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_healthcheck_ts",
+      "target": "services_types_healthstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_healthcheck_ts",
+      "target": "services_healthcheck_onhealthchange",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_healthcheck_ts",
+      "target": "services_healthcheck_healthchecker",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "services_healthcheck_healthchecker",
+      "target": "services_healthcheck_healthchecker_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "services_healthcheck_healthchecker",
+      "target": "services_healthcheck_healthchecker_start",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "services_healthcheck_healthchecker",
+      "target": "services_healthcheck_healthchecker_stop",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "services_healthcheck_healthchecker",
+      "target": "services_healthcheck_healthchecker_gethealth",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "services_healthcheck_healthchecker",
+      "target": "services_healthcheck_healthchecker_poll",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "services_healthcheck_healthchecker",
+      "target": "services_healthcheck_healthchecker_recordfailure",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "services_healthcheck_healthchecker",
+      "target": "services_healthcheck_healthchecker_sethealth",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "services_healthcheck_healthchecker_stop",
+      "target": "services_healthcheck_healthchecker_sethealth",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "services_healthcheck_healthchecker_poll",
+      "target": "services_healthcheck_healthchecker_sethealth",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "services_healthcheck_healthchecker_poll",
+      "target": "services_healthcheck_healthchecker_recordfailure",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "services_healthcheck_healthchecker_recordfailure",
+      "target": "services_healthcheck_healthchecker_sethealth",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L70",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_healthcheck_healthchecker_start",
+      "callee": "setInterval",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "services_healthcheck_healthchecker_start",
+      "callee": "unref",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "services_healthcheck_healthchecker_stop",
+      "callee": "clearInterval",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "services_healthcheck_healthchecker_poll",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "services_healthcheck_healthchecker_poll",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "services_healthcheck_healthchecker_poll",
+      "callee": "healthUrl",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "services_healthcheck_healthchecker_poll",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "services_healthcheck_healthchecker_poll",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "services_healthcheck_healthchecker_sethealth",
+      "callee": "onChange",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\healthCheck.ts",
+      "source_location": "L77"
+    }
+  ]
+}

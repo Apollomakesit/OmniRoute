@@ -1,0 +1,52 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_electron_lib_resolveserverentry_js",
+      "label": "resolveServerEntry.js",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\lib\\resolveServerEntry.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_resolveserverentry_resolveserverentry",
+      "label": "resolveServerEntry()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\lib\\resolveServerEntry.js",
+      "source_location": "L20"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_electron_lib_resolveserverentry_js",
+      "target": "lib_resolveserverentry_resolveserverentry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\lib\\resolveServerEntry.js",
+      "source_location": "L20",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_resolveserverentry_resolveserverentry",
+      "callee": "require",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\lib\\resolveServerEntry.js",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "lib_resolveserverentry_resolveserverentry",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\lib\\resolveServerEntry.js",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "lib_resolveserverentry_resolveserverentry",
+      "callee": "existsSyncFn",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\lib\\resolveServerEntry.js",
+      "source_location": "L23"
+    }
+  ]
+}

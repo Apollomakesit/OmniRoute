@@ -1,0 +1,225 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_server_authz_accesstokenauth_ts",
+      "label": "accessTokenAuth.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "authz_accesstokenauth_accesstokenverdict",
+      "label": "AccessTokenVerdict",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "authz_accesstokenauth_extractbearer",
+      "label": "extractBearer()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "authz_accesstokenauth_safepathname",
+      "label": "safePathname()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "authz_accesstokenauth_evaluateaccesstokenauth",
+      "label": "evaluateAccessTokenAuth()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L47"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accesstokenauth_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accesstokenauth_ts",
+      "target": "db_accesstokens_verifyaccesstoken",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accesstokenauth_ts",
+      "target": "e_github_repos_omniroute_src_lib_accesstokens_scopes_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accesstokenauth_ts",
+      "target": "accesstokens_scopes_scopesatisfies",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accesstokenauth_ts",
+      "target": "accesstokens_scopes_accessscope",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accesstokenauth_ts",
+      "target": "e_github_repos_omniroute_src_server_authz_accessscopes_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accesstokenauth_ts",
+      "target": "authz_accessscopes_inferrequiredscope",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accesstokenauth_ts",
+      "target": "authz_accesstokenauth_accesstokenverdict",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accesstokenauth_ts",
+      "target": "authz_accesstokenauth_extractbearer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accesstokenauth_ts",
+      "target": "authz_accesstokenauth_safepathname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accesstokenauth_ts",
+      "target": "authz_accesstokenauth_evaluateaccesstokenauth",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_accesstokenauth_evaluateaccesstokenauth",
+      "target": "authz_accesstokenauth_extractbearer",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_accesstokenauth_evaluateaccesstokenauth",
+      "target": "authz_accesstokenauth_safepathname",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L61",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "authz_accesstokenauth_extractbearer",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "authz_accesstokenauth_extractbearer",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "authz_accesstokenauth_extractbearer",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "authz_accesstokenauth_extractbearer",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "authz_accesstokenauth_evaluateaccesstokenauth",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "authz_accesstokenauth_evaluateaccesstokenauth",
+      "callee": "verifyAccessToken",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "authz_accesstokenauth_evaluateaccesstokenauth",
+      "callee": "inferRequiredScope",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "authz_accesstokenauth_evaluateaccesstokenauth",
+      "callee": "scopeSatisfies",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessTokenAuth.ts",
+      "source_location": "L62"
+    }
+  ]
+}

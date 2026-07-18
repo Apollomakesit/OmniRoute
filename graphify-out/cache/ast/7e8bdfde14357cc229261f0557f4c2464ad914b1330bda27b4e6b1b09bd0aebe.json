@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_constants_pricing_ts",
+      "label": "pricing.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\pricing.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "constants_pricing_providerpricingtable",
+      "label": "ProviderPricingTable",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\pricing.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "constants_pricing_getpricingformodel",
+      "label": "getPricingForModel()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\pricing.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "constants_pricing_getdefaultpricing",
+      "label": "getDefaultPricing()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\pricing.ts",
+      "source_location": "L36"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_pricing_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_pricing_default_pricing_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\pricing.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_pricing_ts",
+      "target": "pricing_default_pricing_default_pricing",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\pricing.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_pricing_ts",
+      "target": "constants_pricing_providerpricingtable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\pricing.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_pricing_ts",
+      "target": "constants_pricing_getpricingformodel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\pricing.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_pricing_ts",
+      "target": "constants_pricing_getdefaultpricing",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\pricing.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

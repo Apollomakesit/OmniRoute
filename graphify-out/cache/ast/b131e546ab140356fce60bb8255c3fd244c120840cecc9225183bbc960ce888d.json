@@ -1,0 +1,395 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_gamification_events_ts",
+      "label": "events.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "gamification_events_log",
+      "label": "log",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "gamification_events_emitgamificationevent",
+      "label": "emitGamificationEvent()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "gamification_events_getxpforaction",
+      "label": "getXpForAction()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L100"
+    },
+    {
+      "id": "gamification_events_checkandunlockbadge",
+      "label": "checkAndUnlockBadge()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L117"
+    },
+    {
+      "id": "gamification_events_checkactioncountbadges",
+      "label": "checkActionCountBadges()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L150"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_events_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_logger_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_events_ts",
+      "target": "utils_logger_logger",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_events_ts",
+      "target": "gamification_events_log",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_events_ts",
+      "target": "gamification_events_emitgamificationevent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_events_ts",
+      "target": "gamification_events_getxpforaction",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_events_ts",
+      "target": "gamification_events_checkandunlockbadge",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_events_ts",
+      "target": "gamification_events_checkactioncountbadges",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L150",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_events_emitgamificationevent",
+      "target": "gamification_events_getxpforaction",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_events_emitgamificationevent",
+      "target": "e_github_repos_omniroute_src_lib_db_gamification_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_events_emitgamificationevent",
+      "target": "e_github_repos_omniroute_src_lib_gamification_xp_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_events_emitgamificationevent",
+      "target": "e_github_repos_omniroute_src_lib_gamification_streaks_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_events_emitgamificationevent",
+      "target": "gamification_events_checkandunlockbadge",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_events_emitgamificationevent",
+      "target": "e_github_repos_omniroute_src_lib_gamification_leaderboard_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_events_emitgamificationevent",
+      "target": "gamification_events_checkactioncountbadges",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_events_checkandunlockbadge",
+      "target": "e_github_repos_omniroute_src_lib_db_gamification_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_events_checkandunlockbadge",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L127",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_events_checkandunlockbadge",
+      "target": "e_github_repos_omniroute_src_lib_gamification_notifications_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L135",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_events_checkactioncountbadges",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L151",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_events_checkactioncountbadges",
+      "target": "gamification_events_checkandunlockbadge",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L184",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "gamification_events_emitgamificationevent",
+      "callee": "addXp",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "gamification_events_emitgamificationevent",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "gamification_events_emitgamificationevent",
+      "callee": "getXp",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "gamification_events_emitgamificationevent",
+      "callee": "calculateLevel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "gamification_events_emitgamificationevent",
+      "callee": "updateLevel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "gamification_events_emitgamificationevent",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "gamification_events_emitgamificationevent",
+      "callee": "updateStreak",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "gamification_events_emitgamificationevent",
+      "callee": "updateScore",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "gamification_events_emitgamificationevent",
+      "callee": "updateScore",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "gamification_events_emitgamificationevent",
+      "callee": "updateScore",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "gamification_events_emitgamificationevent",
+      "callee": "updateScore",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "gamification_events_emitgamificationevent",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "gamification_events_emitgamificationevent",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "gamification_events_checkandunlockbadge",
+      "callee": "hasBadge",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "gamification_events_checkandunlockbadge",
+      "callee": "unlockBadge",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "gamification_events_checkandunlockbadge",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "gamification_events_checkandunlockbadge",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "gamification_events_checkandunlockbadge",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "gamification_events_checkandunlockbadge",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "gamification_events_checkandunlockbadge",
+      "callee": "recordBadgeUnlock",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L136"
+    },
+    {
+      "caller_nid": "gamification_events_checkandunlockbadge",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L142"
+    },
+    {
+      "caller_nid": "gamification_events_checkactioncountbadges",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L152"
+    },
+    {
+      "caller_nid": "gamification_events_checkactioncountbadges",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "gamification_events_checkactioncountbadges",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\events.ts",
+      "source_location": "L155"
+    }
+  ]
+}

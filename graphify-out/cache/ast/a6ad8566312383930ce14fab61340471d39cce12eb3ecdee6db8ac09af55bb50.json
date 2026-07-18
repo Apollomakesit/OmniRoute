@@ -1,0 +1,215 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_local_redis_stop_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "stop_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_stop_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_stop_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_security_localendpoints_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_stop_route_ts",
+      "target": "security_localendpoints_islocalrequestallowed",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_stop_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_stop_route_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_stop_route_ts",
+      "target": "e_github_repos_omniroute_src_app_api_local_redis_redisruntime_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_stop_route_ts",
+      "target": "redis_redisruntime_redis_container_name",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_stop_route_ts",
+      "target": "redis_redisruntime_detectrediscontainerruntime",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_stop_route_ts",
+      "target": "redis_redisruntime_redisruntimeunavailableresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_stop_route_ts",
+      "target": "redis_redisruntime_runredisruntimecommand",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_local_redis_stop_route_ts",
+      "target": "stop_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "stop_route_post",
+      "callee": "isLocalRequestAllowed",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "stop_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "stop_route_post",
+      "callee": "detectRedisContainerRuntime",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "stop_route_post",
+      "callee": "redisRuntimeUnavailableResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "stop_route_post",
+      "callee": "runRedisRuntimeCommand",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "stop_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "stop_route_post",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "stop_route_post",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "stop_route_post",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "stop_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "stop_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "stop_route_post",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\local\\redis\\stop\\route.ts",
+      "source_location": "L45"
+    }
+  ]
+}

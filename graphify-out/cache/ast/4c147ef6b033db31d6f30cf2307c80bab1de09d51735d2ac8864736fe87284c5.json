@@ -1,0 +1,278 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_models_aliases_ts",
+      "label": "aliases.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "models_aliases_getmodelaliases",
+      "label": "getModelAliases()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "models_aliases_setmodelalias",
+      "label": "setModelAlias()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "models_aliases_deletemodelalias",
+      "label": "deleteModelAlias()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "models_aliases_deletemodelaliasesforprovider",
+      "label": "deleteModelAliasesForProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L51"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_aliases_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_aliases_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_aliases_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_backup_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_aliases_ts",
+      "target": "db_backup_backupdbfile",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_aliases_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_models_shared_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_aliases_ts",
+      "target": "models_shared_getkeyvalue",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_aliases_ts",
+      "target": "models_aliases_getmodelaliases",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_aliases_ts",
+      "target": "models_aliases_setmodelalias",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_aliases_ts",
+      "target": "models_aliases_deletemodelalias",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_aliases_ts",
+      "target": "models_aliases_deletemodelaliasesforprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "models_aliases_deletemodelaliasesforprovider",
+      "target": "models_aliases_getmodelaliases",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "models_aliases_deletemodelaliasesforprovider",
+      "target": "models_aliases_deletemodelalias",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "models_aliases_getmodelaliases",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "models_aliases_getmodelaliases",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "models_aliases_getmodelaliases",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "models_aliases_getmodelaliases",
+      "callee": "getKeyValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "models_aliases_getmodelaliases",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "models_aliases_setmodelalias",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "models_aliases_setmodelalias",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "models_aliases_setmodelalias",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "models_aliases_setmodelalias",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "models_aliases_setmodelalias",
+      "callee": "backupDbFile",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "models_aliases_deletemodelalias",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "models_aliases_deletemodelalias",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "models_aliases_deletemodelalias",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "models_aliases_deletemodelalias",
+      "callee": "backupDbFile",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "models_aliases_deletemodelaliasesforprovider",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "models_aliases_deletemodelaliasesforprovider",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "models_aliases_deletemodelaliasesforprovider",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\aliases.ts",
+      "source_location": "L58"
+    }
+  ]
+}

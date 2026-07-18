@@ -1,0 +1,187 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_agentbridgemappings_ts",
+      "label": "agentBridgeMappings.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_agentbridgemappings_getmappingsforagent",
+      "label": "getMappingsForAgent()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "db_agentbridgemappings_setmappings",
+      "label": "setMappings()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "db_agentbridgemappings_deletemapping",
+      "label": "deleteMapping()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L42"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_agentbridgemappings_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_agentbridgemappings_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_agentbridgemappings_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_rowtypes_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_agentbridgemappings_ts",
+      "target": "db_rowtypes_agentbridgemappingrow",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_agentbridgemappings_ts",
+      "target": "db_agentbridgemappings_getmappingsforagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_agentbridgemappings_ts",
+      "target": "db_agentbridgemappings_setmappings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_agentbridgemappings_ts",
+      "target": "db_agentbridgemappings_deletemapping",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_agentbridgemappings_getmappingsforagent",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "db_agentbridgemappings_getmappingsforagent",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "db_agentbridgemappings_getmappingsforagent",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "db_agentbridgemappings_setmappings",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "db_agentbridgemappings_setmappings",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "db_agentbridgemappings_setmappings",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "db_agentbridgemappings_setmappings",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "db_agentbridgemappings_setmappings",
+      "callee": "transaction",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "db_agentbridgemappings_setmappings",
+      "callee": "runTransaction",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "db_agentbridgemappings_deletemapping",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "db_agentbridgemappings_deletemapping",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "db_agentbridgemappings_deletemapping",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\agentBridgeMappings.ts",
+      "source_location": "L44"
+    }
+  ]
+}

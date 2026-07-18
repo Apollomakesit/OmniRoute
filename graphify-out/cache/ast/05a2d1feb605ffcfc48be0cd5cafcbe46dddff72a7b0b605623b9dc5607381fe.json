@@ -1,0 +1,423 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_cache_mjs",
+      "label": "cache.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_cache_registercache",
+      "label": "registerCache()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L4"
+    },
+    {
+      "id": "commands_cache_runcachestatuscommand",
+      "label": "runCacheStatusCommand()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L29"
+    },
+    {
+      "id": "commands_cache_runcacheclearcommand",
+      "label": "runCacheClearCommand()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L65"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_cache_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_api_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_cache_mjs",
+      "target": "cli_api_apifetch",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_cache_mjs",
+      "target": "cli_api_isserverup",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_cache_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_i18n_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_cache_mjs",
+      "target": "cli_i18n_t",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_cache_mjs",
+      "target": "commands_cache_registercache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_cache_mjs",
+      "target": "commands_cache_runcachestatuscommand",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_cache_mjs",
+      "target": "commands_cache_runcacheclearcommand",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_cache_runcacheclearcommand",
+      "target": "node_readline",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L73",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_cache_registercache",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L5"
+    },
+    {
+      "caller_nid": "commands_cache_registercache",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L5"
+    },
+    {
+      "caller_nid": "commands_cache_registercache",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L5"
+    },
+    {
+      "caller_nid": "commands_cache_registercache",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "commands_cache_registercache",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "commands_cache_registercache",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "commands_cache_registercache",
+      "callee": "alias",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "commands_cache_registercache",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "commands_cache_registercache",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "commands_cache_registercache",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "commands_cache_registercache",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "commands_cache_registercache",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "commands_cache_runcachestatuscommand",
+      "callee": "isServerUp",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "commands_cache_runcachestatuscommand",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "commands_cache_runcachestatuscommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "commands_cache_runcachestatuscommand",
+      "callee": "apiFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "commands_cache_runcachestatuscommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "commands_cache_runcachestatuscommand",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "commands_cache_runcachestatuscommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "commands_cache_runcachestatuscommand",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "commands_cache_runcachestatuscommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "commands_cache_runcachestatuscommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "commands_cache_runcachestatuscommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "commands_cache_runcachestatuscommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "commands_cache_runcachestatuscommand",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "commands_cache_runcachestatuscommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "commands_cache_runcachestatuscommand",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "commands_cache_runcacheclearcommand",
+      "callee": "isServerUp",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "commands_cache_runcacheclearcommand",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "commands_cache_runcacheclearcommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "commands_cache_runcacheclearcommand",
+      "callee": "createInterface",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "commands_cache_runcacheclearcommand",
+      "callee": "close",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "commands_cache_runcacheclearcommand",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "commands_cache_runcacheclearcommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "commands_cache_runcacheclearcommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "commands_cache_runcacheclearcommand",
+      "callee": "apiFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "commands_cache_runcacheclearcommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "commands_cache_runcacheclearcommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "commands_cache_runcacheclearcommand",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "commands_cache_runcacheclearcommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "commands_cache_runcacheclearcommand",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "commands_cache_runcacheclearcommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "commands_cache_runcacheclearcommand",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\cache.mjs",
+      "source_location": "L99"
+    }
+  ]
+}

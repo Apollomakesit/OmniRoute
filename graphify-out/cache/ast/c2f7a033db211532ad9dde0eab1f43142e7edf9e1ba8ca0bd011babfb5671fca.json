@@ -1,0 +1,327 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_middleware_clitokenauth_ts",
+      "label": "cliTokenAuth.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "middleware_clitokenauth_requestwithpeer",
+      "label": "RequestWithPeer",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "middleware_clitokenauth_isloopback",
+      "label": "isLoopback()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "middleware_clitokenauth_readheader",
+      "label": "readHeader()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "middleware_clitokenauth_firstheaderip",
+      "label": "firstHeaderIp()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "middleware_clitokenauth_requestpeeraddress",
+      "label": "requestPeerAddress()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "middleware_clitokenauth_islocalclirequest",
+      "label": "isLocalCliRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L46"
+    },
+    {
+      "id": "middleware_clitokenauth_isclitokenauthvalid",
+      "label": "isCliTokenAuthValid()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L74"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_middleware_clitokenauth_ts",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_middleware_clitokenauth_ts",
+      "target": "headers",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_middleware_clitokenauth_ts",
+      "target": "e_github_repos_omniroute_src_lib_machinetoken_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_middleware_clitokenauth_ts",
+      "target": "lib_machinetoken_getlegacyclitokensync",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_middleware_clitokenauth_ts",
+      "target": "lib_machinetoken_getmachinetokensync",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_middleware_clitokenauth_ts",
+      "target": "e_github_repos_omniroute_src_server_authz_headers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_middleware_clitokenauth_ts",
+      "target": "authz_headers_authz_header_peer_locality",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_middleware_clitokenauth_ts",
+      "target": "middleware_clitokenauth_requestwithpeer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_middleware_clitokenauth_ts",
+      "target": "middleware_clitokenauth_isloopback",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_middleware_clitokenauth_ts",
+      "target": "middleware_clitokenauth_readheader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_middleware_clitokenauth_ts",
+      "target": "middleware_clitokenauth_firstheaderip",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_middleware_clitokenauth_ts",
+      "target": "middleware_clitokenauth_requestpeeraddress",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_middleware_clitokenauth_ts",
+      "target": "middleware_clitokenauth_islocalclirequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_middleware_clitokenauth_ts",
+      "target": "middleware_clitokenauth_isclitokenauthvalid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "middleware_clitokenauth_islocalclirequest",
+      "target": "middleware_clitokenauth_requestpeeraddress",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "middleware_clitokenauth_islocalclirequest",
+      "target": "middleware_clitokenauth_isloopback",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "middleware_clitokenauth_islocalclirequest",
+      "target": "middleware_clitokenauth_firstheaderip",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "middleware_clitokenauth_islocalclirequest",
+      "target": "middleware_clitokenauth_readheader",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "middleware_clitokenauth_isclitokenauthvalid",
+      "target": "middleware_clitokenauth_readheader",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "middleware_clitokenauth_isclitokenauthvalid",
+      "target": "middleware_clitokenauth_islocalclirequest",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L80",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "middleware_clitokenauth_isloopback",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "middleware_clitokenauth_readheader",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "middleware_clitokenauth_readheader",
+      "callee": "headers",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "middleware_clitokenauth_readheader",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "middleware_clitokenauth_firstheaderip",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "middleware_clitokenauth_firstheaderip",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "middleware_clitokenauth_isclitokenauthvalid",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "middleware_clitokenauth_isclitokenauthvalid",
+      "callee": "getMachineTokenSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "middleware_clitokenauth_isclitokenauthvalid",
+      "callee": "getLegacyCliTokenSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "middleware_clitokenauth_isclitokenauthvalid",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\middleware\\cliTokenAuth.ts",
+      "source_location": "L83"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_memory_engine_status_test_ts",
+      "label": "memory-engine-status.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_memory_engine_status_test_test_data_dir",
+      "label": "TEST_DATA_DIR",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "unit_memory_engine_status_test_cleanup",
+      "label": "cleanup()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "unit_memory_engine_status_test_result",
+      "label": "result",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L56"
+    },
+    {
+      "id": "unit_memory_engine_status_test_ptwords",
+      "label": "ptWords",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L145"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_engine_status_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_engine_status_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_engine_status_test_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_engine_status_test_ts",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_engine_status_test_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_engine_status_test_ts",
+      "target": "unit_memory_engine_status_test_test_data_dir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_engine_status_test_ts",
+      "target": "unit_memory_engine_status_test_cleanup",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_engine_status_test_ts",
+      "target": "unit_memory_engine_status_test_result",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_engine_status_test_ts",
+      "target": "unit_memory_engine_status_test_ptwords",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L145",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_memory_engine_status_test_cleanup",
+      "callee": "resetDbInstance",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "unit_memory_engine_status_test_cleanup",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "unit_memory_engine_status_test_cleanup",
+      "callee": "rmSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "unit_memory_engine_status_test_cleanup",
+      "callee": "mkdirSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-engine-status.test.ts",
+      "source_location": "L38"
+    }
+  ]
+}

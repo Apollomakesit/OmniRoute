@@ -1,0 +1,134 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_antigravity_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\antigravity\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "antigravity_route_ensureinitialized",
+      "label": "ensureInitialized()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\antigravity\\route.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "antigravity_route_options",
+      "label": "OPTIONS()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\antigravity\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "antigravity_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\antigravity\\route.ts",
+      "source_location": "L44"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_antigravity_route_ts",
+      "target": "e_github_repos_omniroute_src_sse_handlers_chat_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\antigravity\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_antigravity_route_ts",
+      "target": "handlers_chat_handlechat",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\antigravity\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_antigravity_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_index_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\antigravity\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_antigravity_route_ts",
+      "target": "translator_index_inittranslators",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\antigravity\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_antigravity_route_ts",
+      "target": "antigravity_route_ensureinitialized",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\antigravity\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_antigravity_route_ts",
+      "target": "antigravity_route_options",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\antigravity\\route.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_antigravity_route_ts",
+      "target": "antigravity_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\antigravity\\route.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "antigravity_route_post",
+      "target": "antigravity_route_ensureinitialized",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\antigravity\\route.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "antigravity_route_ensureinitialized",
+      "callee": "initTranslators",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\antigravity\\route.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "antigravity_route_ensureinitialized",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\antigravity\\route.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "antigravity_route_post",
+      "callee": "handleChat",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\antigravity\\route.ts",
+      "source_location": "L46"
+    }
+  ]
+}

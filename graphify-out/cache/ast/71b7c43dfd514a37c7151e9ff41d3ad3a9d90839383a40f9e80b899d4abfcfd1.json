@@ -1,0 +1,242 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_combos_metrics_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "metrics_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "metrics_route_delete",
+      "label": "DELETE()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L36"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_combos_metrics_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_combos_metrics_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_combometrics_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_combos_metrics_route_ts",
+      "target": "services_combometrics_getallcombometrics",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_combos_metrics_route_ts",
+      "target": "services_combometrics_getcombometrics",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_combos_metrics_route_ts",
+      "target": "services_combometrics_resetcombometrics",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_combos_metrics_route_ts",
+      "target": "services_combometrics_resetallcombometrics",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_combos_metrics_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_requiremanagementauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_combos_metrics_route_ts",
+      "target": "api_requiremanagementauth_requiremanagementauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_combos_metrics_route_ts",
+      "target": "metrics_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_combos_metrics_route_ts",
+      "target": "metrics_route_delete",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "metrics_route_delete",
+      "target": "metrics_route_get",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "metrics_route_get",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "metrics_route_get",
+      "callee": "getComboMetrics",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "metrics_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "metrics_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "metrics_route_get",
+      "callee": "getAllComboMetrics",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "metrics_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "metrics_route_get",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "metrics_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "metrics_route_delete",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "metrics_route_delete",
+      "callee": "resetComboMetrics",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "metrics_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "metrics_route_delete",
+      "callee": "resetAllComboMetrics",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "metrics_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "metrics_route_delete",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "metrics_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\combos\\metrics\\route.ts",
+      "source_location": "L53"
+    }
+  ]
+}

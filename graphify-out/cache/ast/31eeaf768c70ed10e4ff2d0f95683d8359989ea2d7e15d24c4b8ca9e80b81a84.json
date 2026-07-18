@@ -1,0 +1,529 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_openapi_mjs",
+      "label": "openapi.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_openapi_truncate",
+      "label": "truncate()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L6"
+    },
+    {
+      "id": "commands_openapi_toyaml",
+      "label": "toYaml()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L12"
+    },
+    {
+      "id": "commands_openapi_validatebasic",
+      "label": "validateBasic()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L44"
+    },
+    {
+      "id": "commands_openapi_endpointschema",
+      "label": "endpointSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L51"
+    },
+    {
+      "id": "commands_openapi_registeropenapi",
+      "label": "registerOpenapi()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L58"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_openapi_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_openapi_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_api_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_openapi_mjs",
+      "target": "cli_api_apifetch",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_openapi_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_output_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_openapi_mjs",
+      "target": "cli_output_emit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_openapi_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_i18n_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_openapi_mjs",
+      "target": "cli_i18n_t",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_openapi_mjs",
+      "target": "commands_openapi_truncate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_openapi_mjs",
+      "target": "commands_openapi_toyaml",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_openapi_mjs",
+      "target": "commands_openapi_validatebasic",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_openapi_mjs",
+      "target": "commands_openapi_endpointschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_openapi_mjs",
+      "target": "commands_openapi_registeropenapi",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L58",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_openapi_truncate",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "commands_openapi_truncate",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "commands_openapi_toyaml",
+      "callee": "repeat",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_openapi_toyaml",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "commands_openapi_toyaml",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "commands_openapi_toyaml",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "commands_openapi_toyaml",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "commands_openapi_toyaml",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "commands_openapi_toyaml",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "commands_openapi_toyaml",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "commands_openapi_toyaml",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "commands_openapi_toyaml",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "commands_openapi_toyaml",
+      "callee": "trimStart",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "commands_openapi_toyaml",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "commands_openapi_toyaml",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L108"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L152"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L152"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L152"
+    },
+    {
+      "caller_nid": "commands_openapi_registeropenapi",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\openapi.mjs",
+      "source_location": "L154"
+    }
+  ]
+}

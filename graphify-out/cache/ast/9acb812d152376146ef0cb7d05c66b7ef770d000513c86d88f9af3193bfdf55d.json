@@ -1,0 +1,484 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "label": "webhookDispatcher.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_webhookdispatcher_webhookpayload",
+      "label": "WebhookPayload",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "lib_webhookdispatcher_signpayload",
+      "label": "signPayload()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "lib_webhookdispatcher_encryptmetadata",
+      "label": "encryptMetadata()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "lib_webhookdispatcher_decryptmetadata",
+      "label": "decryptMetadata()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "lib_webhookdispatcher_deliverraw",
+      "label": "deliverRaw()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "lib_webhookdispatcher_deliverwebhook",
+      "label": "deliverWebhook()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L71"
+    },
+    {
+      "id": "lib_webhookdispatcher_notifywebhookevent",
+      "label": "notifyWebhookEvent()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L137"
+    },
+    {
+      "id": "lib_webhookdispatcher_dispatchevent",
+      "label": "dispatchEvent()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L151"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_encryption_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "target": "db_encryption_encrypt",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "target": "db_encryption_decrypt",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "target": "e_github_repos_omniroute_src_shared_network_outboundurlguard_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "target": "network_outboundurlguard_parseandvalidatewebhookurl",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "target": "e_github_repos_omniroute_src_lib_webhooks_eventdescriptions_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "target": "webhooks_eventdescriptions_webhookevent",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "target": "lib_webhookdispatcher_webhookpayload",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "target": "lib_webhookdispatcher_signpayload",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "target": "lib_webhookdispatcher_encryptmetadata",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "target": "lib_webhookdispatcher_decryptmetadata",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "target": "lib_webhookdispatcher_deliverraw",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "target": "lib_webhookdispatcher_deliverwebhook",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "target": "lib_webhookdispatcher_notifywebhookevent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L137",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhookdispatcher_ts",
+      "target": "lib_webhookdispatcher_dispatchevent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L151",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_webhookdispatcher_deliverwebhook",
+      "target": "lib_webhookdispatcher_signpayload",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_webhookdispatcher_notifywebhookevent",
+      "target": "lib_webhookdispatcher_dispatchevent",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L141",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_webhookdispatcher_dispatchevent",
+      "target": "e_github_repos_omniroute_src_lib_db_webhooks_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_webhookdispatcher_dispatchevent",
+      "target": "e_github_repos_omniroute_src_lib_db_webhookdeliveries_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L154",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_webhookdispatcher_dispatchevent",
+      "target": "e_github_repos_omniroute_src_lib_webhooks_integrations_slack_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L155",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_webhookdispatcher_dispatchevent",
+      "target": "e_github_repos_omniroute_src_lib_webhooks_integrations_telegram_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L157",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_webhookdispatcher_dispatchevent",
+      "target": "e_github_repos_omniroute_src_lib_webhooks_integrations_discord_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L158",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_webhookdispatcher_signpayload",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_signpayload",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_signpayload",
+      "callee": "createHmac",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_encryptmetadata",
+      "callee": "encrypt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_encryptmetadata",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_encryptmetadata",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_decryptmetadata",
+      "callee": "decrypt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_decryptmetadata",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_deliverraw",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_deliverraw",
+      "callee": "parseAndValidateWebhookUrl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_deliverraw",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_deliverraw",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_deliverraw",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_deliverraw",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_deliverraw",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_deliverraw",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_deliverwebhook",
+      "callee": "parseAndValidateWebhookUrl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_deliverwebhook",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_deliverwebhook",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_deliverwebhook",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_deliverwebhook",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_notifywebhookevent",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_dispatchevent",
+      "callee": "getEnabledWebhooks",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L160"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_dispatchevent",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_dispatchevent",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L167"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_dispatchevent",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L167"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_dispatchevent",
+      "callee": "allSettled",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L219"
+    },
+    {
+      "caller_nid": "lib_webhookdispatcher_dispatchevent",
+      "callee": "disableWebhooksWithHighFailures",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhookDispatcher.ts",
+      "source_location": "L220"
+    }
+  ]
+}

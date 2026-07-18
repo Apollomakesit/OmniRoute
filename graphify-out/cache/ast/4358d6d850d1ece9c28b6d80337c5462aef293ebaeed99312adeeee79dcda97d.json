@@ -1,0 +1,119 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_handler_ts",
+      "label": "handler.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\handler.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "toolsearch_handler_handletoolsearch",
+      "label": "handleToolSearch()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\handler.ts",
+      "source_location": "L5"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_handler_ts",
+      "target": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_catalog_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\handler.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_handler_ts",
+      "target": "toolsearch_catalog_getalltooldefinitions",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\handler.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_handler_ts",
+      "target": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_search_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\handler.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_handler_ts",
+      "target": "toolsearch_search_searchtools",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\handler.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_handler_ts",
+      "target": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_signature_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\handler.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_handler_ts",
+      "target": "toolsearch_signature_zodtotssignature",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\handler.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_handler_ts",
+      "target": "toolsearch_handler_handletoolsearch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\handler.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "toolsearch_handler_handletoolsearch",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\handler.ts",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "toolsearch_handler_handletoolsearch",
+      "callee": "getAllToolDefinitions",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\handler.ts",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "toolsearch_handler_handletoolsearch",
+      "callee": "searchTools",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\handler.ts",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "toolsearch_handler_handletoolsearch",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\handler.ts",
+      "source_location": "L11"
+    }
+  ]
+}

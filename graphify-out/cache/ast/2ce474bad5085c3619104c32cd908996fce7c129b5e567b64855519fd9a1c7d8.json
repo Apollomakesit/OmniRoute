@@ -1,0 +1,171 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_quota_quotamodelnaming_ts",
+      "label": "quotaModelNaming.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "quota_quotamodelnaming_quotagroupslug",
+      "label": "quotaGroupSlug()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "quota_quotamodelnaming_quotapoolslug",
+      "label": "quotaPoolSlug()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "quota_quotamodelnaming_quotamodelname",
+      "label": "quotaModelName()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "quota_quotamodelnaming_parsequotamodelname",
+      "label": "parseQuotaModelName()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L52"
+    },
+    {
+      "id": "quota_quotamodelnaming_isquotamodelname",
+      "label": "isQuotaModelName()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L82"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotamodelnaming_ts",
+      "target": "quota_quotamodelnaming_quotagroupslug",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotamodelnaming_ts",
+      "target": "quota_quotamodelnaming_quotapoolslug",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotamodelnaming_ts",
+      "target": "quota_quotamodelnaming_quotamodelname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotamodelnaming_ts",
+      "target": "quota_quotamodelnaming_parsequotamodelname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotamodelnaming_ts",
+      "target": "quota_quotamodelnaming_isquotamodelname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_quotamodelnaming_quotapoolslug",
+      "target": "quota_quotamodelnaming_quotagroupslug",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_quotamodelnaming_quotamodelname",
+      "target": "quota_quotamodelnaming_quotagroupslug",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "quota_quotamodelnaming_quotagroupslug",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "quota_quotamodelnaming_quotagroupslug",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "quota_quotamodelnaming_parsequotamodelname",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "quota_quotamodelnaming_parsequotamodelname",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "quota_quotamodelnaming_parsequotamodelname",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "quota_quotamodelnaming_parsequotamodelname",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "quota_quotamodelnaming_parsequotamodelname",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "quota_quotamodelnaming_isquotamodelname",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaModelNaming.ts",
+      "source_location": "L83"
+    }
+  ]
+}

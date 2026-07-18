@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_components_analytics_requestcountsort_ts",
+      "label": "requestCountSort.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\requestCountSort.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "analytics_requestcountsort_sortproviderdailyusagerows",
+      "label": "sortProviderDailyUsageRows()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\requestCountSort.ts",
+      "source_location": "L9"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_analytics_requestcountsort_ts",
+      "target": "e_github_repos_omniroute_src_shared_components_analytics_requestcounttable_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\requestCountSort.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_analytics_requestcountsort_ts",
+      "target": "analytics_requestcounttable_providerdailyusagerow",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\requestCountSort.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_analytics_requestcountsort_ts",
+      "target": "analytics_requestcounttable_requestcountsortfield",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\requestCountSort.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_analytics_requestcountsort_ts",
+      "target": "analytics_requestcountsort_sortproviderdailyusagerows",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\requestCountSort.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "analytics_requestcountsort_sortproviderdailyusagerows",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\requestCountSort.ts",
+      "source_location": "L15"
+    }
+  ]
+}

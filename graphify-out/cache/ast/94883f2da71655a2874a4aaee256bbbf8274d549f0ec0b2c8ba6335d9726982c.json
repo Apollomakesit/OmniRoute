@@ -1,0 +1,452 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "authz_inventory_route_management_tier_prefixes",
+      "label": "MANAGEMENT_TIER_PREFIXES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "authz_inventory_route_client_api_tier_prefixes",
+      "label": "CLIENT_API_TIER_PREFIXES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "authz_inventory_route_public_tier_prefixes",
+      "label": "PUBLIC_TIER_PREFIXES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "authz_inventory_route_tiername",
+      "label": "TierName",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "authz_inventory_route_tierentry",
+      "label": "TierEntry",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "authz_inventory_route_requireinventoryreadauth",
+      "label": "requireInventoryReadAuth()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L53"
+    },
+    {
+      "id": "authz_inventory_route_isbypassableconstant",
+      "label": "isBypassableConstant()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L89"
+    },
+    {
+      "id": "authz_inventory_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L99"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "lib_localdb_getsettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_apiauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "utils_apiauth_isauthrequired",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "utils_apiauth_isdashboardsessionauthenticated",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_errorresponse_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "api_errorresponse_createerrorresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "e_github_repos_omniroute_src_sse_services_auth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "services_auth_extractapikey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "services_auth_isvalidapikey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "e_github_repos_omniroute_src_server_authz_routeguard_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "authz_routeguard_local_only_api_prefixes",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "authz_routeguard_always_protected_api_paths",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "authz_routeguard_local_only_manage_scope_bypass_prefixes",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "authz_routeguard_spawn_capable_prefixes",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "e_github_repos_omniroute_src_server_cors_origins_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "cors_origins_getcorsstatus",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "authz_inventory_route_management_tier_prefixes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "authz_inventory_route_client_api_tier_prefixes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "authz_inventory_route_public_tier_prefixes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "authz_inventory_route_tiername",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "authz_inventory_route_tierentry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "authz_inventory_route_requireinventoryreadauth",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "authz_inventory_route_isbypassableconstant",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_authz_inventory_route_ts",
+      "target": "authz_inventory_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_inventory_route_get",
+      "target": "authz_inventory_route_requireinventoryreadauth",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L100",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "authz_inventory_route_requireinventoryreadauth",
+      "callee": "isAuthRequired",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "authz_inventory_route_requireinventoryreadauth",
+      "callee": "isDashboardSessionAuthenticated",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "authz_inventory_route_requireinventoryreadauth",
+      "callee": "extractApiKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "authz_inventory_route_requireinventoryreadauth",
+      "callee": "isValidApiKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "authz_inventory_route_requireinventoryreadauth",
+      "callee": "createErrorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "authz_inventory_route_requireinventoryreadauth",
+      "callee": "createErrorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "authz_inventory_route_requireinventoryreadauth",
+      "callee": "createErrorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "authz_inventory_route_isbypassableconstant",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "authz_inventory_route_isbypassableconstant",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "authz_inventory_route_get",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "authz_inventory_route_get",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "authz_inventory_route_get",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "authz_inventory_route_get",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "authz_inventory_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L152"
+    },
+    {
+      "caller_nid": "authz_inventory_route_get",
+      "callee": "getCorsStatus",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "authz_inventory_route_get",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "authz_inventory_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\authz-inventory\\route.ts",
+      "source_location": "L163"
+    }
+  ]
+}

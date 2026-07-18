@@ -1,0 +1,158 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_chatcore_output_style_telemetry_test_ts",
+      "label": "chatcore-output-style-telemetry.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_chatcore_output_style_telemetry_test_testdatadir",
+      "label": "testDataDir",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "unit_chatcore_output_style_telemetry_test_rowfor",
+      "label": "rowFor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "unit_chatcore_output_style_telemetry_test_waitforrow",
+      "label": "waitForRow()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L34"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_chatcore_output_style_telemetry_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_chatcore_output_style_telemetry_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_chatcore_output_style_telemetry_test_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_chatcore_output_style_telemetry_test_ts",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_chatcore_output_style_telemetry_test_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_chatcore_output_style_telemetry_test_ts",
+      "target": "unit_chatcore_output_style_telemetry_test_testdatadir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_chatcore_output_style_telemetry_test_ts",
+      "target": "unit_chatcore_output_style_telemetry_test_rowfor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_chatcore_output_style_telemetry_test_ts",
+      "target": "unit_chatcore_output_style_telemetry_test_waitforrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "unit_chatcore_output_style_telemetry_test_waitforrow",
+      "target": "unit_chatcore_output_style_telemetry_test_rowfor",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_chatcore_output_style_telemetry_test_rowfor",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "unit_chatcore_output_style_telemetry_test_rowfor",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "unit_chatcore_output_style_telemetry_test_rowfor",
+      "callee": "getDbInstance",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "unit_chatcore_output_style_telemetry_test_waitforrow",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "unit_chatcore_output_style_telemetry_test_waitforrow",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\chatcore-output-style-telemetry.test.ts",
+      "source_location": "L36"
+    }
+  ]
+}

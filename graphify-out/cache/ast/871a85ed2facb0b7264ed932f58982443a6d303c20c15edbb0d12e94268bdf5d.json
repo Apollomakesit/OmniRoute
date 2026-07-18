@@ -1,0 +1,146 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_cli_tools_keys_route_test_ts",
+      "label": "cli-tools-keys-route.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_cli_tools_keys_route_test_createauthcookie",
+      "label": "createAuthCookie()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "unit_cli_tools_keys_route_test_request",
+      "label": "request",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "unit_cli_tools_keys_route_test_key",
+      "label": "key",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L46"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_cli_tools_keys_route_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_cli_tools_keys_route_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_cli_tools_keys_route_test_ts",
+      "target": "jose",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_cli_tools_keys_route_test_ts",
+      "target": "unit_cli_tools_keys_route_test_createauthcookie",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_cli_tools_keys_route_test_ts",
+      "target": "unit_cli_tools_keys_route_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_cli_tools_keys_route_test_ts",
+      "target": "unit_cli_tools_keys_route_test_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_cli_tools_keys_route_test_ts",
+      "target": "unit_cli_tools_keys_route_test_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_cli_tools_keys_route_test_ts",
+      "target": "unit_cli_tools_keys_route_test_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L70",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_cli_tools_keys_route_test_createauthcookie",
+      "callee": "encode",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "unit_cli_tools_keys_route_test_createauthcookie",
+      "callee": "sign",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "unit_cli_tools_keys_route_test_createauthcookie",
+      "callee": "setExpirationTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "unit_cli_tools_keys_route_test_createauthcookie",
+      "callee": "setIssuedAt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "unit_cli_tools_keys_route_test_createauthcookie",
+      "callee": "setProtectedHeader",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\cli-tools-keys-route.test.ts",
+      "source_location": "L15"
+    }
+  ]
+}

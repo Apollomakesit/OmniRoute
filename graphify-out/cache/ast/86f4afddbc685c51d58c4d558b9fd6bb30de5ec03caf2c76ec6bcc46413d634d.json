@@ -1,0 +1,174 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_check_check_api_docs_refs_mjs",
+      "label": "check-api-docs-refs.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "check_check_api_docs_refs_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L17"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_api_docs_refs_mjs",
+      "target": "node_url",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_api_docs_refs_mjs",
+      "target": "e_github_repos_omniroute_scripts_check_lib_apiroutes_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_api_docs_refs_mjs",
+      "target": "lib_apiroutes_collectapiroutefiles",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_api_docs_refs_mjs",
+      "target": "lib_apiroutes_collectapirouteurlpaths",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_api_docs_refs_mjs",
+      "target": "e_github_repos_omniroute_scripts_check_check_openapi_routes_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_api_docs_refs_mjs",
+      "target": "check_check_openapi_routes_runopenapiroutescheck",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_api_docs_refs_mjs",
+      "target": "e_github_repos_omniroute_scripts_check_check_docs_symbols_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_api_docs_refs_mjs",
+      "target": "check_check_docs_symbols_rundocssymbolscheck",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_api_docs_refs_mjs",
+      "target": "check_check_api_docs_refs_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "check_check_api_docs_refs_main",
+      "callee": "collectApiRouteUrlPaths",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "check_check_api_docs_refs_main",
+      "callee": "collectApiRouteFiles",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "check_check_api_docs_refs_main",
+      "callee": "runOpenapiRoutesCheck",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "check_check_api_docs_refs_main",
+      "callee": "runDocsSymbolsCheck",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "check_check_api_docs_refs_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "check_check_api_docs_refs_main",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "check_check_api_docs_refs_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "check_check_api_docs_refs_main",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "check_check_api_docs_refs_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-api-docs-refs.mjs",
+      "source_location": "L29"
+    }
+  ]
+}

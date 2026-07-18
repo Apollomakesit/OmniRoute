@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_zed_oauth_credentialfingerprint_ts",
+      "label": "credentialFingerprint.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\credentialFingerprint.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "zed_oauth_credentialfingerprint_fingerprintzedcredential",
+      "label": "fingerprintZedCredential()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\credentialFingerprint.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_zed_oauth_credentialfingerprint_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\credentialFingerprint.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_zed_oauth_credentialfingerprint_ts",
+      "target": "zed_oauth_credentialfingerprint_fingerprintzedcredential",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\credentialFingerprint.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "zed_oauth_credentialfingerprint_fingerprintzedcredential",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\credentialFingerprint.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "zed_oauth_credentialfingerprint_fingerprintzedcredential",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\credentialFingerprint.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "zed_oauth_credentialfingerprint_fingerprintzedcredential",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\credentialFingerprint.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "zed_oauth_credentialfingerprint_fingerprintzedcredential",
+      "callee": "createHash",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\zed-oauth\\credentialFingerprint.ts",
+      "source_location": "L18"
+    }
+  ]
+}

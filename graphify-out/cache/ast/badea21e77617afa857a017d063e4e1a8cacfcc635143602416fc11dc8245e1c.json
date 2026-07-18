@@ -1,0 +1,437 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_server_authz_csrf_ts",
+      "label": "csrf.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "authz_csrf_dashboardcsrftoken",
+      "label": "DashboardCsrfToken",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "authz_csrf_getjwtsecret",
+      "label": "getJwtSecret()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "authz_csrf_getcookievalue",
+      "label": "getCookieValue()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "authz_csrf_sessionhash",
+      "label": "sessionHash()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "authz_csrf_csrfmac",
+      "label": "csrfMac()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L36"
+    },
+    {
+      "id": "authz_csrf_issuedashboardcsrftoken",
+      "label": "issueDashboardCsrfToken()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L46"
+    },
+    {
+      "id": "authz_csrf_validatedashboardcsrftoken",
+      "label": "validateDashboardCsrfToken()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L63"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_csrf_ts",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_csrf_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_dashboardcsrf_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_csrf_ts",
+      "target": "constants_dashboardcsrf_dashboard_csrf_header",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_csrf_ts",
+      "target": "authz_csrf_dashboardcsrftoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_csrf_ts",
+      "target": "authz_csrf_getjwtsecret",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_csrf_ts",
+      "target": "authz_csrf_getcookievalue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_csrf_ts",
+      "target": "authz_csrf_sessionhash",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_csrf_ts",
+      "target": "authz_csrf_csrfmac",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_csrf_ts",
+      "target": "authz_csrf_issuedashboardcsrftoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_csrf_ts",
+      "target": "authz_csrf_validatedashboardcsrftoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_csrf_csrfmac",
+      "target": "authz_csrf_sessionhash",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_csrf_issuedashboardcsrftoken",
+      "target": "authz_csrf_getjwtsecret",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_csrf_issuedashboardcsrftoken",
+      "target": "authz_csrf_getcookievalue",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_csrf_issuedashboardcsrftoken",
+      "target": "authz_csrf_csrfmac",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_csrf_validatedashboardcsrftoken",
+      "target": "authz_csrf_getjwtsecret",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_csrf_validatedashboardcsrftoken",
+      "target": "authz_csrf_getcookievalue",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_csrf_validatedashboardcsrftoken",
+      "target": "authz_csrf_csrfmac",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L83",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "authz_csrf_getjwtsecret",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "authz_csrf_getjwtsecret",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "authz_csrf_getcookievalue",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "authz_csrf_getcookievalue",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "authz_csrf_getcookievalue",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "authz_csrf_getcookievalue",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "authz_csrf_getcookievalue",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "authz_csrf_getcookievalue",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "authz_csrf_getcookievalue",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "authz_csrf_sessionhash",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "authz_csrf_sessionhash",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "authz_csrf_sessionhash",
+      "callee": "createHash",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "authz_csrf_csrfmac",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "authz_csrf_csrfmac",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "authz_csrf_csrfmac",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "authz_csrf_csrfmac",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "authz_csrf_csrfmac",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "authz_csrf_csrfmac",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "authz_csrf_csrfmac",
+      "callee": "createHmac",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "authz_csrf_csrfmac",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "authz_csrf_issuedashboardcsrftoken",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "authz_csrf_issuedashboardcsrftoken",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "authz_csrf_issuedashboardcsrftoken",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "authz_csrf_validatedashboardcsrftoken",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "authz_csrf_validatedashboardcsrftoken",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "authz_csrf_validatedashboardcsrftoken",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "authz_csrf_validatedashboardcsrftoken",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "authz_csrf_validatedashboardcsrftoken",
+      "callee": "isSafeInteger",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "authz_csrf_validatedashboardcsrftoken",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "authz_csrf_validatedashboardcsrftoken",
+      "callee": "timingSafeEqual",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\csrf.ts",
+      "source_location": "L84"
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_tproxy_setup_ts",
+      "label": "setup.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "tproxy_setup_execfileasync",
+      "label": "execFileAsync",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "tproxy_setup_commandrunner",
+      "label": "CommandRunner",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "tproxy_setup_defaultrunner",
+      "label": "defaultRunner()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "tproxy_setup_applytproxy",
+      "label": "applyTproxy()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L40"
+    },
+    {
+      "id": "tproxy_setup_reverttproxy",
+      "label": "revertTproxy()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L60"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_setup_ts",
+      "target": "node_child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_setup_ts",
+      "target": "node_util",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_setup_ts",
+      "target": "e_github_repos_omniroute_src_mitm_tproxy_commands_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_setup_ts",
+      "target": "tproxy_commands_buildtproxyapplycommands",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_setup_ts",
+      "target": "tproxy_commands_buildtproxyrevertcommands",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_setup_ts",
+      "target": "tproxy_commands_validatetproxyconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_setup_ts",
+      "target": "tproxy_commands_tproxyconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_setup_ts",
+      "target": "tproxy_setup_execfileasync",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_setup_ts",
+      "target": "tproxy_setup_commandrunner",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_setup_ts",
+      "target": "tproxy_setup_defaultrunner",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_setup_ts",
+      "target": "tproxy_setup_applytproxy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_setup_ts",
+      "target": "tproxy_setup_reverttproxy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "tproxy_setup_defaultrunner",
+      "target": "tproxy_setup_execfileasync",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "tproxy_setup_applytproxy",
+      "target": "tproxy_setup_reverttproxy",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "tproxy_setup_applytproxy",
+      "callee": "validateTproxyConfig",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "tproxy_setup_applytproxy",
+      "callee": "buildTproxyApplyCommands",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "tproxy_setup_applytproxy",
+      "callee": "run",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "tproxy_setup_applytproxy",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "tproxy_setup_reverttproxy",
+      "callee": "buildTproxyRevertCommands",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "tproxy_setup_reverttproxy",
+      "callee": "run",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\setup.ts",
+      "source_location": "L63"
+    }
+  ]
+}

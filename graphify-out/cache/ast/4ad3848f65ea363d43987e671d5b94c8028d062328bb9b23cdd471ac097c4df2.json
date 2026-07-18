@@ -1,0 +1,293 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_services_name_logs_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "logs_route_encoder",
+      "label": "encoder",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "logs_route_getorinitnamedsupervisor",
+      "label": "getOrInitNamedSupervisor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "logs_route_ssechunk",
+      "label": "sseChunk()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L52"
+    },
+    {
+      "id": "logs_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L56"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_name_logs_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_name_logs_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_registry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_name_logs_route_ts",
+      "target": "services_registry_getsupervisor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_name_logs_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_errorresponse_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_name_logs_route_ts",
+      "target": "api_errorresponse_createerrorresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_name_logs_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_name_logs_route_ts",
+      "target": "services_types_logline",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_name_logs_route_ts",
+      "target": "logs_route_encoder",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_name_logs_route_ts",
+      "target": "logs_route_getorinitnamedsupervisor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_name_logs_route_ts",
+      "target": "logs_route_ssechunk",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_services_name_logs_route_ts",
+      "target": "logs_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "logs_route_getorinitnamedsupervisor",
+      "target": "e_github_repos_omniroute_src_app_api_services_cliproxy_lib_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "logs_route_getorinitnamedsupervisor",
+      "target": "e_github_repos_omniroute_src_app_api_services_9router_lib_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "logs_route_getorinitnamedsupervisor",
+      "target": "e_github_repos_omniroute_src_app_api_services_mux_lib_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "logs_route_getorinitnamedsupervisor",
+      "target": "e_github_repos_omniroute_src_app_api_services_bifrost_lib_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "logs_route_get",
+      "target": "logs_route_getorinitnamedsupervisor",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L59",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "logs_route_getorinitnamedsupervisor",
+      "callee": "getSupervisor",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "logs_route_getorinitnamedsupervisor",
+      "callee": "getOrInitSupervisor",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "logs_route_getorinitnamedsupervisor",
+      "callee": "getOrInitSupervisor",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "logs_route_getorinitnamedsupervisor",
+      "callee": "getOrInitSupervisor",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "logs_route_getorinitnamedsupervisor",
+      "callee": "getOrInitSupervisor",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "logs_route_ssechunk",
+      "callee": "encode",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "logs_route_ssechunk",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "logs_route_get",
+      "callee": "createErrorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "logs_route_get",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "logs_route_get",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "logs_route_get",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "logs_route_get",
+      "callee": "createErrorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "logs_route_get",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "logs_route_get",
+      "callee": "getRingBuffer",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\services\\[name]\\logs\\route.ts",
+      "source_location": "L80"
+    }
+  ]
+}

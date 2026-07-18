@@ -1,0 +1,108 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_dev_run_playwright_tests_mjs",
+      "label": "run-playwright-tests.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-playwright-tests.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "dev_run_playwright_tests_defaultargs",
+      "label": "defaultArgs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-playwright-tests.mjs",
+      "source_location": "L6"
+    },
+    {
+      "id": "dev_run_playwright_tests_forwardedargs",
+      "label": "forwardedArgs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-playwright-tests.mjs",
+      "source_location": "L7"
+    },
+    {
+      "id": "dev_run_playwright_tests_playwrightenv",
+      "label": "playwrightEnv",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-playwright-tests.mjs",
+      "source_location": "L9"
+    },
+    {
+      "id": "dev_run_playwright_tests_child",
+      "label": "child",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-playwright-tests.mjs",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_playwright_tests_mjs",
+      "target": "node_child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-playwright-tests.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_playwright_tests_mjs",
+      "target": "e_github_repos_omniroute_scripts_build_runtime_env_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-playwright-tests.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_playwright_tests_mjs",
+      "target": "build_runtime_env_sanitizecolorenv",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-playwright-tests.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_playwright_tests_mjs",
+      "target": "dev_run_playwright_tests_defaultargs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-playwright-tests.mjs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_playwright_tests_mjs",
+      "target": "dev_run_playwright_tests_forwardedargs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-playwright-tests.mjs",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_playwright_tests_mjs",
+      "target": "dev_run_playwright_tests_playwrightenv",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-playwright-tests.mjs",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_playwright_tests_mjs",
+      "target": "dev_run_playwright_tests_child",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-playwright-tests.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

@@ -1,0 +1,202 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_mcp_sse_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "sse_route_guardenabled",
+      "label": "guardEnabled()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "sse_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "sse_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L40"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_mcp_sse_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_mcp_sse_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_settings_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_mcp_sse_route_ts",
+      "target": "db_settings_getsettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_mcp_sse_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_mcp_server_httptransport_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_mcp_sse_route_ts",
+      "target": "mcp_server_httptransport_handlemcpsse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_mcp_sse_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_requiremanagementauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_mcp_sse_route_ts",
+      "target": "api_requiremanagementauth_requiremanagementauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_mcp_sse_route_ts",
+      "target": "sse_route_guardenabled",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_mcp_sse_route_ts",
+      "target": "sse_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_mcp_sse_route_ts",
+      "target": "sse_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "sse_route_get",
+      "target": "sse_route_guardenabled",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "sse_route_post",
+      "target": "sse_route_guardenabled",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "sse_route_guardenabled",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "sse_route_guardenabled",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "sse_route_guardenabled",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "sse_route_get",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "sse_route_get",
+      "callee": "handleMcpSSE",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "sse_route_post",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "sse_route_post",
+      "callee": "handleMcpSSE",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\mcp\\sse\\route.ts",
+      "source_location": "L45"
+    }
+  ]
+}

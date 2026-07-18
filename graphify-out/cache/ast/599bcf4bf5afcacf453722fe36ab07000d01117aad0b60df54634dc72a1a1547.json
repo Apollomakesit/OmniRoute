@@ -1,0 +1,120 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_settingscache_ts",
+      "label": "settingsCache.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\settingsCache.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_settingscache_cache",
+      "label": "cache",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\settingsCache.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "lib_settingscache_getcachedsettings",
+      "label": "getCachedSettings()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\settingsCache.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "lib_settingscache_invalidatesettingscache",
+      "label": "invalidateSettingsCache()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\settingsCache.ts",
+      "source_location": "L51"
+    },
+    {
+      "id": "lib_settingscache_setsettingscachettl",
+      "label": "setSettingsCacheTTL()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\settingsCache.ts",
+      "source_location": "L60"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_settingscache_ts",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\settingsCache.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_settingscache_ts",
+      "target": "lib_localdb_getsettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\settingsCache.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_settingscache_ts",
+      "target": "lib_settingscache_cache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\settingsCache.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_settingscache_ts",
+      "target": "lib_settingscache_getcachedsettings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\settingsCache.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_settingscache_ts",
+      "target": "lib_settingscache_invalidatesettingscache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\settingsCache.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_settingscache_ts",
+      "target": "lib_settingscache_setsettingscachettl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\settingsCache.ts",
+      "source_location": "L60",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_settingscache_getcachedsettings",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\settingsCache.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "lib_settingscache_getcachedsettings",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\settingsCache.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "lib_settingscache_getcachedsettings",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\settingsCache.ts",
+      "source_location": "L41"
+    }
+  ]
+}

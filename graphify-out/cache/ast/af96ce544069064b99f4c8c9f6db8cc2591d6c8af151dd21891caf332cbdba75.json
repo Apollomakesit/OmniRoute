@@ -1,0 +1,220 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_inspector_tproxycaptureapi_ts",
+      "label": "tproxyCaptureApi.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "inspector_tproxycaptureapi_errormessage",
+      "label": "errorMessage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "inspector_tproxycaptureapi_requestjson",
+      "label": "requestJson()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "inspector_tproxycaptureapi_starttproxyoptions",
+      "label": "StartTproxyOptions",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "inspector_tproxycaptureapi_fetchtproxystatus",
+      "label": "fetchTproxyStatus()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L40"
+    },
+    {
+      "id": "inspector_tproxycaptureapi_starttproxycapturemode",
+      "label": "startTproxyCaptureMode()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L45"
+    },
+    {
+      "id": "inspector_tproxycaptureapi_stoptproxycapturemode",
+      "label": "stopTproxyCaptureMode()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L56"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_inspector_tproxycaptureapi_ts",
+      "target": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_inspector_tproxycaptureapi_ts",
+      "target": "tproxy_capturemanager_capturemanagerstatus",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_inspector_tproxycaptureapi_ts",
+      "target": "inspector_tproxycaptureapi_errormessage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_inspector_tproxycaptureapi_ts",
+      "target": "inspector_tproxycaptureapi_requestjson",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_inspector_tproxycaptureapi_ts",
+      "target": "inspector_tproxycaptureapi_starttproxyoptions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_inspector_tproxycaptureapi_ts",
+      "target": "inspector_tproxycaptureapi_fetchtproxystatus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_inspector_tproxycaptureapi_ts",
+      "target": "inspector_tproxycaptureapi_starttproxycapturemode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_inspector_tproxycaptureapi_ts",
+      "target": "inspector_tproxycaptureapi_stoptproxycapturemode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "inspector_tproxycaptureapi_requestjson",
+      "target": "inspector_tproxycaptureapi_errormessage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "inspector_tproxycaptureapi_fetchtproxystatus",
+      "target": "inspector_tproxycaptureapi_requestjson",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "inspector_tproxycaptureapi_starttproxycapturemode",
+      "target": "inspector_tproxycaptureapi_requestjson",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "inspector_tproxycaptureapi_stoptproxycapturemode",
+      "target": "inspector_tproxycaptureapi_requestjson",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "inspector_tproxycaptureapi_errormessage",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "inspector_tproxycaptureapi_errormessage",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "inspector_tproxycaptureapi_requestjson",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "inspector_tproxycaptureapi_requestjson",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "inspector_tproxycaptureapi_starttproxycapturemode",
+      "callee": "then",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "inspector_tproxycaptureapi_starttproxycapturemode",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "inspector_tproxycaptureapi_stoptproxycapturemode",
+      "callee": "then",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\tproxyCaptureApi.ts",
+      "source_location": "L57"
+    }
+  ]
+}

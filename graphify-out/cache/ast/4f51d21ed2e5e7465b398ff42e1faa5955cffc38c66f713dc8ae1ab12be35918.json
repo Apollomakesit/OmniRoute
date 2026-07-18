@@ -1,0 +1,161 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_combo_concurrencycaps_ts",
+      "label": "concurrencyCaps.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "combo_concurrencycaps_lookuppositivecap",
+      "label": "lookupPositiveCap()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "combo_concurrencycaps_resolvemaxconcurrentbyconnection",
+      "label": "resolveMaxConcurrentByConnection()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "combo_concurrencycaps_makeconnectionconcurrencyresolver",
+      "label": "makeConnectionConcurrencyResolver()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L63"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_concurrencycaps_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_providers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_concurrencycaps_ts",
+      "target": "db_providers_getproviderconnectionbyid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_concurrencycaps_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_combo_combopredicates_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_concurrencycaps_ts",
+      "target": "combo_combopredicates_effectivemaxconcurrency",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_concurrencycaps_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_combo_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_concurrencycaps_ts",
+      "target": "combo_types_resolvedcombotarget",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_concurrencycaps_ts",
+      "target": "combo_concurrencycaps_lookuppositivecap",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_concurrencycaps_ts",
+      "target": "combo_concurrencycaps_resolvemaxconcurrentbyconnection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_concurrencycaps_ts",
+      "target": "combo_concurrencycaps_makeconnectionconcurrencyresolver",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "combo_concurrencycaps_resolvemaxconcurrentbyconnection",
+      "target": "combo_concurrencycaps_lookuppositivecap",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "combo_concurrencycaps_lookuppositivecap",
+      "callee": "getProviderConnectionById",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "combo_concurrencycaps_lookuppositivecap",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "combo_concurrencycaps_resolvemaxconcurrentbyconnection",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "combo_concurrencycaps_resolvemaxconcurrentbyconnection",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\concurrencyCaps.ts",
+      "source_location": "L52"
+    }
+  ]
+}

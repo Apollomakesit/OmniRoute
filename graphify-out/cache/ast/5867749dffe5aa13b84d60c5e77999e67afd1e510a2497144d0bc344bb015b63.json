@@ -1,0 +1,255 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_compliance_audit_log_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "audit_log_route_parsepagination",
+      "label": "parsePagination()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "audit_log_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_compliance_audit_log_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_compliance_audit_log_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_compliance_index_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_compliance_audit_log_route_ts",
+      "target": "compliance_index_countauditlog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_compliance_audit_log_route_ts",
+      "target": "compliance_index_getauditlog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_compliance_audit_log_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_requiremanagementauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_compliance_audit_log_route_ts",
+      "target": "api_requiremanagementauth_requiremanagementauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_compliance_audit_log_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_schemas_quota_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_compliance_audit_log_route_ts",
+      "target": "schemas_quota_auditlogqueryschema",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_compliance_audit_log_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_compliance_audit_log_route_ts",
+      "target": "utils_error_builderrorbody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_compliance_audit_log_route_ts",
+      "target": "audit_log_route_parsepagination",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_compliance_audit_log_route_ts",
+      "target": "audit_log_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "audit_log_route_get",
+      "target": "audit_log_route_parsepagination",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "audit_log_route_parsepagination",
+      "callee": "parseInt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "audit_log_route_parsepagination",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "audit_log_route_parsepagination",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "audit_log_route_parsepagination",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "audit_log_route_get",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "audit_log_route_get",
+      "callee": "safeParse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "audit_log_route_get",
+      "callee": "getAuditLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "audit_log_route_get",
+      "callee": "countAuditLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "audit_log_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "audit_log_route_get",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "audit_log_route_get",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "audit_log_route_get",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "audit_log_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "audit_log_route_get",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\compliance\\audit-log\\route.ts",
+      "source_location": "L55"
+    }
+  ]
+}

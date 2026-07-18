@@ -1,0 +1,145 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_utils_heappressure_ts",
+      "label": "heapPressure.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_heappressure_computeheappressurethresholdmb",
+      "label": "computeHeapPressureThresholdMb()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "utils_heappressure_heap_pressure_threshold_mb",
+      "label": "HEAP_PRESSURE_THRESHOLD_MB",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "utils_heappressure_heappressureguardresult",
+      "label": "HeapPressureGuardResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L49"
+    },
+    {
+      "id": "utils_heappressure_checkheappressureguard",
+      "label": "checkHeapPressureGuard()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L62"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_heappressure_ts",
+      "target": "node_v8",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_heappressure_ts",
+      "target": "utils_heappressure_computeheappressurethresholdmb",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_heappressure_ts",
+      "target": "utils_heappressure_heap_pressure_threshold_mb",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_heappressure_ts",
+      "target": "utils_heappressure_heappressureguardresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_heappressure_ts",
+      "target": "utils_heappressure_checkheappressureguard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L62",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_heappressure_computeheappressurethresholdmb",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "utils_heappressure_computeheappressurethresholdmb",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "utils_heappressure_computeheappressurethresholdmb",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "utils_heappressure_computeheappressurethresholdmb",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "utils_heappressure_computeheappressurethresholdmb",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "utils_heappressure_checkheappressureguard",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "utils_heappressure_checkheappressureguard",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "utils_heappressure_checkheappressureguard",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\heapPressure.ts",
+      "source_location": "L75"
+    }
+  ]
+}

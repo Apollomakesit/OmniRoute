@@ -1,0 +1,210 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_services_components_cliproxymodelmappingeditor_tsx",
+      "label": "CliproxyModelMappingEditor.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_cliproxymodelmappingeditor_mappingparseresult",
+      "label": "MappingParseResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L14"
+    },
+    {
+      "id": "components_cliproxymodelmappingeditor_parsemappingjson",
+      "label": "parseMappingJson()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L22"
+    },
+    {
+      "id": "components_cliproxymodelmappingeditor_formatmapping",
+      "label": "formatMapping()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L52"
+    },
+    {
+      "id": "components_cliproxymodelmappingeditor_cliproxymodelmappingeditor",
+      "label": "CliproxyModelMappingEditor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L57"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_services_components_cliproxymodelmappingeditor_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_services_components_cliproxymodelmappingeditor_tsx",
+      "target": "e_github_repos_omniroute_src_shared_components_index_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_services_components_cliproxymodelmappingeditor_tsx",
+      "target": "components_index_card",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_services_components_cliproxymodelmappingeditor_tsx",
+      "target": "components_cliproxymodelmappingeditor_mappingparseresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_services_components_cliproxymodelmappingeditor_tsx",
+      "target": "components_cliproxymodelmappingeditor_parsemappingjson",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_services_components_cliproxymodelmappingeditor_tsx",
+      "target": "components_cliproxymodelmappingeditor_formatmapping",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_services_components_cliproxymodelmappingeditor_tsx",
+      "target": "components_cliproxymodelmappingeditor_cliproxymodelmappingeditor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "components_cliproxymodelmappingeditor_cliproxymodelmappingeditor",
+      "target": "components_cliproxymodelmappingeditor_parsemappingjson",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L94",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "components_cliproxymodelmappingeditor_parsemappingjson",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "components_cliproxymodelmappingeditor_parsemappingjson",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "components_cliproxymodelmappingeditor_parsemappingjson",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "components_cliproxymodelmappingeditor_parsemappingjson",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "components_cliproxymodelmappingeditor_formatmapping",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "components_cliproxymodelmappingeditor_formatmapping",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "components_cliproxymodelmappingeditor_cliproxymodelmappingeditor",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "components_cliproxymodelmappingeditor_cliproxymodelmappingeditor",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "components_cliproxymodelmappingeditor_cliproxymodelmappingeditor",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "components_cliproxymodelmappingeditor_cliproxymodelmappingeditor",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "components_cliproxymodelmappingeditor_cliproxymodelmappingeditor",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "components_cliproxymodelmappingeditor_cliproxymodelmappingeditor",
+      "callee": "useRef",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "components_cliproxymodelmappingeditor_cliproxymodelmappingeditor",
+      "callee": "useEffect",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\services\\components\\CliproxyModelMappingEditor.tsx",
+      "source_location": "L66"
+    }
+  ]
+}

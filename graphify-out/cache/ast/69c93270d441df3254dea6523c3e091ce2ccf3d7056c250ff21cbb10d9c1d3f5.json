@@ -1,0 +1,682 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "label": "localHealthCheck.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_localhealthcheck_healthstatus",
+      "label": "HealthStatus",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "lib_localhealthcheck_backoff_schedule",
+      "label": "BACKOFF_SCHEDULE",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "lib_localhealthcheck_true_env_values",
+      "label": "TRUE_ENV_VALUES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "lib_localhealthcheck_isbuildprocess",
+      "label": "isBuildProcess()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L36"
+    },
+    {
+      "id": "lib_localhealthcheck_isautomatedtestprocess",
+      "label": "isAutomatedTestProcess()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L40"
+    },
+    {
+      "id": "lib_localhealthcheck_getlhcstate",
+      "label": "getLHCState()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L62"
+    },
+    {
+      "id": "lib_localhealthcheck_isenvflagenabled",
+      "label": "isEnvFlagEnabled()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L78"
+    },
+    {
+      "id": "lib_localhealthcheck_islocalhealthcheckdisabled",
+      "label": "isLocalHealthCheckDisabled()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L84"
+    },
+    {
+      "id": "lib_localhealthcheck_islocalhosturl",
+      "label": "isLocalhostUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L92"
+    },
+    {
+      "id": "lib_localhealthcheck_getnextinterval",
+      "label": "getNextInterval()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L110"
+    },
+    {
+      "id": "lib_localhealthcheck_checknode",
+      "label": "checkNode()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L116"
+    },
+    {
+      "id": "lib_localhealthcheck_sweep",
+      "label": "sweep()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L154"
+    },
+    {
+      "id": "lib_localhealthcheck_schedulesweep",
+      "label": "scheduleSweep()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L205"
+    },
+    {
+      "id": "lib_localhealthcheck_gethealthstatus",
+      "label": "getHealthStatus()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L225"
+    },
+    {
+      "id": "lib_localhealthcheck_isnodehealthy",
+      "label": "isNodeHealthy()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L230"
+    },
+    {
+      "id": "lib_localhealthcheck_getallhealthstatuses",
+      "label": "getAllHealthStatuses()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L236"
+    },
+    {
+      "id": "lib_localhealthcheck_initlocalhealthcheck",
+      "label": "initLocalHealthCheck()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L241"
+    },
+    {
+      "id": "lib_localhealthcheck_stoplocalhealthcheck",
+      "label": "stopLocalHealthCheck()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L257"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localdb_getprovidernodes",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_healthstatus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_backoff_schedule",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_true_env_values",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_isbuildprocess",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_isautomatedtestprocess",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_getlhcstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_isenvflagenabled",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_islocalhealthcheckdisabled",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_islocalhosturl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_getnextinterval",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_checknode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_sweep",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L154",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_schedulesweep",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L205",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_gethealthstatus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L225",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_isnodehealthy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L230",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_getallhealthstatuses",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L236",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_initlocalhealthcheck",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L241",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "target": "lib_localhealthcheck_stoplocalhealthcheck",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L257",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_localhealthcheck_islocalhealthcheckdisabled",
+      "target": "lib_localhealthcheck_isenvflagenabled",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_localhealthcheck_islocalhealthcheckdisabled",
+      "target": "lib_localhealthcheck_isbuildprocess",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_localhealthcheck_islocalhealthcheckdisabled",
+      "target": "lib_localhealthcheck_isautomatedtestprocess",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_localhealthcheck_sweep",
+      "target": "lib_localhealthcheck_getlhcstate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L155",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_localhealthcheck_sweep",
+      "target": "lib_localhealthcheck_schedulesweep",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L201",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_localhealthcheck_schedulesweep",
+      "target": "lib_localhealthcheck_getlhcstate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L206",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_localhealthcheck_schedulesweep",
+      "target": "lib_localhealthcheck_getnextinterval",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L218",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_localhealthcheck_initlocalhealthcheck",
+      "target": "lib_localhealthcheck_getlhcstate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L242",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_localhealthcheck_initlocalhealthcheck",
+      "target": "lib_localhealthcheck_islocalhealthcheckdisabled",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L243",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_localhealthcheck_stoplocalhealthcheck",
+      "target": "lib_localhealthcheck_getlhcstate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L258",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_localhealthcheck_isautomatedtestprocess",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_isenvflagenabled",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_isenvflagenabled",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_isenvflagenabled",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_islocalhosturl",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_getnextinterval",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_checknode",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_checknode",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_checknode",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_checknode",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_checknode",
+      "callee": "timeout",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_checknode",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_checknode",
+      "callee": "cancel",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_checknode",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L136"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_checknode",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_sweep",
+      "callee": "getProviderNodes",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_sweep",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_sweep",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_sweep",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L168"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_sweep",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L173"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_sweep",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L174"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_sweep",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L175"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_sweep",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L175"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_sweep",
+      "callee": "allSettled",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L180"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_sweep",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L180"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_sweep",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L185"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_sweep",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L190"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_sweep",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L196"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_schedulesweep",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L208"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_schedulesweep",
+      "callee": "values",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L212"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_schedulesweep",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L219"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_gethealthstatus",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L226"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_isnodehealthy",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L231"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_getallhealthstatuses",
+      "callee": "fromEntries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L237"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_initlocalhealthcheck",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L246"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_initlocalhealthcheck",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L251"
+    },
+    {
+      "caller_nid": "lib_localhealthcheck_stoplocalhealthcheck",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\localHealthCheck.ts",
+      "source_location": "L260"
+    }
+  ]
+}

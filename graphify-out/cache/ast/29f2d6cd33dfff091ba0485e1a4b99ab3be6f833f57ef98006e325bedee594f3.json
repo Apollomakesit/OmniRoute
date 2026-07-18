@@ -1,0 +1,65 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_cn_ts",
+      "label": "cn.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cn.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_cn_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cn.ts",
+      "source_location": "L10"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_cn_ts",
+      "target": "clsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cn.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_cn_ts",
+      "target": "tailwind_merge",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cn.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_cn_ts",
+      "target": "utils_cn_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cn.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_cn_cn",
+      "callee": "twMerge",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cn.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "utils_cn_cn",
+      "callee": "clsx",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cn.ts",
+      "source_location": "L11"
+    }
+  ]
+}

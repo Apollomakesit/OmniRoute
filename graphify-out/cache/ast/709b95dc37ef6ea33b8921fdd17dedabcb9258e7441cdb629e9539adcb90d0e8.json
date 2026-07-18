@@ -1,0 +1,120 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_websearchrouting_ts",
+      "label": "webSearchRouting.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\webSearchRouting.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_websearchrouting_websearchrouteresult",
+      "label": "WebSearchRouteResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\webSearchRouting.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "services_websearchrouting_asstring",
+      "label": "asString()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\webSearchRouting.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "services_websearchrouting_hasnativewebsearchtool",
+      "label": "hasNativeWebSearchTool()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\webSearchRouting.ts",
+      "source_location": "L36"
+    },
+    {
+      "id": "services_websearchrouting_resolvewebsearchrouteoverride",
+      "label": "resolveWebSearchRouteOverride()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\webSearchRouting.ts",
+      "source_location": "L56"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_websearchrouting_ts",
+      "target": "services_websearchrouting_websearchrouteresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\webSearchRouting.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_websearchrouting_ts",
+      "target": "services_websearchrouting_asstring",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\webSearchRouting.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_websearchrouting_ts",
+      "target": "services_websearchrouting_hasnativewebsearchtool",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\webSearchRouting.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_websearchrouting_ts",
+      "target": "services_websearchrouting_resolvewebsearchrouteoverride",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\webSearchRouting.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "services_websearchrouting_resolvewebsearchrouteoverride",
+      "target": "services_websearchrouting_hasnativewebsearchtool",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\webSearchRouting.ts",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "services_websearchrouting_resolvewebsearchrouteoverride",
+      "target": "services_websearchrouting_asstring",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\webSearchRouting.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_websearchrouting_hasnativewebsearchtool",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\webSearchRouting.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "services_websearchrouting_hasnativewebsearchtool",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\webSearchRouting.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "services_websearchrouting_resolvewebsearchrouteoverride",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\webSearchRouting.ts",
+      "source_location": "L64"
+    }
+  ]
+}

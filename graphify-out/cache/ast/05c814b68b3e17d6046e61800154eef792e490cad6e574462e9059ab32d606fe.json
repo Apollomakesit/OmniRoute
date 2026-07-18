@@ -1,0 +1,385 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "label": "marketplace.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "plugins_marketplace_marketplacelookupfn",
+      "label": "MarketplaceLookupFn",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "plugins_marketplace_defaultlookup",
+      "label": "defaultLookup()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "plugins_marketplace_issafemarketplaceurl",
+      "label": "isSafeMarketplaceUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "plugins_marketplace_marketplaceentry",
+      "label": "MarketplaceEntry",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L65"
+    },
+    {
+      "id": "plugins_marketplace_seed_registry",
+      "label": "SEED_REGISTRY",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L82"
+    },
+    {
+      "id": "plugins_marketplace_listmarketplaceplugins",
+      "label": "listMarketplacePlugins()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L142"
+    },
+    {
+      "id": "plugins_marketplace_searchmarketplace",
+      "label": "searchMarketplace()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L178"
+    },
+    {
+      "id": "plugins_marketplace_getmarketplaceentry",
+      "label": "getMarketplaceEntry()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L192"
+    },
+    {
+      "id": "plugins_marketplace_ismarketplaceavailable",
+      "label": "isMarketplaceAvailable()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L200"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_settings_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "target": "db_settings_getsettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "target": "promises",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "target": "e_github_repos_omniroute_src_shared_network_outboundurlguard_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "target": "network_outboundurlguard_isprivatehost",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "target": "e_github_repos_omniroute_src_shared_network_safeoutboundfetch_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "target": "network_safeoutboundfetch_safeoutboundfetch",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "target": "plugins_marketplace_marketplacelookupfn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "target": "plugins_marketplace_defaultlookup",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "target": "plugins_marketplace_issafemarketplaceurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "target": "plugins_marketplace_marketplaceentry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "target": "plugins_marketplace_seed_registry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "target": "plugins_marketplace_listmarketplaceplugins",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L142",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "target": "plugins_marketplace_searchmarketplace",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L178",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "target": "plugins_marketplace_getmarketplaceentry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L192",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_marketplace_ts",
+      "target": "plugins_marketplace_ismarketplaceavailable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L200",
+      "weight": 1.0
+    },
+    {
+      "source": "plugins_marketplace_listmarketplaceplugins",
+      "target": "plugins_marketplace_issafemarketplaceurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L147",
+      "weight": 1.0
+    },
+    {
+      "source": "plugins_marketplace_searchmarketplace",
+      "target": "plugins_marketplace_listmarketplaceplugins",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L179",
+      "weight": 1.0
+    },
+    {
+      "source": "plugins_marketplace_getmarketplaceentry",
+      "target": "plugins_marketplace_listmarketplaceplugins",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L193",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "plugins_marketplace_defaultlookup",
+      "callee": "lookup",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "plugins_marketplace_issafemarketplaceurl",
+      "callee": "isPrivateHost",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "plugins_marketplace_issafemarketplaceurl",
+      "callee": "lookupFn",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "plugins_marketplace_issafemarketplaceurl",
+      "callee": "isPrivateHost",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "plugins_marketplace_listmarketplaceplugins",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "plugins_marketplace_listmarketplaceplugins",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "plugins_marketplace_listmarketplaceplugins",
+      "callee": "safeOutboundFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L151"
+    },
+    {
+      "caller_nid": "plugins_marketplace_listmarketplaceplugins",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L153"
+    },
+    {
+      "caller_nid": "plugins_marketplace_listmarketplaceplugins",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L156"
+    },
+    {
+      "caller_nid": "plugins_marketplace_listmarketplaceplugins",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "plugins_marketplace_listmarketplaceplugins",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L158"
+    },
+    {
+      "caller_nid": "plugins_marketplace_listmarketplaceplugins",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "plugins_marketplace_listmarketplaceplugins",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "plugins_marketplace_listmarketplaceplugins",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L167"
+    },
+    {
+      "caller_nid": "plugins_marketplace_listmarketplaceplugins",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L170"
+    },
+    {
+      "caller_nid": "plugins_marketplace_searchmarketplace",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L180"
+    },
+    {
+      "caller_nid": "plugins_marketplace_searchmarketplace",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "plugins_marketplace_getmarketplaceentry",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\marketplace.ts",
+      "source_location": "L194"
+    }
+  ]
+}

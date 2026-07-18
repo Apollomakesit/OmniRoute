@@ -1,0 +1,278 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_cli_tools_openclaw_auto_order_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "auto_order_route_omniroute_base_url",
+      "label": "OMNIROUTE_BASE_URL",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "auto_order_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_openclaw_auto_order_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_openclaw_auto_order_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_requireclitoolsauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_openclaw_auto_order_route_ts",
+      "target": "api_requireclitoolsauth_requireclitoolsauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_openclaw_auto_order_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_combos_steps_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_openclaw_auto_order_route_ts",
+      "target": "combos_steps_getcombomodelprovider",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_openclaw_auto_order_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_resolveomniroutebaseurl_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_openclaw_auto_order_route_ts",
+      "target": "utils_resolveomniroutebaseurl_resolveomniroutebaseurl",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_openclaw_auto_order_route_ts",
+      "target": "auto_order_route_omniroute_base_url",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cli_tools_openclaw_auto_order_route_ts",
+      "target": "auto_order_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "requireCliToolsAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "allSettled",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "timeout",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "timeout",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "getComboModelProvider",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "auto_order_route_get",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cli-tools\\openclaw\\auto-order\\route.ts",
+      "source_location": "L76"
+    }
+  ]
+}

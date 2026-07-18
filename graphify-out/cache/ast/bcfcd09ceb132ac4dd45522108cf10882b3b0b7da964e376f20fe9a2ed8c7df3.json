@@ -1,0 +1,205 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_models_catalog_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "catalog_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L10"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_catalog_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_providers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_catalog_route_ts",
+      "target": "constants_providers_ai_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_catalog_route_ts",
+      "target": "e_github_repos_omniroute_src_app_api_v1_models_catalog_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_catalog_route_ts",
+      "target": "models_catalog_getunifiedmodelsresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_catalog_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_modelmetadataregistry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_catalog_route_ts",
+      "target": "lib_modelmetadataregistry_internal_proxy_error",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_catalog_route_ts",
+      "target": "lib_modelmetadataregistry_getcatalogdiagnosticsheaders",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_catalog_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_catalog_route_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_catalog_route_ts",
+      "target": "catalog_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "catalog_route_get",
+      "callee": "getCatalogDiagnosticsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "catalog_route_get",
+      "callee": "getUnifiedModelsResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "catalog_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "catalog_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "catalog_route_get",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "catalog_route_get",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "catalog_route_get",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "catalog_route_get",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "catalog_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "catalog_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "catalog_route_get",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "catalog_route_get",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\catalog\\route.ts",
+      "source_location": "L76"
+    }
+  ]
+}

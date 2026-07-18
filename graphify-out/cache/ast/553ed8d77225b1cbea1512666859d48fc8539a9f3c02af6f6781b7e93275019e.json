@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_compression_studio_nodes_ionode_tsx",
+      "label": "IoNode.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\compression\\studio\\nodes\\IoNode.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "nodes_ionode_ionodedata",
+      "label": "IoNodeData",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\compression\\studio\\nodes\\IoNode.tsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "nodes_ionode_ionode",
+      "label": "IoNode()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\compression\\studio\\nodes\\IoNode.tsx",
+      "source_location": "L17"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_compression_studio_nodes_ionode_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\compression\\studio\\nodes\\IoNode.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_compression_studio_nodes_ionode_tsx",
+      "target": "nodes_ionode_ionodedata",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\compression\\studio\\nodes\\IoNode.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_compression_studio_nodes_ionode_tsx",
+      "target": "nodes_ionode_ionode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\compression\\studio\\nodes\\IoNode.tsx",
+      "source_location": "L17",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "nodes_ionode_ionode",
+      "callee": "toLocaleString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\compression\\studio\\nodes\\IoNode.tsx",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "nodes_ionode_ionode",
+      "callee": "toFixed",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\compression\\studio\\nodes\\IoNode.tsx",
+      "source_location": "L61"
+    }
+  ]
+}

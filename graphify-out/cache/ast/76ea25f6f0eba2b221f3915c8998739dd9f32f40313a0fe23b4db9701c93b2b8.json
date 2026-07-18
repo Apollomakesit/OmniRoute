@@ -1,0 +1,209 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_handlers_claudecode_ts",
+      "label": "claudeCode.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "handlers_claudecode_claudecodehandler",
+      "label": "ClaudeCodeHandler",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "handlers_claudecode_claudecodehandler_intercept",
+      "label": ".intercept()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L16"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_claudecode_ts",
+      "target": "node_http",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_claudecode_ts",
+      "target": "e_github_repos_omniroute_src_mitm_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_claudecode_ts",
+      "target": "mitm_types_agentid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_claudecode_ts",
+      "target": "e_github_repos_omniroute_src_mitm_handlers_base_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_claudecode_ts",
+      "target": "handlers_base_mitmhandlerbase",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_claudecode_ts",
+      "target": "handlers_claudecode_claudecodehandler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_claudecode_claudecodehandler",
+      "target": "handlers_claudecode_claudecodehandler_intercept",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "handlers_claudecode_claudecodehandler_intercept",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "handlers_claudecode_claudecodehandler_intercept",
+      "callee": "hookBufferStart",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "handlers_claudecode_claudecodehandler_intercept",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "handlers_claudecode_claudecodehandler_intercept",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "handlers_claudecode_claudecodehandler_intercept",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "handlers_claudecode_claudecodehandler_intercept",
+      "callee": "fetchRouter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "handlers_claudecode_claudecodehandler_intercept",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "handlers_claudecode_claudecodehandler_intercept",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "handlers_claudecode_claudecodehandler_intercept",
+      "callee": "pipeSSE",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "handlers_claudecode_claudecodehandler_intercept",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "handlers_claudecode_claudecodehandler_intercept",
+      "callee": "hookBufferUpdate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "handlers_claudecode_claudecodehandler_intercept",
+      "callee": "fromEntries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "handlers_claudecode_claudecodehandler_intercept",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "handlers_claudecode_claudecodehandler_intercept",
+      "callee": "byteLength",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "handlers_claudecode_claudecodehandler_intercept",
+      "callee": "hookBufferError",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "handlers_claudecode_claudecodehandler_intercept",
+      "callee": "writeError",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\claudeCode.ts",
+      "source_location": "L53"
+    }
+  ]
+}

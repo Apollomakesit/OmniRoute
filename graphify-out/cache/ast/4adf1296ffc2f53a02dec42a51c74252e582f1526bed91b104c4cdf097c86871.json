@@ -1,0 +1,193 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_restart_mjs",
+      "label": "restart.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_restart_registerrestart",
+      "label": "registerRestart()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L5"
+    },
+    {
+      "id": "commands_restart_runrestartcommand",
+      "label": "runRestartCommand()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L16"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_restart_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_i18n_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_restart_mjs",
+      "target": "cli_i18n_t",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_restart_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_commands_stop_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_restart_mjs",
+      "target": "commands_stop_runstopcommand",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_restart_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_utils_pid_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_restart_mjs",
+      "target": "utils_pid_sleep",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_restart_mjs",
+      "target": "commands_restart_registerrestart",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_restart_mjs",
+      "target": "commands_restart_runrestartcommand",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_restart_runrestartcommand",
+      "target": "e_github_repos_omniroute_bin_cli_commands_serve_mjs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L22",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_restart_registerrestart",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "commands_restart_registerrestart",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "commands_restart_registerrestart",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "commands_restart_registerrestart",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "commands_restart_registerrestart",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "commands_restart_registerrestart",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "commands_restart_runrestartcommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "commands_restart_runrestartcommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "commands_restart_runrestartcommand",
+      "callee": "runStopCommand",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "commands_restart_runrestartcommand",
+      "callee": "sleep",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "commands_restart_runrestartcommand",
+      "callee": "runServe",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\restart.mjs",
+      "source_location": "L23"
+    }
+  ]
+}

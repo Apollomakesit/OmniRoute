@@ -1,0 +1,680 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "label": "setup-crush.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_setup_crush_ensurev1",
+      "label": "ensureV1()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L19"
+    },
+    {
+      "id": "commands_setup_crush_resolvecrushtarget",
+      "label": "resolveCrushTarget()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L25"
+    },
+    {
+      "id": "commands_setup_crush_buildcrushprovider",
+      "label": "buildCrushProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L50"
+    },
+    {
+      "id": "commands_setup_crush_mergecrushconfig",
+      "label": "mergeCrushConfig()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L66"
+    },
+    {
+      "id": "commands_setup_crush_readjson",
+      "label": "readJson()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L72"
+    },
+    {
+      "id": "commands_setup_crush_fetchmodelids",
+      "label": "fetchModelIds()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L81"
+    },
+    {
+      "id": "commands_setup_crush_runsetupcrushcommand",
+      "label": "runSetupCrushCommand()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L94"
+    },
+    {
+      "id": "commands_setup_crush_registersetupcrush",
+      "label": "registerSetupCrush()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L134"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_io_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "cli_io_printheading",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "cli_io_printinfo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "cli_io_printsuccess",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "cli_io_printerror",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_contexts_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "cli_contexts_resolveactivecontext",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_commands_setup_codex_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "commands_setup_codex_categorisemodel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "commands_setup_crush_ensurev1",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "commands_setup_crush_resolvecrushtarget",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "commands_setup_crush_buildcrushprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "commands_setup_crush_mergecrushconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "commands_setup_crush_readjson",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "commands_setup_crush_fetchmodelids",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "commands_setup_crush_runsetupcrushcommand",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_crush_mjs",
+      "target": "commands_setup_crush_registersetupcrush",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_crush_resolvecrushtarget",
+      "target": "commands_setup_crush_ensurev1",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_crush_runsetupcrushcommand",
+      "target": "commands_setup_crush_resolvecrushtarget",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_crush_runsetupcrushcommand",
+      "target": "commands_setup_crush_fetchmodelids",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_crush_runsetupcrushcommand",
+      "target": "commands_setup_crush_buildcrushprovider",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_crush_runsetupcrushcommand",
+      "target": "commands_setup_crush_mergecrushconfig",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_crush_runsetupcrushcommand",
+      "target": "commands_setup_crush_readjson",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L118",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_setup_crush_ensurev1",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "commands_setup_crush_ensurev1",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "commands_setup_crush_ensurev1",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "commands_setup_crush_resolvecrushtarget",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "commands_setup_crush_resolvecrushtarget",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "commands_setup_crush_resolvecrushtarget",
+      "callee": "resolveActiveContext",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "commands_setup_crush_resolvecrushtarget",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "commands_setup_crush_resolvecrushtarget",
+      "callee": "resolveActiveContext",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "commands_setup_crush_buildcrushprovider",
+      "callee": "categoriseModel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "commands_setup_crush_buildcrushprovider",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "commands_setup_crush_readjson",
+      "callee": "existsSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "commands_setup_crush_readjson",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "commands_setup_crush_readjson",
+      "callee": "readFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "commands_setup_crush_fetchmodelids",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "commands_setup_crush_fetchmodelids",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "commands_setup_crush_fetchmodelids",
+      "callee": "timeout",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "commands_setup_crush_fetchmodelids",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "commands_setup_crush_fetchmodelids",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "commands_setup_crush_fetchmodelids",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "commands_setup_crush_fetchmodelids",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "Boolean",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "homedir",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "printHeading",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "printError",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L108"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "printError",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "mkdirSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "writeFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "printSuccess",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "commands_setup_crush_runsetupcrushcommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "commands_setup_crush_registersetupcrush",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "commands_setup_crush_registersetupcrush",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "commands_setup_crush_registersetupcrush",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "commands_setup_crush_registersetupcrush",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "commands_setup_crush_registersetupcrush",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "commands_setup_crush_registersetupcrush",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "commands_setup_crush_registersetupcrush",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "commands_setup_crush_registersetupcrush",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "commands_setup_crush_registersetupcrush",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-crush.mjs",
+      "source_location": "L135"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_plugins_index_ts",
+      "label": "index.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\index.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "plugins_index_setpluginenabled",
+      "label": "setPluginEnabled()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\index.ts",
+      "source_location": "L58"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_index_ts",
+      "target": "e_github_repos_omniroute_src_lib_plugins_hooks_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\index.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_index_ts",
+      "target": "plugins_hooks_getactiveevents",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\index.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_index_ts",
+      "target": "plugins_hooks_gethooks",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\index.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_index_ts",
+      "target": "plugins_hooks_unregisterhooks",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\index.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_index_ts",
+      "target": "plugins_index_setpluginenabled",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\index.ts",
+      "source_location": "L58",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "plugins_index_setpluginenabled",
+      "callee": "hasHooks",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\index.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "plugins_index_setpluginenabled",
+      "callee": "unregisterHooks",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\index.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "plugins_index_setpluginenabled",
+      "callee": "hasHooks",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\index.ts",
+      "source_location": "L68"
+    }
+  ]
+}

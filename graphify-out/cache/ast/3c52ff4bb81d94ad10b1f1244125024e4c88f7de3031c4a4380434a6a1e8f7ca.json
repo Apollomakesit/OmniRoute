@@ -1,0 +1,513 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_components_analytics_customrangepicker_tsx",
+      "label": "CustomRangePicker.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "analytics_customrangepicker_customrangepickerprops",
+      "label": "CustomRangePickerProps",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L6"
+    },
+    {
+      "id": "analytics_customrangepicker_tolocaldatetime",
+      "label": "toLocalDatetime()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L13"
+    },
+    {
+      "id": "analytics_customrangepicker_fromlocaldatetime",
+      "label": "fromLocalDatetime()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L21"
+    },
+    {
+      "id": "analytics_customrangepicker_getpresetrange",
+      "label": "getPresetRange()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L26"
+    },
+    {
+      "id": "analytics_customrangepicker_customrangepicker",
+      "label": "CustomRangePicker()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L63"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_analytics_customrangepicker_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_analytics_customrangepicker_tsx",
+      "target": "next_intl",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_analytics_customrangepicker_tsx",
+      "target": "analytics_customrangepicker_customrangepickerprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_analytics_customrangepicker_tsx",
+      "target": "analytics_customrangepicker_tolocaldatetime",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_analytics_customrangepicker_tsx",
+      "target": "analytics_customrangepicker_fromlocaldatetime",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_analytics_customrangepicker_tsx",
+      "target": "analytics_customrangepicker_getpresetrange",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_analytics_customrangepicker_tsx",
+      "target": "analytics_customrangepicker_customrangepicker",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "analytics_customrangepicker_getpresetrange",
+      "target": "analytics_customrangepicker_tolocaldatetime",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "analytics_customrangepicker_customrangepicker",
+      "target": "analytics_customrangepicker_tolocaldatetime",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L70",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "analytics_customrangepicker_tolocaldatetime",
+      "callee": "isNaN",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_tolocaldatetime",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_tolocaldatetime",
+      "callee": "getFullYear",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_tolocaldatetime",
+      "callee": "pad",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_tolocaldatetime",
+      "callee": "getMonth",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_tolocaldatetime",
+      "callee": "pad",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_tolocaldatetime",
+      "callee": "getDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_tolocaldatetime",
+      "callee": "pad",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_tolocaldatetime",
+      "callee": "getHours",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_tolocaldatetime",
+      "callee": "pad",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_tolocaldatetime",
+      "callee": "getMinutes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_fromlocaldatetime",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "setHours",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "setDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "getDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "setHours",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "setHours",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "setDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "getDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "getDay",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "setHours",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "setDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "setHours",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "setDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "getDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "setDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "getDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "setDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "getDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_getpresetrange",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "useTranslations",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "useRef",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "useEffect",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "useEffect",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "useCallback",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "useCallback",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L172"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L182"
+    },
+    {
+      "caller_nid": "analytics_customrangepicker_customrangepicker",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\analytics\\CustomRangePicker.tsx",
+      "source_location": "L190"
+    }
+  ]
+}

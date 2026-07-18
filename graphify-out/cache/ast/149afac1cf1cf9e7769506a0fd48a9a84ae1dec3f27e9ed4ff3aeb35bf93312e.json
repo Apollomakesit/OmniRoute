@@ -1,0 +1,99 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_embeddings_familyguard_ts",
+      "label": "familyGuard.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\embeddings\\familyGuard.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "embeddings_familyguard_findembeddingcombodimensionconflict",
+      "label": "findEmbeddingComboDimensionConflict()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\embeddings\\familyGuard.ts",
+      "source_location": "L17"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_embeddings_familyguard_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_combo_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\embeddings\\familyGuard.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_embeddings_familyguard_ts",
+      "target": "services_combo_resolvecombotargets",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\embeddings\\familyGuard.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_embeddings_familyguard_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_embeddingregistry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\embeddings\\familyGuard.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_embeddings_familyguard_ts",
+      "target": "config_embeddingregistry_detectembeddingdimensionconflict",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\embeddings\\familyGuard.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_embeddings_familyguard_ts",
+      "target": "embeddings_familyguard_findembeddingcombodimensionconflict",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\embeddings\\familyGuard.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "embeddings_familyguard_findembeddingcombodimensionconflict",
+      "callee": "resolveComboTargets",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\embeddings\\familyGuard.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "embeddings_familyguard_findembeddingcombodimensionconflict",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\embeddings\\familyGuard.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "embeddings_familyguard_findembeddingcombodimensionconflict",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\embeddings\\familyGuard.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "embeddings_familyguard_findembeddingcombodimensionconflict",
+      "callee": "detectEmbeddingDimensionConflict",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\embeddings\\familyGuard.ts",
+      "source_location": "L23"
+    }
+  ]
+}

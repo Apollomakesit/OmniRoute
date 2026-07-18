@@ -1,0 +1,138 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_accesstokens_scopes_ts",
+      "label": "scopes.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\accessTokens\\scopes.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "accesstokens_scopes_access_scopes",
+      "label": "ACCESS_SCOPES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\accessTokens\\scopes.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "accesstokens_scopes_accessscope",
+      "label": "AccessScope",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\accessTokens\\scopes.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "accesstokens_scopes_scope_rank",
+      "label": "SCOPE_RANK",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\accessTokens\\scopes.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "accesstokens_scopes_isaccessscope",
+      "label": "isAccessScope()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\accessTokens\\scopes.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "accesstokens_scopes_scopesatisfies",
+      "label": "scopeSatisfies()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\accessTokens\\scopes.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "accesstokens_scopes_normalizescope",
+      "label": "normalizeScope()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\accessTokens\\scopes.ts",
+      "source_location": "L49"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_accesstokens_scopes_ts",
+      "target": "accesstokens_scopes_access_scopes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\accessTokens\\scopes.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_accesstokens_scopes_ts",
+      "target": "accesstokens_scopes_accessscope",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\accessTokens\\scopes.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_accesstokens_scopes_ts",
+      "target": "accesstokens_scopes_scope_rank",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\accessTokens\\scopes.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_accesstokens_scopes_ts",
+      "target": "accesstokens_scopes_isaccessscope",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\accessTokens\\scopes.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_accesstokens_scopes_ts",
+      "target": "accesstokens_scopes_scopesatisfies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\accessTokens\\scopes.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_accesstokens_scopes_ts",
+      "target": "accesstokens_scopes_normalizescope",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\accessTokens\\scopes.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "accesstokens_scopes_scopesatisfies",
+      "target": "accesstokens_scopes_isaccessscope",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\accessTokens\\scopes.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "accesstokens_scopes_normalizescope",
+      "target": "accesstokens_scopes_isaccessscope",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\accessTokens\\scopes.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "accesstokens_scopes_isaccessscope",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\accessTokens\\scopes.ts",
+      "source_location": "L31"
+    }
+  ]
+}

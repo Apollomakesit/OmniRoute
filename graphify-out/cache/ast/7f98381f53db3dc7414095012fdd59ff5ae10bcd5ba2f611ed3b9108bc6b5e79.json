@@ -1,0 +1,54 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_providers_id_models_discovery_providersets_ts",
+      "label": "providerSets.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\discovery\\providerSets.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "discovery_providersets_named_openai_style_providers",
+      "label": "NAMED_OPENAI_STYLE_PROVIDERS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\discovery\\providerSets.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "discovery_providersets_isnamedopenaistyleprovider",
+      "label": "isNamedOpenAIStyleProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\discovery\\providerSets.ts",
+      "source_location": "L75"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_models_discovery_providersets_ts",
+      "target": "discovery_providersets_named_openai_style_providers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\discovery\\providerSets.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_models_discovery_providersets_ts",
+      "target": "discovery_providersets_isnamedopenaistyleprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\discovery\\providerSets.ts",
+      "source_location": "L75",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "discovery_providersets_isnamedopenaistyleprovider",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\discovery\\providerSets.ts",
+      "source_location": "L76"
+    }
+  ]
+}

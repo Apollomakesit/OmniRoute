@@ -1,0 +1,88 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_offline_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\offline\\page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "offline_page_subscribetoonline",
+      "label": "subscribeToOnline()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\offline\\page.tsx",
+      "source_location": "L6"
+    },
+    {
+      "id": "offline_page_offlinepage",
+      "label": "OfflinePage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\offline\\page.tsx",
+      "source_location": "L15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_offline_page_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\offline\\page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_offline_page_tsx",
+      "target": "link",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\offline\\page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_offline_page_tsx",
+      "target": "offline_page_subscribetoonline",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\offline\\page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_offline_page_tsx",
+      "target": "offline_page_offlinepage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\offline\\page.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "offline_page_subscribetoonline",
+      "callee": "addEventListener",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\offline\\page.tsx",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "offline_page_subscribetoonline",
+      "callee": "addEventListener",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\offline\\page.tsx",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "offline_page_offlinepage",
+      "callee": "useSyncExternalStore",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\offline\\page.tsx",
+      "source_location": "L16"
+    }
+  ]
+}

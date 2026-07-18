@@ -1,0 +1,346 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_freewebsearch_ts",
+      "label": "freeWebSearch.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_freewebsearch_freesearchresult",
+      "label": "FreeSearchResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "services_freewebsearch_decodeentities",
+      "label": "decodeEntities()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "services_freewebsearch_striptags",
+      "label": "stripTags()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L53"
+    },
+    {
+      "id": "services_freewebsearch_resolveresulturl",
+      "label": "resolveResultUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L77"
+    },
+    {
+      "id": "services_freewebsearch_parseduckduckgolite",
+      "label": "parseDuckDuckGoLite()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L98"
+    },
+    {
+      "id": "services_freewebsearch_freewebsearch",
+      "label": "freeWebSearch()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L128"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_freewebsearch_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_shared_network_safeoutboundfetch",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_freewebsearch_ts",
+      "target": "network_safeoutboundfetch_safeoutboundfetch",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_freewebsearch_ts",
+      "target": "services_freewebsearch_freesearchresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_freewebsearch_ts",
+      "target": "services_freewebsearch_decodeentities",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_freewebsearch_ts",
+      "target": "services_freewebsearch_striptags",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_freewebsearch_ts",
+      "target": "services_freewebsearch_resolveresulturl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_freewebsearch_ts",
+      "target": "services_freewebsearch_parseduckduckgolite",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_freewebsearch_ts",
+      "target": "services_freewebsearch_freewebsearch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "services_freewebsearch_striptags",
+      "target": "services_freewebsearch_decodeentities",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "services_freewebsearch_parseduckduckgolite",
+      "target": "services_freewebsearch_striptags",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "services_freewebsearch_parseduckduckgolite",
+      "target": "services_freewebsearch_resolveresulturl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "services_freewebsearch_freewebsearch",
+      "target": "services_freewebsearch_parseduckduckgolite",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L153",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_freewebsearch_decodeentities",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "services_freewebsearch_decodeentities",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "services_freewebsearch_decodeentities",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "services_freewebsearch_decodeentities",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "services_freewebsearch_decodeentities",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "services_freewebsearch_decodeentities",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "services_freewebsearch_striptags",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "services_freewebsearch_striptags",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "services_freewebsearch_striptags",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "services_freewebsearch_striptags",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "services_freewebsearch_resolveresulturl",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "services_freewebsearch_resolveresulturl",
+      "callee": "decodeURIComponent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "services_freewebsearch_resolveresulturl",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "services_freewebsearch_resolveresulturl",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "services_freewebsearch_parseduckduckgolite",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "services_freewebsearch_parseduckduckgolite",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "services_freewebsearch_parseduckduckgolite",
+      "callee": "matchAll",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "services_freewebsearch_parseduckduckgolite",
+      "callee": "matchAll",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "services_freewebsearch_parseduckduckgolite",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "services_freewebsearch_parseduckduckgolite",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "services_freewebsearch_freewebsearch",
+      "callee": "safeOutboundFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "services_freewebsearch_freewebsearch",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L140"
+    },
+    {
+      "caller_nid": "services_freewebsearch_freewebsearch",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L152"
+    },
+    {
+      "caller_nid": "services_freewebsearch_freewebsearch",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L153"
+    },
+    {
+      "caller_nid": "services_freewebsearch_freewebsearch",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\freeWebSearch.ts",
+      "source_location": "L153"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_antigravityupstreamerror_ts",
+      "label": "antigravityUpstreamError.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\antigravityUpstreamError.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "executors_antigravityupstreamerror_buildantigravityupstreamerror",
+      "label": "buildAntigravityUpstreamError()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\antigravityUpstreamError.ts",
+      "source_location": "L12"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_antigravityupstreamerror_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\antigravityUpstreamError.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_antigravityupstreamerror_ts",
+      "target": "utils_error_builderrorbody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\antigravityUpstreamError.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_antigravityupstreamerror_ts",
+      "target": "executors_antigravityupstreamerror_buildantigravityupstreamerror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\antigravityUpstreamError.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "executors_antigravityupstreamerror_buildantigravityupstreamerror",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\antigravityUpstreamError.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "executors_antigravityupstreamerror_buildantigravityupstreamerror",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\antigravityUpstreamError.ts",
+      "source_location": "L24"
+    }
+  ]
+}

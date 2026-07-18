@@ -1,0 +1,58 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_api_requireclitoolsauth_ts",
+      "label": "requireCliToolsAuth.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\requireCliToolsAuth.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "api_requireclitoolsauth_requireclitoolsauth",
+      "label": "requireCliToolsAuth()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\requireCliToolsAuth.ts",
+      "source_location": "L3"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_api_requireclitoolsauth_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_requiremanagementauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\requireCliToolsAuth.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_api_requireclitoolsauth_ts",
+      "target": "api_requiremanagementauth_requiremanagementauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\requireCliToolsAuth.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_api_requireclitoolsauth_ts",
+      "target": "api_requireclitoolsauth_requireclitoolsauth",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\requireCliToolsAuth.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "api_requireclitoolsauth_requireclitoolsauth",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\requireCliToolsAuth.ts",
+      "source_location": "L4"
+    }
+  ]
+}

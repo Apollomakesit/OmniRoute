@@ -1,0 +1,142 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_shared_specialtycatalog_ts",
+      "label": "specialtyCatalog.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "shared_specialtycatalog_unifiedmodelentry",
+      "label": "UnifiedModelEntry",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "shared_specialtycatalog_fallbackcatalogrequest",
+      "label": "fallbackCatalogRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "shared_specialtycatalog_getspecialtymodelsresponse",
+      "label": "getSpecialtyModelsResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L9"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_shared_specialtycatalog_ts",
+      "target": "e_github_repos_omniroute_src_app_api_v1_models_catalog_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_shared_specialtycatalog_ts",
+      "target": "models_catalog_getunifiedmodelsresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_shared_specialtycatalog_ts",
+      "target": "shared_specialtycatalog_unifiedmodelentry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_shared_specialtycatalog_ts",
+      "target": "shared_specialtycatalog_fallbackcatalogrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_shared_specialtycatalog_ts",
+      "target": "shared_specialtycatalog_getspecialtymodelsresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "shared_specialtycatalog_getspecialtymodelsresponse",
+      "target": "shared_specialtycatalog_fallbackcatalogrequest",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "shared_specialtycatalog_getspecialtymodelsresponse",
+      "callee": "getUnifiedModelsResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "shared_specialtycatalog_getspecialtymodelsresponse",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "shared_specialtycatalog_getspecialtymodelsresponse",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "shared_specialtycatalog_getspecialtymodelsresponse",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "shared_specialtycatalog_getspecialtymodelsresponse",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "shared_specialtycatalog_getspecialtymodelsresponse",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "shared_specialtycatalog_getspecialtymodelsresponse",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_shared\\specialtyCatalog.ts",
+      "source_location": "L24"
+    }
+  ]
+}

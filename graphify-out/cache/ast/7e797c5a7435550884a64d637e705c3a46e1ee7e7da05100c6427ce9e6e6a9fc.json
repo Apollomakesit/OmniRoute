@@ -1,0 +1,102 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_tui_components_sparkline_jsx",
+      "label": "Sparkline.jsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\Sparkline.jsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "tui_components_sparkline_bars",
+      "label": "BARS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\Sparkline.jsx",
+      "source_location": "L4"
+    },
+    {
+      "id": "tui_components_sparkline_sparkline",
+      "label": "Sparkline()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\Sparkline.jsx",
+      "source_location": "L6"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tui_components_sparkline_jsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\Sparkline.jsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tui_components_sparkline_jsx",
+      "target": "ink",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\Sparkline.jsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tui_components_sparkline_jsx",
+      "target": "tui_components_sparkline_bars",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\Sparkline.jsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tui_components_sparkline_jsx",
+      "target": "tui_components_sparkline_sparkline",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\Sparkline.jsx",
+      "source_location": "L6",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "tui_components_sparkline_sparkline",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\Sparkline.jsx",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "tui_components_sparkline_sparkline",
+      "callee": "repeat",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\Sparkline.jsx",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "tui_components_sparkline_sparkline",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\Sparkline.jsx",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "tui_components_sparkline_sparkline",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\Sparkline.jsx",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "tui_components_sparkline_sparkline",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\Sparkline.jsx",
+      "source_location": "L14"
+    }
+  ]
+}

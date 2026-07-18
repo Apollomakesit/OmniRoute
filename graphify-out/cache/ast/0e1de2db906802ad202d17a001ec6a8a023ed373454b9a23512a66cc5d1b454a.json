@@ -1,0 +1,728 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "cloud_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "cloud_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L64"
+    },
+    {
+      "id": "cloud_route_syncandverify",
+      "label": "syncAndVerify()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L124"
+    },
+    {
+      "id": "cloud_route_handledisable",
+      "label": "handleDisable()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L197"
+    },
+    {
+      "id": "cloud_route_updateclaudesettingstolocal",
+      "label": "updateClaudeSettingsToLocal()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L236"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "lib_localdb_getapikeys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "lib_localdb_createapikey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "lib_localdb_pickapikeyforinternaluse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "lib_localdb_updatesettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_machineid_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "utils_machineid_getconsistentmachineid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "lib_cloudsync_synctocloud",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "lib_cloudsync_fetchwithtimeout",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "lib_cloudsync_cloud_url",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "promises",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_schemas_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "validation_schemas_cloudsyncactionschema",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_helpers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "validation_helpers_isvalidationfailure",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "validation_helpers_validatebody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "cloud_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "cloud_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "cloud_route_syncandverify",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L124",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "cloud_route_handledisable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L197",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_sync_cloud_route_ts",
+      "target": "cloud_route_updateclaudesettingstolocal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L236",
+      "weight": 1.0
+    },
+    {
+      "source": "cloud_route_get",
+      "target": "e_github_repos_omniroute_src_lib_db_settings_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "cloud_route_post",
+      "target": "cloud_route_syncandverify",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "cloud_route_post",
+      "target": "cloud_route_handledisable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "cloud_route_handledisable",
+      "target": "cloud_route_get",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L224",
+      "weight": 1.0
+    },
+    {
+      "source": "cloud_route_handledisable",
+      "target": "cloud_route_updateclaudesettingstolocal",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L225",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "cloud_route_get",
+      "callee": "isCloudEnabled",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "cloud_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "cloud_route_get",
+      "callee": "getConsistentMachineId",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "cloud_route_get",
+      "callee": "pickApiKeyForInternalUse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "cloud_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "cloud_route_get",
+      "callee": "fetchWithTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "cloud_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "cloud_route_get",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "cloud_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "cloud_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "cloud_route_get",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "validateBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "isValidationFailure",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "getConsistentMachineId",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "getApiKeys",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "createApiKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "clone",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "updateSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "syncToCloud",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "updateSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "cloud_route_post",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "cloud_route_syncandverify",
+      "callee": "syncToCloud",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "cloud_route_syncandverify",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "cloud_route_syncandverify",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L140"
+    },
+    {
+      "caller_nid": "cloud_route_syncandverify",
+      "callee": "fetchWithTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "cloud_route_syncandverify",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L168"
+    },
+    {
+      "caller_nid": "cloud_route_syncandverify",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L186"
+    },
+    {
+      "caller_nid": "cloud_route_handledisable",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L199"
+    },
+    {
+      "caller_nid": "cloud_route_handledisable",
+      "callee": "fetchWithTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L204"
+    },
+    {
+      "caller_nid": "cloud_route_handledisable",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L209"
+    },
+    {
+      "caller_nid": "cloud_route_handledisable",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L218"
+    },
+    {
+      "caller_nid": "cloud_route_handledisable",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L219"
+    },
+    {
+      "caller_nid": "cloud_route_handledisable",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L220"
+    },
+    {
+      "caller_nid": "cloud_route_handledisable",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L227"
+    },
+    {
+      "caller_nid": "cloud_route_updateclaudesettingstolocal",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L238"
+    },
+    {
+      "caller_nid": "cloud_route_updateclaudesettingstolocal",
+      "callee": "homedir",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L238"
+    },
+    {
+      "caller_nid": "cloud_route_updateclaudesettingstolocal",
+      "callee": "readFile",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L245"
+    },
+    {
+      "caller_nid": "cloud_route_updateclaudesettingstolocal",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L246"
+    },
+    {
+      "caller_nid": "cloud_route_updateclaudesettingstolocal",
+      "callee": "writeFile",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L262"
+    },
+    {
+      "caller_nid": "cloud_route_updateclaudesettingstolocal",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L262"
+    },
+    {
+      "caller_nid": "cloud_route_updateclaudesettingstolocal",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L263"
+    },
+    {
+      "caller_nid": "cloud_route_updateclaudesettingstolocal",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\sync\\cloud\\route.ts",
+      "source_location": "L265"
+    }
+  ]
+}

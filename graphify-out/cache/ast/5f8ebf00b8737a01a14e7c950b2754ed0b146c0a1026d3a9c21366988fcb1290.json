@@ -1,0 +1,478 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "label": "cloudSync.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_cloudsync_cloud_sync_timeout_ms",
+      "label": "CLOUD_SYNC_TIMEOUT_MS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "lib_cloudsync_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "lib_cloudsync_asrecord",
+      "label": "asRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "lib_cloudsync_tostringornull",
+      "label": "toStringOrNull()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "lib_cloudsync_todatems",
+      "label": "toDateMs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "lib_cloudsync_verifycloudsignature",
+      "label": "verifyCloudSignature()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L46"
+    },
+    {
+      "id": "lib_cloudsync_fetchwithtimeout",
+      "label": "fetchWithTimeout()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L73"
+    },
+    {
+      "id": "lib_cloudsync_synctocloud",
+      "label": "syncToCloud()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L88"
+    },
+    {
+      "id": "lib_cloudsync_updatelocaltokens",
+      "label": "updateLocalTokens()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L167"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "target": "lib_localdb_getproviderconnections",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "target": "lib_localdb_updateproviderconnection",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "target": "e_github_repos_omniroute_src_lib_sync_bundle_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "target": "sync_bundle_buildconfigsyncenvelope",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "target": "sync_bundle_tolegacycloudsyncpayload",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "target": "lib_cloudsync_cloud_sync_timeout_ms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "target": "lib_cloudsync_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "target": "lib_cloudsync_asrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "target": "lib_cloudsync_tostringornull",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "target": "lib_cloudsync_todatems",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "target": "lib_cloudsync_verifycloudsignature",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "target": "lib_cloudsync_fetchwithtimeout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "target": "lib_cloudsync_synctocloud",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudsync_ts",
+      "target": "lib_cloudsync_updatelocaltokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L167",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_cloudsync_synctocloud",
+      "target": "lib_cloudsync_fetchwithtimeout",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_cloudsync_synctocloud",
+      "target": "lib_cloudsync_verifycloudsignature",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_cloudsync_synctocloud",
+      "target": "lib_cloudsync_updatelocaltokens",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L138",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_cloudsync_updatelocaltokens",
+      "target": "lib_cloudsync_asrecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L168",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_cloudsync_updatelocaltokens",
+      "target": "lib_cloudsync_tostringornull",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L173",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_cloudsync_updatelocaltokens",
+      "target": "lib_cloudsync_todatems",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L179",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_cloudsync_asrecord",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "lib_cloudsync_tostringornull",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "lib_cloudsync_todatems",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "lib_cloudsync_todatems",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "lib_cloudsync_verifycloudsignature",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "lib_cloudsync_verifycloudsignature",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "lib_cloudsync_verifycloudsignature",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "lib_cloudsync_verifycloudsignature",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "lib_cloudsync_verifycloudsignature",
+      "callee": "createHmac",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "lib_cloudsync_verifycloudsignature",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "lib_cloudsync_verifycloudsignature",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "lib_cloudsync_verifycloudsignature",
+      "callee": "timingSafeEqual",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "lib_cloudsync_fetchwithtimeout",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "lib_cloudsync_fetchwithtimeout",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "lib_cloudsync_fetchwithtimeout",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "lib_cloudsync_synctocloud",
+      "callee": "buildConfigSyncEnvelope",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "lib_cloudsync_synctocloud",
+      "callee": "toLegacyCloudSyncPayload",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "lib_cloudsync_synctocloud",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "lib_cloudsync_synctocloud",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "lib_cloudsync_synctocloud",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "lib_cloudsync_synctocloud",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "lib_cloudsync_synctocloud",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "lib_cloudsync_synctocloud",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "lib_cloudsync_synctocloud",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "lib_cloudsync_updatelocaltokens",
+      "callee": "getProviderConnections",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L169"
+    },
+    {
+      "caller_nid": "lib_cloudsync_updatelocaltokens",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "lib_cloudsync_updatelocaltokens",
+      "callee": "updateProviderConnection",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudSync.ts",
+      "source_location": "L205"
+    }
+  ]
+}

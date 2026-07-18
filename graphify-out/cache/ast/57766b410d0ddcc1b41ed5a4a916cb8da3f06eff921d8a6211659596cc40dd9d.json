@@ -1,0 +1,211 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_services_registry_ts",
+      "label": "registry.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_registry_supervisors",
+      "label": "supervisors",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "services_registry_registersupervisor",
+      "label": "registerSupervisor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "services_registry_getsupervisor",
+      "label": "getSupervisor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "services_registry_unregistersupervisor",
+      "label": "unregisterSupervisor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "services_registry_stopall",
+      "label": "stopAll()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "services_registry_handleshutdownsignal",
+      "label": "handleShutdownSignal()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L28"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_registry_ts",
+      "target": "e_github_repos_omniroute_src_lib_services_servicesupervisor_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_registry_ts",
+      "target": "services_servicesupervisor_servicesupervisor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_registry_ts",
+      "target": "services_registry_supervisors",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_registry_ts",
+      "target": "services_registry_registersupervisor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_registry_ts",
+      "target": "services_registry_getsupervisor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_registry_ts",
+      "target": "services_registry_unregistersupervisor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_registry_ts",
+      "target": "services_registry_stopall",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_services_registry_ts",
+      "target": "services_registry_handleshutdownsignal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "services_registry_handleshutdownsignal",
+      "target": "services_registry_stopall",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_registry_registersupervisor",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "services_registry_registersupervisor",
+      "callee": "getStatus",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "services_registry_getsupervisor",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "services_registry_unregistersupervisor",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "services_registry_stopall",
+      "callee": "allSettled",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "services_registry_stopall",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "services_registry_stopall",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "services_registry_stopall",
+      "callee": "values",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "services_registry_handleshutdownsignal",
+      "callee": "finally",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "services_registry_handleshutdownsignal",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\services\\registry.ts",
+      "source_location": "L29"
+    }
+  ]
+}

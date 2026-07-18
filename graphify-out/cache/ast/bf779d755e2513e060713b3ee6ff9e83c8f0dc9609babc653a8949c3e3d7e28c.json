@@ -1,0 +1,850 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_sre_oncall_rotation_mjs",
+      "label": "oncall-rotation.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "sre_oncall_rotation_formatintimezone",
+      "label": "formatInTimezone()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L56"
+    },
+    {
+      "id": "sre_oncall_rotation_utcfortimezone",
+      "label": "utcForTimezone()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L90"
+    },
+    {
+      "id": "sre_oncall_rotation_rotationindex",
+      "label": "rotationIndex()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L137"
+    },
+    {
+      "id": "sre_oncall_rotation_shiftfor",
+      "label": "shiftFor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L153"
+    },
+    {
+      "id": "sre_oncall_rotation_shiftsinrange",
+      "label": "shiftsInRange()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L178"
+    },
+    {
+      "id": "sre_oncall_rotation_loadrotation",
+      "label": "loadRotation()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L226"
+    },
+    {
+      "id": "sre_oncall_rotation_printhelp",
+      "label": "printHelp()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L257"
+    },
+    {
+      "id": "sre_oncall_rotation_parsecommandargs",
+      "label": "parseCommandArgs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L276"
+    },
+    {
+      "id": "sre_oncall_rotation_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L292"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_oncall_rotation_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_oncall_rotation_mjs",
+      "target": "node_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_oncall_rotation_mjs",
+      "target": "sre_oncall_rotation_formatintimezone",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_oncall_rotation_mjs",
+      "target": "sre_oncall_rotation_utcfortimezone",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_oncall_rotation_mjs",
+      "target": "sre_oncall_rotation_rotationindex",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L137",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_oncall_rotation_mjs",
+      "target": "sre_oncall_rotation_shiftfor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_oncall_rotation_mjs",
+      "target": "sre_oncall_rotation_shiftsinrange",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L178",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_oncall_rotation_mjs",
+      "target": "sre_oncall_rotation_loadrotation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L226",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_oncall_rotation_mjs",
+      "target": "sre_oncall_rotation_printhelp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L257",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_oncall_rotation_mjs",
+      "target": "sre_oncall_rotation_parsecommandargs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L276",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_oncall_rotation_mjs",
+      "target": "sre_oncall_rotation_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L292",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_oncall_rotation_mjs",
+      "target": "node_url",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L353",
+      "weight": 1.0
+    },
+    {
+      "source": "sre_oncall_rotation_rotationindex",
+      "target": "sre_oncall_rotation_utcfortimezone",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L138",
+      "weight": 1.0
+    },
+    {
+      "source": "sre_oncall_rotation_shiftfor",
+      "target": "sre_oncall_rotation_utcfortimezone",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L154",
+      "weight": 1.0
+    },
+    {
+      "source": "sre_oncall_rotation_shiftsinrange",
+      "target": "sre_oncall_rotation_utcfortimezone",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L187",
+      "weight": 1.0
+    },
+    {
+      "source": "sre_oncall_rotation_main",
+      "target": "sre_oncall_rotation_printhelp",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L295",
+      "weight": 1.0
+    },
+    {
+      "source": "sre_oncall_rotation_main",
+      "target": "sre_oncall_rotation_loadrotation",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L303",
+      "weight": 1.0
+    },
+    {
+      "source": "sre_oncall_rotation_main",
+      "target": "sre_oncall_rotation_parsecommandargs",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L304",
+      "weight": 1.0
+    },
+    {
+      "source": "sre_oncall_rotation_main",
+      "target": "sre_oncall_rotation_shiftfor",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L308",
+      "weight": 1.0
+    },
+    {
+      "source": "sre_oncall_rotation_main",
+      "target": "sre_oncall_rotation_shiftsinrange",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L331",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "sre_oncall_rotation_formatintimezone",
+      "callee": "formatToParts",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_formatintimezone",
+      "callee": "get",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_formatintimezone",
+      "callee": "get",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_formatintimezone",
+      "callee": "get",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_formatintimezone",
+      "callee": "get",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_formatintimezone",
+      "callee": "get",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_formatintimezone",
+      "callee": "get",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_formatintimezone",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_formatintimezone",
+      "callee": "get",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "formatToParts",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "UTC",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "get",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "get",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "get",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L108"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "get",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L108"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "get",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "get",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "UTC",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "getUTCFullYear",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "getUTCMonth",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "getUTCDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L118"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "getUTCHours",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "getUTCMinutes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L120"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_utcfortimezone",
+      "callee": "getUTCSeconds",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_rotationindex",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_shiftfor",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_shiftfor",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_shiftfor",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_shiftsinrange",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L179"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_shiftsinrange",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L180"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_shiftsinrange",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_shiftsinrange",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_shiftsinrange",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L193"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_shiftsinrange",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L194"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_shiftsinrange",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L213"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_shiftsinrange",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L214"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_shiftsinrange",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L215"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_loadrotation",
+      "callee": "existsSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L227"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_loadrotation",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L228"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_loadrotation",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L229"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_loadrotation",
+      "callee": "readFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L231"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_loadrotation",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L234"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_loadrotation",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L236"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_loadrotation",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L237"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_loadrotation",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L242"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_loadrotation",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L243"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_loadrotation",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L246"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_loadrotation",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L247"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_loadrotation",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L248"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_loadrotation",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L251"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_loadrotation",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L252"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_printhelp",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L258"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L293"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L301"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L307"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L309"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L309"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L309"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L314"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L315"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L317"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L318"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L319"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L320"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L323"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L323"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L323"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L328"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L329"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L332"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L332"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L341"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L342"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L344"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L344"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L348"
+    },
+    {
+      "caller_nid": "sre_oncall_rotation_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\oncall-rotation.mjs",
+      "source_location": "L350"
+    }
+  ]
+}

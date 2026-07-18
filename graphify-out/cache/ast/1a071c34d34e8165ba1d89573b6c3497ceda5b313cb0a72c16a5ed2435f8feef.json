@@ -1,0 +1,412 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_cloudagent_db_ts",
+      "label": "db.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "cloudagent_db_cloudagenttaskrow",
+      "label": "CloudAgentTaskRow",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "cloudagent_db_createcloudagenttasktable",
+      "label": "createCloudAgentTaskTable()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "cloudagent_db_insertcloudagenttask",
+      "label": "insertCloudAgentTask()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L56"
+    },
+    {
+      "id": "cloudagent_db_allowed_update_columns",
+      "label": "ALLOWED_UPDATE_COLUMNS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L72"
+    },
+    {
+      "id": "cloudagent_db_updatecloudagenttask",
+      "label": "updateCloudAgentTask()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L83"
+    },
+    {
+      "id": "cloudagent_db_getcloudagenttaskbyid",
+      "label": "getCloudAgentTaskById()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L112"
+    },
+    {
+      "id": "cloudagent_db_getcloudagenttasksbyprovider",
+      "label": "getCloudAgentTasksByProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L119"
+    },
+    {
+      "id": "cloudagent_db_getcloudagenttasksbystatus",
+      "label": "getCloudAgentTasksByStatus()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L128"
+    },
+    {
+      "id": "cloudagent_db_getallcloudagenttasks",
+      "label": "getAllCloudAgentTasks()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L135"
+    },
+    {
+      "id": "cloudagent_db_deletecloudagenttask",
+      "label": "deleteCloudAgentTask()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L142"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudagent_db_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudagent_db_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudagent_db_ts",
+      "target": "cloudagent_db_cloudagenttaskrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudagent_db_ts",
+      "target": "cloudagent_db_createcloudagenttasktable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudagent_db_ts",
+      "target": "cloudagent_db_insertcloudagenttask",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudagent_db_ts",
+      "target": "cloudagent_db_allowed_update_columns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudagent_db_ts",
+      "target": "cloudagent_db_updatecloudagenttask",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudagent_db_ts",
+      "target": "cloudagent_db_getcloudagenttaskbyid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudagent_db_ts",
+      "target": "cloudagent_db_getcloudagenttasksbyprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudagent_db_ts",
+      "target": "cloudagent_db_getcloudagenttasksbystatus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudagent_db_ts",
+      "target": "cloudagent_db_getallcloudagenttasks",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L135",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cloudagent_db_ts",
+      "target": "cloudagent_db_deletecloudagenttask",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L142",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "cloudagent_db_createcloudagenttasktable",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "cloudagent_db_createcloudagenttasktable",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "cloudagent_db_createcloudagenttasktable",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "cloudagent_db_createcloudagenttasktable",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "cloudagent_db_createcloudagenttasktable",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "cloudagent_db_insertcloudagenttask",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "cloudagent_db_insertcloudagenttask",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "cloudagent_db_insertcloudagenttask",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "cloudagent_db_updatecloudagenttask",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "cloudagent_db_updatecloudagenttask",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "cloudagent_db_updatecloudagenttask",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "cloudagent_db_updatecloudagenttask",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "cloudagent_db_updatecloudagenttask",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "cloudagent_db_updatecloudagenttask",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "cloudagent_db_updatecloudagenttask",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "cloudagent_db_updatecloudagenttask",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "cloudagent_db_getcloudagenttaskbyid",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "cloudagent_db_getcloudagenttaskbyid",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "cloudagent_db_getcloudagenttaskbyid",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "cloudagent_db_getcloudagenttasksbyprovider",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L120"
+    },
+    {
+      "caller_nid": "cloudagent_db_getcloudagenttasksbyprovider",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "cloudagent_db_getcloudagenttasksbyprovider",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "cloudagent_db_getcloudagenttasksbystatus",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "cloudagent_db_getcloudagenttasksbystatus",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "cloudagent_db_getcloudagenttasksbystatus",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "cloudagent_db_getallcloudagenttasks",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L136"
+    },
+    {
+      "caller_nid": "cloudagent_db_getallcloudagenttasks",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L137"
+    },
+    {
+      "caller_nid": "cloudagent_db_getallcloudagenttasks",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L137"
+    },
+    {
+      "caller_nid": "cloudagent_db_deletecloudagenttask",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L143"
+    },
+    {
+      "caller_nid": "cloudagent_db_deletecloudagenttask",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "cloudagent_db_deletecloudagenttask",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cloudAgent\\db.ts",
+      "source_location": "L144"
+    }
+  ]
+}

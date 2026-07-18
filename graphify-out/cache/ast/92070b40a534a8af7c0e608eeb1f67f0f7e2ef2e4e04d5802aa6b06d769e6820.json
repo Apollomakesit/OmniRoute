@@ -1,0 +1,346 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "label": "quotaKey.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "quota_quotakey_quotakeyscope",
+      "label": "QuotaKeyScope",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "quota_quotakey_constrainconnectionstoquota",
+      "label": "constrainConnectionsToQuota()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L49"
+    },
+    {
+      "id": "quota_quotakey_resolvequotakeyscope",
+      "label": "resolveQuotaKeyScope()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L82"
+    },
+    {
+      "id": "quota_quotakey_reconcilepoolexclusivity",
+      "label": "reconcilePoolExclusivity()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L162"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_quotapools_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "target": "db_quotapools_getpool",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "target": "db_quotapools_getpoolsbygroup",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_providers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "target": "db_providers_getproviderconnectionbyid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_apikeys_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "target": "db_apikeys_getapikeybyid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "target": "db_apikeys_updateapikeypermissions",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_quotamodelnaming_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "target": "quota_quotamodelnaming_quotagroupslug",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_quotagroups_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "target": "db_quotagroups_getgroupname",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "target": "quota_quotakey_quotakeyscope",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "target": "quota_quotakey_constrainconnectionstoquota",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "target": "quota_quotakey_resolvequotakeyscope",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_quotakey_ts",
+      "target": "quota_quotakey_reconcilepoolexclusivity",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L162",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "quota_quotakey_constrainconnectionstoquota",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "quota_quotakey_resolvequotakeyscope",
+      "callee": "getPool",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "quota_quotakey_resolvequotakeyscope",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "quota_quotakey_resolvequotakeyscope",
+      "callee": "getPoolsByGroup",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "quota_quotakey_resolvequotakeyscope",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "quota_quotakey_resolvequotakeyscope",
+      "callee": "getProviderConnectionById",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "quota_quotakey_resolvequotakeyscope",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "quota_quotakey_resolvequotakeyscope",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "quota_quotakey_resolvequotakeyscope",
+      "callee": "getGroupName",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "quota_quotakey_resolvequotakeyscope",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "quota_quotakey_resolvequotakeyscope",
+      "callee": "quotaGroupSlug",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "quota_quotakey_resolvequotakeyscope",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "quota_quotakey_resolvequotakeyscope",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L139"
+    },
+    {
+      "caller_nid": "quota_quotakey_resolvequotakeyscope",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L140"
+    },
+    {
+      "caller_nid": "quota_quotakey_reconcilepoolexclusivity",
+      "callee": "getApiKeyById",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L172"
+    },
+    {
+      "caller_nid": "quota_quotakey_reconcilepoolexclusivity",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L175"
+    },
+    {
+      "caller_nid": "quota_quotakey_reconcilepoolexclusivity",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L183"
+    },
+    {
+      "caller_nid": "quota_quotakey_reconcilepoolexclusivity",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L185"
+    },
+    {
+      "caller_nid": "quota_quotakey_reconcilepoolexclusivity",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L191"
+    },
+    {
+      "caller_nid": "quota_quotakey_reconcilepoolexclusivity",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L194"
+    },
+    {
+      "caller_nid": "quota_quotakey_reconcilepoolexclusivity",
+      "callee": "updateApiKeyPermissions",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\quotaKey.ts",
+      "source_location": "L197"
+    }
+  ]
+}

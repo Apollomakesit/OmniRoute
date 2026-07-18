@@ -1,0 +1,238 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_translator_response_kiro_to_openai_ts",
+      "label": "kiro-to-openai.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "response_kiro_to_openai_convertkirotoopenai",
+      "label": "convertKiroToOpenAI()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_kiro_to_openai_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_registry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_kiro_to_openai_ts",
+      "target": "translator_registry_register",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_kiro_to_openai_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_formats_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_kiro_to_openai_ts",
+      "target": "translator_formats_formats",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_kiro_to_openai_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_helpers_toolcallhelper_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_kiro_to_openai_ts",
+      "target": "helpers_toolcallhelper_fallbacktoolcallid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_kiro_to_openai_ts",
+      "target": "response_kiro_to_openai_convertkirotoopenai",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "fallbackToolCallId",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "response_kiro_to_openai_convertkirotoopenai",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\kiro-to-openai.ts",
+      "source_location": "L150"
+    }
+  ]
+}

@@ -1,0 +1,515 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "label": "httpProxyServer.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "inspector_httpproxyserver_default_port",
+      "label": "DEFAULT_PORT",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "inspector_httpproxyserver_parseenvnumber",
+      "label": "parseEnvNumber()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "inspector_httpproxyserver_httpproxyserverhandle",
+      "label": "HttpProxyServerHandle",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "inspector_httpproxyserver_buildfetchheaders",
+      "label": "buildFetchHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L45"
+    },
+    {
+      "id": "inspector_httpproxyserver_safeurl",
+      "label": "safeUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L73"
+    },
+    {
+      "id": "inspector_httpproxyserver_readbody",
+      "label": "readBody()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L84"
+    },
+    {
+      "id": "inspector_httpproxyserver_handlehttp",
+      "label": "handleHttp()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L92"
+    },
+    {
+      "id": "inspector_httpproxyserver_handleconnect",
+      "label": "handleConnect()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L171"
+    },
+    {
+      "id": "inspector_httpproxyserver_starthttpproxyserver",
+      "label": "startHttpProxyServer()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L238"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "node_http",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "node_net",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "e_github_repos_omniroute_src_mitm_sanitizeheaders_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "mitm_sanitizeheaders_sanitizeheaders",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "e_github_repos_omniroute_src_mitm_masksecrets_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "mitm_masksecrets_masksecret",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "e_github_repos_omniroute_src_mitm_sockettimeouts_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "mitm_sockettimeouts_applyidletimeout",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "mitm_sockettimeouts_mitm_idle_timeout_ms",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "e_github_repos_omniroute_src_mitm_inspector_buffer_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "inspector_buffer_globaltrafficbuffer",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "e_github_repos_omniroute_src_mitm_inspector_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "inspector_types_interceptedrequest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "inspector_httpproxyserver_default_port",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "inspector_httpproxyserver_parseenvnumber",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "inspector_httpproxyserver_httpproxyserverhandle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "inspector_httpproxyserver_buildfetchheaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "inspector_httpproxyserver_safeurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "inspector_httpproxyserver_readbody",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "inspector_httpproxyserver_handlehttp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "inspector_httpproxyserver_handleconnect",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L171",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_httpproxyserver_ts",
+      "target": "inspector_httpproxyserver_starthttpproxyserver",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L238",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "inspector_httpproxyserver_parseenvnumber",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_parseenvnumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_buildfetchheaders",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_buildfetchheaders",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_buildfetchheaders",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_buildfetchheaders",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_buildfetchheaders",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_safeurl",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_readbody",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_readbody",
+      "callee": "isBuffer",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_readbody",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_readbody",
+      "callee": "concat",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_handlehttp",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_handlehttp",
+      "callee": "randomUUID",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_handlehttp",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_handlehttp",
+      "callee": "sanitizeHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_handlehttp",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_handlehttp",
+      "callee": "(async () => {\n    try {\n      const target = safeUrl(req.url, req.headers.host);\n      if (!target) {\n        throw new Error(\"Invalid request URL\");\n      }\n      intercepted.host = target.host;\n      intercepted.path = target.pathname + target.search;\n\n      const body = await readBody(req);\n      intercepted.requestSize = body.length;\n      intercepted.requestBody = body.length > 0 ? maskSecret(body.toString(\"utf8\")) : null;\n\n      const upstreamHeaders = buildFetchHeaders(req.headers);\n      const upstream = await fetch(target.toString(), {\n        method: req.method ?? \"GET\",\n        headers: upstreamHeaders,\n        body: body.length > 0 ? body : undefined,\n        redirect: \"manual\",\n      });\n\n      const respBuf = Buffer.from(await upstream.arrayBuffer());\n      const totalLatencyMs = performance.now() - startedAt;\n\n      intercepted.responseHeaders = sanitizeHeaders(\n        Object.fromEntries(upstream.headers) as Record<string, string>\n      );\n      intercepted.responseBody = maskSecret(respBuf.toString(\"utf8\"));\n      intercepted.responseSize = respBuf.length;\n      intercepted.status = upstream.status;\n      intercepted.totalLatencyMs = totalLatencyMs;\n      intercepted.upstreamLatencyMs = totalLatencyMs;\n      intercepted.proxyLatencyMs = 0;\n\n      const safeRespHeaders: Record<string, string> = {};\n      upstream.headers.forEach((value, key) => {\n        if (key.toLowerCase() === \"content-length\") return;\n        if (key.toLowerCase() === \"transfer-encoding\") return;\n        safeRespHeaders[key] = value;\n      });\n      res.writeHead(upstream.status, safeRespHeaders);\n      res.end(respBuf);\n\n      globalTrafficBuffer.update(intercepted.id, intercepted);\n    } catch (err) {\n      intercepted.status = \"error\";\n      intercepted.error = sanitizeErrorMessage(err);\n      intercepted.totalLatencyMs = performance.now() - startedAt;\n      globalTrafficBuffer.update(intercepted.id, intercepted);\n      if (!res.headersSent) {\n        res.writeHead(502, { \"content-type\": \"text/plain\" });\n        res.end(\"Bad Gateway\");\n      } else {\n        res.end();\n      }\n    }\n  })",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_handleconnect",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_handleconnect",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L178"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_handleconnect",
+      "callee": "randomUUID",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_handleconnect",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L183"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_handleconnect",
+      "callee": "sanitizeHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L187"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_handleconnect",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L197"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_handleconnect",
+      "callee": "connect",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L199"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_handleconnect",
+      "callee": "once",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L207"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_handleconnect",
+      "callee": "once",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L229"
+    },
+    {
+      "caller_nid": "inspector_httpproxyserver_handleconnect",
+      "callee": "once",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\httpProxyServer.ts",
+      "source_location": "L230"
+    }
+  ]
+}

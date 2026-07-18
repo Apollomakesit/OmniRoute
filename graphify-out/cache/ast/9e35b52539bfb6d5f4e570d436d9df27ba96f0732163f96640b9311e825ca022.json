@@ -1,0 +1,186 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_headers_ts",
+      "label": "headers.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_headers_getheadervaluecaseinsensitive",
+      "label": "getHeaderValueCaseInsensitive()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_headers_isnomemoryrequested",
+      "label": "isNoMemoryRequested()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "chatcore_headers_resolvecompressionheader",
+      "label": "resolveCompressionHeader()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "chatcore_headers_isstripreasoningrequested",
+      "label": "isStripReasoningRequested()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L58"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_headers_ts",
+      "target": "chatcore_headers_getheadervaluecaseinsensitive",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_headers_ts",
+      "target": "chatcore_headers_isnomemoryrequested",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_headers_ts",
+      "target": "chatcore_headers_resolvecompressionheader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_headers_ts",
+      "target": "chatcore_headers_isstripreasoningrequested",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_headers_isnomemoryrequested",
+      "target": "chatcore_headers_getheadervaluecaseinsensitive",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_headers_resolvecompressionheader",
+      "target": "chatcore_headers_getheadervaluecaseinsensitive",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_headers_isstripreasoningrequested",
+      "target": "chatcore_headers_getheadervaluecaseinsensitive",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L61",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_headers_getheadervaluecaseinsensitive",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "chatcore_headers_getheadervaluecaseinsensitive",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "chatcore_headers_getheadervaluecaseinsensitive",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "chatcore_headers_getheadervaluecaseinsensitive",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "chatcore_headers_getheadervaluecaseinsensitive",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "chatcore_headers_getheadervaluecaseinsensitive",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "chatcore_headers_isnomemoryrequested",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "chatcore_headers_isnomemoryrequested",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "chatcore_headers_resolvecompressionheader",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "chatcore_headers_isstripreasoningrequested",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "chatcore_headers_isstripreasoningrequested",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\headers.ts",
+      "source_location": "L61"
+    }
+  ]
+}

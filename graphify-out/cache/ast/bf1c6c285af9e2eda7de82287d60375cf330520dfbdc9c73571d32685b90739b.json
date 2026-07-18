@@ -1,0 +1,500 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "label": "scoring.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "autocombo_scoring_scoringfactors",
+      "label": "ScoringFactors",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "autocombo_scoring_scoringweights",
+      "label": "ScoringWeights",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "autocombo_scoring_default_weights",
+      "label": "DEFAULT_WEIGHTS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "autocombo_scoring_providercandidate",
+      "label": "ProviderCandidate",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L56"
+    },
+    {
+      "id": "autocombo_scoring_scoredprovider",
+      "label": "ScoredProvider",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L86"
+    },
+    {
+      "id": "autocombo_scoring_calculatescore",
+      "label": "calculateScore()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L98"
+    },
+    {
+      "id": "autocombo_scoring_calculatetierscore",
+      "label": "calculateTierScore()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L121"
+    },
+    {
+      "id": "autocombo_scoring_calculatetieraffinity",
+      "label": "calculateTierAffinity()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L141"
+    },
+    {
+      "id": "autocombo_scoring_calculatespecificitymatch",
+      "label": "calculateSpecificityMatch()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L160"
+    },
+    {
+      "id": "autocombo_scoring_calculatefactors",
+      "label": "calculateFactors()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L179"
+    },
+    {
+      "id": "autocombo_scoring_scorepool",
+      "label": "scorePool()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L215"
+    },
+    {
+      "id": "autocombo_scoring_validateweights",
+      "label": "validateWeights()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L239"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_manifestadapter_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "services_manifestadapter_routinghint",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_number_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "utils_number_clamp01",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_tierresolver_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "services_tierresolver_classifytier",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "autocombo_scoring_scoringfactors",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "autocombo_scoring_scoringweights",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "autocombo_scoring_default_weights",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "autocombo_scoring_providercandidate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "autocombo_scoring_scoredprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "autocombo_scoring_calculatescore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "autocombo_scoring_calculatetierscore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "autocombo_scoring_calculatetieraffinity",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L141",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "autocombo_scoring_calculatespecificitymatch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L160",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "autocombo_scoring_calculatefactors",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L179",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "autocombo_scoring_scorepool",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L215",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "target": "autocombo_scoring_validateweights",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L239",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_scoring_calculatefactors",
+      "target": "autocombo_scoring_calculatetierscore",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L206",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_scoring_calculatefactors",
+      "target": "autocombo_scoring_calculatetieraffinity",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L207",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_scoring_calculatefactors",
+      "target": "autocombo_scoring_calculatespecificitymatch",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L208",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "autocombo_scoring_calculatescore",
+      "callee": "clamp01",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatetierscore",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatetierscore",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatetierscore",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatetieraffinity",
+      "callee": "classifyTier",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatetieraffinity",
+      "callee": "indexOf",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatetieraffinity",
+      "callee": "indexOf",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L150"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatetieraffinity",
+      "callee": "abs",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L153"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatespecificitymatch",
+      "callee": "classifyTier",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L166"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatefactors",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L186"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatefactors",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L186"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatefactors",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L187"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatefactors",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L187"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatefactors",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L188"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatefactors",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L188"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatefactors",
+      "callee": "clamp01",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L195"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatefactors",
+      "callee": "clamp01",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L202"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatefactors",
+      "callee": "clamp01",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L203"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatefactors",
+      "callee": "clamp01",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L204"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatefactors",
+      "callee": "getTaskFitness",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L204"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatefactors",
+      "callee": "clamp01",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L205"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatefactors",
+      "callee": "clamp01",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L209"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatefactors",
+      "callee": "clamp01",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L210"
+    },
+    {
+      "caller_nid": "autocombo_scoring_calculatefactors",
+      "callee": "clamp01",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L211"
+    },
+    {
+      "caller_nid": "autocombo_scoring_scorepool",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L222"
+    },
+    {
+      "caller_nid": "autocombo_scoring_scorepool",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L222"
+    },
+    {
+      "caller_nid": "autocombo_scoring_validateweights",
+      "callee": "reduce",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L240"
+    },
+    {
+      "caller_nid": "autocombo_scoring_validateweights",
+      "callee": "values",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L240"
+    },
+    {
+      "caller_nid": "autocombo_scoring_validateweights",
+      "callee": "abs",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\scoring.ts",
+      "source_location": "L241"
+    }
+  ]
+}

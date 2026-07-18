@@ -1,0 +1,183 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_batches_dispatch_ts",
+      "label": "dispatch.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "batches_dispatch_batchroutehandler",
+      "label": "BatchRouteHandler",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "batches_dispatch_handlerloaders",
+      "label": "handlerLoaders",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "batches_dispatch_handlercache",
+      "label": "handlerCache",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "batches_dispatch_gethandler",
+      "label": "getHandler()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "batches_dispatch_dispatchbatchapirequest",
+      "label": "dispatchBatchApiRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "batches_dispatch_dispatch",
+      "label": "dispatch",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L51"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_dispatch_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_batchendpoints_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_dispatch_ts",
+      "target": "constants_batchendpoints_supportedbatchendpoint",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_dispatch_ts",
+      "target": "batches_dispatch_batchroutehandler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_dispatch_ts",
+      "target": "batches_dispatch_handlerloaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_dispatch_ts",
+      "target": "batches_dispatch_handlercache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_dispatch_ts",
+      "target": "batches_dispatch_gethandler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_dispatch_ts",
+      "target": "batches_dispatch_dispatchbatchapirequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_batches_dispatch_ts",
+      "target": "batches_dispatch_dispatch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "batches_dispatch_dispatchbatchapirequest",
+      "target": "batches_dispatch_gethandler",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "batches_dispatch_gethandler",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "batches_dispatch_gethandler",
+      "callee": "handlerLoaders[endpoint]",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "batches_dispatch_gethandler",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "batches_dispatch_dispatchbatchapirequest",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "batches_dispatch_dispatchbatchapirequest",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "batches_dispatch_dispatchbatchapirequest",
+      "callee": "handler",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\batches\\dispatch.ts",
+      "source_location": "L48"
+    }
+  ]
+}

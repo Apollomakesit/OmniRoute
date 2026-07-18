@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_provider_nodes_urlguard_ts",
+      "label": "urlGuard.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "provider_nodes_urlguard_guardprovidernodebaseurl",
+      "label": "guardProviderNodeBaseUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "provider_nodes_urlguard_validateprovidernodebaseurl",
+      "label": "validateProviderNodeBaseUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L23"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_urlguard_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_urlguard_ts",
+      "target": "e_github_repos_omniroute_src_shared_network_outboundurlguard_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_urlguard_ts",
+      "target": "network_outboundurlguard_outboundurlguarderror",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_urlguard_ts",
+      "target": "network_outboundurlguard_getprovidervalidationguard",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_urlguard_ts",
+      "target": "network_outboundurlguard_parseandvalidatenonmetadataurl",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_urlguard_ts",
+      "target": "network_outboundurlguard_parseandvalidatepublicurl",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_urlguard_ts",
+      "target": "network_outboundurlguard_parseoutboundurl",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_urlguard_ts",
+      "target": "provider_nodes_urlguard_guardprovidernodebaseurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_urlguard_ts",
+      "target": "provider_nodes_urlguard_validateprovidernodebaseurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "provider_nodes_urlguard_validateprovidernodebaseurl",
+      "target": "provider_nodes_urlguard_guardprovidernodebaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "provider_nodes_urlguard_guardprovidernodebaseurl",
+      "callee": "getProviderValidationGuard",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "provider_nodes_urlguard_guardprovidernodebaseurl",
+      "callee": "parseOutboundUrl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "provider_nodes_urlguard_guardprovidernodebaseurl",
+      "callee": "parseAndValidateNonMetadataUrl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "provider_nodes_urlguard_guardprovidernodebaseurl",
+      "callee": "parseAndValidatePublicUrl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "provider_nodes_urlguard_validateprovidernodebaseurl",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\urlGuard.ts",
+      "source_location": "L34"
+    }
+  ]
+}

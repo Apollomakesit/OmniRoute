@@ -1,0 +1,270 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_providers_id_refresh_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "refresh_route_refreshresult",
+      "label": "RefreshResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "refresh_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L20"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_refresh_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_refresh_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_providers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_refresh_route_ts",
+      "target": "db_providers_getproviderconnectionbyid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_refresh_route_ts",
+      "target": "db_providers_updateproviderconnection",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_refresh_route_ts",
+      "target": "e_github_repos_omniroute_src_sse_services_tokenrefresh_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_refresh_route_ts",
+      "target": "services_tokenrefresh_getaccesstoken",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_refresh_route_ts",
+      "target": "services_tokenrefresh_updateprovidercredentials",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_refresh_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_refreshserializer_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_refresh_route_ts",
+      "target": "services_refreshserializer_rotationgroupfor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_refresh_route_ts",
+      "target": "refresh_route_refreshresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_refresh_route_ts",
+      "target": "refresh_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "getProviderConnectionById",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "rotationGroupFor",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "getAccessToken",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "updateProviderConnection",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L108"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "updateProviderCredentials",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "refresh_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\refresh\\route.ts",
+      "source_location": "L135"
+    }
+  ]
+}

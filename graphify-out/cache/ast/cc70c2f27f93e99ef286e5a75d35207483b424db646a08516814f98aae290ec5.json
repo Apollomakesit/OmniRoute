@@ -1,0 +1,207 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_providers_command_code_auth_status_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "status_route_readstate",
+      "label": "readState()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "status_route_handle",
+      "label": "handle()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L17"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_command_code_auth_status_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_requiremanagementauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_command_code_auth_status_route_ts",
+      "target": "api_requiremanagementauth_requiremanagementauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_command_code_auth_status_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_commandcodeauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_command_code_auth_status_route_ts",
+      "target": "db_commandcodeauth_getcommandcodeauthsessionsafestatus",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_command_code_auth_status_route_ts",
+      "target": "e_github_repos_omniroute_src_app_api_providers_command_code_auth_shared_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_command_code_auth_status_route_ts",
+      "target": "auth_shared_commandcodestateschema",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_command_code_auth_status_route_ts",
+      "target": "auth_shared_nostorejson",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_command_code_auth_status_route_ts",
+      "target": "auth_shared_statehashfromstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_command_code_auth_status_route_ts",
+      "target": "status_route_readstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_command_code_auth_status_route_ts",
+      "target": "status_route_handle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "status_route_handle",
+      "target": "status_route_readstate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "status_route_readstate",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "status_route_readstate",
+      "callee": "safeParse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "status_route_readstate",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "status_route_handle",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "status_route_handle",
+      "callee": "safeParse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "status_route_handle",
+      "callee": "noStoreJson",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "status_route_handle",
+      "callee": "getCommandCodeAuthSessionSafeStatus",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "status_route_handle",
+      "callee": "stateHashFromState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "status_route_handle",
+      "callee": "noStoreJson",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "status_route_handle",
+      "callee": "noStoreJson",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\command-code\\auth\\status\\route.ts",
+      "source_location": "L28"
+    }
+  ]
+}

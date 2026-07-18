@@ -1,0 +1,124 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_inspector_pricing_ts",
+      "label": "pricing.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\pricing.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "inspector_pricing_modelpricing",
+      "label": "ModelPricing",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\pricing.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "inspector_pricing_pricing_table",
+      "label": "PRICING_TABLE",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\pricing.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "inspector_pricing_lookuppricing",
+      "label": "lookupPricing()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\pricing.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "inspector_pricing_estimatecost",
+      "label": "estimateCost()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\pricing.ts",
+      "source_location": "L46"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_pricing_ts",
+      "target": "inspector_pricing_modelpricing",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\pricing.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_pricing_ts",
+      "target": "inspector_pricing_pricing_table",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\pricing.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_pricing_ts",
+      "target": "inspector_pricing_lookuppricing",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\pricing.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_pricing_ts",
+      "target": "inspector_pricing_estimatecost",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\pricing.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "inspector_pricing_estimatecost",
+      "target": "inspector_pricing_lookuppricing",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\pricing.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "inspector_pricing_lookuppricing",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\pricing.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "inspector_pricing_lookuppricing",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\pricing.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "inspector_pricing_lookuppricing",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\pricing.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "inspector_pricing_estimatecost",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\pricing.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "inspector_pricing_estimatecost",
+      "callee": "toFixed",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\pricing.ts",
+      "source_location": "L56"
+    }
+  ]
+}

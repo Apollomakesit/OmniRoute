@@ -1,0 +1,143 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_linkify_ts",
+      "label": "linkify.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_linkify_textsegment",
+      "label": "TextSegment",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "utils_linkify_safehttphref",
+      "label": "safeHttpHref()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "utils_linkify_linkifytext",
+      "label": "linkifyText()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L31"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_linkify_ts",
+      "target": "utils_linkify_textsegment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_linkify_ts",
+      "target": "utils_linkify_safehttphref",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_linkify_ts",
+      "target": "utils_linkify_linkifytext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_linkify_linkifytext",
+      "target": "utils_linkify_safehttphref",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_linkify_linkifytext",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "utils_linkify_linkifytext",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "utils_linkify_linkifytext",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "utils_linkify_linkifytext",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "utils_linkify_linkifytext",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "utils_linkify_linkifytext",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "utils_linkify_linkifytext",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "utils_linkify_linkifytext",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "utils_linkify_linkifytext",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "utils_linkify_linkifytext",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\linkify.ts",
+      "source_location": "L52"
+    }
+  ]
+}

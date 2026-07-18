@@ -1,0 +1,311 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_chatgpt_web_handoff_ts",
+      "label": "handoff.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatgpt_web_handoff_resume_offsets",
+      "label": "RESUME_OFFSETS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "chatgpt_web_handoff_finalassistantanswer",
+      "label": "FinalAssistantAnswer",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "chatgpt_web_handoff_handoffcontentchunk",
+      "label": "HandoffContentChunk",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "chatgpt_web_handoff_handoffcontentreader",
+      "label": "HandoffContentReader",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "chatgpt_web_handoff_resumehandoffoptions",
+      "label": "ResumeHandoffOptions",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "chatgpt_web_handoff_resumeattemptoptions",
+      "label": "ResumeAttemptOptions",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "chatgpt_web_handoff_resumeattemptresult",
+      "label": "ResumeAttemptResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L43"
+    },
+    {
+      "id": "chatgpt_web_handoff_stringtostream",
+      "label": "stringToStream()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L48"
+    },
+    {
+      "id": "chatgpt_web_handoff_readfinalassistantanswer",
+      "label": "readFinalAssistantAnswer()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L58"
+    },
+    {
+      "id": "chatgpt_web_handoff_attemptresumeoffset",
+      "label": "attemptResumeOffset()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L78"
+    },
+    {
+      "id": "chatgpt_web_handoff_resumechatgpthandoff",
+      "label": "resumeChatGptHandoff()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L120"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgpt_web_handoff_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_chatgpttlsclient_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgpt_web_handoff_ts",
+      "target": "services_chatgpttlsclient_tlsfetchchatgpt",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgpt_web_handoff_ts",
+      "target": "chatgpt_web_handoff_resume_offsets",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgpt_web_handoff_ts",
+      "target": "chatgpt_web_handoff_finalassistantanswer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgpt_web_handoff_ts",
+      "target": "chatgpt_web_handoff_handoffcontentchunk",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgpt_web_handoff_ts",
+      "target": "chatgpt_web_handoff_handoffcontentreader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgpt_web_handoff_ts",
+      "target": "chatgpt_web_handoff_resumehandoffoptions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgpt_web_handoff_ts",
+      "target": "chatgpt_web_handoff_resumeattemptoptions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgpt_web_handoff_ts",
+      "target": "chatgpt_web_handoff_resumeattemptresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgpt_web_handoff_ts",
+      "target": "chatgpt_web_handoff_stringtostream",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgpt_web_handoff_ts",
+      "target": "chatgpt_web_handoff_readfinalassistantanswer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgpt_web_handoff_ts",
+      "target": "chatgpt_web_handoff_attemptresumeoffset",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_chatgpt_web_handoff_ts",
+      "target": "chatgpt_web_handoff_resumechatgpthandoff",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "chatgpt_web_handoff_attemptresumeoffset",
+      "target": "chatgpt_web_handoff_stringtostream",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "chatgpt_web_handoff_attemptresumeoffset",
+      "target": "chatgpt_web_handoff_readfinalassistantanswer",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L109",
+      "weight": 1.0
+    },
+    {
+      "source": "chatgpt_web_handoff_resumechatgpthandoff",
+      "target": "chatgpt_web_handoff_attemptresumeoffset",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L139",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatgpt_web_handoff_stringtostream",
+      "callee": "encode",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "chatgpt_web_handoff_readfinalassistantanswer",
+      "callee": "readContent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "chatgpt_web_handoff_readfinalassistantanswer",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "chatgpt_web_handoff_attemptresumeoffset",
+      "callee": "tlsFetchChatGpt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "chatgpt_web_handoff_attemptresumeoffset",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "chatgpt_web_handoff_attemptresumeoffset",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "chatgpt_web_handoff_attemptresumeoffset",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "chatgpt_web_handoff_attemptresumeoffset",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "chatgpt_web_handoff_attemptresumeoffset",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "chatgpt_web_handoff_resumechatgpthandoff",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\chatgpt-web\\handoff.ts",
+      "source_location": "L152"
+    }
+  ]
+}

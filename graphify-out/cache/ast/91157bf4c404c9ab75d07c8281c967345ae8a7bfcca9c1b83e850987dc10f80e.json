@@ -1,0 +1,337 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "label": "attemptLogging.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_attemptlogging_persistattemptlogsargs",
+      "label": "PersistAttemptLogsArgs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "chatcore_attemptlogging_persistattemptlogscontext",
+      "label": "PersistAttemptLogsContext",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "chatcore_attemptlogging_toconnectionid",
+      "label": "toConnectionId()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L57"
+    },
+    {
+      "id": "chatcore_attemptlogging_buildaccountrotationmeta",
+      "label": "buildAccountRotationMeta()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L61"
+    },
+    {
+      "id": "chatcore_attemptlogging_persistattemptlogs",
+      "label": "persistAttemptLogs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L77"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_compliance_provideraudit",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "target": "compliance_provideraudit_extractproviderwarnings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_compliance",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "target": "lib_compliance_logauditevent",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_usagedb",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "target": "lib_usagedb_savecalllog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "target": "e_github_repos_omniroute_open_sse_handlers_chatcore_logtruncation_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "target": "chatcore_logtruncation_cloneboundedchatlogpayload",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "target": "chatcore_logtruncation_truncateforlog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "target": "e_github_repos_omniroute_open_sse_handlers_chatcore_cacheusagemeta_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "target": "chatcore_cacheusagemeta_attachlogmeta",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "target": "chatcore_attemptlogging_persistattemptlogsargs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "target": "chatcore_attemptlogging_persistattemptlogscontext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "target": "chatcore_attemptlogging_toconnectionid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "target": "chatcore_attemptlogging_buildaccountrotationmeta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_attemptlogging_ts",
+      "target": "chatcore_attemptlogging_persistattemptlogs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_attemptlogging_persistattemptlogs",
+      "target": "chatcore_attemptlogging_toconnectionid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_attemptlogging_persistattemptlogs",
+      "target": "chatcore_attemptlogging_buildaccountrotationmeta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L116",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_attemptlogging_toconnectionid",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "chatcore_attemptlogging_toconnectionid",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "chatcore_attemptlogging_persistattemptlogs",
+      "callee": "extractProviderWarnings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "chatcore_attemptlogging_persistattemptlogs",
+      "callee": "logAuditEvent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "chatcore_attemptlogging_persistattemptlogs",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "chatcore_attemptlogging_persistattemptlogs",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "chatcore_attemptlogging_persistattemptlogs",
+      "callee": "getPipelinePayloads",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L142"
+    },
+    {
+      "caller_nid": "chatcore_attemptlogging_persistattemptlogs",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L165"
+    },
+    {
+      "caller_nid": "chatcore_attemptlogging_persistattemptlogs",
+      "callee": "saveCallLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L165"
+    },
+    {
+      "caller_nid": "chatcore_attemptlogging_persistattemptlogs",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L174"
+    },
+    {
+      "caller_nid": "chatcore_attemptlogging_persistattemptlogs",
+      "callee": "cloneBoundedChatLogPayload",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L176"
+    },
+    {
+      "caller_nid": "chatcore_attemptlogging_persistattemptlogs",
+      "callee": "attachLogMeta",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "chatcore_attemptlogging_persistattemptlogs",
+      "callee": "truncateForLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "chatcore_attemptlogging_persistattemptlogs",
+      "callee": "cloneBoundedChatLogPayload",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L182"
+    },
+    {
+      "caller_nid": "chatcore_attemptlogging_persistattemptlogs",
+      "callee": "attachLogMeta",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L183"
+    },
+    {
+      "caller_nid": "chatcore_attemptlogging_persistattemptlogs",
+      "callee": "truncateForLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\attemptLogging.ts",
+      "source_location": "L183"
+    }
+  ]
+}

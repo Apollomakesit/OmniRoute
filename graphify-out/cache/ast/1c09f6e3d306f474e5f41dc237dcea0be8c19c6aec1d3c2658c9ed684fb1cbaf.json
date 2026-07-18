@@ -1,0 +1,172 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_cloudflare_ai_ts",
+      "label": "cloudflare-ai.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "executors_cloudflare_ai_cloudflarecredentials",
+      "label": "CloudflareCredentials",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "executors_cloudflare_ai_cloudflareaiexecutor",
+      "label": "CloudflareAIExecutor",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "executors_cloudflare_ai_cloudflareaiexecutor_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "executors_cloudflare_ai_cloudflareaiexecutor_buildurl",
+      "label": ".buildUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "executors_cloudflare_ai_cloudflareaiexecutor_buildheaders",
+      "label": ".buildHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L53"
+    },
+    {
+      "id": "executors_cloudflare_ai_cloudflareaiexecutor_transformrequest",
+      "label": ".transformRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L66"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_cloudflare_ai_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_base_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_cloudflare_ai_ts",
+      "target": "executors_base_baseexecutor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_cloudflare_ai_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_constants_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_cloudflare_ai_ts",
+      "target": "config_constants_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_cloudflare_ai_ts",
+      "target": "executors_cloudflare_ai_cloudflarecredentials",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_cloudflare_ai_ts",
+      "target": "executors_cloudflare_ai_cloudflareaiexecutor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_cloudflare_ai_cloudflareaiexecutor",
+      "target": "executors_cloudflare_ai_cloudflareaiexecutor_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_cloudflare_ai_cloudflareaiexecutor",
+      "target": "executors_cloudflare_ai_cloudflareaiexecutor_buildurl",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_cloudflare_ai_cloudflareaiexecutor",
+      "target": "executors_cloudflare_ai_cloudflareaiexecutor_buildheaders",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_cloudflare_ai_cloudflareaiexecutor",
+      "target": "executors_cloudflare_ai_cloudflareaiexecutor_transformrequest",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L66",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "executors_cloudflare_ai_cloudflareaiexecutor_constructor",
+      "callee": "super",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "executors_cloudflare_ai_cloudflareaiexecutor_transformrequest",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "executors_cloudflare_ai_cloudflareaiexecutor_transformrequest",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\cloudflare-ai.ts",
+      "source_location": "L100"
+    }
+  ]
+}

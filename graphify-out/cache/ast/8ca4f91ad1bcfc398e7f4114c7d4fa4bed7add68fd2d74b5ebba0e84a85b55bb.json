@@ -1,0 +1,833 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "label": "batches.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_batches_fmtts",
+      "label": "fmtTs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L8"
+    },
+    {
+      "id": "commands_batches_confirm",
+      "label": "confirm()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L13"
+    },
+    {
+      "id": "commands_batches_authheaders",
+      "label": "authHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L23"
+    },
+    {
+      "id": "commands_batches_batchschema",
+      "label": "batchSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L29"
+    },
+    {
+      "id": "commands_batches_uploadfile",
+      "label": "uploadFile()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L41"
+    },
+    {
+      "id": "commands_batches_fetchfile",
+      "label": "fetchFile()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L61"
+    },
+    {
+      "id": "commands_batches_waitbatch",
+      "label": "waitBatch()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L72"
+    },
+    {
+      "id": "commands_batches_registerbatches",
+      "label": "registerBatches()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L94"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "node_readline",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "promises",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_api_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "cli_api_apifetch",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "cli_api_getbaseurl",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_output_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "cli_output_emit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_i18n_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "cli_i18n_t",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "commands_batches_fmtts",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "commands_batches_confirm",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "commands_batches_authheaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "commands_batches_batchschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "commands_batches_uploadfile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "commands_batches_fetchfile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "commands_batches_waitbatch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_batches_mjs",
+      "target": "commands_batches_registerbatches",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_batches_uploadfile",
+      "target": "e_github_repos_omniroute_bin_cli_commands_files_mjs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_batches_uploadfile",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_batches_uploadfile",
+      "target": "node_path",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_batches_fetchfile",
+      "target": "commands_batches_authheaders",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L63",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_batches_fmtts",
+      "callee": "toLocaleString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "commands_batches_confirm",
+      "callee": "createInterface",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "commands_batches_uploadfile",
+      "callee": "statSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "commands_batches_uploadfile",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "commands_batches_uploadfile",
+      "callee": "fmtBytes",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "commands_batches_uploadfile",
+      "callee": "append",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "commands_batches_uploadfile",
+      "callee": "append",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "commands_batches_uploadfile",
+      "callee": "readF",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "commands_batches_uploadfile",
+      "callee": "basename",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "commands_batches_uploadfile",
+      "callee": "apiFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "commands_batches_uploadfile",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "commands_batches_uploadfile",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "commands_batches_uploadfile",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "commands_batches_fetchfile",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "commands_batches_fetchfile",
+      "callee": "getBaseUrl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "commands_batches_fetchfile",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "commands_batches_fetchfile",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "commands_batches_fetchfile",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "commands_batches_waitbatch",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "commands_batches_waitbatch",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "commands_batches_waitbatch",
+      "callee": "apiFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "commands_batches_waitbatch",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "commands_batches_waitbatch",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "commands_batches_waitbatch",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "commands_batches_waitbatch",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "commands_batches_waitbatch",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "commands_batches_waitbatch",
+      "callee": "emit",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "commands_batches_waitbatch",
+      "callee": "sleep",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "commands_batches_waitbatch",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "commands_batches_waitbatch",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "requiredOption",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "requiredOption",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L158"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L160"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L179"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L193"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L193"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L193"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L195"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L198"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L198"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L198"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L200"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L217"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L217"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L217"
+    },
+    {
+      "caller_nid": "commands_batches_registerbatches",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\batches.mjs",
+      "source_location": "L219"
+    }
+  ]
+}

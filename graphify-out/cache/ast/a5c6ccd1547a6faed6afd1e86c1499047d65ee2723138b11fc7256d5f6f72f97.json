@@ -1,0 +1,425 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "require_login_route_getnodecompatibility",
+      "label": "getNodeCompatibility()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "require_login_route_hasconfiguredpassword",
+      "label": "hasConfiguredPassword()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "require_login_route_isbootstrapsecuritywindow",
+      "label": "isBootstrapSecurityWindow()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "require_login_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "require_login_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L47"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "lib_localdb_getsettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "lib_localdb_updatesettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_auth_managementpassword_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "auth_managementpassword_hasmanagementpasswordconfigured",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "auth_managementpassword_hashmanagementpassword",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_apiauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "utils_apiauth_isauthenticated",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_noderuntimesupport_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "utils_noderuntimesupport_getnoderuntimesupport",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_schemas_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "validation_schemas_updaterequireloginschema",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_helpers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "validation_helpers_isvalidationfailure",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "validation_helpers_validatebody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "require_login_route_getnodecompatibility",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "require_login_route_hasconfiguredpassword",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "require_login_route_isbootstrapsecuritywindow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "require_login_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_require_login_route_ts",
+      "target": "require_login_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "require_login_route_isbootstrapsecuritywindow",
+      "target": "require_login_route_hasconfiguredpassword",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "require_login_route_get",
+      "target": "require_login_route_getnodecompatibility",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "require_login_route_post",
+      "target": "require_login_route_isbootstrapsecuritywindow",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "require_login_route_getnodecompatibility",
+      "callee": "getNodeRuntimeSupport",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "require_login_route_hasconfiguredpassword",
+      "callee": "hasManagementPasswordConfigured",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "require_login_route_get",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "require_login_route_get",
+      "callee": "hasManagementPasswordConfigured",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "require_login_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "require_login_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "require_login_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "require_login_route_post",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "require_login_route_post",
+      "callee": "isAuthenticated",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "require_login_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "require_login_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "require_login_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "require_login_route_post",
+      "callee": "validateBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "require_login_route_post",
+      "callee": "isValidationFailure",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "require_login_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "require_login_route_post",
+      "callee": "hashManagementPassword",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "require_login_route_post",
+      "callee": "updateSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "require_login_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "require_login_route_post",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "require_login_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\require-login\\route.ts",
+      "source_location": "L91"
+    }
+  ]
+}

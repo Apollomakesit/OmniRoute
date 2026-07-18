@@ -1,0 +1,114 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_autocombo_paidmodelfilter_ts",
+      "label": "paidModelFilter.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\paidModelFilter.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "autocombo_paidmodelfilter_paidfiltercandidate",
+      "label": "PaidFilterCandidate",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\paidModelFilter.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "autocombo_paidmodelfilter_isfreecandidate",
+      "label": "isFreeCandidate()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\paidModelFilter.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "autocombo_paidmodelfilter_filterpaidonlycandidates",
+      "label": "filterPaidOnlyCandidates()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\paidModelFilter.ts",
+      "source_location": "L38"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_paidmodelfilter_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_shared_utils_freemodels",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\paidModelFilter.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_paidmodelfilter_ts",
+      "target": "utils_freemodels_isfreemodel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\paidModelFilter.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_paidmodelfilter_ts",
+      "target": "utils_freemodels_providerhasfreemodels",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\paidModelFilter.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_paidmodelfilter_ts",
+      "target": "autocombo_paidmodelfilter_paidfiltercandidate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\paidModelFilter.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_paidmodelfilter_ts",
+      "target": "autocombo_paidmodelfilter_isfreecandidate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\paidModelFilter.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_paidmodelfilter_ts",
+      "target": "autocombo_paidmodelfilter_filterpaidonlycandidates",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\paidModelFilter.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "autocombo_paidmodelfilter_isfreecandidate",
+      "callee": "providerHasFreeModels",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\paidModelFilter.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "autocombo_paidmodelfilter_isfreecandidate",
+      "callee": "isFreeModel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\paidModelFilter.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "autocombo_paidmodelfilter_filterpaidonlycandidates",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\paidModelFilter.ts",
+      "source_location": "L43"
+    }
+  ]
+}

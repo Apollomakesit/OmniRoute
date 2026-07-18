@@ -1,0 +1,801 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "edits_route_imageeditjsonschema",
+      "label": "ImageEditJsonSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "edits_route_options",
+      "label": "OPTIONS()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L57"
+    },
+    {
+      "id": "edits_route_public_base_url_header_keys",
+      "label": "PUBLIC_BASE_URL_HEADER_KEYS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L66"
+    },
+    {
+      "id": "edits_route_publicbaseurlheaders",
+      "label": "publicBaseUrlHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L68"
+    },
+    {
+      "id": "edits_route_editinput",
+      "label": "EditInput",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L77"
+    },
+    {
+      "id": "edits_route_readmultipartimage",
+      "label": "readMultipartImage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L86"
+    },
+    {
+      "id": "edits_route_readeditinput",
+      "label": "readEditInput()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L110"
+    },
+    {
+      "id": "edits_route_jsonresponse",
+      "label": "jsonResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L136"
+    },
+    {
+      "id": "edits_route_posthandler",
+      "label": "postHandler()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L143"
+    },
+    {
+      "id": "edits_route_post",
+      "label": "POST",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L291"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_handlers_imagegeneration_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "handlers_imagegeneration_handleimageedit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "handlers_imagegeneration_handleopenaiimageedit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "e_github_repos_omniroute_src_middleware_promptinjectionguard_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "middleware_promptinjectionguard_withinjectionguard",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "e_github_repos_omniroute_src_sse_services_auth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "services_auth_getprovidercredentialswithquotapreflight",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "services_auth_clearrecoveredproviderstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_imageregistry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "config_imageregistry_parseimagemodel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "config_imageregistry_getimageprovider",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "utils_error_errorresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "utils_error_unavailableresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_constants_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "config_constants_http_status",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "e_github_repos_omniroute_src_sse_utils_logger_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_upstreamerror_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "utils_upstreamerror_tojsonerrorpayload",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_apikeypolicy_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "utils_apikeypolicy_enforceapikeypolicy",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_images_imageroutemodel_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "images_imageroutemodel_resolveimageroutemodel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "images_imageroutemodel_extractimageeditinputfromjson",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "zod",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "edits_route_imageeditjsonschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "edits_route_options",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "edits_route_public_base_url_header_keys",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "edits_route_publicbaseurlheaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "edits_route_editinput",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "edits_route_readmultipartimage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "edits_route_readeditinput",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "edits_route_jsonresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "edits_route_posthandler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L143",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_images_edits_route_ts",
+      "target": "edits_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L291",
+      "weight": 1.0
+    },
+    {
+      "source": "edits_route_readeditinput",
+      "target": "edits_route_readmultipartimage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "edits_route_posthandler",
+      "target": "edits_route_readeditinput",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L144",
+      "weight": 1.0
+    },
+    {
+      "source": "edits_route_posthandler",
+      "target": "edits_route_publicbaseurlheaders",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L213",
+      "weight": 1.0
+    },
+    {
+      "source": "edits_route_posthandler",
+      "target": "edits_route_jsonresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L218",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "edits_route_publicbaseurlheaders",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "edits_route_readmultipartimage",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "edits_route_readmultipartimage",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "edits_route_readmultipartimage",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "edits_route_readmultipartimage",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "edits_route_readmultipartimage",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "edits_route_readmultipartimage",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "edits_route_readmultipartimage",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "edits_route_readmultipartimage",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "edits_route_readmultipartimage",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "edits_route_readmultipartimage",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "edits_route_readmultipartimage",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "edits_route_readmultipartimage",
+      "callee": "arrayBuffer",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "edits_route_readeditinput",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "edits_route_readeditinput",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "edits_route_readeditinput",
+      "callee": "formData",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "edits_route_readeditinput",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "edits_route_readeditinput",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L120"
+    },
+    {
+      "caller_nid": "edits_route_readeditinput",
+      "callee": "safeParse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "edits_route_readeditinput",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "edits_route_readeditinput",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "edits_route_readeditinput",
+      "callee": "extractImageEditInputFromJson",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "edits_route_readeditinput",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "edits_route_jsonresponse",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L137"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "errorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L146"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "errorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "errorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "enforceApiKeyPolicy",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "resolveImageRouteModel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L172"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "parseImageModel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L173"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "getImageProvider",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L174"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "getProviderCredentialsWithQuotaPreflight",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L178"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "errorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L185"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "unavailableResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L191"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "handleImageEdit",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L199"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "clearRecoveredProviderState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L217"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "toJsonErrorPayload",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L221"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "errorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L228"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "indexOf",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L236"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L237"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L238"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "errorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L240"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "getProviderCredentialsWithQuotaPreflight",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L247"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "errorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L254"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "unavailableResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L260"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "handleOpenAIImageEdit",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L268"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "clearRecoveredProviderState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L282"
+    },
+    {
+      "caller_nid": "edits_route_posthandler",
+      "callee": "toJsonErrorPayload",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\images\\edits\\route.ts",
+      "source_location": "L286"
+    }
+  ]
+}

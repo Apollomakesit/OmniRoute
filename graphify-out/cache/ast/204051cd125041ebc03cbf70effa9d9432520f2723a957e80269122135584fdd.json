@@ -1,0 +1,424 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_domain_lockoutpolicy_ts",
+      "label": "lockoutPolicy.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "domain_lockoutpolicy_lockoutcache",
+      "label": "lockoutCache",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "domain_lockoutpolicy_default_config",
+      "label": "DEFAULT_CONFIG",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "domain_lockoutpolicy_getstate",
+      "label": "getState()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "domain_lockoutpolicy_persiststate",
+      "label": "persistState()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L64"
+    },
+    {
+      "id": "domain_lockoutpolicy_checklockout",
+      "label": "checkLockout()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L80"
+    },
+    {
+      "id": "domain_lockoutpolicy_recordfailedattempt",
+      "label": "recordFailedAttempt()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L118"
+    },
+    {
+      "id": "domain_lockoutpolicy_recordsuccess",
+      "label": "recordSuccess()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L150"
+    },
+    {
+      "id": "domain_lockoutpolicy_forceunlock",
+      "label": "forceUnlock()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L164"
+    },
+    {
+      "id": "domain_lockoutpolicy_getlockedidentifiers",
+      "label": "getLockedIdentifiers()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L178"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_domain_lockoutpolicy_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_domainstate_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_lockoutpolicy_ts",
+      "target": "db_domainstate_savelockoutstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_lockoutpolicy_ts",
+      "target": "db_domainstate_loadlockoutstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_lockoutpolicy_ts",
+      "target": "db_domainstate_deletelockoutstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_lockoutpolicy_ts",
+      "target": "db_domainstate_loadalllockedidentifiers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_lockoutpolicy_ts",
+      "target": "domain_lockoutpolicy_lockoutcache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_lockoutpolicy_ts",
+      "target": "domain_lockoutpolicy_default_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_lockoutpolicy_ts",
+      "target": "domain_lockoutpolicy_getstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_lockoutpolicy_ts",
+      "target": "domain_lockoutpolicy_persiststate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_lockoutpolicy_ts",
+      "target": "domain_lockoutpolicy_checklockout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_lockoutpolicy_ts",
+      "target": "domain_lockoutpolicy_recordfailedattempt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_lockoutpolicy_ts",
+      "target": "domain_lockoutpolicy_recordsuccess",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L150",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_lockoutpolicy_ts",
+      "target": "domain_lockoutpolicy_forceunlock",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L164",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_lockoutpolicy_ts",
+      "target": "domain_lockoutpolicy_getlockedidentifiers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L178",
+      "weight": 1.0
+    },
+    {
+      "source": "domain_lockoutpolicy_checklockout",
+      "target": "domain_lockoutpolicy_getstate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "domain_lockoutpolicy_checklockout",
+      "target": "domain_lockoutpolicy_persiststate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "domain_lockoutpolicy_recordfailedattempt",
+      "target": "domain_lockoutpolicy_getstate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "domain_lockoutpolicy_recordfailedattempt",
+      "target": "domain_lockoutpolicy_persiststate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L134",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "domain_lockoutpolicy_getstate",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_getstate",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_getstate",
+      "callee": "loadLockoutState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_getstate",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_persiststate",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_persiststate",
+      "callee": "saveLockoutState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_checklockout",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_checklockout",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_checklockout",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_checklockout",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_recordfailedattempt",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_recordfailedattempt",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_recordfailedattempt",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_recordfailedattempt",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_recordfailedattempt",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_recordsuccess",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L151"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_recordsuccess",
+      "callee": "deleteLockoutState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L153"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_forceunlock",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L165"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_forceunlock",
+      "callee": "deleteLockoutState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L167"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_getlockedidentifiers",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L179"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_getlockedidentifiers",
+      "callee": "loadAllLockedIdentifiers",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L183"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_getlockedidentifiers",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L185"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_getlockedidentifiers",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L186"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_getlockedidentifiers",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L197"
+    },
+    {
+      "caller_nid": "domain_lockoutpolicy_getlockedidentifiers",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\lockoutPolicy.ts",
+      "source_location": "L199"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_compressioncachestats_ts",
+      "label": "compressionCacheStats.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_compressioncachestats_cachestatsentry",
+      "label": "CacheStatsEntry",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "db_compressioncachestats_cachestatssummary",
+      "label": "CacheStatsSummary",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "db_compressioncachestats_recordcachestats",
+      "label": "recordCacheStats()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "db_compressioncachestats_getcachestatssummary",
+      "label": "getCacheStatsSummary()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L47"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressioncachestats_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressioncachestats_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressioncachestats_ts",
+      "target": "db_compressioncachestats_cachestatsentry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressioncachestats_ts",
+      "target": "db_compressioncachestats_cachestatssummary",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressioncachestats_ts",
+      "target": "db_compressioncachestats_recordcachestats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressioncachestats_ts",
+      "target": "db_compressioncachestats_getcachestatssummary",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_compressioncachestats_recordcachestats",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "db_compressioncachestats_recordcachestats",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "db_compressioncachestats_recordcachestats",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "db_compressioncachestats_getcachestatssummary",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "db_compressioncachestats_getcachestatssummary",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "db_compressioncachestats_getcachestatssummary",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "db_compressioncachestats_getcachestatssummary",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "db_compressioncachestats_getcachestatssummary",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "db_compressioncachestats_getcachestatssummary",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "db_compressioncachestats_getcachestatssummary",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "db_compressioncachestats_getcachestatssummary",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "db_compressioncachestats_getcachestatssummary",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "db_compressioncachestats_getcachestatssummary",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "db_compressioncachestats_getcachestatssummary",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "db_compressioncachestats_getcachestatssummary",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionCacheStats.ts",
+      "source_location": "L85"
+    }
+  ]
+}

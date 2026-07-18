@@ -49,6 +49,8 @@ const STATIC_MODEL_PROVIDERS: Record<string, () => Array<{ id: string; name: str
     { id: "sonar-reasoning", name: "Sonar Reasoning (CoT + Search)" },
     { id: "sonar-reasoning-pro", name: "Sonar Reasoning Pro (Advanced CoT + Search)" },
     { id: "sonar-deep-research", name: "Sonar Deep Research (Expert Analysis)" },
+    { id: "pplx-gpt-5.6-tera", name: "GPT 5.6 Tera" },
+    { id: "pplx-grok-4.5", name: "Grok 4.5" },
   ],
   "bailian-coding-plan": () => [
     // Keep in lock-step with the registry entry

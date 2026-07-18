@@ -1,0 +1,136 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_mcp_server_httpauthcontext_ts",
+      "label": "httpAuthContext.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\httpAuthContext.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "mcp_server_httpauthcontext_mcphttpauthcontext",
+      "label": "McpHttpAuthContext",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\httpAuthContext.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "mcp_server_httpauthcontext_headervalue",
+      "label": "headerValue()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\httpAuthContext.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "mcp_server_httpauthcontext_getmcphttpauthheadersforinternalfetch",
+      "label": "getMcpHttpAuthHeadersForInternalFetch()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\httpAuthContext.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "mcp_server_httpauthcontext_withmcphttpauthcontext",
+      "label": "withMcpHttpAuthContext()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\httpAuthContext.ts",
+      "source_location": "L29"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_httpauthcontext_ts",
+      "target": "node_async_hooks",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\httpAuthContext.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_httpauthcontext_ts",
+      "target": "mcp_server_httpauthcontext_mcphttpauthcontext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\httpAuthContext.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_httpauthcontext_ts",
+      "target": "mcp_server_httpauthcontext_mcphttpauthcontext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\httpAuthContext.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_httpauthcontext_ts",
+      "target": "mcp_server_httpauthcontext_headervalue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\httpAuthContext.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_httpauthcontext_ts",
+      "target": "mcp_server_httpauthcontext_getmcphttpauthheadersforinternalfetch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\httpAuthContext.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_httpauthcontext_ts",
+      "target": "mcp_server_httpauthcontext_withmcphttpauthcontext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\httpAuthContext.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "mcp_server_httpauthcontext_withmcphttpauthcontext",
+      "target": "mcp_server_httpauthcontext_headervalue",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\httpAuthContext.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "mcp_server_httpauthcontext_headervalue",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\httpAuthContext.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "mcp_server_httpauthcontext_headervalue",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\httpAuthContext.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "mcp_server_httpauthcontext_getmcphttpauthheadersforinternalfetch",
+      "callee": "getStore",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\httpAuthContext.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "mcp_server_httpauthcontext_withmcphttpauthcontext",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\httpAuthContext.ts",
+      "source_location": "L33"
+    }
+  ]
+}

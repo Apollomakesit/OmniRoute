@@ -1,0 +1,124 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_credentialgate_ts",
+      "label": "credentialGate.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\credentialGate.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_credentialgate_credentialgateresult",
+      "label": "CredentialGateResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\credentialGate.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "services_credentialgate_checkcredentialgate",
+      "label": "checkCredentialGate()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\credentialGate.ts",
+      "source_location": "L40"
+    },
+    {
+      "id": "services_credentialgate_logcredentialskip",
+      "label": "logCredentialSkip()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\credentialGate.ts",
+      "source_location": "L77"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_credentialgate_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_credentialhealth_cache",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\credentialGate.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_credentialgate_ts",
+      "target": "credentialhealth_cache_iscredentialhealthy",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\credentialGate.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_credentialgate_ts",
+      "target": "credentialhealth_cache_iscredentialstale",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\credentialGate.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_credentialgate_ts",
+      "target": "credentialhealth_cache_getcredentialhealthsummary",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\credentialGate.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_credentialgate_ts",
+      "target": "services_credentialgate_credentialgateresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\credentialGate.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_credentialgate_ts",
+      "target": "services_credentialgate_checkcredentialgate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\credentialGate.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_credentialgate_ts",
+      "target": "services_credentialgate_logcredentialskip",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\credentialGate.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_credentialgate_checkcredentialgate",
+      "callee": "isCredentialHealthy",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\credentialGate.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "services_credentialgate_checkcredentialgate",
+      "callee": "isCredentialStale",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\credentialGate.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "services_credentialgate_logcredentialskip",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\credentialGate.ts",
+      "source_location": "L79"
+    }
+  ]
+}

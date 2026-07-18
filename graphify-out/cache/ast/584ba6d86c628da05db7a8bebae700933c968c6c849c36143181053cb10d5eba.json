@@ -1,0 +1,98 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_providernodeselect_ts",
+      "label": "providerNodeSelect.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerNodeSelect.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_providernodeselect_selectablenode",
+      "label": "SelectableNode",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerNodeSelect.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "db_providernodeselect_nodetypefromid",
+      "label": "nodeTypeFromId()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerNodeSelect.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "db_providernodeselect_selectprovidernodeforconnection",
+      "label": "selectProviderNodeForConnection()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerNodeSelect.ts",
+      "source_location": "L39"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_providernodeselect_ts",
+      "target": "db_providernodeselect_selectablenode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerNodeSelect.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_providernodeselect_ts",
+      "target": "db_providernodeselect_nodetypefromid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerNodeSelect.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_providernodeselect_ts",
+      "target": "db_providernodeselect_selectprovidernodeforconnection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerNodeSelect.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_providernodeselect_nodetypefromid",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerNodeSelect.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "db_providernodeselect_nodetypefromid",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerNodeSelect.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "db_providernodeselect_nodetypefromid",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerNodeSelect.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "db_providernodeselect_selectprovidernodeforconnection",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerNodeSelect.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "db_providernodeselect_selectprovidernodeforconnection",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerNodeSelect.ts",
+      "source_location": "L46"
+    }
+  ]
+}

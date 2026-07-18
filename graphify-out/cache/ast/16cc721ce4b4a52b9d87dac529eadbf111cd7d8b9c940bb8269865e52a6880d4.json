@@ -1,0 +1,250 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgatestep_ts",
+      "label": "riskGateStep.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "riskgate_riskgatestep_riskgatestats",
+      "label": "RiskGateStats",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "riskgate_riskgatestep_riskmaskresult",
+      "label": "RiskMaskResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "riskgate_riskgatestep_textpart",
+      "label": "TextPart",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "riskgate_riskgatestep_maskstring",
+      "label": "maskString()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "riskgate_riskgatestep_applyriskmask",
+      "label": "applyRiskMask()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "riskgate_riskgatestep_restoreriskblocks",
+      "label": "restoreRiskBlocks()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L87"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgatestep_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_preservation_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgatestep_ts",
+      "target": "compression_preservation_preservespans",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgatestep_ts",
+      "target": "compression_preservation_restorepreservedblocks",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgatestep_ts",
+      "target": "compression_preservation_preservedblock",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgatestep_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgate_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgatestep_ts",
+      "target": "riskgate_riskgate_detectriskspans",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgatestep_ts",
+      "target": "riskgate_riskgate_riskgateconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgatestep_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskpatterns_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgatestep_ts",
+      "target": "riskgate_riskpatterns_riskcategory",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgatestep_ts",
+      "target": "riskgate_riskgatestep_riskgatestats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgatestep_ts",
+      "target": "riskgate_riskgatestep_riskmaskresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgatestep_ts",
+      "target": "riskgate_riskgatestep_textpart",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgatestep_ts",
+      "target": "riskgate_riskgatestep_maskstring",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgatestep_ts",
+      "target": "riskgate_riskgatestep_applyriskmask",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_riskgate_riskgatestep_ts",
+      "target": "riskgate_riskgatestep_restoreriskblocks",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L87",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "riskgate_riskgatestep_maskstring",
+      "callee": "detectRiskSpans",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "riskgate_riskgatestep_maskstring",
+      "callee": "preserveSpans",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "riskgate_riskgatestep_maskstring",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "riskgate_riskgatestep_applyriskmask",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "riskgate_riskgatestep_applyriskmask",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "riskgate_riskgatestep_restoreriskblocks",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "riskgate_riskgatestep_restoreriskblocks",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\riskGate\\riskGateStep.ts",
+      "source_location": "L107"
+    }
+  ]
+}

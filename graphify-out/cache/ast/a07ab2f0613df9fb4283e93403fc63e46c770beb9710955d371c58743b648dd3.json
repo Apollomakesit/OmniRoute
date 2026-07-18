@@ -1,0 +1,329 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "label": "nonStreamingUsageStats.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_nonstreamingusagestats_recordnonstreamingusagestatscontext",
+      "label": "RecordNonStreamingUsageStatsContext",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "chatcore_nonstreamingusagestats_logusagetrace",
+      "label": "logUsageTrace()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "chatcore_nonstreamingusagestats_persistusagerow",
+      "label": "persistUsageRow()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "chatcore_nonstreamingusagestats_recordbillabletokens",
+      "label": "recordBillableTokens()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L65"
+    },
+    {
+      "id": "chatcore_nonstreamingusagestats_recordnonstreamingusagestats",
+      "label": "recordNonStreamingUsageStats()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L81"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_usagedb",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "lib_usagedb_saverequestusage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_usage_tokenaccounting",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "usage_tokenaccounting_formatusagelog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_stream_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "utils_stream_colors",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_tokenlimitcounter_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "services_tokenlimitcounter_recordtokenusage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreamtimeouts_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "chatcore_upstreamtimeouts_computebillabletokens",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "e_github_repos_omniroute_open_sse_handlers_chatcore_servicetier_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "chatcore_servicetier_effectiveservicetier",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "chatcore_nonstreamingusagestats_recordnonstreamingusagestatscontext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "chatcore_nonstreamingusagestats_logusagetrace",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "chatcore_nonstreamingusagestats_persistusagerow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "chatcore_nonstreamingusagestats_recordbillabletokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_nonstreamingusagestats_ts",
+      "target": "chatcore_nonstreamingusagestats_recordnonstreamingusagestats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_nonstreamingusagestats_recordnonstreamingusagestats",
+      "target": "chatcore_nonstreamingusagestats_logusagetrace",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_nonstreamingusagestats_recordnonstreamingusagestats",
+      "target": "chatcore_nonstreamingusagestats_persistusagerow",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_nonstreamingusagestats_recordnonstreamingusagestats",
+      "target": "chatcore_nonstreamingusagestats_recordbillabletokens",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L89",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_nonstreamingusagestats_logusagetrace",
+      "callee": "toLocaleTimeString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingusagestats_logusagetrace",
+      "callee": "toUpperCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingusagestats_logusagetrace",
+      "callee": "formatUsageLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingusagestats_logusagetrace",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingusagestats_logusagetrace",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingusagestats_persistusagerow",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingusagestats_persistusagerow",
+      "callee": "saveRequestUsage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingusagestats_persistusagerow",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingusagestats_persistusagerow",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingusagestats_persistusagerow",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingusagestats_recordbillabletokens",
+      "callee": "computeBillableTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "chatcore_nonstreamingusagestats_recordbillabletokens",
+      "callee": "recordTokenUsage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\nonStreamingUsageStats.ts",
+      "source_location": "L75"
+    }
+  ]
+}

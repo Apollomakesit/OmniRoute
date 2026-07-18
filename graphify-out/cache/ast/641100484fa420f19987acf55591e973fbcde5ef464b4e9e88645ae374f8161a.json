@@ -1,0 +1,103 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_apiresponse_ts",
+      "label": "apiResponse.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiResponse.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_apiresponse_apierror",
+      "label": "ApiError",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiResponse.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "utils_apiresponse_errorresponse",
+      "label": "errorResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiResponse.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "utils_apiresponse_successresponse",
+      "label": "successResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiResponse.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "utils_apiresponse_errorcodes",
+      "label": "ErrorCodes",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiResponse.ts",
+      "source_location": "L57"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_apiresponse_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiResponse.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_apiresponse_ts",
+      "target": "utils_apiresponse_apierror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiResponse.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_apiresponse_ts",
+      "target": "utils_apiresponse_errorresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiResponse.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_apiresponse_ts",
+      "target": "utils_apiresponse_successresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiResponse.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_apiresponse_ts",
+      "target": "utils_apiresponse_errorcodes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiResponse.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_apiresponse_errorresponse",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiResponse.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "utils_apiresponse_successresponse",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiResponse.ts",
+      "source_location": "L51"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_inspector_matchestrafficfilter_ts",
+      "label": "matchesTrafficFilter.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\matchesTrafficFilter.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "inspector_matchestrafficfilter_trafficfilters",
+      "label": "TrafficFilters",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\matchesTrafficFilter.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "inspector_matchestrafficfilter_matchestrafficfilter",
+      "label": "matchesTrafficFilter()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\matchesTrafficFilter.ts",
+      "source_location": "L18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_inspector_matchestrafficfilter_ts",
+      "target": "e_github_repos_omniroute_src_mitm_inspector_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\matchesTrafficFilter.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_inspector_matchestrafficfilter_ts",
+      "target": "inspector_types_interceptedrequest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\matchesTrafficFilter.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_inspector_matchestrafficfilter_ts",
+      "target": "inspector_types_listfilters",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\matchesTrafficFilter.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_inspector_matchestrafficfilter_ts",
+      "target": "inspector_matchestrafficfilter_trafficfilters",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\matchesTrafficFilter.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_inspector_matchestrafficfilter_ts",
+      "target": "inspector_matchestrafficfilter_matchestrafficfilter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\matchesTrafficFilter.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "inspector_matchestrafficfilter_matchestrafficfilter",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\matchesTrafficFilter.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "inspector_matchestrafficfilter_matchestrafficfilter",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\inspector\\matchesTrafficFilter.ts",
+      "source_location": "L30"
+    }
+  ]
+}

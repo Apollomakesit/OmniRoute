@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_components_onboarding_provideronboardinghref_ts",
+      "label": "providerOnboardingHref.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\components\\onboarding\\providerOnboardingHref.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "onboarding_provideronboardinghref_onboardingsummaryaction",
+      "label": "OnboardingSummaryAction",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\components\\onboarding\\providerOnboardingHref.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "onboarding_provideronboardinghref_hrefconnection",
+      "label": "HrefConnection",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\components\\onboarding\\providerOnboardingHref.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "onboarding_provideronboardinghref_buildproviderdetailshref",
+      "label": "buildProviderDetailsHref()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\components\\onboarding\\providerOnboardingHref.ts",
+      "source_location": "L27"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_components_onboarding_provideronboardinghref_ts",
+      "target": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_components_onboarding_provideronboardingapi_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\components\\onboarding\\providerOnboardingHref.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_components_onboarding_provideronboardinghref_ts",
+      "target": "onboarding_provideronboardingapi_onboardingconnection",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\components\\onboarding\\providerOnboardingHref.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_components_onboarding_provideronboardinghref_ts",
+      "target": "onboarding_provideronboardinghref_onboardingsummaryaction",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\components\\onboarding\\providerOnboardingHref.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_components_onboarding_provideronboardinghref_ts",
+      "target": "onboarding_provideronboardinghref_hrefconnection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\components\\onboarding\\providerOnboardingHref.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_components_onboarding_provideronboardinghref_ts",
+      "target": "onboarding_provideronboardinghref_buildproviderdetailshref",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\components\\onboarding\\providerOnboardingHref.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "onboarding_provideronboardinghref_buildproviderdetailshref",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\components\\onboarding\\providerOnboardingHref.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "onboarding_provideronboardinghref_buildproviderdetailshref",
+      "callee": "encodeURIComponent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\components\\onboarding\\providerOnboardingHref.ts",
+      "source_location": "L32"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_v0_vercel_web_ts",
+      "label": "v0-vercel-web.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "executors_v0_vercel_web_v0vercelwebexecutor",
+      "label": "V0VercelWebExecutor",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "executors_v0_vercel_web_v0vercelwebexecutor_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "label": ".execute()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L23"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_v0_vercel_web_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_base_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_v0_vercel_web_ts",
+      "target": "executors_base_baseexecutor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_v0_vercel_web_ts",
+      "target": "executors_base_executeinput",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_v0_vercel_web_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_v0_vercel_web_ts",
+      "target": "utils_error_makeexecutorerrorresult",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_v0_vercel_web_ts",
+      "target": "utils_error_normalizecookie",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_v0_vercel_web_ts",
+      "target": "executors_v0_vercel_web_v0vercelwebexecutor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_v0_vercel_web_v0vercelwebexecutor",
+      "target": "executors_v0_vercel_web_v0vercelwebexecutor_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_v0_vercel_web_v0vercelwebexecutor",
+      "target": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "executors_v0_vercel_web_v0vercelwebexecutor_constructor",
+      "callee": "super",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "callee": "normalizeCookie",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "callee": "makeErrorResult",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "callee": "makeErrorResult",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "executors_v0_vercel_web_v0vercelwebexecutor_execute",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\v0-vercel-web.ts",
+      "source_location": "L82"
+    }
+  ]
+}

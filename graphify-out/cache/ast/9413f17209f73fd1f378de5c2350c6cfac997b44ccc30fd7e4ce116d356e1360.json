@@ -1,0 +1,662 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "label": "upstreamProxy.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_upstreamproxy_upstreamproxyconfig",
+      "label": "UpstreamProxyConfig",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "db_upstreamproxy_upstreamproxyrow",
+      "label": "UpstreamProxyRow",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "db_upstreamproxy_torecord",
+      "label": "toRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "db_upstreamproxy_blocked_hostnames",
+      "label": "BLOCKED_HOSTNAMES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "db_upstreamproxy_isprivatehost",
+      "label": "isPrivateHost()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L36"
+    },
+    {
+      "id": "db_upstreamproxy_validateproxyurl",
+      "label": "validateProxyUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L56"
+    },
+    {
+      "id": "db_upstreamproxy_rowtoconfig",
+      "label": "rowToConfig()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L79"
+    },
+    {
+      "id": "db_upstreamproxy_getupstreamproxyconfigs",
+      "label": "getUpstreamProxyConfigs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L102"
+    },
+    {
+      "id": "db_upstreamproxy_getupstreamproxyconfig",
+      "label": "getUpstreamProxyConfig()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L110"
+    },
+    {
+      "id": "db_upstreamproxy_upsertupstreamproxyconfig",
+      "label": "upsertUpstreamProxyConfig()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L119"
+    },
+    {
+      "id": "db_upstreamproxy_updateupstreamproxyconfig",
+      "label": "updateUpstreamProxyConfig()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L164"
+    },
+    {
+      "id": "db_upstreamproxy_deleteupstreamproxyconfig",
+      "label": "deleteUpstreamProxyConfig()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L214"
+    },
+    {
+      "id": "db_upstreamproxy_getprovidersbymode",
+      "label": "getProvidersByMode()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L222"
+    },
+    {
+      "id": "db_upstreamproxy_getfallbackchainforprovider",
+      "label": "getFallbackChainForProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L232"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "target": "db_upstreamproxy_upstreamproxyconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "target": "db_upstreamproxy_upstreamproxyrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "target": "db_upstreamproxy_torecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "target": "db_upstreamproxy_blocked_hostnames",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "target": "db_upstreamproxy_isprivatehost",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "target": "db_upstreamproxy_validateproxyurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "target": "db_upstreamproxy_rowtoconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "target": "db_upstreamproxy_getupstreamproxyconfigs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "target": "db_upstreamproxy_getupstreamproxyconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "target": "db_upstreamproxy_upsertupstreamproxyconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "target": "db_upstreamproxy_updateupstreamproxyconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L164",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "target": "db_upstreamproxy_deleteupstreamproxyconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L214",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "target": "db_upstreamproxy_getprovidersbymode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L222",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_upstreamproxy_ts",
+      "target": "db_upstreamproxy_getfallbackchainforprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L232",
+      "weight": 1.0
+    },
+    {
+      "source": "db_upstreamproxy_validateproxyurl",
+      "target": "db_upstreamproxy_isprivatehost",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "db_upstreamproxy_getupstreamproxyconfig",
+      "target": "db_upstreamproxy_rowtoconfig",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "db_upstreamproxy_getupstreamproxyconfig",
+      "target": "db_upstreamproxy_torecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "db_upstreamproxy_upsertupstreamproxyconfig",
+      "target": "db_upstreamproxy_getupstreamproxyconfig",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L161",
+      "weight": 1.0
+    },
+    {
+      "source": "db_upstreamproxy_updateupstreamproxyconfig",
+      "target": "db_upstreamproxy_getupstreamproxyconfig",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L169",
+      "weight": 1.0
+    },
+    {
+      "source": "db_upstreamproxy_getfallbackchainforprovider",
+      "target": "db_upstreamproxy_getupstreamproxyconfig",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L233",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_upstreamproxy_isprivatehost",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_isprivatehost",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_isprivatehost",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_isprivatehost",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_isprivatehost",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_isprivatehost",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_isprivatehost",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_isprivatehost",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_validateproxyurl",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_rowtoconfig",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_getupstreamproxyconfigs",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_getupstreamproxyconfigs",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_getupstreamproxyconfigs",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_getupstreamproxyconfigs",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_getupstreamproxyconfig",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_getupstreamproxyconfig",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_getupstreamproxyconfig",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_upsertupstreamproxyconfig",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_upsertupstreamproxyconfig",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_upsertupstreamproxyconfig",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L139"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_upsertupstreamproxyconfig",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L139"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L168"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L178"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L179"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L182"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L183"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L186"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L190"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L191"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L194"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L195"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L198"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L199"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L202"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L203"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L206"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L207"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L207"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_updateupstreamproxyconfig",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L207"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_deleteupstreamproxyconfig",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L215"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_deleteupstreamproxyconfig",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L216"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_deleteupstreamproxyconfig",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L216"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_getprovidersbymode",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L223"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_getprovidersbymode",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L224"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_getprovidersbymode",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L224"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_getprovidersbymode",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L229"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_getfallbackchainforprovider",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L239"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_getfallbackchainforprovider",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L241"
+    },
+    {
+      "caller_nid": "db_upstreamproxy_getfallbackchainforprovider",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\upstreamProxy.ts",
+      "source_location": "L245"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_providerhints_ts",
+      "label": "providerHints.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\providerHints.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_providerhints_defaultuseupstream429breakerhints",
+      "label": "defaultUseUpstream429BreakerHints()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\providerHints.ts",
+      "source_location": "L43"
+    },
+    {
+      "id": "utils_providerhints_resolveuseupstream429breakerhints",
+      "label": "resolveUseUpstream429BreakerHints()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\providerHints.ts",
+      "source_location": "L65"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_providerhints_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_providers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\providerHints.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_providerhints_ts",
+      "target": "constants_providers_upstream_proxy_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\providerHints.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_providerhints_ts",
+      "target": "constants_providers_self_hosted_chat_provider_ids",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\providerHints.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_providerhints_ts",
+      "target": "constants_providers_islocalprovider",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\providerHints.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_providerhints_ts",
+      "target": "constants_providers_isclaudecodecompatibleprovider",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\providerHints.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_providerhints_ts",
+      "target": "utils_providerhints_defaultuseupstream429breakerhints",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\providerHints.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_providerhints_ts",
+      "target": "utils_providerhints_resolveuseupstream429breakerhints",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\providerHints.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_providerhints_resolveuseupstream429breakerhints",
+      "target": "utils_providerhints_defaultuseupstream429breakerhints",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\providerHints.ts",
+      "source_location": "L72",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_providerhints_defaultuseupstream429breakerhints",
+      "callee": "call",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\providerHints.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "utils_providerhints_defaultuseupstream429breakerhints",
+      "callee": "isLocalProvider",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\providerHints.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "utils_providerhints_defaultuseupstream429breakerhints",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\providerHints.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "utils_providerhints_defaultuseupstream429breakerhints",
+      "callee": "isClaudeCodeCompatibleProvider",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\providerHints.ts",
+      "source_location": "L53"
+    }
+  ]
+}

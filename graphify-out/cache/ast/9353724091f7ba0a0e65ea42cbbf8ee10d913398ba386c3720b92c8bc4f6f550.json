@@ -1,0 +1,148 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_oauth_kiro_api_key_helpers_ts",
+      "label": "helpers.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "api_key_helpers_buildkiroapikeyconnectionname",
+      "label": "buildKiroApiKeyConnectionName()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "api_key_helpers_iskiroapikeyimportclienterror",
+      "label": "isKiroApiKeyImportClientError()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_oauth_kiro_api_key_helpers_ts",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_oauth_kiro_api_key_helpers_ts",
+      "target": "api_key_helpers_buildkiroapikeyconnectionname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_oauth_kiro_api_key_helpers_ts",
+      "target": "api_key_helpers_iskiroapikeyimportclienterror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "api_key_helpers_buildkiroapikeyconnectionname",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "api_key_helpers_buildkiroapikeyconnectionname",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "api_key_helpers_buildkiroapikeyconnectionname",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "api_key_helpers_buildkiroapikeyconnectionname",
+      "callee": "createHash",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "api_key_helpers_buildkiroapikeyconnectionname",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "api_key_helpers_iskiroapikeyimportclienterror",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "api_key_helpers_iskiroapikeyimportclienterror",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "api_key_helpers_iskiroapikeyimportclienterror",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "api_key_helpers_iskiroapikeyimportclienterror",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "api_key_helpers_iskiroapikeyimportclienterror",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "api_key_helpers_iskiroapikeyimportclienterror",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "api_key_helpers_iskiroapikeyimportclienterror",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "api_key_helpers_iskiroapikeyimportclienterror",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\kiro\\api-key\\helpers.ts",
+      "source_location": "L22"
+    }
+  ]
+}

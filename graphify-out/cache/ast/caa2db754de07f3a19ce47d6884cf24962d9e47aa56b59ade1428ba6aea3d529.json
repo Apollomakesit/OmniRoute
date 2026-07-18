@@ -1,0 +1,356 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_gamification_anticheat_ts",
+      "label": "antiCheat.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "gamification_anticheat_scorevalidation",
+      "label": "ScoreValidation",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "gamification_anticheat_anomalyflag",
+      "label": "AnomalyFlag",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "gamification_anticheat_statementlike",
+      "label": "StatementLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "gamification_anticheat_dblike",
+      "label": "DbLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "gamification_anticheat_db",
+      "label": "db()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "gamification_anticheat_validatescorechange",
+      "label": "validateScoreChange()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L49"
+    },
+    {
+      "id": "gamification_anticheat_getanomalies",
+      "label": "getAnomalies()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L75"
+    },
+    {
+      "id": "gamification_anticheat_computezscore",
+      "label": "computeZScore()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L106"
+    },
+    {
+      "id": "gamification_anticheat_getrecentxp",
+      "label": "getRecentXp()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L141"
+    },
+    {
+      "id": "gamification_anticheat_detectanomaly",
+      "label": "detectAnomaly()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L157"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_anticheat_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_anticheat_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_anticheat_ts",
+      "target": "gamification_anticheat_scorevalidation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_anticheat_ts",
+      "target": "gamification_anticheat_anomalyflag",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_anticheat_ts",
+      "target": "gamification_anticheat_statementlike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_anticheat_ts",
+      "target": "gamification_anticheat_dblike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_anticheat_ts",
+      "target": "gamification_anticheat_db",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_anticheat_ts",
+      "target": "gamification_anticheat_validatescorechange",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_anticheat_ts",
+      "target": "gamification_anticheat_getanomalies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_anticheat_ts",
+      "target": "gamification_anticheat_computezscore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_anticheat_ts",
+      "target": "gamification_anticheat_getrecentxp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L141",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_anticheat_ts",
+      "target": "gamification_anticheat_detectanomaly",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L157",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_anticheat_validatescorechange",
+      "target": "gamification_anticheat_getrecentxp",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_anticheat_validatescorechange",
+      "target": "gamification_anticheat_detectanomaly",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_anticheat_getanomalies",
+      "target": "gamification_anticheat_db",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_anticheat_getanomalies",
+      "target": "gamification_anticheat_computezscore",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_anticheat_computezscore",
+      "target": "gamification_anticheat_db",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_anticheat_getrecentxp",
+      "target": "gamification_anticheat_db",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L142",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_anticheat_detectanomaly",
+      "target": "gamification_anticheat_computezscore",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L158",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "gamification_anticheat_db",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "gamification_anticheat_getanomalies",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "gamification_anticheat_getanomalies",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "gamification_anticheat_getanomalies",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "gamification_anticheat_computezscore",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "gamification_anticheat_computezscore",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "gamification_anticheat_computezscore",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "gamification_anticheat_computezscore",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "gamification_anticheat_computezscore",
+      "callee": "sqrt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "gamification_anticheat_getrecentxp",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L143"
+    },
+    {
+      "caller_nid": "gamification_anticheat_getrecentxp",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L143"
+    },
+    {
+      "caller_nid": "gamification_anticheat_getrecentxp",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L145"
+    },
+    {
+      "caller_nid": "gamification_anticheat_getrecentxp",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\antiCheat.ts",
+      "source_location": "L145"
+    }
+  ]
+}

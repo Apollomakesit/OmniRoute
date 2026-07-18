@@ -1,0 +1,139 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_docssanitizer_ts",
+      "label": "docsSanitizer.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\docsSanitizer.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_docssanitizer_sanitizer",
+      "label": "Sanitizer",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\docsSanitizer.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "lib_docssanitizer_allowed_tags",
+      "label": "ALLOWED_TAGS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\docsSanitizer.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "lib_docssanitizer_allowed_attr",
+      "label": "ALLOWED_ATTR",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\docsSanitizer.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "lib_docssanitizer_getsanitizer",
+      "label": "getSanitizer()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\docsSanitizer.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "lib_docssanitizer_sanitizedocshtml",
+      "label": "sanitizeDocsHtml()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\docsSanitizer.ts",
+      "source_location": "L39"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_docssanitizer_ts",
+      "target": "dompurify",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\docsSanitizer.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_docssanitizer_ts",
+      "target": "jsdom",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\docsSanitizer.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_docssanitizer_ts",
+      "target": "lib_docssanitizer_sanitizer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\docsSanitizer.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_docssanitizer_ts",
+      "target": "lib_docssanitizer_allowed_tags",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\docsSanitizer.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_docssanitizer_ts",
+      "target": "lib_docssanitizer_allowed_attr",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\docsSanitizer.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_docssanitizer_ts",
+      "target": "lib_docssanitizer_getsanitizer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\docsSanitizer.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_docssanitizer_ts",
+      "target": "lib_docssanitizer_sanitizedocshtml",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\docsSanitizer.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_docssanitizer_sanitizedocshtml",
+      "target": "lib_docssanitizer_getsanitizer",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\docsSanitizer.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_docssanitizer_getsanitizer",
+      "callee": "createDOMPurify",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\docsSanitizer.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "lib_docssanitizer_sanitizedocshtml",
+      "callee": "sanitize",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\docsSanitizer.ts",
+      "source_location": "L41"
+    }
+  ]
+}

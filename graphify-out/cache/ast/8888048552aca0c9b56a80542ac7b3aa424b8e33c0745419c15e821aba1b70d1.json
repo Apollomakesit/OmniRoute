@@ -1,0 +1,978 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "label": "compressionAnalytics.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_compressionanalytics_compressionanalyticsrow",
+      "label": "CompressionAnalyticsRow",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "db_compressionanalytics_compressionenginebreakdownrow",
+      "label": "CompressionEngineBreakdownRow",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "db_compressionanalytics_compressionanalyticssummary",
+      "label": "CompressionAnalyticsSummary",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L52"
+    },
+    {
+      "id": "db_compressionanalytics_compression_analytics_columns",
+      "label": "COMPRESSION_ANALYTICS_COLUMNS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L91"
+    },
+    {
+      "id": "db_compressionanalytics_ensurecompressionanalyticscolumns",
+      "label": "ensureCompressionAnalyticsColumns()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L112"
+    },
+    {
+      "id": "db_compressionanalytics_insertcompressionanalyticsrow",
+      "label": "insertCompressionAnalyticsRow()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L127"
+    },
+    {
+      "id": "db_compressionanalytics_recordcontexteditingtelemetry",
+      "label": "recordContextEditingTelemetry()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L186"
+    },
+    {
+      "id": "db_compressionanalytics_ensurecompressionenginebreakdowntable",
+      "label": "ensureCompressionEngineBreakdownTable()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L210"
+    },
+    {
+      "id": "db_compressionanalytics_insertcompressionenginebreakdown",
+      "label": "insertCompressionEngineBreakdown()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L230"
+    },
+    {
+      "id": "db_compressionanalytics_attachcompressionusagereceipt",
+      "label": "attachCompressionUsageReceipt()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L255"
+    },
+    {
+      "id": "db_compressionanalytics_tofiniteint",
+      "label": "toFiniteInt()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L308"
+    },
+    {
+      "id": "db_compressionanalytics_appendcondition",
+      "label": "appendCondition()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L317"
+    },
+    {
+      "id": "db_compressionanalytics_engineaggrow",
+      "label": "EngineAggRow",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L321"
+    },
+    {
+      "id": "db_compressionanalytics_getperengineanalytics",
+      "label": "getPerEngineAnalytics()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L323"
+    },
+    {
+      "id": "db_compressionanalytics_getcompressionanalyticssummary",
+      "label": "getCompressionAnalyticsSummary()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L370"
+    },
+    {
+      "id": "db_compressionanalytics_latestcompressionanalyticsrun",
+      "label": "LatestCompressionAnalyticsRun",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L634"
+    },
+    {
+      "id": "db_compressionanalytics_getlatestcompressionanalyticsrun",
+      "label": "getLatestCompressionAnalyticsRun()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L649"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_compressionanalyticsrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_compressionenginebreakdownrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_compressionanalyticssummary",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_compression_analytics_columns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_ensurecompressionanalyticscolumns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_insertcompressionanalyticsrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L127",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_recordcontexteditingtelemetry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L186",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_ensurecompressionenginebreakdowntable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L210",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_insertcompressionenginebreakdown",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L230",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_attachcompressionusagereceipt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L255",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_tofiniteint",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L308",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_appendcondition",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L317",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_engineaggrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L321",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_getperengineanalytics",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L323",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_getcompressionanalyticssummary",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L370",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_latestcompressionanalyticsrun",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L634",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_compressionanalytics_ts",
+      "target": "db_compressionanalytics_getlatestcompressionanalyticsrun",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L649",
+      "weight": 1.0
+    },
+    {
+      "source": "db_compressionanalytics_insertcompressionanalyticsrow",
+      "target": "db_compressionanalytics_ensurecompressionanalyticscolumns",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L129",
+      "weight": 1.0
+    },
+    {
+      "source": "db_compressionanalytics_recordcontexteditingtelemetry",
+      "target": "db_compressionanalytics_insertcompressionanalyticsrow",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L196",
+      "weight": 1.0
+    },
+    {
+      "source": "db_compressionanalytics_insertcompressionenginebreakdown",
+      "target": "db_compressionanalytics_ensurecompressionenginebreakdowntable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L233",
+      "weight": 1.0
+    },
+    {
+      "source": "db_compressionanalytics_attachcompressionusagereceipt",
+      "target": "db_compressionanalytics_tofiniteint",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L261",
+      "weight": 1.0
+    },
+    {
+      "source": "db_compressionanalytics_attachcompressionusagereceipt",
+      "target": "db_compressionanalytics_ensurecompressionanalyticscolumns",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L278",
+      "weight": 1.0
+    },
+    {
+      "source": "db_compressionanalytics_getperengineanalytics",
+      "target": "db_compressionanalytics_ensurecompressionanalyticscolumns",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L325",
+      "weight": 1.0
+    },
+    {
+      "source": "db_compressionanalytics_getperengineanalytics",
+      "target": "db_compressionanalytics_ensurecompressionenginebreakdowntable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L326",
+      "weight": 1.0
+    },
+    {
+      "source": "db_compressionanalytics_getcompressionanalyticssummary",
+      "target": "db_compressionanalytics_ensurecompressionanalyticscolumns",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L372",
+      "weight": 1.0
+    },
+    {
+      "source": "db_compressionanalytics_getcompressionanalyticssummary",
+      "target": "db_compressionanalytics_appendcondition",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L388",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_compressionanalytics_ensurecompressionanalyticscolumns",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_ensurecompressionanalyticscolumns",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_ensurecompressionanalyticscolumns",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_ensurecompressionanalyticscolumns",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L118"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_ensurecompressionanalyticscolumns",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L120"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_ensurecompressionanalyticscolumns",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_insertcompressionanalyticsrow",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_insertcompressionanalyticsrow",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_insertcompressionanalyticsrow",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_recordcontexteditingtelemetry",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L195"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_recordcontexteditingtelemetry",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L197"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_ensurecompressionenginebreakdowntable",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L211"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_ensurecompressionenginebreakdowntable",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L213"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_insertcompressionenginebreakdown",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L232"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_insertcompressionenginebreakdown",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L234"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_insertcompressionenginebreakdown",
+      "callee": "transaction",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L239"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_insertcompressionenginebreakdown",
+      "callee": "insertAll",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L252"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_attachcompressionusagereceipt",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L277"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_attachcompressionusagereceipt",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L279"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_attachcompressionusagereceipt",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L279"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_tofiniteint",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L309"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_tofiniteint",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L309"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_tofiniteint",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L309"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_tofiniteint",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L310"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_tofiniteint",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L311"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_tofiniteint",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L312"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_tofiniteint",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L312"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_tofiniteint",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L312"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getperengineanalytics",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L324"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getperengineanalytics",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L327"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getperengineanalytics",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L327"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getperengineanalytics",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L330"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getperengineanalytics",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L330"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getperengineanalytics",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L344"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getperengineanalytics",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L344"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getperengineanalytics",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L364"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getperengineanalytics",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L366"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L371"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L376"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L376"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L378"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L378"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L380"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L380"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L391"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L391"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L404"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L404"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L417"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L417"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L435"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L444"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L444"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L461"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L465"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L465"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L482"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L482"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L501"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "substring",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L502"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L502"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L503"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L506"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L506"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L516"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L516"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L523"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L524"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L528"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "values",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L528"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L530"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L530"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L577"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L577"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L586"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L586"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L595"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L595"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L616"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getcompressionanalyticssummary",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L617"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getlatestcompressionanalyticsrun",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L650"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getlatestcompressionanalyticsrun",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L651"
+    },
+    {
+      "caller_nid": "db_compressionanalytics_getlatestcompressionanalyticsrun",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\compressionAnalytics.ts",
+      "source_location": "L651"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_compressionheaderecho_ts",
+      "label": "compressionHeaderEcho.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_compressionheaderecho_normalizerequestvalue",
+      "label": "normalizeRequestValue()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "utils_compressionheaderecho_readcompressionrequestheader",
+      "label": "readCompressionRequestHeader()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "utils_compressionheaderecho_withcompressionheaderecho",
+      "label": "withCompressionHeaderEcho()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L45"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_compressionheaderecho_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_headers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_compressionheaderecho_ts",
+      "target": "constants_headers_omniroute_response_headers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_compressionheaderecho_ts",
+      "target": "utils_compressionheaderecho_normalizerequestvalue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_compressionheaderecho_ts",
+      "target": "utils_compressionheaderecho_readcompressionrequestheader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_compressionheaderecho_ts",
+      "target": "utils_compressionheaderecho_withcompressionheaderecho",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_compressionheaderecho_withcompressionheaderecho",
+      "target": "utils_compressionheaderecho_normalizerequestvalue",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_compressionheaderecho_normalizerequestvalue",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "utils_compressionheaderecho_normalizerequestvalue",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "utils_compressionheaderecho_normalizerequestvalue",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "utils_compressionheaderecho_readcompressionrequestheader",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "utils_compressionheaderecho_readcompressionrequestheader",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "utils_compressionheaderecho_withcompressionheaderecho",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "utils_compressionheaderecho_withcompressionheaderecho",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\compressionHeaderEcho.ts",
+      "source_location": "L53"
+    }
+  ]
+}

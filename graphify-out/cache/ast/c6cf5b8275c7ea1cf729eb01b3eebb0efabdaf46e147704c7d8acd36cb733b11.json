@@ -1,0 +1,101 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_usage_om_usage_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\om-usage\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "om_usage_route_options",
+      "label": "OPTIONS()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\om-usage\\route.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "om_usage_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\om-usage\\route.ts",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_om_usage_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_cors_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\om-usage\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_om_usage_route_ts",
+      "target": "utils_cors_handlecorsoptions",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\om-usage\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_om_usage_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_usage_internalusagecommand_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\om-usage\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_om_usage_route_ts",
+      "target": "usage_internalusagecommand_handleinternalusagecommandhttprequest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\om-usage\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_om_usage_route_ts",
+      "target": "om_usage_route_options",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\om-usage\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_om_usage_route_ts",
+      "target": "om_usage_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\om-usage\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "om_usage_route_options",
+      "callee": "handleCorsOptions",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\om-usage\\route.ts",
+      "source_location": "L5"
+    },
+    {
+      "caller_nid": "om_usage_route_get",
+      "callee": "handleInternalUsageCommandHttpRequest",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\om-usage\\route.ts",
+      "source_location": "L15"
+    }
+  ]
+}

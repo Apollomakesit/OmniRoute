@@ -1,0 +1,120 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_oauth_provider_action_keychainimportonly_ts",
+      "label": "keychainImportOnly.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\[provider]\\[action]\\keychainImportOnly.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "action_keychainimportonly_keychain_import_only_providers",
+      "label": "KEYCHAIN_IMPORT_ONLY_PROVIDERS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\[provider]\\[action]\\keychainImportOnly.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "action_keychainimportonly_oauth_flow_actions",
+      "label": "OAUTH_FLOW_ACTIONS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\[provider]\\[action]\\keychainImportOnly.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "action_keychainimportonly_keychainimportonlyresponse",
+      "label": "keychainImportOnlyResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\[provider]\\[action]\\keychainImportOnly.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "action_keychainimportonly_keychainimportonlyguard",
+      "label": "keychainImportOnlyGuard()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\[provider]\\[action]\\keychainImportOnly.ts",
+      "source_location": "L45"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_oauth_provider_action_keychainimportonly_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\[provider]\\[action]\\keychainImportOnly.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_oauth_provider_action_keychainimportonly_ts",
+      "target": "action_keychainimportonly_keychain_import_only_providers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\[provider]\\[action]\\keychainImportOnly.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_oauth_provider_action_keychainimportonly_ts",
+      "target": "action_keychainimportonly_oauth_flow_actions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\[provider]\\[action]\\keychainImportOnly.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_oauth_provider_action_keychainimportonly_ts",
+      "target": "action_keychainimportonly_keychainimportonlyresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\[provider]\\[action]\\keychainImportOnly.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_oauth_provider_action_keychainimportonly_ts",
+      "target": "action_keychainimportonly_keychainimportonlyguard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\[provider]\\[action]\\keychainImportOnly.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "action_keychainimportonly_keychainimportonlyguard",
+      "target": "action_keychainimportonly_keychainimportonlyresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\[provider]\\[action]\\keychainImportOnly.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "action_keychainimportonly_keychainimportonlyresponse",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\[provider]\\[action]\\keychainImportOnly.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "action_keychainimportonly_keychainimportonlyguard",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\[provider]\\[action]\\keychainImportOnly.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "action_keychainimportonly_keychainimportonlyguard",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\oauth\\[provider]\\[action]\\keychainImportOnly.ts",
+      "source_location": "L46"
+    }
+  ]
+}

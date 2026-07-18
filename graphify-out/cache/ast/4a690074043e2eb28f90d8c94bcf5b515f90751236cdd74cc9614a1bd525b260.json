@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_components_linkifiedtext_tsx",
+      "label": "LinkifiedText.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\LinkifiedText.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_linkifiedtext_linkifiedtext",
+      "label": "LinkifiedText()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\LinkifiedText.tsx",
+      "source_location": "L10"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_linkifiedtext_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\LinkifiedText.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_linkifiedtext_tsx",
+      "target": "e_github_repos_omniroute_src_shared_utils_linkify_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\LinkifiedText.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_linkifiedtext_tsx",
+      "target": "utils_linkify_linkifytext",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\LinkifiedText.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_linkifiedtext_tsx",
+      "target": "components_linkifiedtext_linkifiedtext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\LinkifiedText.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "components_linkifiedtext_linkifiedtext",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\LinkifiedText.tsx",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "components_linkifiedtext_linkifiedtext",
+      "callee": "linkifyText",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\LinkifiedText.tsx",
+      "source_location": "L13"
+    }
+  ]
+}

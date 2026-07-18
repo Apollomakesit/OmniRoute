@@ -1,0 +1,98 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_oauth_pastecredentials_ts",
+      "label": "pasteCredentials.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\pasteCredentials.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "oauth_pastecredentials_paste_credential_providers",
+      "label": "PASTE_CREDENTIAL_PROVIDERS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\pasteCredentials.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "oauth_pastecredentials_parsepastedcredentials",
+      "label": "parsePastedCredentials()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\pasteCredentials.ts",
+      "source_location": "L32"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_pastecredentials_ts",
+      "target": "e_github_repos_omniroute_src_lib_oauth_credentialblob_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\pasteCredentials.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_pastecredentials_ts",
+      "target": "oauth_credentialblob_decodecredentialblob",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\pasteCredentials.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_pastecredentials_ts",
+      "target": "oauth_credentialblob_credentialblob",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\pasteCredentials.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_pastecredentials_ts",
+      "target": "oauth_pastecredentials_paste_credential_providers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\pasteCredentials.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_pastecredentials_ts",
+      "target": "oauth_pastecredentials_parsepastedcredentials",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\pasteCredentials.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "oauth_pastecredentials_parsepastedcredentials",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\pasteCredentials.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "oauth_pastecredentials_parsepastedcredentials",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\pasteCredentials.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "oauth_pastecredentials_parsepastedcredentials",
+      "callee": "decodeCredentialBlob",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\pasteCredentials.ts",
+      "source_location": "L41"
+    }
+  ]
+}

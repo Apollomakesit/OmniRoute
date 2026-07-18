@@ -1,0 +1,397 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_machineid_ts",
+      "label": "machineId.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_machineid_getmachineidraw",
+      "label": "getMachineIdRaw()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "utils_machineid_getrandommachinefallbackid",
+      "label": "getRandomMachineFallbackId()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L94"
+    },
+    {
+      "id": "utils_machineid_getconsistentmachineid",
+      "label": "getConsistentMachineId()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L128"
+    },
+    {
+      "id": "utils_machineid_getrawmachineid",
+      "label": "getRawMachineId()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L151"
+    },
+    {
+      "id": "utils_machineid_isbrowser",
+      "label": "isBrowser()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L165"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_machineid_ts",
+      "target": "child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_machineid_ts",
+      "target": "fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_machineid_ts",
+      "target": "utils_machineid_getmachineidraw",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_machineid_ts",
+      "target": "utils_machineid_getrandommachinefallbackid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_machineid_ts",
+      "target": "utils_machineid_getconsistentmachineid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_machineid_ts",
+      "target": "utils_machineid_getrawmachineid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L151",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_machineid_ts",
+      "target": "utils_machineid_isbrowser",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L165",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_machineid_getrandommachinefallbackid",
+      "target": "crypto",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_machineid_getconsistentmachineid",
+      "target": "utils_machineid_getmachineidraw",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L131",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_machineid_getconsistentmachineid",
+      "target": "crypto",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_machineid_getconsistentmachineid",
+      "target": "utils_machineid_getrandommachinefallbackid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L143",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_machineid_getrawmachineid",
+      "target": "utils_machineid_getmachineidraw",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_machineid_getrawmachineid",
+      "target": "utils_machineid_getrandommachinefallbackid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L157",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "existsSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "execFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "execSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "readFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "execSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "require",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "utils_machineid_getmachineidraw",
+      "callee": "hostname",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "utils_machineid_getrandommachinefallbackid",
+      "callee": "randomUUID",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "utils_machineid_getrandommachinefallbackid",
+      "callee": "randomUUID",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "utils_machineid_getrandommachinefallbackid",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "utils_machineid_getrandommachinefallbackid",
+      "callee": "getRandomValues",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "utils_machineid_getrandommachinefallbackid",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "utils_machineid_getrandommachinefallbackid",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "utils_machineid_getconsistentmachineid",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "utils_machineid_getconsistentmachineid",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "utils_machineid_getconsistentmachineid",
+      "callee": "createHash",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "utils_machineid_getconsistentmachineid",
+      "callee": "substring",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L139"
+    },
+    {
+      "caller_nid": "utils_machineid_getconsistentmachineid",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "utils_machineid_getrawmachineid",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\machineId.ts",
+      "source_location": "L155"
+    }
+  ]
+}

@@ -1,3 +1,8 @@
+---
+title: Agent Guidelines
+description: OmniRoute Agent Guidelines (Architecture, Stack, Conventions)
+---
+
 # OmniRoute — Agent Guidelines (Architecture, Stack, Conventions)
 
 > Deep reference migrated out of the thin `CLAUDE.md`/`AGENTS.md` loaders.
@@ -298,26 +303,26 @@ connection continue serving other models.
 5. Write tests in `tests/unit/`
 6. Document in `docs/frameworks/A2A-SERVER.md` skill table
 
-| Reasoning replay                              | `docs/routing/REASONING_REPLAY.md`                      |
-| Skills framework                              | `docs/frameworks/SKILLS.md`                             |
-| Memory system (FTS5 + Qdrant)                 | `docs/frameworks/MEMORY.md`                             |
-| Cloud agents                                  | `docs/frameworks/CLOUD_AGENT.md`                        |
-| Guardrails (PII / injection / vision)         | `docs/security/GUARDRAILS.md`                           |
-| Public upstream credentials (Gemini/etc.)     | `docs/security/PUBLIC_CREDS.md`                         |
-| Error message sanitization                    | `docs/security/ERROR_SANITIZATION.md`                   |
-| Evals                                         | `docs/frameworks/EVALS.md`                              |
-| Compliance / audit                            | `docs/security/COMPLIANCE.md`                           |
-| Webhooks                                      | `docs/frameworks/WEBHOOKS.md`                           |
-| Authorization pipeline                        | `docs/architecture/AUTHZ_GUIDE.md`                      |
-| Stealth (TLS / fingerprint)                   | `docs/security/STEALTH_GUIDE.md`                        |
-| Agent protocols (A2A / ACP / Cloud)           | `docs/frameworks/AGENT_PROTOCOLS_GUIDE.md`              |
-| MCP server                                    | `docs/frameworks/MCP-SERVER.md`                         |
-| A2A server                                    | `docs/frameworks/A2A-SERVER.md`                         |
-| API reference + OpenAPI                       | `docs/reference/API_REFERENCE.md` + `docs/openapi.yaml` |
-| Provider catalog (auto-generated)             | `docs/reference/PROVIDER_REFERENCE.md`                  |
-| Release flow                                  | `docs/ops/RELEASE_CHECKLIST.md`                         |
-| Embedded services                             | `docs/frameworks/EMBEDDED-SERVICES.md`                  |
-| Quality gates (~48 scripts, allowlist policy) | `docs/architecture/QUALITY_GATES.md`                    |
+| Reasoning replay | `docs/routing/REASONING_REPLAY.md` |
+| Skills framework | `docs/frameworks/SKILLS.md` |
+| Memory system (FTS5 + Qdrant) | `docs/frameworks/MEMORY.md` |
+| Cloud agents | `docs/frameworks/CLOUD_AGENT.md` |
+| Guardrails (PII / injection / vision) | `docs/security/GUARDRAILS.md` |
+| Public upstream credentials (Gemini/etc.) | `docs/security/PUBLIC_CREDS.md` |
+| Error message sanitization | `docs/security/ERROR_SANITIZATION.md` |
+| Evals | `docs/frameworks/EVALS.md` |
+| Compliance / audit | `docs/security/COMPLIANCE.md` |
+| Webhooks | `docs/frameworks/WEBHOOKS.md` |
+| Authorization pipeline | `docs/architecture/AUTHZ_GUIDE.md` |
+| Stealth (TLS / fingerprint) | `docs/security/STEALTH_GUIDE.md` |
+| Agent protocols (A2A / ACP / Cloud) | `docs/frameworks/AGENT_PROTOCOLS_GUIDE.md` |
+| MCP server | `docs/frameworks/MCP-SERVER.md` |
+| A2A server | `docs/frameworks/A2A-SERVER.md` |
+| API reference + OpenAPI | `docs/reference/API_REFERENCE.md` + `docs/openapi.yaml` |
+| Provider catalog (auto-generated) | `docs/reference/PROVIDER_REFERENCE.md` |
+| Release flow | `docs/ops/RELEASE_CHECKLIST.md` |
+| Embedded services | `docs/frameworks/EMBEDDED-SERVICES.md` |
+| Quality gates (~48 scripts, allowlist policy) | `docs/architecture/QUALITY_GATES.md` |
 
 ---
 

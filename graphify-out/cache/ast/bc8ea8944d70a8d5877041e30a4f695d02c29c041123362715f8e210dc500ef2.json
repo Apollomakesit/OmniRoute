@@ -1,0 +1,122 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_cacheusagemeta_ts",
+      "label": "cacheUsageMeta.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cacheUsageMeta.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_cacheusagemeta_topositivenumber",
+      "label": "toPositiveNumber()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cacheUsageMeta.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "chatcore_cacheusagemeta_buildcacheusagelogmeta",
+      "label": "buildCacheUsageLogMeta()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cacheUsageMeta.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "chatcore_cacheusagemeta_attachlogmeta",
+      "label": "attachLogMeta()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cacheUsageMeta.ts",
+      "source_location": "L40"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_cacheusagemeta_ts",
+      "target": "chatcore_cacheusagemeta_topositivenumber",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cacheUsageMeta.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_cacheusagemeta_ts",
+      "target": "chatcore_cacheusagemeta_buildcacheusagelogmeta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cacheUsageMeta.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_cacheusagemeta_ts",
+      "target": "chatcore_cacheusagemeta_attachlogmeta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cacheUsageMeta.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_cacheusagemeta_buildcacheusagelogmeta",
+      "target": "chatcore_cacheusagemeta_topositivenumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cacheUsageMeta.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_cacheusagemeta_topositivenumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cacheUsageMeta.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "chatcore_cacheusagemeta_attachlogmeta",
+      "callee": "fromEntries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cacheUsageMeta.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "chatcore_cacheusagemeta_attachlogmeta",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cacheUsageMeta.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "chatcore_cacheusagemeta_attachlogmeta",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cacheUsageMeta.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "chatcore_cacheusagemeta_attachlogmeta",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cacheUsageMeta.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "chatcore_cacheusagemeta_attachlogmeta",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cacheUsageMeta.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "chatcore_cacheusagemeta_attachlogmeta",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\cacheUsageMeta.ts",
+      "source_location": "L55"
+    }
+  ]
+}

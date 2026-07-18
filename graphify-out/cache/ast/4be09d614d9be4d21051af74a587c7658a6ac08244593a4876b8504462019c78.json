@@ -1,0 +1,225 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_keyhealth_ts",
+      "label": "keyHealth.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_keyhealth_keyhealthlog",
+      "label": "KeyHealthLog",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "chatcore_keyhealth_recordkeyhealthstatus",
+      "label": "recordKeyHealthStatus()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L31"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_keyhealth_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_apikeyrotator_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_keyhealth_ts",
+      "target": "services_apikeyrotator_recordkeyfailure",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_keyhealth_ts",
+      "target": "services_apikeyrotator_recordkeysuccess",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_keyhealth_ts",
+      "target": "services_apikeyrotator_recordkeyterminal",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_keyhealth_ts",
+      "target": "services_apikeyrotator_trackconnectionextrakeys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_keyhealth_ts",
+      "target": "services_apikeyrotator_keyhealth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_keyhealth_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_db_providers",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_keyhealth_ts",
+      "target": "db_providers_updateproviderconnection",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_keyhealth_ts",
+      "target": "chatcore_keyhealth_keyhealthlog",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_keyhealth_ts",
+      "target": "chatcore_keyhealth_recordkeyhealthstatus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_keyhealth_recordkeyhealthstatus",
+      "callee": "trackConnectionExtraKeys",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "chatcore_keyhealth_recordkeyhealthstatus",
+      "callee": "recordKeyFailure",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "chatcore_keyhealth_recordkeyhealthstatus",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "chatcore_keyhealth_recordkeyhealthstatus",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "chatcore_keyhealth_recordkeyhealthstatus",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "chatcore_keyhealth_recordkeyhealthstatus",
+      "callee": "updateProviderConnection",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "chatcore_keyhealth_recordkeyhealthstatus",
+      "callee": "recordKeyTerminal",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "chatcore_keyhealth_recordkeyhealthstatus",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "chatcore_keyhealth_recordkeyhealthstatus",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "chatcore_keyhealth_recordkeyhealthstatus",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "chatcore_keyhealth_recordkeyhealthstatus",
+      "callee": "updateProviderConnection",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "chatcore_keyhealth_recordkeyhealthstatus",
+      "callee": "recordKeySuccess",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "chatcore_keyhealth_recordkeyhealthstatus",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "chatcore_keyhealth_recordkeyhealthstatus",
+      "callee": "updateProviderConnection",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\keyHealth.ts",
+      "source_location": "L100"
+    }
+  ]
+}

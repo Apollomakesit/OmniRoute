@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_shared_contextcolorbar_tsx",
+      "label": "ContextColorBar.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\ContextColorBar.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "shared_contextcolorbar_contextcolorbarprops",
+      "label": "ContextColorBarProps",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\ContextColorBar.tsx",
+      "source_location": "L3"
+    },
+    {
+      "id": "shared_contextcolorbar_hashtohue",
+      "label": "hashToHue()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\ContextColorBar.tsx",
+      "source_location": "L8"
+    },
+    {
+      "id": "shared_contextcolorbar_contextcolorbar",
+      "label": "ContextColorBar()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\ContextColorBar.tsx",
+      "source_location": "L16"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_shared_contextcolorbar_tsx",
+      "target": "shared_contextcolorbar_contextcolorbarprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\ContextColorBar.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_shared_contextcolorbar_tsx",
+      "target": "shared_contextcolorbar_hashtohue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\ContextColorBar.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_shared_contextcolorbar_tsx",
+      "target": "shared_contextcolorbar_contextcolorbar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\ContextColorBar.tsx",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "shared_contextcolorbar_contextcolorbar",
+      "target": "shared_contextcolorbar_hashtohue",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\ContextColorBar.tsx",
+      "source_location": "L17",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "shared_contextcolorbar_hashtohue",
+      "callee": "charCodeAt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\ContextColorBar.tsx",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "shared_contextcolorbar_contextcolorbar",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\ContextColorBar.tsx",
+      "source_location": "L23"
+    }
+  ]
+}

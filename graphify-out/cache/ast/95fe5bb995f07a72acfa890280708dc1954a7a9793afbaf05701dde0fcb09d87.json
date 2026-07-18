@@ -1,0 +1,127 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_tray_autostart_ts",
+      "label": "autostart.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\autostart.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "tray_autostart_enableautostart",
+      "label": "enableAutoStart()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\autostart.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "tray_autostart_disableautostart",
+      "label": "disableAutoStart()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\autostart.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "tray_autostart_isautostartenabled",
+      "label": "isAutoStartEnabled()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\autostart.ts",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_autostart_ts",
+      "target": "e_github_repos_omniroute_bin_cli_tray_autostart_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\autostart.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_autostart_ts",
+      "target": "tray_autostart_enable",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\autostart.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_autostart_ts",
+      "target": "tray_autostart_disable",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\autostart.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_autostart_ts",
+      "target": "tray_autostart_isautostartenabled",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\autostart.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_autostart_ts",
+      "target": "tray_autostart_getautostartstatus",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\autostart.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_autostart_ts",
+      "target": "tray_autostart_enableautostart",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\autostart.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_autostart_ts",
+      "target": "tray_autostart_disableautostart",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\autostart.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_autostart_ts",
+      "target": "tray_autostart_isautostartenabled",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\autostart.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "tray_autostart_enableautostart",
+      "callee": "enable",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\autostart.ts",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "tray_autostart_disableautostart",
+      "callee": "disable",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\autostart.ts",
+      "source_location": "L11"
+    }
+  ]
+}

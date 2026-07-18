@@ -1,0 +1,205 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_initcloudsync_ts",
+      "label": "initCloudSync.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_initcloudsync_isautomatedtestprocess",
+      "label": "isAutomatedTestProcess()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "lib_initcloudsync_shouldskipcloudsyncinitialization",
+      "label": "shouldSkipCloudSyncInitialization()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "lib_initcloudsync_ensurecloudsyncinitialized",
+      "label": "ensureCloudSyncInitialized()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L33"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_initcloudsync_ts",
+      "target": "e_github_repos_omniroute_src_shared_services_initializecloudsync_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_initcloudsync_ts",
+      "target": "e_github_repos_omniroute_src_lib_jobs_budgetresetjob_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_initcloudsync_ts",
+      "target": "jobs_budgetresetjob_startbudgetresetjob",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_initcloudsync_ts",
+      "target": "e_github_repos_omniroute_src_shared_services_modelsyncscheduler_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_initcloudsync_ts",
+      "target": "services_modelsyncscheduler_startmodelsyncscheduler",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_initcloudsync_ts",
+      "target": "lib_initcloudsync_isautomatedtestprocess",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_initcloudsync_ts",
+      "target": "lib_initcloudsync_shouldskipcloudsyncinitialization",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_initcloudsync_ts",
+      "target": "lib_initcloudsync_ensurecloudsyncinitialized",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_initcloudsync_shouldskipcloudsyncinitialization",
+      "target": "lib_initcloudsync_isautomatedtestprocess",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_initcloudsync_ensurecloudsyncinitialized",
+      "target": "lib_initcloudsync_shouldskipcloudsyncinitialization",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_initcloudsync_ensurecloudsyncinitialized",
+      "target": "e_github_repos_omniroute_src_lib_tokenhealthcheck_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_initcloudsync_isautomatedtestprocess",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "lib_initcloudsync_shouldskipcloudsyncinitialization",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "lib_initcloudsync_shouldskipcloudsyncinitialization",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "lib_initcloudsync_shouldskipcloudsyncinitialization",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "lib_initcloudsync_ensurecloudsyncinitialized",
+      "callee": "initTokenHealthCheck",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "lib_initcloudsync_ensurecloudsyncinitialized",
+      "callee": "initializeCloudSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "lib_initcloudsync_ensurecloudsyncinitialized",
+      "callee": "startModelSyncScheduler",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "lib_initcloudsync_ensurecloudsyncinitialized",
+      "callee": "startBudgetResetJob",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "lib_initcloudsync_ensurecloudsyncinitialized",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\initCloudSync.ts",
+      "source_location": "L46"
+    }
+  ]
+}

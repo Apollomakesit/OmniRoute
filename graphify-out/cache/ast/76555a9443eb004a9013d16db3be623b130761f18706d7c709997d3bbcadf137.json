@@ -1,0 +1,147 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_register_ts",
+      "label": "register.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\register.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "toolsearch_register_texttoolresult",
+      "label": "TextToolResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\register.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "toolsearch_register_scopeenforcedhandler",
+      "label": "ScopeEnforcedHandler",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\register.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "toolsearch_register_registertoolsearchtool",
+      "label": "registerToolSearchTool()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\register.ts",
+      "source_location": "L17"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_register_ts",
+      "target": "mcp_js",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\register.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_register_ts",
+      "target": "e_github_repos_omniroute_open_sse_mcp_server_schemas_toolsearch_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\register.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_register_ts",
+      "target": "schemas_toolsearch_toolsearchinput",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\register.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_register_ts",
+      "target": "e_github_repos_omniroute_open_sse_mcp_server_scopeenforcement_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\register.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_register_ts",
+      "target": "mcp_server_scopeenforcement_mcptoolextralike",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\register.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_register_ts",
+      "target": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_handler_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\register.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_register_ts",
+      "target": "toolsearch_handler_handletoolsearch",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\register.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_register_ts",
+      "target": "toolsearch_register_texttoolresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\register.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_register_ts",
+      "target": "toolsearch_register_scopeenforcedhandler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\register.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_register_ts",
+      "target": "toolsearch_register_registertoolsearchtool",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\register.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "toolsearch_register_registertoolsearchtool",
+      "callee": "registerTool",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\register.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "toolsearch_register_registertoolsearchtool",
+      "callee": "withScopeEnforcement",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\register.ts",
+      "source_location": "L28"
+    }
+  ]
+}

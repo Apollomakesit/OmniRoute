@@ -1,0 +1,241 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_config_hot_reload_test_ts",
+      "label": "config-hot-reload.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_config_hot_reload_test_test_data_dir",
+      "label": "TEST_DATA_DIR",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "unit_config_hot_reload_test_resetstorage",
+      "label": "resetStorage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "unit_config_hot_reload_test_waitfor",
+      "label": "waitFor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L51"
+    },
+    {
+      "id": "unit_config_hot_reload_test_db",
+      "label": "db",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L138"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_config_hot_reload_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_config_hot_reload_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_config_hot_reload_test_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_config_hot_reload_test_ts",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_config_hot_reload_test_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_config_hot_reload_test_ts",
+      "target": "unit_config_hot_reload_test_test_data_dir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_config_hot_reload_test_ts",
+      "target": "unit_config_hot_reload_test_resetstorage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_config_hot_reload_test_ts",
+      "target": "unit_config_hot_reload_test_waitfor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_config_hot_reload_test_ts",
+      "target": "unit_config_hot_reload_test_db",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L138",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_config_hot_reload_test_resetstorage",
+      "callee": "stopRuntimeConfigHotReloadForTests",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "unit_config_hot_reload_test_resetstorage",
+      "callee": "resetRuntimeSettingsStateForTests",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "unit_config_hot_reload_test_resetstorage",
+      "callee": "resetPayloadRulesConfigForTests",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "unit_config_hot_reload_test_resetstorage",
+      "callee": "clearGeminiThoughtSignatures",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "unit_config_hot_reload_test_resetstorage",
+      "callee": "setCustomAliases",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "unit_config_hot_reload_test_resetstorage",
+      "callee": "setBackgroundDegradationConfig",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "unit_config_hot_reload_test_resetstorage",
+      "callee": "getDefaultDegradationMap",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "unit_config_hot_reload_test_resetstorage",
+      "callee": "getDefaultDetectionPatterns",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "unit_config_hot_reload_test_resetstorage",
+      "callee": "invalidateCacheControlSettingsCache",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "unit_config_hot_reload_test_resetstorage",
+      "callee": "resetDbInstance",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "unit_config_hot_reload_test_resetstorage",
+      "callee": "rmSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "unit_config_hot_reload_test_resetstorage",
+      "callee": "mkdirSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "unit_config_hot_reload_test_waitfor",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "unit_config_hot_reload_test_waitfor",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "unit_config_hot_reload_test_waitfor",
+      "callee": "check",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "unit_config_hot_reload_test_waitfor",
+      "callee": "fail",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\config-hot-reload.test.ts",
+      "source_location": "L58"
+    }
+  ]
+}

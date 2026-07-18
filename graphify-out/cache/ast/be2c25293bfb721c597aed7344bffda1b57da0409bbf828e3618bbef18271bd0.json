@@ -1,0 +1,682 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "label": "sqliteQuotaStore.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "quota_sqlitequotastore_mutexes",
+      "label": "_mutexes",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "quota_sqlitequotastore_mutexkey",
+      "label": "mutexKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "quota_sqlitequotastore_withmutex",
+      "label": "withMutex()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "quota_sqlitequotastore_slidingwindoweffective",
+      "label": "slidingWindowEffective()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L58"
+    },
+    {
+      "id": "quota_sqlitequotastore_sqlitequotastore",
+      "label": "SqliteQuotaStore",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L75"
+    },
+    {
+      "id": "quota_sqlitequotastore_sqlitequotastore_consume",
+      "label": ".consume()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L80"
+    },
+    {
+      "id": "quota_sqlitequotastore_sqlitequotastore_peek",
+      "label": ".peek()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L99"
+    },
+    {
+      "id": "quota_sqlitequotastore_sqlitequotastore_poolconsumedtotal",
+      "label": ".poolConsumedTotal()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L117"
+    },
+    {
+      "id": "quota_sqlitequotastore_sqlitequotastore_poolusage",
+      "label": ".poolUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L132"
+    },
+    {
+      "id": "quota_sqlitequotastore_sqlitequotastore_poolusagewithdimensions",
+      "label": ".poolUsageWithDimensions()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L164"
+    },
+    {
+      "id": "quota_sqlitequotastore_sqlitequotastore_clear",
+      "label": ".clear()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L252"
+    },
+    {
+      "id": "quota_sqlitequotastore_getsqlitequotastore",
+      "label": "getSqliteQuotaStore()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L277"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "lib_localdb_getpool",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "lib_localdb_getbucket",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "lib_localdb_incrementbucket",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "lib_localdb_getpair",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "lib_localdb_sumpooldimension",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_dimensions_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "quota_dimensions_window_ms",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "quota_dimensions_dimensionkeytostring",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_dimensions_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "quota_dimensions_dimensionkey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "quota_types_quotastore",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "quota_types_poolusagesnapshot",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_burnrate_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "quota_burnrate_computeburnratefromwindow",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "quota_sqlitequotastore_mutexes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "quota_sqlitequotastore_mutexkey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "quota_sqlitequotastore_withmutex",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "quota_sqlitequotastore_slidingwindoweffective",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "quota_sqlitequotastore_sqlitequotastore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_sqlitequotastore_sqlitequotastore",
+      "target": "quota_sqlitequotastore_sqlitequotastore_consume",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_sqlitequotastore_sqlitequotastore",
+      "target": "quota_sqlitequotastore_sqlitequotastore_peek",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_sqlitequotastore_sqlitequotastore",
+      "target": "quota_sqlitequotastore_sqlitequotastore_poolconsumedtotal",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_sqlitequotastore_sqlitequotastore",
+      "target": "quota_sqlitequotastore_sqlitequotastore_poolusage",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_sqlitequotastore_sqlitequotastore",
+      "target": "quota_sqlitequotastore_sqlitequotastore_poolusagewithdimensions",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L164",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_sqlitequotastore_sqlitequotastore",
+      "target": "quota_sqlitequotastore_sqlitequotastore_clear",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L252",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_sqlitequotastore_ts",
+      "target": "quota_sqlitequotastore_getsqlitequotastore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L277",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_sqlitequotastore_sqlitequotastore_consume",
+      "target": "quota_sqlitequotastore_withmutex",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_sqlitequotastore_sqlitequotastore_consume",
+      "target": "quota_sqlitequotastore_mutexkey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_sqlitequotastore_sqlitequotastore_peek",
+      "target": "quota_sqlitequotastore_slidingwindoweffective",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_sqlitequotastore_sqlitequotastore_poolconsumedtotal",
+      "target": "quota_sqlitequotastore_slidingwindoweffective",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L124",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_sqlitequotastore_sqlitequotastore_poolusagewithdimensions",
+      "target": "quota_sqlitequotastore_sqlitequotastore_peek",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L197",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_sqlitequotastore_sqlitequotastore_clear",
+      "target": "quota_sqlitequotastore_withmutex",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L259",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_sqlitequotastore_sqlitequotastore_clear",
+      "target": "quota_sqlitequotastore_mutexkey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L259",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "quota_sqlitequotastore_withmutex",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_withmutex",
+      "callee": "resolve",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_withmutex",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_withmutex",
+      "callee": "fn",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_withmutex",
+      "callee": "resolve",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_withmutex",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_withmutex",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_slidingwindoweffective",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_consume",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_consume",
+      "callee": "dimensionKeyToString",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_consume",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_peek",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_peek",
+      "callee": "dimensionKeyToString",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_peek",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_peek",
+      "callee": "getPair",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolconsumedtotal",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L118"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolconsumedtotal",
+      "callee": "dimensionKeyToString",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolconsumedtotal",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolconsumedtotal",
+      "callee": "sumPoolDimension",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolusage",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolusage",
+      "callee": "getPool",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolusage",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L139"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolusage",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L151"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolusagewithdimensions",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L168"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolusagewithdimensions",
+      "callee": "getPool",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L169"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolusagewithdimensions",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L174"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolusagewithdimensions",
+      "callee": "reduce",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L180"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolusagewithdimensions",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L205"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolusagewithdimensions",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L214"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolusagewithdimensions",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L224"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolusagewithdimensions",
+      "callee": "computeBurnRateFromWindow",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L229"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_poolusagewithdimensions",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L238"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_clear",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L253"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_clear",
+      "callee": "dimensionKeyToString",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L254"
+    },
+    {
+      "caller_nid": "quota_sqlitequotastore_sqlitequotastore_clear",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\sqliteQuotaStore.ts",
+      "source_location": "L256"
+    }
+  ]
+}

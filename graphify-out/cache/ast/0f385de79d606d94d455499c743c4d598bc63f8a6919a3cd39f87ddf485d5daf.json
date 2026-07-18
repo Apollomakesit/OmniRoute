@@ -1,0 +1,235 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_venice_web_ts",
+      "label": "venice-web.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "executors_venice_web_venicewebexecutor",
+      "label": "VeniceWebExecutor",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "executors_venice_web_venicewebexecutor_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "executors_venice_web_venicewebexecutor_execute",
+      "label": ".execute()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L23"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_venice_web_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_base_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_venice_web_ts",
+      "target": "executors_base_baseexecutor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_venice_web_ts",
+      "target": "executors_base_executeinput",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_venice_web_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_venice_web_ts",
+      "target": "utils_error_makeexecutorerrorresult",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_venice_web_ts",
+      "target": "utils_error_normalizecookie",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_venice_web_ts",
+      "target": "executors_venice_web_venicewebexecutor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_venice_web_venicewebexecutor",
+      "target": "executors_venice_web_venicewebexecutor_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_venice_web_venicewebexecutor",
+      "target": "executors_venice_web_venicewebexecutor_execute",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "executors_venice_web_venicewebexecutor_constructor",
+      "callee": "super",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "executors_venice_web_venicewebexecutor_execute",
+      "callee": "normalizeCookie",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "executors_venice_web_venicewebexecutor_execute",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "executors_venice_web_venicewebexecutor_execute",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "executors_venice_web_venicewebexecutor_execute",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "executors_venice_web_venicewebexecutor_execute",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "executors_venice_web_venicewebexecutor_execute",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "executors_venice_web_venicewebexecutor_execute",
+      "callee": "makeErrorResult",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "executors_venice_web_venicewebexecutor_execute",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "executors_venice_web_venicewebexecutor_execute",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "executors_venice_web_venicewebexecutor_execute",
+      "callee": "makeErrorResult",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "executors_venice_web_venicewebexecutor_execute",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "executors_venice_web_venicewebexecutor_execute",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "executors_venice_web_venicewebexecutor_execute",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "executors_venice_web_venicewebexecutor_execute",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "executors_venice_web_venicewebexecutor_execute",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\venice-web.ts",
+      "source_location": "L80"
+    }
+  ]
+}

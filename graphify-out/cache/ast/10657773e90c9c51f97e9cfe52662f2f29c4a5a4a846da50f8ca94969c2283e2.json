@@ -1,0 +1,230 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_a2a_skills_smartrouting_ts",
+      "label": "smartRouting.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "skills_smartrouting_omniroute_base_url",
+      "label": "OMNIROUTE_BASE_URL",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "skills_smartrouting_routefetch",
+      "label": "routeFetch()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "skills_smartrouting_smartroutingresult",
+      "label": "SmartRoutingResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "skills_smartrouting_executesmartrouting",
+      "label": "executeSmartRouting()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L35"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_skills_smartrouting_ts",
+      "target": "e_github_repos_omniroute_src_lib_a2a_taskmanager_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_skills_smartrouting_ts",
+      "target": "a2a_taskmanager_a2atask",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_skills_smartrouting_ts",
+      "target": "a2a_taskmanager_taskartifact",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_skills_smartrouting_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_resolveomniroutebaseurl_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_skills_smartrouting_ts",
+      "target": "utils_resolveomniroutebaseurl_resolveomniroutebaseurl",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_skills_smartrouting_ts",
+      "target": "skills_smartrouting_omniroute_base_url",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_skills_smartrouting_ts",
+      "target": "skills_smartrouting_routefetch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_skills_smartrouting_ts",
+      "target": "skills_smartrouting_smartroutingresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_skills_smartrouting_ts",
+      "target": "skills_smartrouting_executesmartrouting",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "skills_smartrouting_executesmartrouting",
+      "target": "skills_smartrouting_routefetch",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "skills_smartrouting_routefetch",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "skills_smartrouting_routefetch",
+      "callee": "timeout",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "skills_smartrouting_routefetch",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "skills_smartrouting_routefetch",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "skills_smartrouting_routefetch",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "skills_smartrouting_executesmartrouting",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "skills_smartrouting_executesmartrouting",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "skills_smartrouting_executesmartrouting",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "skills_smartrouting_executesmartrouting",
+      "callee": "toFixed",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "skills_smartrouting_executesmartrouting",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "skills_smartrouting_executesmartrouting",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "skills_smartrouting_executesmartrouting",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "skills_smartrouting_executesmartrouting",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\skills\\smartRouting.ts",
+      "source_location": "L76"
+    }
+  ]
+}

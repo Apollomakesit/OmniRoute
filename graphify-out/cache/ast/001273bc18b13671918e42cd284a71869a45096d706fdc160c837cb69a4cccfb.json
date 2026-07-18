@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_resolveomniroutebaseurl_ts",
+      "label": "resolveOmniRouteBaseUrl.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\resolveOmniRouteBaseUrl.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_resolveomniroutebaseurl_omniroutebaseurlenv",
+      "label": "OmniRouteBaseUrlEnv",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\resolveOmniRouteBaseUrl.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "utils_resolveomniroutebaseurl_normalizebaseurl",
+      "label": "normalizeBaseUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\resolveOmniRouteBaseUrl.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "utils_resolveomniroutebaseurl_resolveomniroutebaseurl",
+      "label": "resolveOmniRouteBaseUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\resolveOmniRouteBaseUrl.ts",
+      "source_location": "L15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_resolveomniroutebaseurl_ts",
+      "target": "utils_resolveomniroutebaseurl_omniroutebaseurlenv",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\resolveOmniRouteBaseUrl.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_resolveomniroutebaseurl_ts",
+      "target": "utils_resolveomniroutebaseurl_normalizebaseurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\resolveOmniRouteBaseUrl.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_resolveomniroutebaseurl_ts",
+      "target": "utils_resolveomniroutebaseurl_resolveomniroutebaseurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\resolveOmniRouteBaseUrl.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_resolveomniroutebaseurl_resolveomniroutebaseurl",
+      "target": "utils_resolveomniroutebaseurl_normalizebaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\resolveOmniRouteBaseUrl.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_resolveomniroutebaseurl_normalizebaseurl",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\resolveOmniRouteBaseUrl.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "utils_resolveomniroutebaseurl_normalizebaseurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\resolveOmniRouteBaseUrl.ts",
+      "source_location": "L12"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_translator_image_sizemapper_ts",
+      "label": "sizeMapper.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\image\\sizeMapper.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "image_sizemapper_openai_size_to_aspect_ratio",
+      "label": "OPENAI_SIZE_TO_ASPECT_RATIO",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\image\\sizeMapper.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "image_sizemapper_mapimagesize",
+      "label": "mapImageSize()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\image\\sizeMapper.ts",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_image_sizemapper_ts",
+      "target": "image_sizemapper_openai_size_to_aspect_ratio",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\image\\sizeMapper.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_image_sizemapper_ts",
+      "target": "image_sizemapper_mapimagesize",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\image\\sizeMapper.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "image_sizemapper_mapimagesize",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\image\\sizeMapper.ts",
+      "source_location": "L18"
+    }
+  ]
+}

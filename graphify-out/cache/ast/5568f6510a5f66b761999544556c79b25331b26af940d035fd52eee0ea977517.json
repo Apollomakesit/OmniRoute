@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_utils_urlsanitize_ts",
+      "label": "urlSanitize.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\urlSanitize.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_urlsanitize_striptrailingslashes",
+      "label": "stripTrailingSlashes()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\urlSanitize.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "utils_urlsanitize_normalizebaseurl",
+      "label": "normalizeBaseUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\urlSanitize.ts",
+      "source_location": "L21"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_urlsanitize_ts",
+      "target": "utils_urlsanitize_striptrailingslashes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\urlSanitize.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_urlsanitize_ts",
+      "target": "utils_urlsanitize_normalizebaseurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\urlSanitize.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_urlsanitize_normalizebaseurl",
+      "target": "utils_urlsanitize_striptrailingslashes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\urlSanitize.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_urlsanitize_striptrailingslashes",
+      "callee": "charCodeAt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\urlSanitize.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "utils_urlsanitize_striptrailingslashes",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\urlSanitize.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "utils_urlsanitize_normalizebaseurl",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\urlSanitize.ts",
+      "source_location": "L23"
+    }
+  ]
+}

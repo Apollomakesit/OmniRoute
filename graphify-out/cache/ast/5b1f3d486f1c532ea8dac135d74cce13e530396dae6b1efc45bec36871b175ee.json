@@ -1,0 +1,194 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_models_openrouter_catalog_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "openrouter_catalog_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_openrouter_catalog_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_openrouter_catalog_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_apiauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_openrouter_catalog_route_ts",
+      "target": "utils_apiauth_isauthenticated",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_openrouter_catalog_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_catalog_openroutercatalog_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_openrouter_catalog_route_ts",
+      "target": "catalog_openroutercatalog_getopenroutercatalog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_openrouter_catalog_route_ts",
+      "target": "catalog_openroutercatalog_refreshopenroutercatalog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_openrouter_catalog_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_settings_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_openrouter_catalog_route_ts",
+      "target": "db_settings_getsettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_openrouter_catalog_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_freemodels_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_openrouter_catalog_route_ts",
+      "target": "utils_freemodels_isfreemodel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_models_openrouter_catalog_route_ts",
+      "target": "openrouter_catalog_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "openrouter_catalog_route_get",
+      "callee": "isAuthenticated",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "openrouter_catalog_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "openrouter_catalog_route_get",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "openrouter_catalog_route_get",
+      "callee": "refreshOpenRouterCatalog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "openrouter_catalog_route_get",
+      "callee": "applyFilter",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "openrouter_catalog_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "openrouter_catalog_route_get",
+      "callee": "getOpenRouterCatalog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "openrouter_catalog_route_get",
+      "callee": "applyFilter",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "openrouter_catalog_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\models\\openrouter-catalog\\route.ts",
+      "source_location": "L52"
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_check_check_public_creds_mjs",
+      "label": "check-public-creds.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "check_check_public_creds_cwd",
+      "label": "cwd",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L24"
+    },
+    {
+      "id": "check_check_public_creds_scan_roots",
+      "label": "SCAN_ROOTS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L31"
+    },
+    {
+      "id": "check_check_public_creds_walkts",
+      "label": "walkTs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L33"
+    },
+    {
+      "id": "check_check_public_creds_collectscannedfiles",
+      "label": "collectScannedFiles()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L46"
+    },
+    {
+      "id": "check_check_public_creds_known_literal_creds",
+      "label": "KNOWN_LITERAL_CREDS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L92"
+    },
+    {
+      "id": "check_check_public_creds_findliteralcreds",
+      "label": "findLiteralCreds()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L119"
+    },
+    {
+      "id": "check_check_public_creds_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L152"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_public_creds_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_public_creds_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_public_creds_mjs",
+      "target": "node_url",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_public_creds_mjs",
+      "target": "e_github_repos_omniroute_scripts_check_lib_allowlist_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_public_creds_mjs",
+      "target": "lib_allowlist_assertnostale",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_public_creds_mjs",
+      "target": "check_check_public_creds_cwd",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_public_creds_mjs",
+      "target": "check_check_public_creds_scan_roots",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_public_creds_mjs",
+      "target": "check_check_public_creds_walkts",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_public_creds_mjs",
+      "target": "check_check_public_creds_collectscannedfiles",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_public_creds_mjs",
+      "target": "check_check_public_creds_known_literal_creds",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_public_creds_mjs",
+      "target": "check_check_public_creds_findliteralcreds",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_public_creds_mjs",
+      "target": "check_check_public_creds_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L152",
+      "weight": 1.0
+    },
+    {
+      "source": "check_check_public_creds_collectscannedfiles",
+      "target": "check_check_public_creds_walkts",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "check_check_public_creds_main",
+      "target": "check_check_public_creds_collectscannedfiles",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "check_check_public_creds_main",
+      "target": "check_check_public_creds_findliteralcreds",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L160",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "check_check_public_creds_walkts",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "check_check_public_creds_walkts",
+      "callee": "readdirSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "check_check_public_creds_walkts",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "check_check_public_creds_walkts",
+      "callee": "isDirectory",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "check_check_public_creds_walkts",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "check_check_public_creds_walkts",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "check_check_public_creds_walkts",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "check_check_public_creds_collectscannedfiles",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "check_check_public_creds_collectscannedfiles",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "check_check_public_creds_collectscannedfiles",
+      "callee": "relative",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "check_check_public_creds_findliteralcreds",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "check_check_public_creds_findliteralcreds",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "check_check_public_creds_findliteralcreds",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "check_check_public_creds_findliteralcreds",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "check_check_public_creds_findliteralcreds",
+      "callee": "indexOf",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "check_check_public_creds_findliteralcreds",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "check_check_public_creds_findliteralcreds",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "check_check_public_creds_findliteralcreds",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L139"
+    },
+    {
+      "caller_nid": "check_check_public_creds_findliteralcreds",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "check_check_public_creds_findliteralcreds",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L145"
+    },
+    {
+      "caller_nid": "check_check_public_creds_findliteralcreds",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L146"
+    },
+    {
+      "caller_nid": "check_check_public_creds_findliteralcreds",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L146"
+    },
+    {
+      "caller_nid": "check_check_public_creds_main",
+      "callee": "readFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "check_check_public_creds_main",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "check_check_public_creds_main",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "check_check_public_creds_main",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L165"
+    },
+    {
+      "caller_nid": "check_check_public_creds_main",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L167"
+    },
+    {
+      "caller_nid": "check_check_public_creds_main",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L168"
+    },
+    {
+      "caller_nid": "check_check_public_creds_main",
+      "callee": "assertNoStale",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L171"
+    },
+    {
+      "caller_nid": "check_check_public_creds_main",
+      "callee": "readFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L175"
+    },
+    {
+      "caller_nid": "check_check_public_creds_main",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L175"
+    },
+    {
+      "caller_nid": "check_check_public_creds_main",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "check_check_public_creds_main",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "check_check_public_creds_main",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L184"
+    },
+    {
+      "caller_nid": "check_check_public_creds_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L184"
+    },
+    {
+      "caller_nid": "check_check_public_creds_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L190"
+    },
+    {
+      "caller_nid": "check_check_public_creds_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-public-creds.mjs",
+      "source_location": "L193"
+    }
+  ]
+}

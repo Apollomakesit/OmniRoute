@@ -1,0 +1,311 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "label": "captureManager.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "tproxy_capturemanager_capturemanagerstatus",
+      "label": "CaptureManagerStatus",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "tproxy_capturemanager_capturemanagerdeps",
+      "label": "CaptureManagerDeps",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "tproxy_capturemanager_realdeps",
+      "label": "realDeps",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L40"
+    },
+    {
+      "id": "tproxy_capturemanager_startcapturemodeoptions",
+      "label": "StartCaptureModeOptions",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "tproxy_capturemanager_activecapture",
+      "label": "ActiveCapture",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L58"
+    },
+    {
+      "id": "tproxy_capturemanager_startcapturemode",
+      "label": "startCaptureMode()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L71"
+    },
+    {
+      "id": "tproxy_capturemanager_stopcapturemode",
+      "label": "stopCaptureMode()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L95"
+    },
+    {
+      "id": "tproxy_capturemanager_getcapturestatus",
+      "label": "getCaptureStatus()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L103"
+    },
+    {
+      "id": "tproxy_capturemanager_resetcapturemanager",
+      "label": "__resetCaptureManager()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L116"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "e_github_repos_omniroute_src_mitm_tproxy_dynamiccert_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "tproxy_dynamiccert_dynamiccertstore",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "e_github_repos_omniroute_src_mitm_tproxy_capturemode_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "tproxy_capturemode_starttproxycapture",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "tproxy_capturemode_tproxycapturehandle",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "e_github_repos_omniroute_src_mitm_tproxy_transparentsocket_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "tproxy_transparentsocket_istransparentsocketavailable",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "e_github_repos_omniroute_src_mitm_tproxy_commands_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "tproxy_commands_tproxyconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "tproxy_capturemanager_capturemanagerstatus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "tproxy_capturemanager_capturemanagerdeps",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "tproxy_capturemanager_realdeps",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "tproxy_capturemanager_startcapturemodeoptions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "tproxy_capturemanager_activecapture",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "tproxy_capturemanager_startcapturemode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "tproxy_capturemanager_stopcapturemode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "tproxy_capturemanager_getcapturestatus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "target": "tproxy_capturemanager_resetcapturemanager",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "tproxy_capturemanager_startcapturemode",
+      "target": "tproxy_capturemanager_getcapturestatus",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "tproxy_capturemanager_stopcapturemode",
+      "target": "tproxy_capturemanager_getcapturestatus",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L99",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "tproxy_capturemanager_startcapturemode",
+      "callee": "isAvailable",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "tproxy_capturemanager_startcapturemode",
+      "callee": "createCertStore",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "tproxy_capturemanager_startcapturemode",
+      "callee": "startTproxyCapture",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "tproxy_capturemanager_startcapturemode",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "tproxy_capturemanager_stopcapturemode",
+      "callee": "stop",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "tproxy_capturemanager_getcapturestatus",
+      "callee": "isTransparentSocketAvailable",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\tproxy\\captureManager.ts",
+      "source_location": "L104"
+    }
+  ]
+}

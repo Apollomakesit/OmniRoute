@@ -1,0 +1,167 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_harness_budgetgate_ts",
+      "label": "budgetGate.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "harness_budgetgate_budgetbaseline",
+      "label": "BudgetBaseline",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "harness_budgetgate_budgetregression",
+      "label": "BudgetRegression",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "harness_budgetgate_budgetgateresult",
+      "label": "BudgetGateResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "harness_budgetgate_tokenspertask",
+      "label": "tokensPerTask()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "harness_budgetgate_checktokenspertaskgate",
+      "label": "checkTokensPerTaskGate()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L46"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_budgetgate_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_harness_runner_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_budgetgate_ts",
+      "target": "harness_runner_evalreport",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_budgetgate_ts",
+      "target": "harness_budgetgate_budgetbaseline",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_budgetgate_ts",
+      "target": "harness_budgetgate_budgetregression",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_budgetgate_ts",
+      "target": "harness_budgetgate_budgetgateresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_budgetgate_ts",
+      "target": "harness_budgetgate_tokenspertask",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_budgetgate_ts",
+      "target": "harness_budgetgate_checktokenspertaskgate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "harness_budgetgate_checktokenspertaskgate",
+      "target": "harness_budgetgate_tokenspertask",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "harness_budgetgate_tokenspertask",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "harness_budgetgate_tokenspertask",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "harness_budgetgate_tokenspertask",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "harness_budgetgate_checktokenspertaskgate",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "harness_budgetgate_checktokenspertaskgate",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "harness_budgetgate_checktokenspertaskgate",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\budgetGate.ts",
+      "source_location": "L58"
+    }
+  ]
+}

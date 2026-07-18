@@ -1,0 +1,119 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_responsemodelecho_ts",
+      "label": "responseModelEcho.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\responseModelEcho.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_responsemodelecho_echomodelinobject",
+      "label": "echoModelInObject()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\responseModelEcho.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "services_responsemodelecho_echomodelinsseline",
+      "label": "echoModelInSseLine()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\responseModelEcho.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "services_responsemodelecho_createmodelechotransform",
+      "label": "createModelEchoTransform()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\responseModelEcho.ts",
+      "source_location": "L82"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_responsemodelecho_ts",
+      "target": "services_responsemodelecho_echomodelinobject",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\responseModelEcho.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_responsemodelecho_ts",
+      "target": "services_responsemodelecho_echomodelinsseline",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\responseModelEcho.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_responsemodelecho_ts",
+      "target": "services_responsemodelecho_createmodelechotransform",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\responseModelEcho.ts",
+      "source_location": "L82",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_responsemodelecho_echomodelinobject",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\responseModelEcho.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "services_responsemodelecho_echomodelinobject",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\responseModelEcho.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "services_responsemodelecho_echomodelinsseline",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\responseModelEcho.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "services_responsemodelecho_echomodelinsseline",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\responseModelEcho.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "services_responsemodelecho_echomodelinsseline",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\responseModelEcho.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "services_responsemodelecho_echomodelinsseline",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\responseModelEcho.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "services_responsemodelecho_echomodelinsseline",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\responseModelEcho.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "services_responsemodelecho_echomodelinsseline",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\responseModelEcho.ts",
+      "source_location": "L70"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_check_lib_apiroutes_mjs",
+      "label": "apiRoutes.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_apiroutes_apiroot",
+      "label": "apiRoot()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L16"
+    },
+    {
+      "id": "lib_apiroutes_toapiurlpath",
+      "label": "toApiUrlPath()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L29"
+    },
+    {
+      "id": "lib_apiroutes_collectapirouteurlpaths",
+      "label": "collectApiRouteUrlPaths()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L43"
+    },
+    {
+      "id": "lib_apiroutes_collectapiroutefiles",
+      "label": "collectApiRouteFiles()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L66"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_check_lib_apiroutes_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_lib_apiroutes_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_lib_apiroutes_mjs",
+      "target": "lib_apiroutes_apiroot",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_lib_apiroutes_mjs",
+      "target": "lib_apiroutes_toapiurlpath",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_lib_apiroutes_mjs",
+      "target": "lib_apiroutes_collectapirouteurlpaths",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_lib_apiroutes_mjs",
+      "target": "lib_apiroutes_collectapiroutefiles",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_apiroutes_collectapirouteurlpaths",
+      "target": "lib_apiroutes_apiroot",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_apiroutes_collectapiroutefiles",
+      "target": "lib_apiroutes_apiroot",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L67",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_apiroutes_apiroot",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "lib_apiroutes_toapiurlpath",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "lib_apiroutes_toapiurlpath",
+      "callee": "relative",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "lib_apiroutes_toapiurlpath",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "lib_apiroutes_toapiurlpath",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "lib_apiroutes_collectapirouteurlpaths",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "lib_apiroutes_collectapirouteurlpaths",
+      "callee": "walk",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "lib_apiroutes_collectapiroutefiles",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "lib_apiroutes_collectapiroutefiles",
+      "callee": "walk",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\apiRoutes.mjs",
+      "source_location": "L80"
+    }
+  ]
+}

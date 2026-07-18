@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_providers_id_models_staleencryptionguard_ts",
+      "label": "staleEncryptionGuard.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\staleEncryptionGuard.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "models_staleencryptionguard_buildstaleencryptionkeyresponse",
+      "label": "buildStaleEncryptionKeyResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\staleEncryptionGuard.ts",
+      "source_location": "L20"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_models_staleencryptionguard_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\staleEncryptionGuard.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_models_staleencryptionguard_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\staleEncryptionGuard.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_models_staleencryptionguard_ts",
+      "target": "utils_error_builderrorbody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\staleEncryptionGuard.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_id_models_staleencryptionguard_ts",
+      "target": "models_staleencryptionguard_buildstaleencryptionkeyresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\staleEncryptionGuard.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "models_staleencryptionguard_buildstaleencryptionkeyresponse",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\staleEncryptionGuard.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "models_staleencryptionguard_buildstaleencryptionkeyresponse",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\[id]\\models\\staleEncryptionGuard.ts",
+      "source_location": "L29"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_fixtures_tsx_runtime_modern_syntax_ts",
+      "label": "tsx-runtime-modern-syntax.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_fixtures\\tsx-runtime-modern-syntax.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "fixtures_tsx_runtime_modern_syntax_box",
+      "label": "Box",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_fixtures\\tsx-runtime-modern-syntax.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "fixtures_tsx_runtime_modern_syntax_box_bump",
+      "label": ".bump()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_fixtures\\tsx-runtime-modern-syntax.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "fixtures_tsx_runtime_modern_syntax_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_fixtures\\tsx-runtime-modern-syntax.ts",
+      "source_location": "L24"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_fixtures_tsx_runtime_modern_syntax_ts",
+      "target": "fixtures_tsx_runtime_modern_syntax_box",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_fixtures\\tsx-runtime-modern-syntax.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "fixtures_tsx_runtime_modern_syntax_box",
+      "target": "fixtures_tsx_runtime_modern_syntax_box_bump",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_fixtures\\tsx-runtime-modern-syntax.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_fixtures_tsx_runtime_modern_syntax_ts",
+      "target": "fixtures_tsx_runtime_modern_syntax_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_fixtures\\tsx-runtime-modern-syntax.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "fixtures_tsx_runtime_modern_syntax_main",
+      "target": "fixtures_tsx_runtime_modern_syntax_box_bump",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_fixtures\\tsx-runtime-modern-syntax.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "fixtures_tsx_runtime_modern_syntax_main",
+      "callee": "resolve",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_fixtures\\tsx-runtime-modern-syntax.ts",
+      "source_location": "L34"
+    }
+  ]
+}

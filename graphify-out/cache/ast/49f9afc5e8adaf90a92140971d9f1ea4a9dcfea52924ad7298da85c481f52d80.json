@@ -1,0 +1,223 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_antigravityquotafamily_ts",
+      "label": "antigravityQuotaFamily.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_antigravityquotafamily_antigravityquotafamily",
+      "label": "AntigravityQuotaFamily",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "services_antigravityquotafamily_normalizemodelid",
+      "label": "normalizeModelId()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "services_antigravityquotafamily_getantigravityquotafamily",
+      "label": "getAntigravityQuotaFamily()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "services_antigravityquotafamily_getquotascopedmodelforprovider",
+      "label": "getQuotaScopedModelForProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L40"
+    },
+    {
+      "id": "services_antigravityquotafamily_getquotascopelabelforprovider",
+      "label": "getQuotaScopeLabelForProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L50"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_antigravityquotafamily_ts",
+      "target": "services_antigravityquotafamily_antigravityquotafamily",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_antigravityquotafamily_ts",
+      "target": "services_antigravityquotafamily_normalizemodelid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_antigravityquotafamily_ts",
+      "target": "services_antigravityquotafamily_getantigravityquotafamily",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_antigravityquotafamily_ts",
+      "target": "services_antigravityquotafamily_getquotascopedmodelforprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_antigravityquotafamily_ts",
+      "target": "services_antigravityquotafamily_getquotascopelabelforprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "services_antigravityquotafamily_getantigravityquotafamily",
+      "target": "services_antigravityquotafamily_normalizemodelid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "services_antigravityquotafamily_getquotascopedmodelforprovider",
+      "target": "services_antigravityquotafamily_getantigravityquotafamily",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "services_antigravityquotafamily_getquotascopelabelforprovider",
+      "target": "services_antigravityquotafamily_getantigravityquotafamily",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L55",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_antigravityquotafamily_normalizemodelid",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "services_antigravityquotafamily_normalizemodelid",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "services_antigravityquotafamily_normalizemodelid",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "services_antigravityquotafamily_getantigravityquotafamily",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "services_antigravityquotafamily_getantigravityquotafamily",
+      "callee": "indexOf",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "services_antigravityquotafamily_getantigravityquotafamily",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "services_antigravityquotafamily_getantigravityquotafamily",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "services_antigravityquotafamily_getantigravityquotafamily",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "services_antigravityquotafamily_getantigravityquotafamily",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "services_antigravityquotafamily_getantigravityquotafamily",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "services_antigravityquotafamily_getantigravityquotafamily",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "services_antigravityquotafamily_getantigravityquotafamily",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "services_antigravityquotafamily_getantigravityquotafamily",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "services_antigravityquotafamily_getantigravityquotafamily",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\antigravityQuotaFamily.ts",
+      "source_location": "L33"
+    }
+  ]
+}

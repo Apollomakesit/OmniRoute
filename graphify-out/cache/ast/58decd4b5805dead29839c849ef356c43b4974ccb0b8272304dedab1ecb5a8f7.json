@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_hooks_usedisplaybaseurl_ts",
+      "label": "useDisplayBaseUrl.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\hooks\\useDisplayBaseUrl.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "hooks_usedisplaybaseurl_normalizeurl",
+      "label": "normalizeUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\hooks\\useDisplayBaseUrl.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "hooks_usedisplaybaseurl_usedisplaybaseurl",
+      "label": "useDisplayBaseUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\hooks\\useDisplayBaseUrl.ts",
+      "source_location": "L26"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_hooks_usedisplaybaseurl_ts",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\hooks\\useDisplayBaseUrl.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_hooks_usedisplaybaseurl_ts",
+      "target": "hooks_usedisplaybaseurl_normalizeurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\hooks\\useDisplayBaseUrl.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_hooks_usedisplaybaseurl_ts",
+      "target": "hooks_usedisplaybaseurl_usedisplaybaseurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\hooks\\useDisplayBaseUrl.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "hooks_usedisplaybaseurl_usedisplaybaseurl",
+      "target": "hooks_usedisplaybaseurl_normalizeurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\hooks\\useDisplayBaseUrl.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "hooks_usedisplaybaseurl_normalizeurl",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\hooks\\useDisplayBaseUrl.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "hooks_usedisplaybaseurl_normalizeurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\hooks\\useDisplayBaseUrl.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "hooks_usedisplaybaseurl_usedisplaybaseurl",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\hooks\\useDisplayBaseUrl.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "hooks_usedisplaybaseurl_usedisplaybaseurl",
+      "callee": "useEffect",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\hooks\\useDisplayBaseUrl.ts",
+      "source_location": "L31"
+    }
+  ]
+}

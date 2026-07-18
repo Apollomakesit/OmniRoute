@@ -1,0 +1,518 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_quotasnapshots_ts",
+      "label": "quotaSnapshots.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_quotasnapshots_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "db_quotasnapshots_statementlike",
+      "label": "StatementLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "db_quotasnapshots_dblike",
+      "label": "DbLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "db_quotasnapshots_savequotasnapshot",
+      "label": "saveQuotaSnapshot()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "db_quotasnapshots_getquotasnapshots",
+      "label": "getQuotaSnapshots()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "db_quotasnapshots_getlatestquotasnapshotsforconnection",
+      "label": "getLatestQuotaSnapshotsForConnection()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L87"
+    },
+    {
+      "id": "db_quotasnapshots_getaggregatedsnapshots",
+      "label": "getAggregatedSnapshots()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L118"
+    },
+    {
+      "id": "db_quotasnapshots_cleanupoldsnapshots",
+      "label": "cleanupOldSnapshots()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L188"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_quotasnapshots_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_quotasnapshots_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_quotasnapshots_ts",
+      "target": "db_core_rowtocamel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_quotasnapshots_ts",
+      "target": "e_github_repos_omniroute_src_shared_types_utilization_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_quotasnapshots_ts",
+      "target": "types_utilization_quotasnapshotrow",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_quotasnapshots_ts",
+      "target": "types_utilization_providerutilizationpoint",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_quotasnapshots_ts",
+      "target": "db_quotasnapshots_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_quotasnapshots_ts",
+      "target": "db_quotasnapshots_statementlike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_quotasnapshots_ts",
+      "target": "db_quotasnapshots_dblike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_quotasnapshots_ts",
+      "target": "db_quotasnapshots_savequotasnapshot",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_quotasnapshots_ts",
+      "target": "db_quotasnapshots_getquotasnapshots",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_quotasnapshots_ts",
+      "target": "db_quotasnapshots_getlatestquotasnapshotsforconnection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_quotasnapshots_ts",
+      "target": "db_quotasnapshots_getaggregatedsnapshots",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_quotasnapshots_ts",
+      "target": "db_quotasnapshots_cleanupoldsnapshots",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L188",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_quotasnapshots_savequotasnapshot",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_savequotasnapshot",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_savequotasnapshot",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_savequotasnapshot",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_savequotasnapshot",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_savequotasnapshot",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getquotasnapshots",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getquotasnapshots",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getquotasnapshots",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getquotasnapshots",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getquotasnapshots",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getquotasnapshots",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getquotasnapshots",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getquotasnapshots",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getquotasnapshots",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getquotasnapshots",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getquotasnapshots",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getquotasnapshots",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getlatestquotasnapshotsforconnection",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getlatestquotasnapshotsforconnection",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getlatestquotasnapshotsforconnection",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getlatestquotasnapshotsforconnection",
+      "callee": "rowToCamel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getlatestquotasnapshotsforconnection",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getlatestquotasnapshotsforconnection",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getlatestquotasnapshotsforconnection",
+      "callee": "values",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getlatestquotasnapshotsforconnection",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getaggregatedsnapshots",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getaggregatedsnapshots",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getaggregatedsnapshots",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getaggregatedsnapshots",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getaggregatedsnapshots",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L136"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getaggregatedsnapshots",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L139"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getaggregatedsnapshots",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L140"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getaggregatedsnapshots",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L160"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getaggregatedsnapshots",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L165"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getaggregatedsnapshots",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L165"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getaggregatedsnapshots",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L173"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_getaggregatedsnapshots",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_cleanupoldsnapshots",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L189"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_cleanupoldsnapshots",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L196"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_cleanupoldsnapshots",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L197"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_cleanupoldsnapshots",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L197"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_cleanupoldsnapshots",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L200"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_cleanupoldsnapshots",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L200"
+    },
+    {
+      "caller_nid": "db_quotasnapshots_cleanupoldsnapshots",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\quotaSnapshots.ts",
+      "source_location": "L204"
+    }
+  ]
+}

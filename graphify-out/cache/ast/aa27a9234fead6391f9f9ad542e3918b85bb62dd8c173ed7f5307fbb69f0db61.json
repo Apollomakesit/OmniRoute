@@ -1,0 +1,542 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_utils_awssigv4_ts",
+      "label": "awsSigV4.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_awssigv4_awssigv4credentials",
+      "label": "AwsSigV4Credentials",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "utils_awssigv4_awssigv4request",
+      "label": "AwsSigV4Request",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "utils_awssigv4_sha256hex",
+      "label": "sha256Hex()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "utils_awssigv4_hmac",
+      "label": "hmac()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "utils_awssigv4_hmachex",
+      "label": "hmacHex()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "utils_awssigv4_awsencode",
+      "label": "awsEncode()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "utils_awssigv4_canonicaluri",
+      "label": "canonicalUri()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "utils_awssigv4_canonicalquery",
+      "label": "canonicalQuery()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "utils_awssigv4_amzdateparts",
+      "label": "amzDateParts()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L56"
+    },
+    {
+      "id": "utils_awssigv4_normalizeheaders",
+      "label": "normalizeHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L64"
+    },
+    {
+      "id": "utils_awssigv4_signingkey",
+      "label": "signingKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L73"
+    },
+    {
+      "id": "utils_awssigv4_signawsrequest",
+      "label": "signAwsRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L80"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_awssigv4_ts",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_awssigv4_ts",
+      "target": "utils_awssigv4_awssigv4credentials",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_awssigv4_ts",
+      "target": "utils_awssigv4_awssigv4request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_awssigv4_ts",
+      "target": "utils_awssigv4_sha256hex",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_awssigv4_ts",
+      "target": "utils_awssigv4_hmac",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_awssigv4_ts",
+      "target": "utils_awssigv4_hmachex",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_awssigv4_ts",
+      "target": "utils_awssigv4_awsencode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_awssigv4_ts",
+      "target": "utils_awssigv4_canonicaluri",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_awssigv4_ts",
+      "target": "utils_awssigv4_canonicalquery",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_awssigv4_ts",
+      "target": "utils_awssigv4_amzdateparts",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_awssigv4_ts",
+      "target": "utils_awssigv4_normalizeheaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_awssigv4_ts",
+      "target": "utils_awssigv4_signingkey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_awssigv4_ts",
+      "target": "utils_awssigv4_signawsrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_awssigv4_signingkey",
+      "target": "utils_awssigv4_hmac",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_awssigv4_signawsrequest",
+      "target": "utils_awssigv4_sha256hex",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_awssigv4_signawsrequest",
+      "target": "utils_awssigv4_amzdateparts",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_awssigv4_signawsrequest",
+      "target": "utils_awssigv4_normalizeheaders",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_awssigv4_signawsrequest",
+      "target": "utils_awssigv4_canonicaluri",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_awssigv4_signawsrequest",
+      "target": "utils_awssigv4_canonicalquery",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_awssigv4_signawsrequest",
+      "target": "utils_awssigv4_hmachex",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_awssigv4_signawsrequest",
+      "target": "utils_awssigv4_signingkey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L126",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_awssigv4_sha256hex",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "utils_awssigv4_sha256hex",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "utils_awssigv4_sha256hex",
+      "callee": "createHash",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "utils_awssigv4_hmac",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "utils_awssigv4_hmac",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "utils_awssigv4_hmac",
+      "callee": "createHmac",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "utils_awssigv4_hmachex",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "utils_awssigv4_hmachex",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "utils_awssigv4_hmachex",
+      "callee": "createHmac",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "utils_awssigv4_awsencode",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "utils_awssigv4_awsencode",
+      "callee": "encodeURIComponent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "utils_awssigv4_canonicaluri",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "utils_awssigv4_canonicaluri",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "utils_awssigv4_canonicaluri",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "utils_awssigv4_canonicalquery",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "utils_awssigv4_canonicalquery",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "utils_awssigv4_canonicalquery",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "utils_awssigv4_canonicalquery",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "utils_awssigv4_amzdateparts",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "utils_awssigv4_amzdateparts",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "utils_awssigv4_amzdateparts",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "utils_awssigv4_normalizeheaders",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "utils_awssigv4_normalizeheaders",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "utils_awssigv4_normalizeheaders",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "utils_awssigv4_normalizeheaders",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "utils_awssigv4_normalizeheaders",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "utils_awssigv4_signawsrequest",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "utils_awssigv4_signawsrequest",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "utils_awssigv4_signawsrequest",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "utils_awssigv4_signawsrequest",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "utils_awssigv4_signawsrequest",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "utils_awssigv4_signawsrequest",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "utils_awssigv4_signawsrequest",
+      "callee": "toUpperCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "utils_awssigv4_signawsrequest",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "utils_awssigv4_signawsrequest",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\awsSigV4.ts",
+      "source_location": "L132"
+    }
+  ]
+}

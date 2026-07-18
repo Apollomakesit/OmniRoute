@@ -1,0 +1,131 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_free_tier_summary_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\free-tier\\summary\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "summary_route_cors",
+      "label": "CORS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\free-tier\\summary\\route.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "summary_route_options",
+      "label": "OPTIONS()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\free-tier\\summary\\route.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "summary_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\free-tier\\summary\\route.ts",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_free_tier_summary_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_freemodelcatalog_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\free-tier\\summary\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_free_tier_summary_route_ts",
+      "target": "config_freemodelcatalog_computefreemodeltotals",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\free-tier\\summary\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_free_tier_summary_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_usagesummary_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\free-tier\\summary\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_free_tier_summary_route_ts",
+      "target": "db_usagesummary_sumusagetokensthismonth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\free-tier\\summary\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_free_tier_summary_route_ts",
+      "target": "summary_route_cors",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\free-tier\\summary\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_free_tier_summary_route_ts",
+      "target": "summary_route_options",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\free-tier\\summary\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_free_tier_summary_route_ts",
+      "target": "summary_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\free-tier\\summary\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "summary_route_get",
+      "callee": "computeFreeModelTotals",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\free-tier\\summary\\route.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "summary_route_get",
+      "callee": "sumUsageTokensThisMonth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\free-tier\\summary\\route.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "summary_route_get",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\free-tier\\summary\\route.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "summary_route_get",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\free-tier\\summary\\route.ts",
+      "source_location": "L24"
+    }
+  ]
+}

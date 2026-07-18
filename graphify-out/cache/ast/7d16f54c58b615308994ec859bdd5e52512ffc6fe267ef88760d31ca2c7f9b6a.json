@@ -1,0 +1,154 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_forceresponsesupstream_ts",
+      "label": "forceResponsesUpstream.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "executors_forceresponsesupstream_credentialslike",
+      "label": "CredentialsLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "executors_forceresponsesupstream_isrecord",
+      "label": "isRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "executors_forceresponsesupstream_shouldforceresponsesupstream",
+      "label": "shouldForceResponsesUpstream()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "executors_forceresponsesupstream_withforcedresponsesupstream",
+      "label": "withForcedResponsesUpstream()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L47"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_forceresponsesupstream_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_provider_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_forceresponsesupstream_ts",
+      "target": "services_provider_getopenaicompatibletype",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_forceresponsesupstream_ts",
+      "target": "executors_forceresponsesupstream_credentialslike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_forceresponsesupstream_ts",
+      "target": "executors_forceresponsesupstream_isrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_forceresponsesupstream_ts",
+      "target": "executors_forceresponsesupstream_shouldforceresponsesupstream",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_forceresponsesupstream_ts",
+      "target": "executors_forceresponsesupstream_withforcedresponsesupstream",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_forceresponsesupstream_shouldforceresponsesupstream",
+      "target": "executors_forceresponsesupstream_isrecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_forceresponsesupstream_withforcedresponsesupstream",
+      "target": "executors_forceresponsesupstream_shouldforceresponsesupstream",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "executors_forceresponsesupstream_isrecord",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "executors_forceresponsesupstream_shouldforceresponsesupstream",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "executors_forceresponsesupstream_shouldforceresponsesupstream",
+      "callee": "getOpenAICompatibleType",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "executors_forceresponsesupstream_shouldforceresponsesupstream",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "executors_forceresponsesupstream_shouldforceresponsesupstream",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\forceResponsesUpstream.ts",
+      "source_location": "L40"
+    }
+  ]
+}

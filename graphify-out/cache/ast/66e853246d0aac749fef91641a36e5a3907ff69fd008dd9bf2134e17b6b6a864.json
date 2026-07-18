@@ -1,0 +1,112 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_translator_helpers_openaihelper_ts",
+      "label": "openaiHelper.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\openaiHelper.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "helpers_openaihelper_valid_openai_content_types",
+      "label": "VALID_OPENAI_CONTENT_TYPES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\openaiHelper.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "helpers_openaihelper_valid_openai_message_types",
+      "label": "VALID_OPENAI_MESSAGE_TYPES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\openaiHelper.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "helpers_openaihelper_filtertoopenaiformat",
+      "label": "filterToOpenAIFormat()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\openaiHelper.ts",
+      "source_location": "L34"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_openaihelper_ts",
+      "target": "helpers_openaihelper_valid_openai_content_types",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\openaiHelper.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_openaihelper_ts",
+      "target": "helpers_openaihelper_valid_openai_message_types",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\openaiHelper.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_openaihelper_ts",
+      "target": "helpers_openaihelper_filtertoopenaiformat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\openaiHelper.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "helpers_openaihelper_filtertoopenaiformat",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\openaiHelper.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "helpers_openaihelper_filtertoopenaiformat",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\openaiHelper.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "helpers_openaihelper_filtertoopenaiformat",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\openaiHelper.ts",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "helpers_openaihelper_filtertoopenaiformat",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\openaiHelper.ts",
+      "source_location": "L173"
+    },
+    {
+      "caller_nid": "helpers_openaihelper_filtertoopenaiformat",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\openaiHelper.ts",
+      "source_location": "L193"
+    },
+    {
+      "caller_nid": "helpers_openaihelper_filtertoopenaiformat",
+      "callee": "flat",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\openaiHelper.ts",
+      "source_location": "L194"
+    },
+    {
+      "caller_nid": "helpers_openaihelper_filtertoopenaiformat",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\openaiHelper.ts",
+      "source_location": "L194"
+    }
+  ]
+}

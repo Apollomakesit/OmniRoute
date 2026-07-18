@@ -1,0 +1,272 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_usage_utilization_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utilization_route_valid_ranges",
+      "label": "VALID_RANGES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "utilization_route_getrangestartiso",
+      "label": "getRangeStartIso()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "utilization_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L30"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_utilization_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_utilization_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_quotasnapshots_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_utilization_route_ts",
+      "target": "db_quotasnapshots_getaggregatedsnapshots",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_utilization_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_types_utilization_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_utilization_route_ts",
+      "target": "types_utilization_providerutilizationresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_utilization_route_ts",
+      "target": "types_utilization_utilizationtimerange",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_utilization_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_types_utilization_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_utilization_route_ts",
+      "target": "types_utilization_bucket_sizes",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_utilization_route_ts",
+      "target": "utilization_route_valid_ranges",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_utilization_route_ts",
+      "target": "utilization_route_getrangestartiso",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_utilization_route_ts",
+      "target": "utilization_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "utilization_route_get",
+      "target": "utilization_route_getrangestartiso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utilization_route_getrangestartiso",
+      "callee": "setHours",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "utilization_route_getrangestartiso",
+      "callee": "getHours",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "utilization_route_getrangestartiso",
+      "callee": "setDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "utilization_route_getrangestartiso",
+      "callee": "getDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "utilization_route_getrangestartiso",
+      "callee": "setDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "utilization_route_getrangestartiso",
+      "callee": "getDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "utilization_route_getrangestartiso",
+      "callee": "setDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "utilization_route_getrangestartiso",
+      "callee": "getDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "utilization_route_getrangestartiso",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "utilization_route_get",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "utilization_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "utilization_route_get",
+      "callee": "getAggregatedSnapshots",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "utilization_route_get",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "utilization_route_get",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "utilization_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "utilization_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "utilization_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\utilization\\route.ts",
+      "source_location": "L68"
+    }
+  ]
+}

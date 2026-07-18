@@ -1,0 +1,119 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_engines_mcpaccessibility_constants_ts",
+      "label": "constants.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\mcpAccessibility\\constants.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "mcpaccessibility_constants_mcp_accessibility_defaults",
+      "label": "MCP_ACCESSIBILITY_DEFAULTS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\mcpAccessibility\\constants.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "mcpaccessibility_constants_mcpaccessibilityconfig",
+      "label": "McpAccessibilityConfig",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\mcpAccessibility\\constants.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "mcpaccessibility_constants_default_mcp_accessibility_config",
+      "label": "DEFAULT_MCP_ACCESSIBILITY_CONFIG",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\mcpAccessibility\\constants.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "mcpaccessibility_constants_boundedint",
+      "label": "boundedInt()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\mcpAccessibility\\constants.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "mcpaccessibility_constants_clampmcpaccessibilityconfig",
+      "label": "clampMcpAccessibilityConfig()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\mcpAccessibility\\constants.ts",
+      "source_location": "L52"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_mcpaccessibility_constants_ts",
+      "target": "mcpaccessibility_constants_mcp_accessibility_defaults",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\mcpAccessibility\\constants.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_mcpaccessibility_constants_ts",
+      "target": "mcpaccessibility_constants_mcpaccessibilityconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\mcpAccessibility\\constants.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_mcpaccessibility_constants_ts",
+      "target": "mcpaccessibility_constants_default_mcp_accessibility_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\mcpAccessibility\\constants.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_mcpaccessibility_constants_ts",
+      "target": "mcpaccessibility_constants_boundedint",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\mcpAccessibility\\constants.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_mcpaccessibility_constants_ts",
+      "target": "mcpaccessibility_constants_clampmcpaccessibilityconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\mcpAccessibility\\constants.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "mcpaccessibility_constants_clampmcpaccessibilityconfig",
+      "target": "mcpaccessibility_constants_boundedint",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\mcpAccessibility\\constants.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "mcpaccessibility_constants_boundedint",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\mcpAccessibility\\constants.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "mcpaccessibility_constants_boundedint",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\mcpAccessibility\\constants.ts",
+      "source_location": "L43"
+    }
+  ]
+}

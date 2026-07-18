@@ -1,0 +1,144 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_health_degradation_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "degradation_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L8"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_health_degradation_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_health_degradation_route_ts",
+      "target": "e_github_repos_omniroute_src_domain_degradation_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_health_degradation_route_ts",
+      "target": "domain_degradation_getdegradationreport",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_health_degradation_route_ts",
+      "target": "domain_degradation_getdegradationsummary",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_health_degradation_route_ts",
+      "target": "domain_degradation_hasanydegradation",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_health_degradation_route_ts",
+      "target": "degradation_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "degradation_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "degradation_route_get",
+      "callee": "getDegradationSummary",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "degradation_route_get",
+      "callee": "hasAnyDegradation",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "degradation_route_get",
+      "callee": "getDegradationReport",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "degradation_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "degradation_route_get",
+      "callee": "hasAnyDegradation",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "degradation_route_get",
+      "callee": "getDegradationSummary",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "degradation_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "degradation_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\health\\degradation\\route.ts",
+      "source_location": "L28"
+    }
+  ]
+}

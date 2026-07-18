@@ -1,0 +1,194 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_usagelogs_ts",
+      "label": "usageLogs.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_usagelogs_autoroutingtotalresult",
+      "label": "AutoRoutingTotalResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "db_usagelogs_getautoroutingtotalcount",
+      "label": "getAutoRoutingTotalCount()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "db_usagelogs_autoroutingvariantrow",
+      "label": "AutoRoutingVariantRow",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "db_usagelogs_getautoroutingvariantbreakdown",
+      "label": "getAutoRoutingVariantBreakdown()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L51"
+    },
+    {
+      "id": "db_usagelogs_autoroutingtopproviderrow",
+      "label": "AutoRoutingTopProviderRow",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L72"
+    },
+    {
+      "id": "db_usagelogs_getautoroutingtopproviders",
+      "label": "getAutoRoutingTopProviders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L80"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_usagelogs_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_usagelogs_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_usagelogs_ts",
+      "target": "db_usagelogs_autoroutingtotalresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_usagelogs_ts",
+      "target": "db_usagelogs_getautoroutingtotalcount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_usagelogs_ts",
+      "target": "db_usagelogs_autoroutingvariantrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_usagelogs_ts",
+      "target": "db_usagelogs_getautoroutingvariantbreakdown",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_usagelogs_ts",
+      "target": "db_usagelogs_autoroutingtopproviderrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_usagelogs_ts",
+      "target": "db_usagelogs_getautoroutingtopproviders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L80",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_usagelogs_getautoroutingtotalcount",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "db_usagelogs_getautoroutingtotalcount",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "db_usagelogs_getautoroutingtotalcount",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "db_usagelogs_getautoroutingvariantbreakdown",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "db_usagelogs_getautoroutingvariantbreakdown",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "db_usagelogs_getautoroutingvariantbreakdown",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "db_usagelogs_getautoroutingtopproviders",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "db_usagelogs_getautoroutingtopproviders",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "db_usagelogs_getautoroutingtopproviders",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\usageLogs.ts",
+      "source_location": "L82"
+    }
+  ]
+}

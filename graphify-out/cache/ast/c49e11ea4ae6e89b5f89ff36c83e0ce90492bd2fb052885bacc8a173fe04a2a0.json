@@ -1,0 +1,639 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "label": "runner.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "eval_runner_runevaloptions",
+      "label": "RunEvalOptions",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "eval_runner_runevalresult",
+      "label": "RunEvalResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "eval_runner_buildbody",
+      "label": "buildBody()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "eval_runner_answertext",
+      "label": "answerText()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "eval_runner_runeval",
+      "label": "runEval()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L50"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_strategyselector_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "compression_strategyselector_selectcompressionplan",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "compression_strategyselector_applycompressionasync",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_stats_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "compression_stats_estimatecompressiontokens",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "compression_types_compressionconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "compression_types_compressionmode",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_eval_corpus_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_corpus_loadcorpus",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_corpus_hashcorpus",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_eval_judge_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_judge_buildjudgeprompt",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_judge_parsejudgeverdict",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_judge_runselftest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_eval_grader_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_grader_buildgradeprompt",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_grader_parsegradeverdict",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_eval_savings_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_savings_computesavings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_eval_costmeter_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_costmeter_createcostmeter",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_eval_aggregate_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_aggregate_aggregaterecords",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_eval_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_types_evalcase",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_types_evalrecord",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_types_evalreport",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_types_modelclient",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_types_runstamps",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_runner_runevaloptions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_runner_runevalresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_runner_buildbody",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_runner_answertext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_runner_ts",
+      "target": "eval_runner_runeval",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "eval_runner_runeval",
+      "target": "eval_runner_buildbody",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "eval_runner_runeval",
+      "target": "eval_runner_answertext",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L72",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "eval_runner_answertext",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "eval_runner_answertext",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "loadCorpus",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "runSelfTest",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "createCostMeter",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "complete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "estimateCompressionTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "selectCompressionPlan",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "applyCompressionAsync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "complete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "complete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "buildJudgePrompt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "parseJudgeVerdict",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "complete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "buildGradePrompt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "complete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "buildGradePrompt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "parseGradeVerdict",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "parseGradeVerdict",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "computeSavings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "hashCorpus",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "eval_runner_runeval",
+      "callee": "aggregateRecords",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\runner.ts",
+      "source_location": "L133"
+    }
+  ]
+}

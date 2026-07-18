@@ -1,0 +1,536 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "label": "accessTokens.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_accesstokens_accesstokenrecord",
+      "label": "AccessTokenRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "db_accesstokens_verifiedaccesstoken",
+      "label": "VerifiedAccessToken",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "db_accesstokens_accesstokenrow",
+      "label": "AccessTokenRow",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "db_accesstokens_rowtorecord",
+      "label": "rowToRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L49"
+    },
+    {
+      "id": "db_accesstokens_hashaccesstoken",
+      "label": "hashAccessToken()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L70"
+    },
+    {
+      "id": "db_accesstokens_isexpired",
+      "label": "isExpired()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L75"
+    },
+    {
+      "id": "db_accesstokens_createaccesstoken",
+      "label": "createAccessToken()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L86"
+    },
+    {
+      "id": "db_accesstokens_verifyaccesstoken",
+      "label": "verifyAccessToken()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L128"
+    },
+    {
+      "id": "db_accesstokens_listaccesstokens",
+      "label": "listAccessTokens()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L152"
+    },
+    {
+      "id": "db_accesstokens_getaccesstoken",
+      "label": "getAccessToken()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L161"
+    },
+    {
+      "id": "db_accesstokens_revokeaccesstoken",
+      "label": "revokeAccessToken()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L173"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "e_github_repos_omniroute_src_lib_accesstokens_scopes_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "accesstokens_scopes_accessscope",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "accesstokens_scopes_normalizescope",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "db_accesstokens_accesstokenrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "db_accesstokens_verifiedaccesstoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "db_accesstokens_accesstokenrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "db_accesstokens_rowtorecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "db_accesstokens_hashaccesstoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "db_accesstokens_isexpired",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "db_accesstokens_createaccesstoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "db_accesstokens_verifyaccesstoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "db_accesstokens_listaccesstokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L152",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "db_accesstokens_getaccesstoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L161",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_accesstokens_ts",
+      "target": "db_accesstokens_revokeaccesstoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L173",
+      "weight": 1.0
+    },
+    {
+      "source": "db_accesstokens_createaccesstoken",
+      "target": "db_accesstokens_hashaccesstoken",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "db_accesstokens_verifyaccesstoken",
+      "target": "db_accesstokens_hashaccesstoken",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "db_accesstokens_verifyaccesstoken",
+      "target": "db_accesstokens_isexpired",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
+      "source": "db_accesstokens_getaccesstoken",
+      "target": "db_accesstokens_rowtorecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L166",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_accesstokens_rowtorecord",
+      "callee": "normalizeScope",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "db_accesstokens_hashaccesstoken",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "db_accesstokens_hashaccesstoken",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "db_accesstokens_hashaccesstoken",
+      "callee": "createHash",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "db_accesstokens_isexpired",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "db_accesstokens_isexpired",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "db_accesstokens_isexpired",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "db_accesstokens_createaccesstoken",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "db_accesstokens_createaccesstoken",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "db_accesstokens_createaccesstoken",
+      "callee": "normalizeScope",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "db_accesstokens_createaccesstoken",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "db_accesstokens_createaccesstoken",
+      "callee": "randomBytes",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "db_accesstokens_createaccesstoken",
+      "callee": "randomUUID",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "db_accesstokens_createaccesstoken",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "db_accesstokens_createaccesstoken",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "db_accesstokens_createaccesstoken",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "db_accesstokens_createaccesstoken",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "db_accesstokens_verifyaccesstoken",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "db_accesstokens_verifyaccesstoken",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "db_accesstokens_verifyaccesstoken",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "db_accesstokens_verifyaccesstoken",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L140"
+    },
+    {
+      "caller_nid": "db_accesstokens_verifyaccesstoken",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L140"
+    },
+    {
+      "caller_nid": "db_accesstokens_verifyaccesstoken",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "db_accesstokens_verifyaccesstoken",
+      "callee": "normalizeScope",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "db_accesstokens_listaccesstokens",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L153"
+    },
+    {
+      "caller_nid": "db_accesstokens_listaccesstokens",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "db_accesstokens_listaccesstokens",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "db_accesstokens_listaccesstokens",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "db_accesstokens_getaccesstoken",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "db_accesstokens_getaccesstoken",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "db_accesstokens_getaccesstoken",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "db_accesstokens_revokeaccesstoken",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L175"
+    },
+    {
+      "caller_nid": "db_accesstokens_revokeaccesstoken",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L176"
+    },
+    {
+      "caller_nid": "db_accesstokens_revokeaccesstoken",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L176"
+    },
+    {
+      "caller_nid": "db_accesstokens_revokeaccesstoken",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\accessTokens.ts",
+      "source_location": "L181"
+    }
+  ]
+}

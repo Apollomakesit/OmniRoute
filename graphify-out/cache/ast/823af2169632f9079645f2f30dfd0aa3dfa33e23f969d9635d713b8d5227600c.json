@@ -1,0 +1,142 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_api_manager_apimanagerpagestorage_ts",
+      "label": "apiManagerPageStorage.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "api_manager_apimanagerpagestorage_storagereader",
+      "label": "StorageReader",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "api_manager_apimanagerpagestorage_storagewriter",
+      "label": "StorageWriter",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "api_manager_apimanagerpagestorage_getbrowserstorage",
+      "label": "getBrowserStorage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "api_manager_apimanagerpagestorage_parseactiveonlypreference",
+      "label": "parseActiveOnlyPreference()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "api_manager_apimanagerpagestorage_readactiveonlypreference",
+      "label": "readActiveOnlyPreference()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "api_manager_apimanagerpagestorage_writeactiveonlypreference",
+      "label": "writeActiveOnlyPreference()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L31"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_api_manager_apimanagerpagestorage_ts",
+      "target": "api_manager_apimanagerpagestorage_storagereader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_api_manager_apimanagerpagestorage_ts",
+      "target": "api_manager_apimanagerpagestorage_storagewriter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_api_manager_apimanagerpagestorage_ts",
+      "target": "api_manager_apimanagerpagestorage_getbrowserstorage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_api_manager_apimanagerpagestorage_ts",
+      "target": "api_manager_apimanagerpagestorage_parseactiveonlypreference",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_api_manager_apimanagerpagestorage_ts",
+      "target": "api_manager_apimanagerpagestorage_readactiveonlypreference",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_api_manager_apimanagerpagestorage_ts",
+      "target": "api_manager_apimanagerpagestorage_writeactiveonlypreference",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "api_manager_apimanagerpagestorage_readactiveonlypreference",
+      "target": "api_manager_apimanagerpagestorage_parseactiveonlypreference",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "api_manager_apimanagerpagestorage_readactiveonlypreference",
+      "callee": "getItem",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "api_manager_apimanagerpagestorage_writeactiveonlypreference",
+      "callee": "setItem",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "api_manager_apimanagerpagestorage_writeactiveonlypreference",
+      "callee": "removeItem",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\api-manager\\apiManagerPageStorage.ts",
+      "source_location": "L40"
+    }
+  ]
+}

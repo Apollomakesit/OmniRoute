@@ -1,0 +1,972 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "label": "responseTranslator.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "handlers_responsetranslator_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "handlers_responsetranslator_torecord",
+      "label": "toRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "handlers_responsetranslator_tostring",
+      "label": "toString()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "handlers_responsetranslator_tonumber",
+      "label": "toNumber()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "handlers_responsetranslator_firstpositivenumber",
+      "label": "firstPositiveNumber()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "handlers_responsetranslator_normalizetoolcallargs",
+      "label": "normalizeToolCallArgs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "handlers_responsetranslator_parsetextualtoolcall",
+      "label": "parseTextualToolCall()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "handlers_responsetranslator_extractmessageoutputtext",
+      "label": "extractMessageOutputText()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L80"
+    },
+    {
+      "id": "handlers_responsetranslator_findbestmessagetext",
+      "label": "findBestMessageText()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L97"
+    },
+    {
+      "id": "handlers_responsetranslator_translatenonstreamingresponse",
+      "label": "translateNonStreamingResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L131"
+    },
+    {
+      "id": "handlers_responsetranslator_resolvereasoningtext",
+      "label": "resolveReasoningText()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L569"
+    },
+    {
+      "id": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "label": "convertOpenAINonStreamingToClaude()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L591"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_formats_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "translator_formats_formats",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_geminithoughtsignaturestore_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "services_geminithoughtsignaturestore_buildgeminithoughtsignaturekey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "services_geminithoughtsignaturestore_storegeminithoughtsignature",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_finishreason_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "utils_finishreason_normalizeopenaicompatiblefinishreasonstring",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_textualtoolcall_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "utils_textualtoolcall_containstextualtoolcallmarker",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "handlers_responsetranslator_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "handlers_responsetranslator_torecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "handlers_responsetranslator_tostring",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "handlers_responsetranslator_tonumber",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "handlers_responsetranslator_firstpositivenumber",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "handlers_responsetranslator_normalizetoolcallargs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "handlers_responsetranslator_parsetextualtoolcall",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "handlers_responsetranslator_extractmessageoutputtext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "handlers_responsetranslator_findbestmessagetext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "handlers_responsetranslator_translatenonstreamingresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L131",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "handlers_responsetranslator_resolvereasoningtext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L569",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_responsetranslator_ts",
+      "target": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L591",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_responsetranslator_firstpositivenumber",
+      "target": "handlers_responsetranslator_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_responsetranslator_extractmessageoutputtext",
+      "target": "handlers_responsetranslator_torecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_responsetranslator_findbestmessagetext",
+      "target": "handlers_responsetranslator_extractmessageoutputtext",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_responsetranslator_translatenonstreamingresponse",
+      "target": "handlers_responsetranslator_torecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L146",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_responsetranslator_translatenonstreamingresponse",
+      "target": "handlers_responsetranslator_findbestmessagetext",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L154",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_responsetranslator_translatenonstreamingresponse",
+      "target": "handlers_responsetranslator_tostring",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L180",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_responsetranslator_translatenonstreamingresponse",
+      "target": "handlers_responsetranslator_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L234",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_responsetranslator_translatenonstreamingresponse",
+      "target": "handlers_responsetranslator_firstpositivenumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L259",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_responsetranslator_translatenonstreamingresponse",
+      "target": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L556",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_responsetranslator_resolvereasoningtext",
+      "target": "handlers_responsetranslator_tostring",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L571",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_responsetranslator_resolvereasoningtext",
+      "target": "handlers_responsetranslator_torecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L579",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "target": "handlers_responsetranslator_torecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L599",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "target": "handlers_responsetranslator_resolvereasoningtext",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L606",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "target": "handlers_responsetranslator_tostring",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L620",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "target": "handlers_responsetranslator_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L660",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "handlers_responsetranslator_torecord",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_tonumber",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_tonumber",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_tonumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_normalizetoolcallargs",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_normalizetoolcallargs",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_normalizetoolcallargs",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_normalizetoolcallargs",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_parsetextualtoolcall",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_parsetextualtoolcall",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_parsetextualtoolcall",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_parsetextualtoolcall",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_parsetextualtoolcall",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_parsetextualtoolcall",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_parsetextualtoolcall",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_parsetextualtoolcall",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_parsetextualtoolcall",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_parsetextualtoolcall",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_extractmessageoutputtext",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_findbestmessagetext",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_findbestmessagetext",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_findbestmessagetext",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L108"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L151"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L171"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L182"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L184"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L186"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L187"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L193"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L196"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L197"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L223"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "forEach",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L226"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L230"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L231"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L234"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L234"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L239"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L239"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L252"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L305"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L308"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L309"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L310"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L311"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L312"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L312"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L316"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L445"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L445"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L452"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L481"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L495"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L496"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L497"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L501"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L526"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L526"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L528"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L528"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_translatenonstreamingresponse",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L540"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_resolvereasoningtext",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L576"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_resolvereasoningtext",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L581"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_resolvereasoningtext",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L583"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L593"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L609"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L616"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L621"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L626"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L632"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L636"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L638"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L641"
+    },
+    {
+      "caller_nid": "handlers_responsetranslator_convertopenainonstreamingtoclaude",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\responseTranslator.ts",
+      "source_location": "L652"
+    }
+  ]
+}

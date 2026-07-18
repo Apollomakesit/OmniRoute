@@ -1,0 +1,451 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_kie_ts",
+      "label": "kie.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "executors_kie_kietaskinput",
+      "label": "KieTaskInput",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "executors_kie_kiepollinput",
+      "label": "KiePollInput",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "executors_kie_kietaskrecord",
+      "label": "KieTaskRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "executors_kie_normalizebaseurl",
+      "label": "normalizeBaseUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "executors_kie_kieexecutor",
+      "label": "KieExecutor",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L36"
+    },
+    {
+      "id": "executors_kie_kieexecutor_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "executors_kie_kieexecutor_gettaskcreateurl",
+      "label": ".getTaskCreateUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "executors_kie_kieexecutor_gettaskstatusurl",
+      "label": ".getTaskStatusUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L45"
+    },
+    {
+      "id": "executors_kie_kieexecutor_createtask",
+      "label": ".createTask()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L49"
+    },
+    {
+      "id": "executors_kie_kieexecutor_polltask",
+      "label": ".pollTask()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L70"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kie_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_base_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kie_ts",
+      "target": "executors_base_baseexecutor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kie_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_sleep_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kie_ts",
+      "target": "utils_sleep_sleep",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kie_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_kietask_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kie_ts",
+      "target": "utils_kietask_isjsonobject",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kie_ts",
+      "target": "utils_kietask_normalizekietaskstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kie_ts",
+      "target": "utils_kietask_jsonobject",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kie_ts",
+      "target": "utils_kietask_kietaskstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kie_ts",
+      "target": "executors_kie_kietaskinput",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kie_ts",
+      "target": "executors_kie_kiepollinput",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kie_ts",
+      "target": "executors_kie_kietaskrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kie_ts",
+      "target": "executors_kie_normalizebaseurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kie_ts",
+      "target": "executors_kie_kieexecutor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kie_kieexecutor",
+      "target": "executors_kie_kieexecutor_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kie_kieexecutor",
+      "target": "executors_kie_kieexecutor_gettaskcreateurl",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kie_kieexecutor",
+      "target": "executors_kie_kieexecutor_gettaskstatusurl",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kie_kieexecutor",
+      "target": "executors_kie_kieexecutor_createtask",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kie_kieexecutor",
+      "target": "executors_kie_kieexecutor_polltask",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_kie_ts",
+      "target": "executors_kie_kieexecutor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L109",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kie_kieexecutor_gettaskcreateurl",
+      "target": "executors_kie_normalizebaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kie_kieexecutor_gettaskstatusurl",
+      "target": "executors_kie_normalizebaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_kie_kieexecutor_createtask",
+      "target": "executors_kie_kieexecutor_gettaskcreateurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "executors_kie_normalizebaseurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_constructor",
+      "callee": "super",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_createtask",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_createtask",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_createtask",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_createtask",
+      "callee": "assign",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_createtask",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_createtask",
+      "callee": "isJsonObject",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_polltask",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_polltask",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_polltask",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_polltask",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_polltask",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_polltask",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_polltask",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_polltask",
+      "callee": "assign",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_polltask",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_polltask",
+      "callee": "isJsonObject",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_polltask",
+      "callee": "normalizeKieTaskState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_polltask",
+      "callee": "sleep",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "executors_kie_kieexecutor_polltask",
+      "callee": "assign",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\kie.ts",
+      "source_location": "L105"
+    }
+  ]
+}

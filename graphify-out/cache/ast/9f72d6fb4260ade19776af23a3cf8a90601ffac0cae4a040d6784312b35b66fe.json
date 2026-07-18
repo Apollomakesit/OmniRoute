@@ -1,0 +1,739 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "label": "setup-roo.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_setup_roo_ensurev1",
+      "label": "ensureV1()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L20"
+    },
+    {
+      "id": "commands_setup_roo_resolverootarget",
+      "label": "resolveRooTarget()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L26"
+    },
+    {
+      "id": "commands_setup_roo_buildrooimport",
+      "label": "buildRooImport()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L51"
+    },
+    {
+      "id": "commands_setup_roo_buildroovscodeautoimport",
+      "label": "buildRooVscodeAutoImport()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L69"
+    },
+    {
+      "id": "commands_setup_roo_readjson",
+      "label": "readJson()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L73"
+    },
+    {
+      "id": "commands_setup_roo_fetchmodelids",
+      "label": "fetchModelIds()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L82"
+    },
+    {
+      "id": "commands_setup_roo_runsetuproocommand",
+      "label": "runSetupRooCommand()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L99"
+    },
+    {
+      "id": "commands_setup_roo_registersetuproo",
+      "label": "registerSetupRoo()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L154"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_io_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "cli_io_printheading",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "cli_io_printinfo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "cli_io_printsuccess",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "cli_io_printerror",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_contexts_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "cli_contexts_resolveactivecontext",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "commands_setup_roo_ensurev1",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "commands_setup_roo_resolverootarget",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "commands_setup_roo_buildrooimport",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "commands_setup_roo_buildroovscodeautoimport",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "commands_setup_roo_readjson",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "commands_setup_roo_fetchmodelids",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "commands_setup_roo_runsetuproocommand",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_roo_mjs",
+      "target": "commands_setup_roo_registersetuproo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L154",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_roo_resolverootarget",
+      "target": "commands_setup_roo_ensurev1",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_roo_runsetuproocommand",
+      "target": "commands_setup_roo_resolverootarget",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_roo_runsetuproocommand",
+      "target": "commands_setup_roo_fetchmodelids",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_roo_runsetuproocommand",
+      "target": "e_github_repos_omniroute_bin_cli_io_mjs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_roo_runsetuproocommand",
+      "target": "commands_setup_roo_buildrooimport",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_roo_runsetuproocommand",
+      "target": "commands_setup_roo_buildroovscodeautoimport",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_roo_runsetuproocommand",
+      "target": "commands_setup_roo_readjson",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L140",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_setup_roo_ensurev1",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "commands_setup_roo_ensurev1",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "commands_setup_roo_ensurev1",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "commands_setup_roo_resolverootarget",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "commands_setup_roo_resolverootarget",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "commands_setup_roo_resolverootarget",
+      "callee": "resolveActiveContext",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "commands_setup_roo_resolverootarget",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "commands_setup_roo_resolverootarget",
+      "callee": "resolveActiveContext",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "commands_setup_roo_readjson",
+      "callee": "existsSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "commands_setup_roo_readjson",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "commands_setup_roo_readjson",
+      "callee": "readFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "commands_setup_roo_fetchmodelids",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "commands_setup_roo_fetchmodelids",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "commands_setup_roo_fetchmodelids",
+      "callee": "timeout",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "commands_setup_roo_fetchmodelids",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "commands_setup_roo_fetchmodelids",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "commands_setup_roo_fetchmodelids",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "commands_setup_roo_fetchmodelids",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "Boolean",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "homedir",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "homedir",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "printHeading",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "createPrompt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "ask",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "close",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "printError",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "existsSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "mkdirSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L136"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L136"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "writeFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L137"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L137"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "printSuccess",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "writeFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "printSuccess",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L142"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L146"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "commands_setup_roo_runsetuproocommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L150"
+    },
+    {
+      "caller_nid": "commands_setup_roo_registersetuproo",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_setup_roo_registersetuproo",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_setup_roo_registersetuproo",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_setup_roo_registersetuproo",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_setup_roo_registersetuproo",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_setup_roo_registersetuproo",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_setup_roo_registersetuproo",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_setup_roo_registersetuproo",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_setup_roo_registersetuproo",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_setup_roo_registersetuproo",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_setup_roo_registersetuproo",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-roo.mjs",
+      "source_location": "L155"
+    }
+  ]
+}

@@ -1,0 +1,823 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "label": "compat.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "models_compat_modelcompatperprotocol",
+      "label": "ModelCompatPerProtocol",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "models_compat_compatbyprotocolmap",
+      "label": "CompatByProtocolMap",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "models_compat_iscompatprotocolkey",
+      "label": "isCompatProtocolKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "models_compat_isvalidupstreamheadername",
+      "label": "isValidUpstreamHeaderName()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "models_compat_sanitizeupstreamheadersmap",
+      "label": "sanitizeUpstreamHeadersMap()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L44"
+    },
+    {
+      "id": "models_compat_deepmergecompatbyprotocol",
+      "label": "deepMergeCompatByProtocol()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L67"
+    },
+    {
+      "id": "models_compat_modelcompatoverride",
+      "label": "ModelCompatOverride",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L104"
+    },
+    {
+      "id": "models_compat_readcompatlist",
+      "label": "readCompatList()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L123"
+    },
+    {
+      "id": "models_compat_writecompatlist",
+      "label": "writeCompatList()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L138"
+    },
+    {
+      "id": "models_compat_getmodelcompatoverrides",
+      "label": "getModelCompatOverrides()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L155"
+    },
+    {
+      "id": "models_compat_modelcompatpatch",
+      "label": "ModelCompatPatch",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L159"
+    },
+    {
+      "id": "models_compat_compatbyprotocolhasentries",
+      "label": "compatByProtocolHasEntries()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L170"
+    },
+    {
+      "id": "models_compat_mergemodelcompatoverride",
+      "label": "mergeModelCompatOverride()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L178"
+    },
+    {
+      "id": "models_compat_removemodelcompatoverride",
+      "label": "removeModelCompatOverride()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L244"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_backup_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "db_backup_backupdbfile",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_modelcompat_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "constants_modelcompat_model_compat_protocol_keys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "constants_modelcompat_modelcompatprotocolkey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_upstreamheaders_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "constants_upstreamheaders_isforbiddenupstreamheadername",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_models_shared_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "models_shared_getkeyvalue",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "models_compat_modelcompatperprotocol",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "models_compat_compatbyprotocolmap",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "models_compat_iscompatprotocolkey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "models_compat_isvalidupstreamheadername",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "models_compat_sanitizeupstreamheadersmap",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "models_compat_deepmergecompatbyprotocol",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "models_compat_modelcompatoverride",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "models_compat_readcompatlist",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "models_compat_writecompatlist",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L138",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "models_compat_getmodelcompatoverrides",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L155",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "models_compat_modelcompatpatch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L159",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "models_compat_compatbyprotocolhasentries",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L170",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "models_compat_mergemodelcompatoverride",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L178",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_compat_ts",
+      "target": "models_compat_removemodelcompatoverride",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L244",
+      "weight": 1.0
+    },
+    {
+      "source": "models_compat_sanitizeupstreamheadersmap",
+      "target": "models_compat_isvalidupstreamheadername",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "models_compat_deepmergecompatbyprotocol",
+      "target": "models_compat_iscompatprotocolkey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "models_compat_deepmergecompatbyprotocol",
+      "target": "models_compat_sanitizeupstreamheadersmap",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "models_compat_getmodelcompatoverrides",
+      "target": "models_compat_readcompatlist",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L156",
+      "weight": 1.0
+    },
+    {
+      "source": "models_compat_mergemodelcompatoverride",
+      "target": "models_compat_readcompatlist",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L183",
+      "weight": 1.0
+    },
+    {
+      "source": "models_compat_mergemodelcompatoverride",
+      "target": "models_compat_deepmergecompatbyprotocol",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L199",
+      "weight": 1.0
+    },
+    {
+      "source": "models_compat_mergemodelcompatoverride",
+      "target": "models_compat_compatbyprotocolhasentries",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L200",
+      "weight": 1.0
+    },
+    {
+      "source": "models_compat_mergemodelcompatoverride",
+      "target": "models_compat_sanitizeupstreamheadersmap",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L207",
+      "weight": 1.0
+    },
+    {
+      "source": "models_compat_mergemodelcompatoverride",
+      "target": "models_compat_writecompatlist",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L241",
+      "weight": 1.0
+    },
+    {
+      "source": "models_compat_removemodelcompatoverride",
+      "target": "models_compat_readcompatlist",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L245",
+      "weight": 1.0
+    },
+    {
+      "source": "models_compat_removemodelcompatoverride",
+      "target": "models_compat_writecompatlist",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L248",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "models_compat_iscompatprotocolkey",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "models_compat_isvalidupstreamheadername",
+      "callee": "isForbiddenUpstreamHeaderName",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "models_compat_isvalidupstreamheadername",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "models_compat_isvalidupstreamheadername",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "models_compat_isvalidupstreamheadername",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "models_compat_sanitizeupstreamheadersmap",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "models_compat_sanitizeupstreamheadersmap",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "models_compat_sanitizeupstreamheadersmap",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "models_compat_sanitizeupstreamheadersmap",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "models_compat_sanitizeupstreamheadersmap",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "models_compat_sanitizeupstreamheadersmap",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "models_compat_sanitizeupstreamheadersmap",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "models_compat_sanitizeupstreamheadersmap",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "models_compat_sanitizeupstreamheadersmap",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "models_compat_sanitizeupstreamheadersmap",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "models_compat_sanitizeupstreamheadersmap",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "models_compat_deepmergecompatbyprotocol",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "models_compat_deepmergecompatbyprotocol",
+      "callee": "call",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "models_compat_deepmergecompatbyprotocol",
+      "callee": "call",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "models_compat_deepmergecompatbyprotocol",
+      "callee": "call",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "models_compat_deepmergecompatbyprotocol",
+      "callee": "Boolean",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "models_compat_deepmergecompatbyprotocol",
+      "callee": "Boolean",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "models_compat_deepmergecompatbyprotocol",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "models_compat_deepmergecompatbyprotocol",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "models_compat_readcompatlist",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "models_compat_readcompatlist",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "models_compat_readcompatlist",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "models_compat_readcompatlist",
+      "callee": "getKeyValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "models_compat_readcompatlist",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "models_compat_readcompatlist",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "models_compat_writecompatlist",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L139"
+    },
+    {
+      "caller_nid": "models_compat_writecompatlist",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "models_compat_writecompatlist",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "models_compat_writecompatlist",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L146"
+    },
+    {
+      "caller_nid": "models_compat_writecompatlist",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L146"
+    },
+    {
+      "caller_nid": "models_compat_writecompatlist",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "models_compat_writecompatlist",
+      "callee": "backupDbFile",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L152"
+    },
+    {
+      "caller_nid": "models_compat_compatbyprotocolhasentries",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L172"
+    },
+    {
+      "caller_nid": "models_compat_compatbyprotocolhasentries",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L172"
+    },
+    {
+      "caller_nid": "models_compat_mergemodelcompatoverride",
+      "callee": "findIndex",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L184"
+    },
+    {
+      "caller_nid": "models_compat_mergemodelcompatoverride",
+      "callee": "Boolean",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L195"
+    },
+    {
+      "caller_nid": "models_compat_mergemodelcompatoverride",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L198"
+    },
+    {
+      "caller_nid": "models_compat_mergemodelcompatoverride",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L208"
+    },
+    {
+      "caller_nid": "models_compat_mergemodelcompatoverride",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L212"
+    },
+    {
+      "caller_nid": "models_compat_mergemodelcompatoverride",
+      "callee": "call",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L213"
+    },
+    {
+      "caller_nid": "models_compat_mergemodelcompatoverride",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L214"
+    },
+    {
+      "caller_nid": "models_compat_mergemodelcompatoverride",
+      "callee": "Boolean",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L219"
+    },
+    {
+      "caller_nid": "models_compat_mergemodelcompatoverride",
+      "callee": "Boolean",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L226"
+    },
+    {
+      "caller_nid": "models_compat_mergemodelcompatoverride",
+      "callee": "call",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L229"
+    },
+    {
+      "caller_nid": "models_compat_mergemodelcompatoverride",
+      "callee": "call",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L230"
+    },
+    {
+      "caller_nid": "models_compat_mergemodelcompatoverride",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L239"
+    },
+    {
+      "caller_nid": "models_compat_removemodelcompatoverride",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\compat.ts",
+      "source_location": "L246"
+    }
+  ]
+}

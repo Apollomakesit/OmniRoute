@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_translator_response_openai_to_antigravity_ts",
+      "label": "openai-to-antigravity.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "response_openai_to_antigravity_antigravitycandidate",
+      "label": "AntigravityCandidate",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "response_openai_to_antigravity_antigravityusagemetadata",
+      "label": "AntigravityUsageMetadata",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "response_openai_to_antigravity_openaitoantigravityresponse",
+      "label": "openaiToAntigravityResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L24"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_antigravity_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_registry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_antigravity_ts",
+      "target": "translator_registry_register",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_antigravity_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_formats_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_antigravity_ts",
+      "target": "translator_formats_formats",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_antigravity_ts",
+      "target": "response_openai_to_antigravity_antigravitycandidate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_antigravity_ts",
+      "target": "response_openai_to_antigravity_antigravityusagemetadata",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_response_openai_to_antigravity_ts",
+      "target": "response_openai_to_antigravity_openaitoantigravityresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "response_openai_to_antigravity_openaitoantigravityresponse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "response_openai_to_antigravity_openaitoantigravityresponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "response_openai_to_antigravity_openaitoantigravityresponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "response_openai_to_antigravity_openaitoantigravityresponse",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "response_openai_to_antigravity_openaitoantigravityresponse",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "response_openai_to_antigravity_openaitoantigravityresponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "response_openai_to_antigravity_openaitoantigravityresponse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\response\\openai-to-antigravity.ts",
+      "source_location": "L96"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_puter_ts",
+      "label": "puter.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\puter.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "executors_puter_puterexecutor",
+      "label": "PuterExecutor",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\puter.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "executors_puter_puterexecutor_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\puter.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "executors_puter_puterexecutor_buildurl",
+      "label": ".buildUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\puter.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "executors_puter_puterexecutor_buildheaders",
+      "label": ".buildHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\puter.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "executors_puter_puterexecutor_transformrequest",
+      "label": ".transformRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\puter.ts",
+      "source_location": "L52"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_puter_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_base_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\puter.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_puter_ts",
+      "target": "executors_base_baseexecutor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\puter.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_puter_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_constants_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\puter.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_puter_ts",
+      "target": "config_constants_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\puter.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_puter_ts",
+      "target": "executors_puter_puterexecutor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\puter.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_puter_puterexecutor",
+      "target": "executors_puter_puterexecutor_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\puter.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_puter_puterexecutor",
+      "target": "executors_puter_puterexecutor_buildurl",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\puter.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_puter_puterexecutor",
+      "target": "executors_puter_puterexecutor_buildheaders",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\puter.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_puter_puterexecutor",
+      "target": "executors_puter_puterexecutor_transformrequest",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\puter.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "executors_puter_puterexecutor_constructor",
+      "callee": "super",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\puter.ts",
+      "source_location": "L28"
+    }
+  ]
+}

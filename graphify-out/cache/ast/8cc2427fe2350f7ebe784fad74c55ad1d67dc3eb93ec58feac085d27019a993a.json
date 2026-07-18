@@ -1,0 +1,92 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_electron_processtree_js",
+      "label": "processTree.js",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\processTree.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "electron_processtree_spawn",
+      "label": "{ spawn }",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\processTree.js",
+      "source_location": "L14"
+    },
+    {
+      "id": "electron_processtree_killprocesstree",
+      "label": "killProcessTree()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\processTree.js",
+      "source_location": "L21"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_electron_processtree_js",
+      "target": "child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\processTree.js",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_electron_processtree_js",
+      "target": "electron_processtree_spawn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\processTree.js",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_electron_processtree_js",
+      "target": "electron_processtree_killprocesstree",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\processTree.js",
+      "source_location": "L21",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "electron_processtree_killprocesstree",
+      "callee": "spawnFn",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\processTree.js",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "electron_processtree_killprocesstree",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\processTree.js",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "electron_processtree_killprocesstree",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\processTree.js",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "electron_processtree_killprocesstree",
+      "callee": "kill",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\processTree.js",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "electron_processtree_killprocesstree",
+      "callee": "kill",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\processTree.js",
+      "source_location": "L56"
+    }
+  ]
+}

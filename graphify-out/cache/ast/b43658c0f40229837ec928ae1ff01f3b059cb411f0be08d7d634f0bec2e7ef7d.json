@@ -1,0 +1,132 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_apikeyexposure_ts",
+      "label": "apiKeyExposure.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\apiKeyExposure.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_apikeyexposure_enabled_values",
+      "label": "ENABLED_VALUES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\apiKeyExposure.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "lib_apikeyexposure_isapikeyrevealenabled",
+      "label": "isApiKeyRevealEnabled()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\apiKeyExposure.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "lib_apikeyexposure_maskstoredapikey",
+      "label": "maskStoredApiKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\apiKeyExposure.ts",
+      "source_location": "L16"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_apikeyexposure_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_featureflags_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\apiKeyExposure.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_apikeyexposure_ts",
+      "target": "utils_featureflags_isapikeyrevealenabledflag",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\apiKeyExposure.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_apikeyexposure_ts",
+      "target": "lib_apikeyexposure_enabled_values",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\apiKeyExposure.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_apikeyexposure_ts",
+      "target": "lib_apikeyexposure_isapikeyrevealenabled",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\apiKeyExposure.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_apikeyexposure_ts",
+      "target": "lib_apikeyexposure_maskstoredapikey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\apiKeyExposure.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_apikeyexposure_isapikeyrevealenabled",
+      "callee": "isApiKeyRevealEnabledFlag",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\apiKeyExposure.ts",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "lib_apikeyexposure_isapikeyrevealenabled",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\apiKeyExposure.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "lib_apikeyexposure_isapikeyrevealenabled",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\apiKeyExposure.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "lib_apikeyexposure_isapikeyrevealenabled",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\apiKeyExposure.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "lib_apikeyexposure_isapikeyrevealenabled",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\apiKeyExposure.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "lib_apikeyexposure_maskstoredapikey",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\apiKeyExposure.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "lib_apikeyexposure_maskstoredapikey",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\apiKeyExposure.ts",
+      "source_location": "L18"
+    }
+  ]
+}

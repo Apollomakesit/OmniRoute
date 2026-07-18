@@ -1,0 +1,232 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_middleware_promptinjectionguard_ts",
+      "label": "promptInjectionGuard.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "middleware_promptinjectionguard_createinjectionguard",
+      "label": "createInjectionGuard()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "middleware_promptinjectionguard_withinjectionguard",
+      "label": "withInjectionGuard()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L52"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_middleware_promptinjectionguard_ts",
+      "target": "e_github_repos_omniroute_src_lib_guardrails_promptinjection_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_middleware_promptinjectionguard_ts",
+      "target": "guardrails_promptinjection_evaluatepromptinjection",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_middleware_promptinjectionguard_ts",
+      "target": "guardrails_promptinjection_promptinjectionguardrailoptions",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_middleware_promptinjectionguard_ts",
+      "target": "e_github_repos_omniroute_src_lib_guardrails_registry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_middleware_promptinjectionguard_ts",
+      "target": "guardrails_registry_resolvedisabledguardrails",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_middleware_promptinjectionguard_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_cors_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_middleware_promptinjectionguard_ts",
+      "target": "utils_cors_cors_headers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_middleware_promptinjectionguard_ts",
+      "target": "middleware_promptinjectionguard_createinjectionguard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_middleware_promptinjectionguard_ts",
+      "target": "middleware_promptinjectionguard_withinjectionguard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "middleware_promptinjectionguard_withinjectionguard",
+      "target": "middleware_promptinjectionguard_createinjectionguard",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "middleware_promptinjectionguard_createinjectionguard",
+      "callee": "evaluatePromptInjection",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "middleware_promptinjectionguard_createinjectionguard",
+      "callee": "resolveDisabledGuardrails",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "middleware_promptinjectionguard_withinjectionguard",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "middleware_promptinjectionguard_withinjectionguard",
+      "callee": "handler",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "middleware_promptinjectionguard_withinjectionguard",
+      "callee": "clone",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "middleware_promptinjectionguard_withinjectionguard",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "middleware_promptinjectionguard_withinjectionguard",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "middleware_promptinjectionguard_withinjectionguard",
+      "callee": "guard",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "middleware_promptinjectionguard_withinjectionguard",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "middleware_promptinjectionguard_withinjectionguard",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "middleware_promptinjectionguard_withinjectionguard",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "middleware_promptinjectionguard_withinjectionguard",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "middleware_promptinjectionguard_withinjectionguard",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "middleware_promptinjectionguard_withinjectionguard",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "middleware_promptinjectionguard_withinjectionguard",
+      "callee": "handler",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\middleware\\promptInjectionGuard.ts",
+      "source_location": "L104"
+    }
+  ]
+}

@@ -1,0 +1,671 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "label": "check-deps.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "check_check_deps_root",
+      "label": "ROOT",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L31"
+    },
+    {
+      "id": "check_check_deps_allowlist_path",
+      "label": "ALLOWLIST_PATH",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L32"
+    },
+    {
+      "id": "check_check_deps_excluded_segments",
+      "label": "EXCLUDED_SEGMENTS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L36"
+    },
+    {
+      "id": "check_check_deps_discovermanifests",
+      "label": "discoverManifests()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L51"
+    },
+    {
+      "id": "check_check_deps_findunapproveddeps",
+      "label": "findUnapprovedDeps()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L78"
+    },
+    {
+      "id": "check_check_deps_depnamesfrommanifest",
+      "label": "depNamesFromManifest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L89"
+    },
+    {
+      "id": "check_check_deps_collectdepnames",
+      "label": "collectDepNames()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L106"
+    },
+    {
+      "id": "check_check_deps_evaluatedepage",
+      "label": "evaluateDepAge()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L126"
+    },
+    {
+      "id": "check_check_deps_querynpmregistry",
+      "label": "queryNpmRegistry()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L140"
+    },
+    {
+      "id": "check_check_deps_auditnewdepsregistry",
+      "label": "auditNewDepsRegistry()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L190"
+    },
+    {
+      "id": "check_check_deps_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L218"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "node_url",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "node_child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "e_github_repos_omniroute_scripts_check_lib_allowlist_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "lib_allowlist_assertnostale",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "check_check_deps_root",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "check_check_deps_allowlist_path",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "check_check_deps_excluded_segments",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "check_check_deps_discovermanifests",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "check_check_deps_findunapproveddeps",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "check_check_deps_depnamesfrommanifest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "check_check_deps_collectdepnames",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "check_check_deps_evaluatedepage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L126",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "check_check_deps_querynpmregistry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "check_check_deps_auditnewdepsregistry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L190",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_check_deps_mjs",
+      "target": "check_check_deps_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L218",
+      "weight": 1.0
+    },
+    {
+      "source": "check_check_deps_collectdepnames",
+      "target": "check_check_deps_discovermanifests",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "check_check_deps_auditnewdepsregistry",
+      "target": "check_check_deps_querynpmregistry",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L196",
+      "weight": 1.0
+    },
+    {
+      "source": "check_check_deps_auditnewdepsregistry",
+      "target": "check_check_deps_evaluatedepage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L207",
+      "weight": 1.0
+    },
+    {
+      "source": "check_check_deps_main",
+      "target": "check_check_deps_collectdepnames",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L227",
+      "weight": 1.0
+    },
+    {
+      "source": "check_check_deps_main",
+      "target": "check_check_deps_findunapproveddeps",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L238",
+      "weight": 1.0
+    },
+    {
+      "source": "check_check_deps_main",
+      "target": "check_check_deps_auditnewdepsregistry",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L256",
+      "weight": 1.0
+    },
+    {
+      "source": "check_check_deps_main",
+      "target": "check_check_deps_discovermanifests",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L282",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "check_check_deps_discovermanifests",
+      "callee": "walk",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "check_check_deps_discovermanifests",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "check_check_deps_findunapproveddeps",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "check_check_deps_findunapproveddeps",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "check_check_deps_findunapproveddeps",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "check_check_deps_findunapproveddeps",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "check_check_deps_depnamesfrommanifest",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "check_check_deps_depnamesfrommanifest",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "check_check_deps_depnamesfrommanifest",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "check_check_deps_depnamesfrommanifest",
+      "callee": "readFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "check_check_deps_depnamesfrommanifest",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "check_check_deps_depnamesfrommanifest",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "check_check_deps_depnamesfrommanifest",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "check_check_deps_depnamesfrommanifest",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "check_check_deps_collectdepnames",
+      "callee": "flatMap",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "check_check_deps_querynpmregistry",
+      "callee": "execFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "check_check_deps_querynpmregistry",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L151"
+    },
+    {
+      "caller_nid": "check_check_deps_querynpmregistry",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L156"
+    },
+    {
+      "caller_nid": "check_check_deps_querynpmregistry",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L158"
+    },
+    {
+      "caller_nid": "check_check_deps_querynpmregistry",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "check_check_deps_querynpmregistry",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "check_check_deps_querynpmregistry",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "check_check_deps_querynpmregistry",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L165"
+    },
+    {
+      "caller_nid": "check_check_deps_querynpmregistry",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L166"
+    },
+    {
+      "caller_nid": "check_check_deps_querynpmregistry",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L167"
+    },
+    {
+      "caller_nid": "check_check_deps_auditnewdepsregistry",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L199"
+    },
+    {
+      "caller_nid": "check_check_deps_auditnewdepsregistry",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L203"
+    },
+    {
+      "caller_nid": "check_check_deps_auditnewdepsregistry",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L209"
+    },
+    {
+      "caller_nid": "check_check_deps_auditnewdepsregistry",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L209"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L219"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L220"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "basename",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L221"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L224"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L226"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "readFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L226"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "assertNoStale",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L236"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L245"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L247"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L247"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L255"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L259"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L261"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L265"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L268"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L268"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L272"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L275"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L275"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L279"
+    },
+    {
+      "caller_nid": "check_check_deps_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\check-deps.mjs",
+      "source_location": "L283"
+    }
+  ]
+}

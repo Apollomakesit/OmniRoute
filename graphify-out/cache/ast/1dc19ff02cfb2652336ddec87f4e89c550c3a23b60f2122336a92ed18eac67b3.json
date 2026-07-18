@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_shared_headertable_tsx",
+      "label": "HeaderTable.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\HeaderTable.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "shared_headertable_headertableprops",
+      "label": "HeaderTableProps",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\HeaderTable.tsx",
+      "source_location": "L5"
+    },
+    {
+      "id": "shared_headertable_headertable",
+      "label": "HeaderTable()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\HeaderTable.tsx",
+      "source_location": "L9"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_shared_headertable_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\HeaderTable.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_shared_headertable_tsx",
+      "target": "shared_headertable_headertableprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\HeaderTable.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_shared_headertable_tsx",
+      "target": "shared_headertable_headertable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\HeaderTable.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "shared_headertable_headertable",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\HeaderTable.tsx",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "shared_headertable_headertable",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\HeaderTable.tsx",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "shared_headertable_headertable",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\shared\\HeaderTable.tsx",
+      "source_location": "L33"
+    }
+  ]
+}

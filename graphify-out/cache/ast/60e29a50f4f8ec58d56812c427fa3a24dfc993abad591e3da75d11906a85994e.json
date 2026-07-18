@@ -1,0 +1,400 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_jsonbodytosse_ts",
+      "label": "jsonBodyToSse.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_jsonbodytosse_loggerlike",
+      "label": "LoggerLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "chatcore_jsonbodytosse_jsonbodytossedeps",
+      "label": "JsonBodyToSseDeps",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "chatcore_jsonbodytosse_default_deps",
+      "label": "DEFAULT_DEPS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "chatcore_jsonbodytosse_prependbufferedchunks",
+      "label": "prependBufferedChunks()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "chatcore_jsonbodytosse_classifybodyprefix",
+      "label": "classifyBodyPrefix()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L61"
+    },
+    {
+      "id": "chatcore_jsonbodytosse_sniffjsonbodyforsse",
+      "label": "sniffJsonBodyForSse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L80"
+    },
+    {
+      "id": "chatcore_jsonbodytosse_maybeconvertjsonbodytosse",
+      "label": "maybeConvertJsonBodyToSse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L120"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_jsonbodytosse_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_stream_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_jsonbodytosse_ts",
+      "target": "utils_stream_withbodytimeout",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_jsonbodytosse_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_jsontosse_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_jsonbodytosse_ts",
+      "target": "utils_jsontosse_synthesizeopenaissefromjson",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_jsonbodytosse_ts",
+      "target": "chatcore_jsonbodytosse_loggerlike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_jsonbodytosse_ts",
+      "target": "chatcore_jsonbodytosse_jsonbodytossedeps",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_jsonbodytosse_ts",
+      "target": "chatcore_jsonbodytosse_default_deps",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_jsonbodytosse_ts",
+      "target": "chatcore_jsonbodytosse_prependbufferedchunks",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_jsonbodytosse_ts",
+      "target": "chatcore_jsonbodytosse_classifybodyprefix",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_jsonbodytosse_ts",
+      "target": "chatcore_jsonbodytosse_sniffjsonbodyforsse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_jsonbodytosse_ts",
+      "target": "chatcore_jsonbodytosse_maybeconvertjsonbodytosse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_jsonbodytosse_sniffjsonbodyforsse",
+      "target": "chatcore_jsonbodytosse_classifybodyprefix",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_jsonbodytosse_sniffjsonbodyforsse",
+      "target": "chatcore_jsonbodytosse_prependbufferedchunks",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_jsonbodytosse_maybeconvertjsonbodytosse",
+      "target": "chatcore_jsonbodytosse_sniffjsonbodyforsse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L135",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_jsonbodytosse_classifybodyprefix",
+      "callee": "trimStart",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_classifybodyprefix",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_classifybodyprefix",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_classifybodyprefix",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_classifybodyprefix",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_classifybodyprefix",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_classifybodyprefix",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_classifybodyprefix",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_classifybodyprefix",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_classifybodyprefix",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_sniffjsonbodyforsse",
+      "callee": "getReader",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_sniffjsonbodyforsse",
+      "callee": "await deps.withBodyTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_sniffjsonbodyforsse",
+      "callee": "read",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_sniffjsonbodyforsse",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_sniffjsonbodyforsse",
+      "callee": "decode",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_sniffjsonbodyforsse",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_sniffjsonbodyforsse",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_sniffjsonbodyforsse",
+      "callee": "debug",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_maybeconvertjsonbodytosse",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_maybeconvertjsonbodytosse",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_maybeconvertjsonbodytosse",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_maybeconvertjsonbodytosse",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_maybeconvertjsonbodytosse",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_maybeconvertjsonbodytosse",
+      "callee": "await deps.withBodyTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_maybeconvertjsonbodytosse",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_maybeconvertjsonbodytosse",
+      "callee": "synthesizeOpenAiSseFromJson",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L139"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_maybeconvertjsonbodytosse",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_maybeconvertjsonbodytosse",
+      "callee": "debug",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L143"
+    },
+    {
+      "caller_nid": "chatcore_jsonbodytosse_maybeconvertjsonbodytosse",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\jsonBodyToSse.ts",
+      "source_location": "L147"
+    }
+  ]
+}

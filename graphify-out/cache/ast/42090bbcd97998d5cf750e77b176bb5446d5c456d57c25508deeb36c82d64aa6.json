@@ -1,0 +1,151 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_inspector_agent_bridge_hook_test_ts",
+      "label": "inspector-agent-bridge-hook.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_inspector_agent_bridge_hook_test_test_data_dir",
+      "label": "TEST_DATA_DIR",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "unit_inspector_agent_bridge_hook_test_resetstorage",
+      "label": "resetStorage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "unit_inspector_agent_bridge_hook_test_makefakereq",
+      "label": "makeFakeReq()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L35"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_inspector_agent_bridge_hook_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_inspector_agent_bridge_hook_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_inspector_agent_bridge_hook_test_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_inspector_agent_bridge_hook_test_ts",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_inspector_agent_bridge_hook_test_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_inspector_agent_bridge_hook_test_ts",
+      "target": "node_http",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_inspector_agent_bridge_hook_test_ts",
+      "target": "unit_inspector_agent_bridge_hook_test_test_data_dir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_inspector_agent_bridge_hook_test_ts",
+      "target": "unit_inspector_agent_bridge_hook_test_resetstorage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_inspector_agent_bridge_hook_test_ts",
+      "target": "unit_inspector_agent_bridge_hook_test_makefakereq",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_inspector_agent_bridge_hook_test_resetstorage",
+      "callee": "resetDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "unit_inspector_agent_bridge_hook_test_resetstorage",
+      "callee": "rmSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "unit_inspector_agent_bridge_hook_test_resetstorage",
+      "callee": "mkdirSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "unit_inspector_agent_bridge_hook_test_resetstorage",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\inspector-agent-bridge-hook.test.ts",
+      "source_location": "L32"
+    }
+  ]
+}

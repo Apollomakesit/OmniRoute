@@ -1,0 +1,188 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_engines_relevance_scorer_ts",
+      "label": "scorer.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "relevance_scorer_boilerplate_tokens",
+      "label": "BOILERPLATE_TOKENS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "relevance_scorer_tokenize",
+      "label": "tokenize()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "relevance_scorer_jaccard",
+      "label": "jaccard()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L48"
+    },
+    {
+      "id": "relevance_scorer_boilerplatescore",
+      "label": "boilerplateScore()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L58"
+    },
+    {
+      "id": "relevance_scorer_scoresentences",
+      "label": "scoreSentences()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L67"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_relevance_scorer_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_relevance_scorer_ts",
+      "target": "compression_types_relevanceconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_relevance_scorer_ts",
+      "target": "relevance_scorer_boilerplate_tokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_relevance_scorer_ts",
+      "target": "relevance_scorer_tokenize",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_relevance_scorer_ts",
+      "target": "relevance_scorer_jaccard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_relevance_scorer_ts",
+      "target": "relevance_scorer_boilerplatescore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_relevance_scorer_ts",
+      "target": "relevance_scorer_scoresentences",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "relevance_scorer_scoresentences",
+      "target": "relevance_scorer_tokenize",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L75",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "relevance_scorer_tokenize",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "relevance_scorer_tokenize",
+      "callee": "charCodeAt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "relevance_scorer_tokenize",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "relevance_scorer_tokenize",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "relevance_scorer_jaccard",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "relevance_scorer_boilerplatescore",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "relevance_scorer_scoresentences",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "relevance_scorer_scoresentences",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "relevance_scorer_scoresentences",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\relevance\\scorer.ts",
+      "source_location": "L77"
+    }
+  ]
+}

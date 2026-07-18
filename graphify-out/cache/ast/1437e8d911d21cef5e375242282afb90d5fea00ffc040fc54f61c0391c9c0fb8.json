@@ -1,0 +1,238 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_electron_sqlite_inspection_js",
+      "label": "sqlite-inspection.js",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "electron_sqlite_inspection_fs",
+      "label": "fs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "electron_sqlite_inspection_formatloaderror",
+      "label": "formatLoadError()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L3"
+    },
+    {
+      "id": "electron_sqlite_inspection_openbettersqlitereadonly",
+      "label": "openBetterSqliteReadOnly()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L7"
+    },
+    {
+      "id": "electron_sqlite_inspection_opennodesqlitereadonly",
+      "label": "openNodeSqliteReadOnly()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L12"
+    },
+    {
+      "id": "electron_sqlite_inspection_openreadonlysqlitedatabase",
+      "label": "openReadOnlySqliteDatabase()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L17"
+    },
+    {
+      "id": "electron_sqlite_inspection_hasencryptedcredentials",
+      "label": "hasEncryptedCredentials()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L35"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_electron_sqlite_inspection_js",
+      "target": "fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_electron_sqlite_inspection_js",
+      "target": "electron_sqlite_inspection_fs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_electron_sqlite_inspection_js",
+      "target": "electron_sqlite_inspection_formatloaderror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_electron_sqlite_inspection_js",
+      "target": "electron_sqlite_inspection_openbettersqlitereadonly",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_electron_sqlite_inspection_js",
+      "target": "electron_sqlite_inspection_opennodesqlitereadonly",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_electron_sqlite_inspection_js",
+      "target": "electron_sqlite_inspection_openreadonlysqlitedatabase",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_electron_sqlite_inspection_js",
+      "target": "electron_sqlite_inspection_hasencryptedcredentials",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "electron_sqlite_inspection_openreadonlysqlitedatabase",
+      "target": "electron_sqlite_inspection_openbettersqlitereadonly",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "electron_sqlite_inspection_openreadonlysqlitedatabase",
+      "target": "electron_sqlite_inspection_formatloaderror",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "electron_sqlite_inspection_openreadonlysqlitedatabase",
+      "target": "electron_sqlite_inspection_opennodesqlitereadonly",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "electron_sqlite_inspection_hasencryptedcredentials",
+      "target": "electron_sqlite_inspection_formatloaderror",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L54",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "electron_sqlite_inspection_formatloaderror",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L4"
+    },
+    {
+      "caller_nid": "electron_sqlite_inspection_openbettersqlitereadonly",
+      "callee": "require",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "electron_sqlite_inspection_opennodesqlitereadonly",
+      "callee": "require",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "electron_sqlite_inspection_openreadonlysqlitedatabase",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "electron_sqlite_inspection_openreadonlysqlitedatabase",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "electron_sqlite_inspection_openreadonlysqlitedatabase",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "electron_sqlite_inspection_hasencryptedcredentials",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "electron_sqlite_inspection_hasencryptedcredentials",
+      "callee": "openDatabase",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "electron_sqlite_inspection_hasencryptedcredentials",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "electron_sqlite_inspection_hasencryptedcredentials",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "electron_sqlite_inspection_hasencryptedcredentials",
+      "callee": "close",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\electron\\sqlite-inspection.js",
+      "source_location": "L58"
+    }
+  ]
+}

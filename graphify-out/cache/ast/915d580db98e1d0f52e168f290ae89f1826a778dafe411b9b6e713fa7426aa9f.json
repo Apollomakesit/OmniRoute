@@ -1,0 +1,128 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_gamification_sharing_ts",
+      "label": "sharing.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\sharing.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "gamification_sharing_transfertokens",
+      "label": "transferTokens()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\sharing.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "gamification_sharing_getbalance",
+      "label": "getBalance()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\sharing.ts",
+      "source_location": "L45"
+    },
+    {
+      "id": "gamification_sharing_gethistory",
+      "label": "getHistory()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\sharing.ts",
+      "source_location": "L53"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_sharing_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\sharing.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_sharing_ts",
+      "target": "gamification_sharing_transfertokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\sharing.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_sharing_ts",
+      "target": "gamification_sharing_getbalance",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\sharing.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_gamification_sharing_ts",
+      "target": "gamification_sharing_gethistory",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\sharing.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_sharing_transfertokens",
+      "target": "e_github_repos_omniroute_src_lib_db_gamification_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\sharing.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_sharing_getbalance",
+      "target": "e_github_repos_omniroute_src_lib_db_gamification_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\sharing.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "gamification_sharing_gethistory",
+      "target": "e_github_repos_omniroute_src_lib_db_gamification_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\sharing.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "gamification_sharing_transfertokens",
+      "callee": "randomUUID",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\sharing.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "gamification_sharing_transfertokens",
+      "callee": "dbTransfer",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\sharing.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "gamification_sharing_getbalance",
+      "callee": "dbGetBalance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\sharing.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "gamification_sharing_gethistory",
+      "callee": "dbGetHistory",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\gamification\\sharing.ts",
+      "source_location": "L55"
+    }
+  ]
+}

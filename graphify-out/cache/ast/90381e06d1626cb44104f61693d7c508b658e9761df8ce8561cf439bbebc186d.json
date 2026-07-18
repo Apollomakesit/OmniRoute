@@ -1,0 +1,134 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_tailscaletunnel_test_ts",
+      "label": "tailscaleTunnel.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tailscaleTunnel.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_tailscaletunnel_test_originalenv",
+      "label": "originalEnv",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tailscaleTunnel.test.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "unit_tailscaletunnel_test_createfaketailscalebinary",
+      "label": "createFakeTailscaleBinary()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tailscaleTunnel.test.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "unit_tailscaletunnel_test_resettailscaletestenv",
+      "label": "resetTailscaleTestEnv()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tailscaleTunnel.test.ts",
+      "source_location": "L69"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_tailscaletunnel_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tailscaleTunnel.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_tailscaletunnel_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tailscaleTunnel.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_tailscaletunnel_test_ts",
+      "target": "promises",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tailscaleTunnel.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_tailscaletunnel_test_ts",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tailscaleTunnel.test.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_tailscaletunnel_test_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tailscaleTunnel.test.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_tailscaletunnel_test_ts",
+      "target": "unit_tailscaletunnel_test_originalenv",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tailscaleTunnel.test.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_tailscaletunnel_test_ts",
+      "target": "unit_tailscaletunnel_test_createfaketailscalebinary",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tailscaleTunnel.test.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_tailscaletunnel_test_ts",
+      "target": "unit_tailscaletunnel_test_resettailscaletestenv",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tailscaleTunnel.test.ts",
+      "source_location": "L69",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_tailscaletunnel_test_createfaketailscalebinary",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tailscaleTunnel.test.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "unit_tailscaletunnel_test_createfaketailscalebinary",
+      "callee": "writeFile",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tailscaleTunnel.test.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "unit_tailscaletunnel_test_createfaketailscalebinary",
+      "callee": "chmod",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tailscaleTunnel.test.ts",
+      "source_location": "L65"
+    }
+  ]
+}

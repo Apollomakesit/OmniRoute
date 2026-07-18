@@ -48,4 +48,6 @@ export const API_KEY_COLUMN_FALLBACKS = [
     name: "chaos_mode_enabled",
     definition: "chaos_mode_enabled INTEGER NOT NULL DEFAULT 0",
   },
+  { name: "default_route", definition: "default_route TEXT" },
+  { name: "model_rewrites", definition: "model_rewrites TEXT" },
 ] as const;

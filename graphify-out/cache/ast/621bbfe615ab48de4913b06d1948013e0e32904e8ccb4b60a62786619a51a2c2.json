@@ -1,0 +1,171 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_components_requestloggerpreferences_ts",
+      "label": "requestLoggerPreferences.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_requestloggerpreferences_refreshintervalstorage",
+      "label": "RefreshIntervalStorage",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "components_requestloggerpreferences_getbrowserstorage",
+      "label": "getBrowserStorage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "components_requestloggerpreferences_clamprefreshintervalsec",
+      "label": "clampRefreshIntervalSec()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "components_requestloggerpreferences_readsavedrefreshintervalsec",
+      "label": "readSavedRefreshIntervalSec()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "components_requestloggerpreferences_writesavedrefreshintervalsec",
+      "label": "writeSavedRefreshIntervalSec()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L31"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_requestloggerpreferences_ts",
+      "target": "components_requestloggerpreferences_refreshintervalstorage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_requestloggerpreferences_ts",
+      "target": "components_requestloggerpreferences_getbrowserstorage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_requestloggerpreferences_ts",
+      "target": "components_requestloggerpreferences_clamprefreshintervalsec",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_requestloggerpreferences_ts",
+      "target": "components_requestloggerpreferences_readsavedrefreshintervalsec",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_requestloggerpreferences_ts",
+      "target": "components_requestloggerpreferences_writesavedrefreshintervalsec",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "components_requestloggerpreferences_readsavedrefreshintervalsec",
+      "target": "components_requestloggerpreferences_clamprefreshintervalsec",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "components_requestloggerpreferences_writesavedrefreshintervalsec",
+      "target": "components_requestloggerpreferences_clamprefreshintervalsec",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "components_requestloggerpreferences_clamprefreshintervalsec",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "components_requestloggerpreferences_clamprefreshintervalsec",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "components_requestloggerpreferences_clamprefreshintervalsec",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "components_requestloggerpreferences_clamprefreshintervalsec",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "components_requestloggerpreferences_readsavedrefreshintervalsec",
+      "callee": "getItem",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "components_requestloggerpreferences_readsavedrefreshintervalsec",
+      "callee": "parseInt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "components_requestloggerpreferences_writesavedrefreshintervalsec",
+      "callee": "setItem",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "components_requestloggerpreferences_writesavedrefreshintervalsec",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\requestLoggerPreferences.ts",
+      "source_location": "L37"
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "label": "setup-cline.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_setup_cline_striptoroot",
+      "label": "stripToRoot()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L20"
+    },
+    {
+      "id": "commands_setup_cline_resolveclinetarget",
+      "label": "resolveClineTarget()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L26"
+    },
+    {
+      "id": "commands_setup_cline_buildclineglobalstate",
+      "label": "buildClineGlobalState()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L51"
+    },
+    {
+      "id": "commands_setup_cline_buildclinesecrets",
+      "label": "buildClineSecrets()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L64"
+    },
+    {
+      "id": "commands_setup_cline_readjson",
+      "label": "readJson()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L68"
+    },
+    {
+      "id": "commands_setup_cline_fetchmodelids",
+      "label": "fetchModelIds()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L77"
+    },
+    {
+      "id": "commands_setup_cline_runsetupclinecommand",
+      "label": "runSetupClineCommand()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L91"
+    },
+    {
+      "id": "commands_setup_cline_registersetupcline",
+      "label": "registerSetupCline()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L143"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_io_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "cli_io_printheading",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "cli_io_printinfo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "cli_io_printsuccess",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "cli_io_printerror",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "cli_io_createprompt",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_contexts_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "cli_contexts_resolveactivecontext",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "commands_setup_cline_striptoroot",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "commands_setup_cline_resolveclinetarget",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "commands_setup_cline_buildclineglobalstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "commands_setup_cline_buildclinesecrets",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "commands_setup_cline_readjson",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "commands_setup_cline_fetchmodelids",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "commands_setup_cline_runsetupclinecommand",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_cline_mjs",
+      "target": "commands_setup_cline_registersetupcline",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L143",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_cline_resolveclinetarget",
+      "target": "commands_setup_cline_striptoroot",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_cline_runsetupclinecommand",
+      "target": "commands_setup_cline_resolveclinetarget",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_cline_runsetupclinecommand",
+      "target": "commands_setup_cline_fetchmodelids",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_cline_runsetupclinecommand",
+      "target": "commands_setup_cline_buildclineglobalstate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_cline_runsetupclinecommand",
+      "target": "commands_setup_cline_readjson",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_cline_runsetupclinecommand",
+      "target": "commands_setup_cline_buildclinesecrets",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L121",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_setup_cline_striptoroot",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "commands_setup_cline_striptoroot",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "commands_setup_cline_striptoroot",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "commands_setup_cline_striptoroot",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "commands_setup_cline_resolveclinetarget",
+      "callee": "resolveActiveContext",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "commands_setup_cline_resolveclinetarget",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "commands_setup_cline_resolveclinetarget",
+      "callee": "resolveActiveContext",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "commands_setup_cline_readjson",
+      "callee": "existsSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "commands_setup_cline_readjson",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "commands_setup_cline_readjson",
+      "callee": "readFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "commands_setup_cline_fetchmodelids",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "commands_setup_cline_fetchmodelids",
+      "callee": "timeout",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "commands_setup_cline_fetchmodelids",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "commands_setup_cline_fetchmodelids",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "commands_setup_cline_fetchmodelids",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "commands_setup_cline_fetchmodelids",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "Boolean",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "homedir",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "printHeading",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "createPrompt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "ask",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "close",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "printError",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L118"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "existsSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "mkdirSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "writeFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "writeFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "printSuccess",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "printSuccess",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L136"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L137"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "commands_setup_cline_runsetupclinecommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L139"
+    },
+    {
+      "caller_nid": "commands_setup_cline_registersetupcline",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "commands_setup_cline_registersetupcline",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "commands_setup_cline_registersetupcline",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "commands_setup_cline_registersetupcline",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "commands_setup_cline_registersetupcline",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "commands_setup_cline_registersetupcline",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "commands_setup_cline_registersetupcline",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "commands_setup_cline_registersetupcline",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "commands_setup_cline_registersetupcline",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "commands_setup_cline_registersetupcline",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-cline.mjs",
+      "source_location": "L144"
+    }
+  ]
+}

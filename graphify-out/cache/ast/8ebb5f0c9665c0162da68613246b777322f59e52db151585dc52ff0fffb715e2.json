@@ -1,0 +1,385 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_sre_redact_logs_mjs",
+      "label": "redact-logs.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "sre_redact_logs_redact_patterns",
+      "label": "REDACT_PATTERNS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L51"
+    },
+    {
+      "id": "sre_redact_logs_redactstring",
+      "label": "redactString()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L139"
+    },
+    {
+      "id": "sre_redact_logs_redact",
+      "label": "redact()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L161"
+    },
+    {
+      "id": "sre_redact_logs_redacttransform",
+      "label": "RedactTransform",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L173"
+    },
+    {
+      "id": "sre_redact_logs_redacttransform_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L174"
+    },
+    {
+      "id": "sre_redact_logs_parseargs",
+      "label": "parseArgs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L198"
+    },
+    {
+      "id": "sre_redact_logs_printhelp",
+      "label": "printHelp()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L218"
+    },
+    {
+      "id": "sre_redact_logs_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L232"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_redact_logs_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_redact_logs_mjs",
+      "target": "web",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_redact_logs_mjs",
+      "target": "node_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_redact_logs_mjs",
+      "target": "sre_redact_logs_redact_patterns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_redact_logs_mjs",
+      "target": "sre_redact_logs_redactstring",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L139",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_redact_logs_mjs",
+      "target": "sre_redact_logs_redact",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L161",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_redact_logs_mjs",
+      "target": "sre_redact_logs_redacttransform",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L173",
+      "weight": 1.0
+    },
+    {
+      "source": "sre_redact_logs_redacttransform",
+      "target": "sre_redact_logs_redacttransform_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L174",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_redact_logs_mjs",
+      "target": "sre_redact_logs_parseargs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L198",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_redact_logs_mjs",
+      "target": "sre_redact_logs_printhelp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L218",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_redact_logs_mjs",
+      "target": "sre_redact_logs_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L232",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_sre_redact_logs_mjs",
+      "target": "node_url",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L281",
+      "weight": 1.0
+    },
+    {
+      "source": "sre_redact_logs_redact",
+      "target": "sre_redact_logs_redactstring",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L162",
+      "weight": 1.0
+    },
+    {
+      "source": "sre_redact_logs_main",
+      "target": "sre_redact_logs_parseargs",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L233",
+      "weight": 1.0
+    },
+    {
+      "source": "sre_redact_logs_main",
+      "target": "sre_redact_logs_printhelp",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L235",
+      "weight": 1.0
+    },
+    {
+      "source": "sre_redact_logs_main",
+      "target": "node_stream",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L243",
+      "weight": 1.0
+    },
+    {
+      "source": "sre_redact_logs_main",
+      "target": "web",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L244",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "sre_redact_logs_redactstring",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L146"
+    },
+    {
+      "caller_nid": "sre_redact_logs_redacttransform_constructor",
+      "callee": "super",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L176"
+    },
+    {
+      "caller_nid": "sre_redact_logs_redacttransform_constructor",
+      "callee": "defineProperty",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L187"
+    },
+    {
+      "caller_nid": "sre_redact_logs_parseargs",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L203"
+    },
+    {
+      "caller_nid": "sre_redact_logs_parseargs",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L211"
+    },
+    {
+      "caller_nid": "sre_redact_logs_parseargs",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L212"
+    },
+    {
+      "caller_nid": "sre_redact_logs_printhelp",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L219"
+    },
+    {
+      "caller_nid": "sre_redact_logs_main",
+      "callee": "createReadStream",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L248"
+    },
+    {
+      "caller_nid": "sre_redact_logs_main",
+      "callee": "toWeb",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L249"
+    },
+    {
+      "caller_nid": "sre_redact_logs_main",
+      "callee": "pipeThrough",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L250"
+    },
+    {
+      "caller_nid": "sre_redact_logs_main",
+      "callee": "pipeThrough",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L251"
+    },
+    {
+      "caller_nid": "sre_redact_logs_main",
+      "callee": "createWriteStream",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L254"
+    },
+    {
+      "caller_nid": "sre_redact_logs_main",
+      "callee": "toWeb",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L256"
+    },
+    {
+      "caller_nid": "sre_redact_logs_main",
+      "callee": "pipeTo",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L259"
+    },
+    {
+      "caller_nid": "sre_redact_logs_main",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L261"
+    },
+    {
+      "caller_nid": "sre_redact_logs_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L262"
+    },
+    {
+      "caller_nid": "sre_redact_logs_main",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L267"
+    },
+    {
+      "caller_nid": "sre_redact_logs_main",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L268"
+    },
+    {
+      "caller_nid": "sre_redact_logs_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L268"
+    },
+    {
+      "caller_nid": "sre_redact_logs_main",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L268"
+    },
+    {
+      "caller_nid": "sre_redact_logs_main",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L271"
+    },
+    {
+      "caller_nid": "sre_redact_logs_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\sre\\redact-logs.mjs",
+      "source_location": "L273"
+    }
+  ]
+}

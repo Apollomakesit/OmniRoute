@@ -1,0 +1,399 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "combo_defaults_route_legacy_combo_resilience_keys",
+      "label": "LEGACY_COMBO_RESILIENCE_KEYS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "combo_defaults_route_sanitizecomboruntimeconfig",
+      "label": "sanitizeComboRuntimeConfig()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "combo_defaults_route_sanitizeprovideroverrides",
+      "label": "sanitizeProviderOverrides()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "combo_defaults_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "combo_defaults_route_patch",
+      "label": "PATCH()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L74"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "target": "lib_localdb_getsettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "target": "lib_localdb_updatesettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_schemas_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "target": "validation_schemas_updatecombodefaultsschema",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_helpers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "target": "validation_helpers_isvalidationfailure",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "target": "validation_helpers_validatebody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_requiremanagementauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "target": "api_requiremanagementauth_requiremanagementauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "target": "combo_defaults_route_legacy_combo_resilience_keys",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "target": "combo_defaults_route_sanitizecomboruntimeconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "target": "combo_defaults_route_sanitizeprovideroverrides",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "target": "combo_defaults_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_combo_defaults_route_ts",
+      "target": "combo_defaults_route_patch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "combo_defaults_route_get",
+      "target": "combo_defaults_route_sanitizecomboruntimeconfig",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "combo_defaults_route_get",
+      "target": "combo_defaults_route_sanitizeprovideroverrides",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "combo_defaults_route_patch",
+      "target": "combo_defaults_route_sanitizecomboruntimeconfig",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "combo_defaults_route_patch",
+      "target": "combo_defaults_route_sanitizeprovideroverrides",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L105",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "combo_defaults_route_sanitizecomboruntimeconfig",
+      "callee": "fromEntries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "combo_defaults_route_sanitizecomboruntimeconfig",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "combo_defaults_route_sanitizecomboruntimeconfig",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "combo_defaults_route_sanitizeprovideroverrides",
+      "callee": "fromEntries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "combo_defaults_route_sanitizeprovideroverrides",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "combo_defaults_route_sanitizeprovideroverrides",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "combo_defaults_route_get",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "combo_defaults_route_get",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "combo_defaults_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "combo_defaults_route_get",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "combo_defaults_route_get",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "combo_defaults_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "combo_defaults_route_patch",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "combo_defaults_route_patch",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "combo_defaults_route_patch",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "combo_defaults_route_patch",
+      "callee": "validateBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "combo_defaults_route_patch",
+      "callee": "isValidationFailure",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "combo_defaults_route_patch",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "combo_defaults_route_patch",
+      "callee": "updateSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L108"
+    },
+    {
+      "caller_nid": "combo_defaults_route_patch",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "combo_defaults_route_patch",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "combo_defaults_route_patch",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\combo-defaults\\route.ts",
+      "source_location": "L115"
+    }
+  ]
+}

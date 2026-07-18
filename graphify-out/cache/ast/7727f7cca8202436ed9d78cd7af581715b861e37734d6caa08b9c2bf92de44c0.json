@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_providers_modellistingcapability_ts",
+      "label": "modelListingCapability.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\modelListingCapability.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "providers_modellistingcapability_tool_only_service_kinds",
+      "label": "TOOL_ONLY_SERVICE_KINDS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\modelListingCapability.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "providers_modellistingcapability_providerlacksmodellisting",
+      "label": "providerLacksModelListing()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\modelListingCapability.ts",
+      "source_location": "L22"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_providers_modellistingcapability_ts",
+      "target": "providers_modellistingcapability_tool_only_service_kinds",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\modelListingCapability.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_providers_modellistingcapability_ts",
+      "target": "providers_modellistingcapability_providerlacksmodellisting",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\modelListingCapability.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "providers_modellistingcapability_providerlacksmodellisting",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\modelListingCapability.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "providers_modellistingcapability_providerlacksmodellisting",
+      "callee": "every",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\modelListingCapability.ts",
+      "source_location": "L25"
+    }
+  ]
+}

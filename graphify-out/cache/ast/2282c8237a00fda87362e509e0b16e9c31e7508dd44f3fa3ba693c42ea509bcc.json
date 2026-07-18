@@ -1,0 +1,150 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_stats_ts",
+      "label": "stats.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_stats_databasestats",
+      "label": "DatabaseStats",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "db_stats_getdatabasestats",
+      "label": "getDatabaseStats()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L27"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_stats_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_adapters_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_stats_ts",
+      "target": "adapters_types_sqliteadapter",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_stats_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_stats_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_stats_ts",
+      "target": "db_stats_databasestats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_stats_ts",
+      "target": "db_stats_getdatabasestats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_stats_getdatabasestats",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "db_stats_getdatabasestats",
+      "callee": "pragma",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "db_stats_getdatabasestats",
+      "callee": "pragma",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "db_stats_getdatabasestats",
+      "callee": "pragma",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "db_stats_getdatabasestats",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "db_stats_getdatabasestats",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "db_stats_getdatabasestats",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "db_stats_getdatabasestats",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "db_stats_getdatabasestats",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\stats.ts",
+      "source_location": "L57"
+    }
+  ]
+}

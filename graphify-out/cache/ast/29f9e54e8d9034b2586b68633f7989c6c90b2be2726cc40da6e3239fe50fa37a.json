@@ -1,0 +1,201 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_utils_toolsources_ts",
+      "label": "toolSources.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_toolsources_toollike",
+      "label": "ToolLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "utils_toolsources_gettoolname",
+      "label": "getToolName()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "utils_toolsources_gettoolsource",
+      "label": "getToolSource()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "utils_toolsources_summarizetoolsources",
+      "label": "summarizeToolSources()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L54"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_toolsources_ts",
+      "target": "utils_toolsources_toollike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_toolsources_ts",
+      "target": "utils_toolsources_gettoolname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_toolsources_ts",
+      "target": "utils_toolsources_gettoolsource",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_toolsources_ts",
+      "target": "utils_toolsources_summarizetoolsources",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_toolsources_summarizetoolsources",
+      "target": "utils_toolsources_gettoolsource",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L59",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_toolsources_gettoolsource",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "utils_toolsources_gettoolsource",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "utils_toolsources_gettoolsource",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "utils_toolsources_gettoolsource",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "utils_toolsources_gettoolsource",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "utils_toolsources_gettoolsource",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "utils_toolsources_summarizetoolsources",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "utils_toolsources_summarizetoolsources",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "utils_toolsources_summarizetoolsources",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "utils_toolsources_summarizetoolsources",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "utils_toolsources_summarizetoolsources",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "utils_toolsources_summarizetoolsources",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "utils_toolsources_summarizetoolsources",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "utils_toolsources_summarizetoolsources",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "utils_toolsources_summarizetoolsources",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "utils_toolsources_summarizetoolsources",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\toolSources.ts",
+      "source_location": "L65"
+    }
+  ]
+}

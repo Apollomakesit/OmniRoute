@@ -1,0 +1,298 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_usage_aggregatehistory_ts",
+      "label": "aggregateHistory.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "usage_aggregatehistory_aggregationresult",
+      "label": "AggregationResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "usage_aggregatehistory_rollupdailyusage",
+      "label": "rollupDailyUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "usage_aggregatehistory_rolluphourlyquota",
+      "label": "rollupHourlyQuota()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L82"
+    },
+    {
+      "id": "usage_aggregatehistory_rollupusagehistorybeforedate",
+      "label": "rollupUsageHistoryBeforeDate()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L144"
+    },
+    {
+      "id": "usage_aggregatehistory_getrawdatacutoffdate",
+      "label": "getRawDataCutoffDate()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L198"
+    },
+    {
+      "id": "usage_aggregatehistory_isaggregationenabled",
+      "label": "isAggregationEnabled()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L210"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_aggregatehistory_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_aggregatehistory_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_aggregatehistory_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_databasesettings_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_aggregatehistory_ts",
+      "target": "db_databasesettings_getuserdatabasesettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_aggregatehistory_ts",
+      "target": "usage_aggregatehistory_aggregationresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_aggregatehistory_ts",
+      "target": "usage_aggregatehistory_rollupdailyusage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_aggregatehistory_ts",
+      "target": "usage_aggregatehistory_rolluphourlyquota",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_aggregatehistory_ts",
+      "target": "usage_aggregatehistory_rollupusagehistorybeforedate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L144",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_aggregatehistory_ts",
+      "target": "usage_aggregatehistory_getrawdatacutoffdate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L198",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_aggregatehistory_ts",
+      "target": "usage_aggregatehistory_isaggregationenabled",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L210",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "usage_aggregatehistory_rollupdailyusage",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_rollupdailyusage",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_rollupdailyusage",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_rollupdailyusage",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_rollupdailyusage",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_rolluphourlyquota",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_rolluphourlyquota",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_rolluphourlyquota",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_rolluphourlyquota",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_rolluphourlyquota",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_rollupusagehistorybeforedate",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L145"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_rollupusagehistorybeforedate",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L175"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_rollupusagehistorybeforedate",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L176"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_rollupusagehistorybeforedate",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_rollupusagehistorybeforedate",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L185"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_getrawdatacutoffdate",
+      "callee": "getUserDatabaseSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L199"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_getrawdatacutoffdate",
+      "callee": "setDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L202"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_getrawdatacutoffdate",
+      "callee": "getDate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L202"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_getrawdatacutoffdate",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L204"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_getrawdatacutoffdate",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L204"
+    },
+    {
+      "caller_nid": "usage_aggregatehistory_isaggregationenabled",
+      "callee": "getUserDatabaseSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\aggregateHistory.ts",
+      "source_location": "L211"
+    }
+  ]
+}

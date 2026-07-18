@@ -1,0 +1,244 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_config_sap_ts",
+      "label": "sap.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "config_sap_sanitizeurl",
+      "label": "sanitizeUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "config_sap_normalizesapbaseurl",
+      "label": "normalizeSapBaseUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "config_sap_issapdeploymenturl",
+      "label": "isSapDeploymentUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "config_sap_buildsapchaturl",
+      "label": "buildSapChatUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "config_sap_buildsapmodelsurl",
+      "label": "buildSapModelsUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "config_sap_getsapresourcegroup",
+      "label": "getSapResourceGroup()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L41"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_sap_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_urlsanitize_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_sap_ts",
+      "target": "utils_urlsanitize_striptrailingslashes",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_sap_ts",
+      "target": "utils_urlsanitize_normalizebaseurl",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_sap_ts",
+      "target": "config_sap_sanitizeurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_sap_ts",
+      "target": "config_sap_normalizesapbaseurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_sap_ts",
+      "target": "config_sap_issapdeploymenturl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_sap_ts",
+      "target": "config_sap_buildsapchaturl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_sap_ts",
+      "target": "config_sap_buildsapmodelsurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_sap_ts",
+      "target": "config_sap_getsapresourcegroup",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "config_sap_normalizesapbaseurl",
+      "target": "config_sap_sanitizeurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "config_sap_issapdeploymenturl",
+      "target": "config_sap_normalizesapbaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "config_sap_buildsapchaturl",
+      "target": "config_sap_normalizesapbaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "config_sap_buildsapmodelsurl",
+      "target": "config_sap_normalizesapbaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "config_sap_sanitizeurl",
+      "callee": "stripTrailingSlashes",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "config_sap_sanitizeurl",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "config_sap_normalizesapbaseurl",
+      "callee": "normalizeBaseUrl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "config_sap_normalizesapbaseurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "config_sap_issapdeploymenturl",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "config_sap_buildsapchaturl",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "config_sap_buildsapmodelsurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "config_sap_getsapresourcegroup",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "config_sap_getsapresourcegroup",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\sap.ts",
+      "source_location": "L53"
+    }
+  ]
+}

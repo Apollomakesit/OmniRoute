@@ -1,0 +1,124 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_utils_networkproxy_ts",
+      "label": "networkProxy.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\networkProxy.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_networkproxy_getconfig",
+      "label": "getConfig()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\networkProxy.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "utils_networkproxy_resolveproxy",
+      "label": "resolveProxy()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\networkProxy.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "utils_networkproxy_invalidateproxycache",
+      "label": "invalidateProxyCache()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\networkProxy.ts",
+      "source_location": "L72"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_networkproxy_ts",
+      "target": "utils_networkproxy_getconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\networkProxy.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_networkproxy_ts",
+      "target": "utils_networkproxy_resolveproxy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\networkProxy.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_networkproxy_ts",
+      "target": "utils_networkproxy_invalidateproxycache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\networkProxy.ts",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_networkproxy_getconfig",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\networkProxy.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_networkproxy_resolveproxy",
+      "target": "utils_networkproxy_getconfig",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\networkProxy.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_networkproxy_getconfig",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\networkProxy.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "utils_networkproxy_getconfig",
+      "callee": "getProxyConfig",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\networkProxy.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "utils_networkproxy_resolveproxy",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\networkProxy.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "utils_networkproxy_resolveproxy",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\networkProxy.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "utils_networkproxy_resolveproxy",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\networkProxy.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "utils_networkproxy_resolveproxy",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\networkProxy.ts",
+      "source_location": "L59"
+    }
+  ]
+}

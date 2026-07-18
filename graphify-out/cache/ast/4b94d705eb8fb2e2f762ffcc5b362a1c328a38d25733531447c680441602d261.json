@@ -1,0 +1,140 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_io_mjs",
+      "label": "io.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "cli_io_createprompt",
+      "label": "createPrompt()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L3"
+    },
+    {
+      "id": "cli_io_printheading",
+      "label": "printHeading()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L69"
+    },
+    {
+      "id": "cli_io_printsuccess",
+      "label": "printSuccess()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L73"
+    },
+    {
+      "id": "cli_io_printinfo",
+      "label": "printInfo()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L77"
+    },
+    {
+      "id": "cli_io_printerror",
+      "label": "printError()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L81"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_io_mjs",
+      "target": "node_readline",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_io_mjs",
+      "target": "cli_io_createprompt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_io_mjs",
+      "target": "cli_io_printheading",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_io_mjs",
+      "target": "cli_io_printsuccess",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_io_mjs",
+      "target": "cli_io_printinfo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_io_mjs",
+      "target": "cli_io_printerror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L81",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "cli_io_createprompt",
+      "callee": "createInterface",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L4"
+    },
+    {
+      "caller_nid": "cli_io_printheading",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "cli_io_printsuccess",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "cli_io_printinfo",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "cli_io_printerror",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\io.mjs",
+      "source_location": "L82"
+    }
+  ]
+}

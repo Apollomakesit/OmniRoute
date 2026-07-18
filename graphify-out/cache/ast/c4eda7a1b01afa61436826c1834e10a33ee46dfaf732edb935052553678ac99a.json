@@ -1,0 +1,347 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_logger_ts",
+      "label": "logger.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_logger_baseconfig",
+      "label": "baseConfig",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "utils_logger_gettransportcompatibleconfig",
+      "label": "getTransportCompatibleConfig()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "utils_logger_buildfiletransportstream",
+      "label": "buildFileTransportStream()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L64"
+    },
+    {
+      "id": "utils_logger_buildlogger",
+      "label": "buildLogger()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L82"
+    },
+    {
+      "id": "utils_logger_logger",
+      "label": "logger",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L195"
+    },
+    {
+      "id": "utils_logger_createlogger",
+      "label": "createLogger()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L202"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logger_ts",
+      "target": "pino",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logger_ts",
+      "target": "path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logger_ts",
+      "target": "e_github_repos_omniroute_src_lib_logrotation_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logger_ts",
+      "target": "lib_logrotation_getlogconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logger_ts",
+      "target": "lib_logrotation_initlogrotation",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logger_ts",
+      "target": "e_github_repos_omniroute_src_lib_logenv_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logger_ts",
+      "target": "lib_logenv_getapploglevel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logger_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_logredaction_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logger_ts",
+      "target": "utils_logredaction_redactlogargs",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logger_ts",
+      "target": "utils_logger_baseconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logger_ts",
+      "target": "utils_logger_gettransportcompatibleconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logger_ts",
+      "target": "utils_logger_buildfiletransportstream",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logger_ts",
+      "target": "utils_logger_buildlogger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logger_ts",
+      "target": "utils_logger_logger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logger_ts",
+      "target": "utils_logger_createlogger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L202",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_logger_buildlogger",
+      "target": "utils_logger_gettransportcompatibleconfig",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_logger_buildlogger",
+      "target": "utils_logger_buildfiletransportstream",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L98",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_logger_gettransportcompatibleconfig",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "utils_logger_buildfiletransportstream",
+      "callee": "transport",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "utils_logger_buildfiletransportstream",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "utils_logger_buildlogger",
+      "callee": "getLogConfig",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "utils_logger_buildlogger",
+      "callee": "initLogRotation",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "utils_logger_buildlogger",
+      "callee": "resolve",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "utils_logger_buildlogger",
+      "callee": "pino",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "utils_logger_buildlogger",
+      "callee": "pino",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "utils_logger_buildlogger",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "utils_logger_buildlogger",
+      "callee": "resolve",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L146"
+    },
+    {
+      "caller_nid": "utils_logger_buildlogger",
+      "callee": "destination",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "utils_logger_buildlogger",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "utils_logger_buildlogger",
+      "callee": "pino",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "utils_logger_buildlogger",
+      "callee": "multistream",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "utils_logger_buildlogger",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L168"
+    },
+    {
+      "caller_nid": "utils_logger_buildlogger",
+      "callee": "pino",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L178"
+    },
+    {
+      "caller_nid": "utils_logger_buildlogger",
+      "callee": "pino",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L192"
+    },
+    {
+      "caller_nid": "utils_logger_createlogger",
+      "callee": "child",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logger.ts",
+      "source_location": "L203"
+    }
+  ]
+}

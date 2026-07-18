@@ -1,0 +1,432 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "label": "upstreamBody.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_upstreambody_loggerlike",
+      "label": "LoggerLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "chatcore_upstreambody_body",
+      "label": "Body",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "chatcore_upstreambody_credentialslike",
+      "label": "CredentialsLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "chatcore_upstreambody_buildappliedrulessummary",
+      "label": "buildAppliedRulesSummary()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "chatcore_upstreambody_truncatetoollist",
+      "label": "truncateToolList()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "chatcore_upstreambody_backfillqwenoauthuser",
+      "label": "backfillQwenOAuthUser()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L80"
+    },
+    {
+      "id": "chatcore_upstreambody_injectpromptcachekey",
+      "label": "injectPromptCacheKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L100"
+    },
+    {
+      "id": "chatcore_upstreambody_prepareupstreambody",
+      "label": "prepareUpstreamBody()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L121"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_payloadrules_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "services_payloadrules_applyconfiguredpayloadrules",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "services_payloadrules_resolvepayloadruleprotocols",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_toollimitdetector_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "services_toollimitdetector_geteffectivetoollimit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "services_toollimitdetector_getknowntoollimit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_cachecontrolpolicy_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "utils_cachecontrolpolicy_providersupportscaching",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_formats_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "translator_formats_formats",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "chatcore_upstreambody_loggerlike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "chatcore_upstreambody_body",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "chatcore_upstreambody_credentialslike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "chatcore_upstreambody_buildappliedrulessummary",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "chatcore_upstreambody_truncatetoollist",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "chatcore_upstreambody_backfillqwenoauthuser",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "chatcore_upstreambody_injectpromptcachekey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreambody_ts",
+      "target": "chatcore_upstreambody_prepareupstreambody",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_upstreambody_injectpromptcachekey",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_promptcache",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_upstreambody_prepareupstreambody",
+      "target": "chatcore_upstreambody_buildappliedrulessummary",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L159",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_upstreambody_prepareupstreambody",
+      "target": "chatcore_upstreambody_truncatetoollist",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L163",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_upstreambody_prepareupstreambody",
+      "target": "chatcore_upstreambody_backfillqwenoauthuser",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L164",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_upstreambody_prepareupstreambody",
+      "target": "chatcore_upstreambody_injectpromptcachekey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L165",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_upstreambody_buildappliedrulessummary",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_buildappliedrulessummary",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_truncatetoollist",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_truncatetoollist",
+      "callee": "getKnownToolLimit",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_truncatetoollist",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_truncatetoollist",
+      "callee": "debug",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_truncatetoollist",
+      "callee": "getEffectiveToolLimit",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_truncatetoollist",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_truncatetoollist",
+      "callee": "debug",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_backfillqwenoauthuser",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_backfillqwenoauthuser",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_backfillqwenoauthuser",
+      "callee": "debug",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_injectpromptcachekey",
+      "callee": "providerSupportsCaching",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_injectpromptcachekey",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_injectpromptcachekey",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_injectpromptcachekey",
+      "callee": "generatePromptCacheKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_prepareupstreambody",
+      "callee": "resolvePayloadRuleProtocols",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_prepareupstreambody",
+      "callee": "applyConfiguredPayloadRules",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_prepareupstreambody",
+      "callee": "debug",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "chatcore_upstreambody_prepareupstreambody",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamBody.ts",
+      "source_location": "L159"
+    }
+  ]
+}

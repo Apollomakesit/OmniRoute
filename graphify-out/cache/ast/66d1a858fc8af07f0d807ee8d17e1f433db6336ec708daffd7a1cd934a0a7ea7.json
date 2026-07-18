@@ -1,0 +1,345 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_lmarena_cookie_ts",
+      "label": "cookie.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lmarena_cookie_parsedcookie",
+      "label": "ParsedCookie",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "lmarena_cookie_parsecookieblob",
+      "label": "parseCookieBlob()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "lmarena_cookie_reconstructlmarenacookie",
+      "label": "reconstructLMArenaCookie()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "lmarena_cookie_buildlmarenacookiefromstoredfields",
+      "label": "buildLMArenaCookieFromStoredFields()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L71"
+    },
+    {
+      "id": "lmarena_cookie_readlmarenacookie",
+      "label": "readLMArenaCookie()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L85"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_lmarena_cookie_ts",
+      "target": "lmarena_cookie_parsedcookie",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_lmarena_cookie_ts",
+      "target": "lmarena_cookie_parsecookieblob",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_lmarena_cookie_ts",
+      "target": "lmarena_cookie_reconstructlmarenacookie",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_lmarena_cookie_ts",
+      "target": "lmarena_cookie_buildlmarenacookiefromstoredfields",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_lmarena_cookie_ts",
+      "target": "lmarena_cookie_readlmarenacookie",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "lmarena_cookie_reconstructlmarenacookie",
+      "target": "lmarena_cookie_parsecookieblob",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "lmarena_cookie_buildlmarenacookiefromstoredfields",
+      "target": "lmarena_cookie_reconstructlmarenacookie",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "lmarena_cookie_readlmarenacookie",
+      "target": "lmarena_cookie_reconstructlmarenacookie",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "lmarena_cookie_readlmarenacookie",
+      "target": "lmarena_cookie_buildlmarenacookiefromstoredfields",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L92",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lmarena_cookie_parsecookieblob",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "lmarena_cookie_parsecookieblob",
+      "callee": "indexOf",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "lmarena_cookie_parsecookieblob",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "lmarena_cookie_parsecookieblob",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "lmarena_cookie_parsecookieblob",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "lmarena_cookie_parsecookieblob",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "lmarena_cookie_parsecookieblob",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "lmarena_cookie_reconstructlmarenacookie",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "lmarena_cookie_reconstructlmarenacookie",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "lmarena_cookie_reconstructlmarenacookie",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "lmarena_cookie_reconstructlmarenacookie",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "lmarena_cookie_reconstructlmarenacookie",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "lmarena_cookie_reconstructlmarenacookie",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "lmarena_cookie_reconstructlmarenacookie",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "lmarena_cookie_reconstructlmarenacookie",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "lmarena_cookie_reconstructlmarenacookie",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "lmarena_cookie_reconstructlmarenacookie",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "lmarena_cookie_reconstructlmarenacookie",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "lmarena_cookie_reconstructlmarenacookie",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "lmarena_cookie_reconstructlmarenacookie",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "lmarena_cookie_reconstructlmarenacookie",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "lmarena_cookie_buildlmarenacookiefromstoredfields",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "lmarena_cookie_buildlmarenacookiefromstoredfields",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "lmarena_cookie_buildlmarenacookiefromstoredfields",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "lmarena_cookie_buildlmarenacookiefromstoredfields",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "lmarena_cookie_buildlmarenacookiefromstoredfields",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "lmarena_cookie_buildlmarenacookiefromstoredfields",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "lmarena_cookie_readlmarenacookie",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "lmarena_cookie_readlmarenacookie",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "lmarena_cookie_readlmarenacookie",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\lmarena\\cookie.ts",
+      "source_location": "L98"
+    }
+  ]
+}

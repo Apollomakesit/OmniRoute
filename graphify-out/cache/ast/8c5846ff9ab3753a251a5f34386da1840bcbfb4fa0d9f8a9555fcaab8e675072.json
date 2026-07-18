@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_runtime_magicbytes_mjs",
+      "label": "magicBytes.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\magicBytes.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "runtime_magicbytes_validatebinarymagic",
+      "label": "validateBinaryMagic()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\magicBytes.mjs",
+      "source_location": "L9"
+    },
+    {
+      "id": "runtime_magicbytes_platformbinarylabel",
+      "label": "platformBinaryLabel()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\magicBytes.mjs",
+      "source_location": "L43"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_magicbytes_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\magicBytes.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_magicbytes_mjs",
+      "target": "runtime_magicbytes_validatebinarymagic",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\magicBytes.mjs",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_magicbytes_mjs",
+      "target": "runtime_magicbytes_platformbinarylabel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\magicBytes.mjs",
+      "source_location": "L43",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "runtime_magicbytes_validatebinarymagic",
+      "callee": "existsSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\magicBytes.mjs",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "runtime_magicbytes_validatebinarymagic",
+      "callee": "subarray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\magicBytes.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "runtime_magicbytes_validatebinarymagic",
+      "callee": "readFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\magicBytes.mjs",
+      "source_location": "L13"
+    }
+  ]
+}

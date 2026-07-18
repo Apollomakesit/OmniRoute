@@ -1,0 +1,113 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_providers_validation_cozeerror_ts",
+      "label": "cozeError.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\validation\\cozeError.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "validation_cozeerror_asrecord",
+      "label": "asRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\validation\\cozeError.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "validation_cozeerror_extractcozevalidationerror",
+      "label": "extractCozeValidationError()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\validation\\cozeError.ts",
+      "source_location": "L33"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_providers_validation_cozeerror_ts",
+      "target": "validation_cozeerror_asrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\validation\\cozeError.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_providers_validation_cozeerror_ts",
+      "target": "validation_cozeerror_extractcozevalidationerror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\validation\\cozeError.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "validation_cozeerror_extractcozevalidationerror",
+      "target": "validation_cozeerror_asrecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\validation\\cozeError.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "validation_cozeerror_asrecord",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\validation\\cozeError.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "validation_cozeerror_asrecord",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\validation\\cozeError.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "validation_cozeerror_asrecord",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\validation\\cozeError.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "validation_cozeerror_extractcozevalidationerror",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\validation\\cozeError.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "validation_cozeerror_extractcozevalidationerror",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\validation\\cozeError.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "validation_cozeerror_extractcozevalidationerror",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\validation\\cozeError.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "validation_cozeerror_extractcozevalidationerror",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\validation\\cozeError.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "validation_cozeerror_extractcozevalidationerror",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\validation\\cozeError.ts",
+      "source_location": "L49"
+    }
+  ]
+}

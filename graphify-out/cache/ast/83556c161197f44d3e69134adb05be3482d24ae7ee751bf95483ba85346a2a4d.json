@@ -1,0 +1,611 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "label": "mappers.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "proxies_mappers_torecord",
+      "label": "toRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "proxies_mappers_mapproxyrow",
+      "label": "mapProxyRow()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "proxies_mappers_mapassignmentrow",
+      "label": "mapAssignmentRow()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "proxies_mappers_relay_proxy_types",
+      "label": "RELAY_PROXY_TYPES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L52"
+    },
+    {
+      "id": "proxies_mappers_isrelayproxytype",
+      "label": "isRelayProxyType()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L54"
+    },
+    {
+      "id": "proxies_mappers_extractrelayauth",
+      "label": "extractRelayAuth()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L58"
+    },
+    {
+      "id": "proxies_mappers_isrelayauthmissing",
+      "label": "isRelayAuthMissing()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L92"
+    },
+    {
+      "id": "proxies_mappers_relayrepairmode",
+      "label": "RelayRepairMode",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L96"
+    },
+    {
+      "id": "proxies_mappers_safeparsenotes",
+      "label": "safeParseNotes()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L124"
+    },
+    {
+      "id": "proxies_mappers_toregistryproxyresolution",
+      "label": "toRegistryProxyResolution()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L134"
+    },
+    {
+      "id": "proxies_mappers_normalizescope",
+      "label": "normalizeScope()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L153"
+    },
+    {
+      "id": "proxies_mappers_normalizeassignmentscopeid",
+      "label": "normalizeAssignmentScopeId()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L162"
+    },
+    {
+      "id": "proxies_mappers_tolegacyproxylevel",
+      "label": "toLegacyProxyLevel()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L166"
+    },
+    {
+      "id": "proxies_mappers_coerceproxypayload",
+      "label": "coerceProxyPayload()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L170"
+    },
+    {
+      "id": "proxies_mappers_redactproxysecrets",
+      "label": "redactProxySecrets()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L207"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_encryption_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "db_encryption_decrypt",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "db_encryption_looksencrypted",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_proxies_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_types_jsonrecord",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_types_proxyscope",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_types_proxyregistryrecord",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_types_proxyassignmentrecord",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_types_proxypayload",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_mappers_torecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_mappers_mapproxyrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_mappers_mapassignmentrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_mappers_relay_proxy_types",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_mappers_isrelayproxytype",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_mappers_extractrelayauth",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_mappers_isrelayauthmissing",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_mappers_relayrepairmode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_mappers_relayrepairmode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_mappers_safeparsenotes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L124",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_mappers_toregistryproxyresolution",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_mappers_normalizescope",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_mappers_normalizeassignmentscopeid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L162",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_mappers_tolegacyproxylevel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L166",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_mappers_coerceproxypayload",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L170",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxies_mappers_ts",
+      "target": "proxies_mappers_redactproxysecrets",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L207",
+      "weight": 1.0
+    },
+    {
+      "source": "proxies_mappers_mapproxyrow",
+      "target": "proxies_mappers_torecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "proxies_mappers_mapassignmentrow",
+      "target": "proxies_mappers_torecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "proxies_mappers_isrelayauthmissing",
+      "target": "proxies_mappers_isrelayproxytype",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "proxies_mappers_isrelayauthmissing",
+      "target": "proxies_mappers_extractrelayauth",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "proxies_mappers_relayrepairmode",
+      "target": "proxies_mappers_isrelayproxytype",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "proxies_mappers_relayrepairmode",
+      "target": "proxies_mappers_safeparsenotes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "proxies_mappers_toregistryproxyresolution",
+      "target": "proxies_mappers_torecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L135",
+      "weight": 1.0
+    },
+    {
+      "source": "proxies_mappers_toregistryproxyresolution",
+      "target": "proxies_mappers_isrelayproxytype",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
+      "source": "proxies_mappers_toregistryproxyresolution",
+      "target": "proxies_mappers_extractrelayauth",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
+      "source": "proxies_mappers_coerceproxypayload",
+      "target": "proxies_mappers_torecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L191",
+      "weight": 1.0
+    },
+    {
+      "source": "proxies_mappers_redactproxysecrets",
+      "target": "proxies_mappers_isrelayproxytype",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L209",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "proxies_mappers_mapproxyrow",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "proxies_mappers_mapassignmentrow",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "proxies_mappers_mapassignmentrow",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "proxies_mappers_isrelayproxytype",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "proxies_mappers_extractrelayauth",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "proxies_mappers_extractrelayauth",
+      "callee": "decrypt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "proxies_mappers_extractrelayauth",
+      "callee": "looksEncrypted",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "proxies_mappers_extractrelayauth",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "proxies_mappers_relayrepairmode",
+      "callee": "decrypt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "proxies_mappers_safeparsenotes",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "proxies_mappers_normalizescope",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "proxies_mappers_normalizescope",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "proxies_mappers_coerceproxypayload",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L178"
+    },
+    {
+      "caller_nid": "proxies_mappers_coerceproxypayload",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L180"
+    },
+    {
+      "caller_nid": "proxies_mappers_coerceproxypayload",
+      "callee": "decodeURIComponent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "proxies_mappers_coerceproxypayload",
+      "callee": "decodeURIComponent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L182"
+    },
+    {
+      "caller_nid": "proxies_mappers_coerceproxypayload",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L190"
+    },
+    {
+      "caller_nid": "proxies_mappers_coerceproxypayload",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L192"
+    },
+    {
+      "caller_nid": "proxies_mappers_coerceproxypayload",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L194"
+    },
+    {
+      "caller_nid": "proxies_mappers_redactproxysecrets",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L211"
+    },
+    {
+      "caller_nid": "proxies_mappers_redactproxysecrets",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxies\\mappers.ts",
+      "source_location": "L224"
+    }
+  ]
+}

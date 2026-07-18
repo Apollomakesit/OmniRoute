@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_usage_proxy_logs_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "proxy_logs_route_servererrorresponse",
+      "label": "serverErrorResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "proxy_logs_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "proxy_logs_route_delete",
+      "label": "DELETE()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L42"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_proxy_logs_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_proxylogger_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_proxy_logs_route_ts",
+      "target": "lib_proxylogger_getproxylogs",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_proxy_logs_route_ts",
+      "target": "lib_proxylogger_clearproxylogs",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_proxy_logs_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_proxy_logs_route_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_proxy_logs_route_ts",
+      "target": "proxy_logs_route_servererrorresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_proxy_logs_route_ts",
+      "target": "proxy_logs_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_proxy_logs_route_ts",
+      "target": "proxy_logs_route_delete",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "proxy_logs_route_get",
+      "target": "proxy_logs_route_servererrorresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "proxy_logs_route_delete",
+      "target": "proxy_logs_route_servererrorresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "proxy_logs_route_servererrorresponse",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L5"
+    },
+    {
+      "caller_nid": "proxy_logs_route_servererrorresponse",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "proxy_logs_route_servererrorresponse",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "proxy_logs_route_get",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "proxy_logs_route_get",
+      "callee": "getProxyLogs",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "proxy_logs_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "proxy_logs_route_delete",
+      "callee": "clearProxyLogs",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "proxy_logs_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\proxy-logs\\route.ts",
+      "source_location": "L45"
+    }
+  ]
+}

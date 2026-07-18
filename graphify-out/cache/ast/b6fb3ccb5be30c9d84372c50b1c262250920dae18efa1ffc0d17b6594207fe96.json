@@ -1,0 +1,286 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_clitools_checktoolconfigstatus_ts",
+      "label": "checkToolConfigStatus.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "clitools_checktoolconfigstatus_apiport",
+      "label": "{ apiPort }",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "label": "checkToolConfigStatus()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_clitools_checktoolconfigstatus_ts",
+      "target": "promises",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_clitools_checktoolconfigstatus_ts",
+      "target": "e_github_repos_omniroute_src_shared_services_cliruntime_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_clitools_checktoolconfigstatus_ts",
+      "target": "services_cliruntime_getcliprimaryconfigpath",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_clitools_checktoolconfigstatus_ts",
+      "target": "e_github_repos_omniroute_src_lib_runtime_ports_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_clitools_checktoolconfigstatus_ts",
+      "target": "runtime_ports_getruntimeports",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_clitools_checktoolconfigstatus_ts",
+      "target": "clitools_checktoolconfigstatus_apiport",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_clitools_checktoolconfigstatus_ts",
+      "target": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "getCliPrimaryConfigPath",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "readFile",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "readFile",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "clitools_checktoolconfigstatus_checktoolconfigstatus",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cliTools\\checkToolConfigStatus.ts",
+      "source_location": "L100"
+    }
+  ]
+}

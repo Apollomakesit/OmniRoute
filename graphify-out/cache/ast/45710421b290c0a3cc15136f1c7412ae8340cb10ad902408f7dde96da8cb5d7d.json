@@ -1,0 +1,185 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_comboforecast_ts",
+      "label": "comboForecast.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_comboforecast_comboforecastusagerow",
+      "label": "ComboForecastUsageRow",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "db_comboforecast_comboforecastusagesqlrow",
+      "label": "ComboForecastUsageSqlRow",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "db_comboforecast_tonumber",
+      "label": "toNumber()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L43"
+    },
+    {
+      "id": "db_comboforecast_tostring",
+      "label": "toString()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "db_comboforecast_getcomboforecastusagerows",
+      "label": "getComboForecastUsageRows()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L51"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_comboforecast_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_comboforecast_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_comboforecast_ts",
+      "target": "db_comboforecast_comboforecastusagerow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_comboforecast_ts",
+      "target": "db_comboforecast_comboforecastusagesqlrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_comboforecast_ts",
+      "target": "db_comboforecast_tonumber",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_comboforecast_ts",
+      "target": "db_comboforecast_tostring",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_comboforecast_ts",
+      "target": "db_comboforecast_getcomboforecastusagerows",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_comboforecast_tonumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "db_comboforecast_tostring",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "db_comboforecast_tostring",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "db_comboforecast_getcomboforecastusagerows",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "db_comboforecast_getcomboforecastusagerows",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "db_comboforecast_getcomboforecastusagerows",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "db_comboforecast_getcomboforecastusagerows",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "db_comboforecast_getcomboforecastusagerows",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "db_comboforecast_getcomboforecastusagerows",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "db_comboforecast_getcomboforecastusagerows",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\comboForecast.ts",
+      "source_location": "L97"
+    }
+  ]
+}

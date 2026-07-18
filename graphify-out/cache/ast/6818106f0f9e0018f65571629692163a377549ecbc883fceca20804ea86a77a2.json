@@ -1,0 +1,313 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_examples_plugins_request_logger_index_mjs",
+      "label": "index.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "request_logger_index_levels",
+      "label": "LEVELS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L7"
+    },
+    {
+      "id": "request_logger_index_shouldlog",
+      "label": "shouldLog()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L9"
+    },
+    {
+      "id": "request_logger_index_truncate",
+      "label": "truncate()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L13"
+    },
+    {
+      "id": "request_logger_index_formatbody",
+      "label": "formatBody()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L18"
+    },
+    {
+      "id": "request_logger_index_onrequest",
+      "label": "onRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L31"
+    },
+    {
+      "id": "request_logger_index_onresponse",
+      "label": "onResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L59"
+    },
+    {
+      "id": "request_logger_index_onerror",
+      "label": "onError()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L87"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_examples_plugins_request_logger_index_mjs",
+      "target": "request_logger_index_levels",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_examples_plugins_request_logger_index_mjs",
+      "target": "request_logger_index_shouldlog",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_examples_plugins_request_logger_index_mjs",
+      "target": "request_logger_index_truncate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_examples_plugins_request_logger_index_mjs",
+      "target": "request_logger_index_formatbody",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_examples_plugins_request_logger_index_mjs",
+      "target": "request_logger_index_onrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_examples_plugins_request_logger_index_mjs",
+      "target": "request_logger_index_onresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_examples_plugins_request_logger_index_mjs",
+      "target": "request_logger_index_onerror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "request_logger_index_formatbody",
+      "target": "request_logger_index_truncate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "request_logger_index_onrequest",
+      "target": "request_logger_index_shouldlog",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "request_logger_index_onrequest",
+      "target": "request_logger_index_formatbody",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "request_logger_index_onresponse",
+      "target": "request_logger_index_shouldlog",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "request_logger_index_onresponse",
+      "target": "request_logger_index_formatbody",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "request_logger_index_onerror",
+      "target": "request_logger_index_shouldlog",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L93",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "request_logger_index_truncate",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "request_logger_index_formatbody",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "request_logger_index_formatbody",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "request_logger_index_onrequest",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "request_logger_index_onrequest",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "request_logger_index_onrequest",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "request_logger_index_onrequest",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "request_logger_index_onresponse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "request_logger_index_onresponse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "request_logger_index_onresponse",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "request_logger_index_onresponse",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "request_logger_index_onresponse",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "request_logger_index_onerror",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "request_logger_index_onerror",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "request_logger_index_onerror",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "request_logger_index_onerror",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "request_logger_index_onerror",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "request_logger_index_onerror",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\plugins\\request-logger\\index.mjs",
+      "source_location": "L99"
+    }
+  ]
+}

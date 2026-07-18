@@ -1,0 +1,136 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_auth_status_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\auth\\status\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "status_route_getjwtsecret",
+      "label": "getJwtSecret()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\auth\\status\\route.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "status_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\auth\\status\\route.ts",
+      "source_location": "L10"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_auth_status_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\auth\\status\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_auth_status_route_ts",
+      "target": "headers",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\auth\\status\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_auth_status_route_ts",
+      "target": "jose",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\auth\\status\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_auth_status_route_ts",
+      "target": "status_route_getjwtsecret",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\auth\\status\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_auth_status_route_ts",
+      "target": "status_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\auth\\status\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "status_route_get",
+      "target": "status_route_getjwtsecret",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\auth\\status\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "status_route_getjwtsecret",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\auth\\status\\route.ts",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "status_route_getjwtsecret",
+      "callee": "encode",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\auth\\status\\route.ts",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "status_route_get",
+      "callee": "cookies",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\auth\\status\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "status_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\auth\\status\\route.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "status_route_get",
+      "callee": "jwtVerify",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\auth\\status\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "status_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\auth\\status\\route.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "status_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\auth\\status\\route.ts",
+      "source_location": "L23"
+    }
+  ]
+}

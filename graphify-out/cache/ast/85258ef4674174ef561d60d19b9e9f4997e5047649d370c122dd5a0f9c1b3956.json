@@ -1,0 +1,110 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_oauth_connection_test_timeout_test_ts",
+      "label": "oauth-connection-test-timeout.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\oauth-connection-test-timeout.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_oauth_connection_test_timeout_test_connection",
+      "label": "connection",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\oauth-connection-test-timeout.test.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "unit_oauth_connection_test_timeout_test_makeaborterror",
+      "label": "makeAbortError()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\oauth-connection-test-timeout.test.ts",
+      "source_location": "L61"
+    },
+    {
+      "id": "unit_oauth_connection_test_timeout_test_withdeadline",
+      "label": "withDeadline()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\oauth-connection-test-timeout.test.ts",
+      "source_location": "L67"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_oauth_connection_test_timeout_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\oauth-connection-test-timeout.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_oauth_connection_test_timeout_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\oauth-connection-test-timeout.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_oauth_connection_test_timeout_test_ts",
+      "target": "e_github_repos_omniroute_src_app_api_providers_id_test_route_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\oauth-connection-test-timeout.test.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_oauth_connection_test_timeout_test_ts",
+      "target": "test_route_testoauthconnection",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\oauth-connection-test-timeout.test.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_oauth_connection_test_timeout_test_ts",
+      "target": "unit_oauth_connection_test_timeout_test_connection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\oauth-connection-test-timeout.test.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_oauth_connection_test_timeout_test_ts",
+      "target": "unit_oauth_connection_test_timeout_test_makeaborterror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\oauth-connection-test-timeout.test.ts",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_oauth_connection_test_timeout_test_ts",
+      "target": "unit_oauth_connection_test_timeout_test_withdeadline",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\oauth-connection-test-timeout.test.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_oauth_connection_test_timeout_test_withdeadline",
+      "callee": "race",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\oauth-connection-test-timeout.test.ts",
+      "source_location": "L68"
+    }
+  ]
+}

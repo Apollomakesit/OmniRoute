@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_examples_omniroute_cmd_hello_index_mjs",
+      "label": "index.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\omniroute-cmd-hello\\index.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "omniroute_cmd_hello_index_meta",
+      "label": "meta",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\omniroute-cmd-hello\\index.mjs",
+      "source_location": "L7"
+    },
+    {
+      "id": "omniroute_cmd_hello_index_register",
+      "label": "register()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\omniroute-cmd-hello\\index.mjs",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_examples_omniroute_cmd_hello_index_mjs",
+      "target": "omniroute_cmd_hello_index_meta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\omniroute-cmd-hello\\index.mjs",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_examples_omniroute_cmd_hello_index_mjs",
+      "target": "omniroute_cmd_hello_index_register",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\omniroute-cmd-hello\\index.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "omniroute_cmd_hello_index_register",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\omniroute-cmd-hello\\index.mjs",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "omniroute_cmd_hello_index_register",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\omniroute-cmd-hello\\index.mjs",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "omniroute_cmd_hello_index_register",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\omniroute-cmd-hello\\index.mjs",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "omniroute_cmd_hello_index_register",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\examples\\omniroute-cmd-hello\\index.mjs",
+      "source_location": "L15"
+    }
+  ]
+}

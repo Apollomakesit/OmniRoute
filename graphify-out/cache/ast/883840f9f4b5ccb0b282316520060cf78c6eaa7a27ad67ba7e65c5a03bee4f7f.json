@@ -1,0 +1,133 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_types_pagination_ts",
+      "label": "pagination.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\types\\pagination.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "types_pagination_paginationparams",
+      "label": "PaginationParams",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\types\\pagination.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "types_pagination_paginatedresponse",
+      "label": "PaginatedResponse",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\types\\pagination.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "types_pagination_paginationparamsschema",
+      "label": "PaginationParamsSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\types\\pagination.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "types_pagination_parsepaginationparams",
+      "label": "parsePaginationParams()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\types\\pagination.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "types_pagination_buildpaginatedresponse",
+      "label": "buildPaginatedResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\types\\pagination.ts",
+      "source_location": "L49"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_types_pagination_ts",
+      "target": "zod",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\types\\pagination.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_types_pagination_ts",
+      "target": "types_pagination_paginationparams",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\types\\pagination.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_types_pagination_ts",
+      "target": "types_pagination_paginatedresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\types\\pagination.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_types_pagination_ts",
+      "target": "types_pagination_paginationparamsschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\types\\pagination.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_types_pagination_ts",
+      "target": "types_pagination_parsepaginationparams",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\types\\pagination.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_types_pagination_ts",
+      "target": "types_pagination_buildpaginatedresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\types\\pagination.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "types_pagination_parsepaginationparams",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\types\\pagination.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "types_pagination_parsepaginationparams",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\types\\pagination.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "types_pagination_parsepaginationparams",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\types\\pagination.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "types_pagination_buildpaginatedresponse",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\types\\pagination.ts",
+      "source_location": "L59"
+    }
+  ]
+}

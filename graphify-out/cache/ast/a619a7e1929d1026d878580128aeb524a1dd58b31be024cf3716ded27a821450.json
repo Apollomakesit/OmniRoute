@@ -1,0 +1,867 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "label": "redisQuotaStore.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "quota_redisquotastore_redislike",
+      "label": "RedisLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "quota_redisquotastore_getredisclient",
+      "label": "getRedisClient()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L48"
+    },
+    {
+      "id": "quota_redisquotastore_resetredisclient",
+      "label": "resetRedisClient()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L67"
+    },
+    {
+      "id": "quota_redisquotastore_bucketkey",
+      "label": "bucketKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L77"
+    },
+    {
+      "id": "quota_redisquotastore_ttlseconds",
+      "label": "ttlSeconds()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L81"
+    },
+    {
+      "id": "quota_redisquotastore_slidingwindoweffective",
+      "label": "slidingWindowEffective()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L90"
+    },
+    {
+      "id": "quota_redisquotastore_redisquotastore",
+      "label": "RedisQuotaStore",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L107"
+    },
+    {
+      "id": "quota_redisquotastore_redisquotastore_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L110"
+    },
+    {
+      "id": "quota_redisquotastore_redisquotastore_client",
+      "label": ".client()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L114"
+    },
+    {
+      "id": "quota_redisquotastore_redisquotastore_consume",
+      "label": ".consume()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L122"
+    },
+    {
+      "id": "quota_redisquotastore_redisquotastore_peek",
+      "label": ".peek()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L151"
+    },
+    {
+      "id": "quota_redisquotastore_redisquotastore_poolconsumedtotal",
+      "label": ".poolConsumedTotal()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L182"
+    },
+    {
+      "id": "quota_redisquotastore_redisquotastore_poolusage",
+      "label": ".poolUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L217"
+    },
+    {
+      "id": "quota_redisquotastore_redisquotastore_poolusagewithdimensions",
+      "label": ".poolUsageWithDimensions()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L242"
+    },
+    {
+      "id": "quota_redisquotastore_redisquotastore_clear",
+      "label": ".clear()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L323"
+    },
+    {
+      "id": "quota_redisquotastore_getredisquotastore",
+      "label": "getRedisQuotaStore()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L341"
+    },
+    {
+      "id": "quota_redisquotastore_resetredisquotastore",
+      "label": "resetRedisQuotaStore()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L349"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "lib_localdb_getpool",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "lib_localdb_listallocationsforapikey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_dimensions_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "quota_dimensions_window_ms",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "quota_dimensions_dimensionkeytostring",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_dimensions_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "quota_dimensions_dimensionkey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "quota_types_quotastore",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "quota_types_poolusagesnapshot",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "e_github_repos_omniroute_src_lib_quota_burnrate_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "quota_burnrate_computeburnratefromwindow",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "quota_redisquotastore_redislike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "quota_redisquotastore_getredisclient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "quota_redisquotastore_resetredisclient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "quota_redisquotastore_bucketkey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "quota_redisquotastore_ttlseconds",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "quota_redisquotastore_slidingwindoweffective",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "quota_redisquotastore_redisquotastore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore",
+      "target": "quota_redisquotastore_redisquotastore_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore",
+      "target": "quota_redisquotastore_redisquotastore_client",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore",
+      "target": "quota_redisquotastore_redisquotastore_consume",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore",
+      "target": "quota_redisquotastore_redisquotastore_peek",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L151",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore",
+      "target": "quota_redisquotastore_redisquotastore_poolconsumedtotal",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L182",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore",
+      "target": "quota_redisquotastore_redisquotastore_poolusage",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L217",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore",
+      "target": "quota_redisquotastore_redisquotastore_poolusagewithdimensions",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L242",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore",
+      "target": "quota_redisquotastore_redisquotastore_clear",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L323",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "quota_redisquotastore_getredisquotastore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L341",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_redisquotastore_ts",
+      "target": "quota_redisquotastore_resetredisquotastore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L349",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_getredisclient",
+      "target": "ioredis",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore_client",
+      "target": "quota_redisquotastore_getredisclient",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L115",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore_consume",
+      "target": "quota_redisquotastore_redisquotastore_client",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore_consume",
+      "target": "quota_redisquotastore_bucketkey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L129",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore_consume",
+      "target": "quota_redisquotastore_ttlseconds",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L131",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore_consume",
+      "target": "quota_redisquotastore_slidingwindoweffective",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L145",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore_peek",
+      "target": "quota_redisquotastore_redisquotastore_client",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L157",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore_peek",
+      "target": "quota_redisquotastore_bucketkey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L158",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore_peek",
+      "target": "quota_redisquotastore_slidingwindoweffective",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L165",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore_poolconsumedtotal",
+      "target": "quota_redisquotastore_redisquotastore_client",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L192",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore_poolconsumedtotal",
+      "target": "quota_redisquotastore_bucketkey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L197",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore_poolconsumedtotal",
+      "target": "quota_redisquotastore_slidingwindoweffective",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L210",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore_poolusagewithdimensions",
+      "target": "quota_redisquotastore_redisquotastore_peek",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L274",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore_clear",
+      "target": "quota_redisquotastore_redisquotastore_client",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L329",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_redisquotastore_redisquotastore_clear",
+      "target": "quota_redisquotastore_bucketkey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L330",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "quota_redisquotastore_ttlseconds",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_slidingwindoweffective",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_consume",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_consume",
+      "callee": "dimensionKeyToString",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_consume",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_consume",
+      "callee": "incrbyfloat",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_consume",
+      "callee": "expire",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_consume",
+      "callee": "expire",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L137"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_consume",
+      "callee": "parseFloat",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L139"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_consume",
+      "callee": "mget",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L142"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_consume",
+      "callee": "parseFloat",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L143"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_peek",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L152"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_peek",
+      "callee": "dimensionKeyToString",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L153"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_peek",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_peek",
+      "callee": "mget",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_peek",
+      "callee": "parseFloat",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_peek",
+      "callee": "parseFloat",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolconsumedtotal",
+      "callee": "getPool",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L183"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolconsumedtotal",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L186"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolconsumedtotal",
+      "callee": "dimensionKeyToString",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L187"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolconsumedtotal",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L189"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolconsumedtotal",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L197"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolconsumedtotal",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L198"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolconsumedtotal",
+      "callee": "mget",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L201"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolconsumedtotal",
+      "callee": "parseFloat",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L206"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolconsumedtotal",
+      "callee": "parseFloat",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L207"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolusage",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L218"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolusage",
+      "callee": "getPool",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L219"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolusage",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L224"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolusage",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L233"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolusagewithdimensions",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L246"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolusagewithdimensions",
+      "callee": "getPool",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L247"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolusagewithdimensions",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L252"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolusagewithdimensions",
+      "callee": "reduce",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L258"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolusagewithdimensions",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L282"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolusagewithdimensions",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L291"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolusagewithdimensions",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L300"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolusagewithdimensions",
+      "callee": "computeBurnRateFromWindow",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L305"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_poolusagewithdimensions",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L314"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_clear",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L324"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_clear",
+      "callee": "dimensionKeyToString",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L325"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_clear",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L327"
+    },
+    {
+      "caller_nid": "quota_redisquotastore_redisquotastore_clear",
+      "callee": "del",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\redisQuotaStore.ts",
+      "source_location": "L333"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_a2a_taskexecution_ts",
+      "label": "taskExecution.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "a2a_taskexecution_taskmanagerlike",
+      "label": "TaskManagerLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "a2a_taskexecution_streamtaskresult",
+      "label": "StreamTaskResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "a2a_taskexecution_a2askillhandler",
+      "label": "A2ASkillHandler",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "a2a_taskexecution_a2a_skill_handlers",
+      "label": "A2A_SKILL_HANDLERS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "a2a_taskexecution_executea2ataskwithstate",
+      "label": "executeA2ATaskWithState()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L46"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_taskexecution_ts",
+      "target": "e_github_repos_omniroute_src_lib_a2a_taskmanager_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_taskexecution_ts",
+      "target": "a2a_taskmanager_a2atask",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_taskexecution_ts",
+      "target": "a2a_taskmanager_taskartifact",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_taskexecution_ts",
+      "target": "a2a_taskexecution_taskmanagerlike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_taskexecution_ts",
+      "target": "a2a_taskexecution_streamtaskresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_taskexecution_ts",
+      "target": "a2a_taskexecution_a2askillhandler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_taskexecution_ts",
+      "target": "a2a_taskexecution_a2a_skill_handlers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_a2a_taskexecution_ts",
+      "target": "a2a_taskexecution_executea2ataskwithstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "a2a_taskexecution_executea2ataskwithstate",
+      "callee": "handler",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "a2a_taskexecution_executea2ataskwithstate",
+      "callee": "updateTask",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "a2a_taskexecution_executea2ataskwithstate",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "a2a_taskexecution_executea2ataskwithstate",
+      "callee": "updateTask",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\a2a\\taskExecution.ts",
+      "source_location": "L58"
+    }
+  ]
+}

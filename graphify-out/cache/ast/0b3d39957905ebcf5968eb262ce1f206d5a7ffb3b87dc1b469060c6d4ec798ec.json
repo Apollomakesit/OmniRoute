@@ -1,0 +1,118 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_plugins_signing_ts",
+      "label": "signing.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\signing.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "plugins_signing_sha256",
+      "label": "sha256()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\signing.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "plugins_signing_verifysha256",
+      "label": "verifySha256()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\signing.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "plugins_signing_verifyed25519",
+      "label": "verifyEd25519()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\signing.ts",
+      "source_location": "L27"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_signing_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\signing.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_signing_ts",
+      "target": "plugins_signing_sha256",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\signing.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_signing_ts",
+      "target": "plugins_signing_verifysha256",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\signing.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_plugins_signing_ts",
+      "target": "plugins_signing_verifyed25519",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\signing.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "plugins_signing_verifysha256",
+      "target": "plugins_signing_sha256",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\signing.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "plugins_signing_sha256",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\signing.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "plugins_signing_sha256",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\signing.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "plugins_signing_sha256",
+      "callee": "createHash",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\signing.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "plugins_signing_verifyed25519",
+      "callee": "createPublicKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\signing.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "plugins_signing_verifyed25519",
+      "callee": "verify",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\plugins\\signing.ts",
+      "source_location": "L30"
+    }
+  ]
+}

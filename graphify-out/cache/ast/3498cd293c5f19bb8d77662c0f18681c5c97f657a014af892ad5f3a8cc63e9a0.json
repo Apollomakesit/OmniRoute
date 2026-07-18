@@ -1,0 +1,132 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_passthroughtoolnames_ts",
+      "label": "passthroughToolNames.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\passthroughToolNames.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_passthroughtoolnames_buildclaudepassthroughtoolnamemap",
+      "label": "buildClaudePassthroughToolNameMap()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\passthroughToolNames.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "chatcore_passthroughtoolnames_restoreclaudepassthroughtoolnames",
+      "label": "restoreClaudePassthroughToolNames()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\passthroughToolNames.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "chatcore_passthroughtoolnames_mergeresponsetoolnamemap",
+      "label": "mergeResponseToolNameMap()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\passthroughToolNames.ts",
+      "source_location": "L48"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_passthroughtoolnames_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_request_openai_to_claude_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\passthroughToolNames.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_passthroughtoolnames_ts",
+      "target": "request_openai_to_claude_claude_oauth_tool_prefix",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\passthroughToolNames.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_passthroughtoolnames_ts",
+      "target": "chatcore_passthroughtoolnames_buildclaudepassthroughtoolnamemap",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\passthroughToolNames.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_passthroughtoolnames_ts",
+      "target": "chatcore_passthroughtoolnames_restoreclaudepassthroughtoolnames",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\passthroughToolNames.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_passthroughtoolnames_ts",
+      "target": "chatcore_passthroughtoolnames_mergeresponsetoolnamemap",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\passthroughToolNames.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_passthroughtoolnames_buildclaudepassthroughtoolnamemap",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\passthroughToolNames.ts",
+      "source_location": "L4"
+    },
+    {
+      "caller_nid": "chatcore_passthroughtoolnames_buildclaudepassthroughtoolnamemap",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\passthroughToolNames.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "chatcore_passthroughtoolnames_buildclaudepassthroughtoolnamemap",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\passthroughToolNames.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "chatcore_passthroughtoolnames_restoreclaudepassthroughtoolnames",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\passthroughToolNames.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "chatcore_passthroughtoolnames_restoreclaudepassthroughtoolnames",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\passthroughToolNames.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "chatcore_passthroughtoolnames_mergeresponsetoolnamemap",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\passthroughToolNames.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "chatcore_passthroughtoolnames_mergeresponsetoolnamemap",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\passthroughToolNames.ts",
+      "source_location": "L62"
+    }
+  ]
+}

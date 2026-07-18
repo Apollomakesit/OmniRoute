@@ -1,0 +1,505 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "generations_route_options",
+      "label": "OPTIONS()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "generations_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "generations_route_posthandler",
+      "label": "postHandler()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L49"
+    },
+    {
+      "id": "generations_route_post",
+      "label": "POST",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L112"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_handlers_videogeneration_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "handlers_videogeneration_handlevideogeneration",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_handlers_videogeneration_googleflow_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "videogeneration_googleflow_resolvevideocredentialprovider",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "e_github_repos_omniroute_src_middleware_promptinjectionguard_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "middleware_promptinjectionguard_withinjectionguard",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "e_github_repos_omniroute_src_sse_services_auth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "services_auth_getprovidercredentialswithquotapreflight",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "services_auth_clearrecoveredproviderstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_videoregistry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "config_videoregistry_parsevideomodel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "config_videoregistry_getvideoprovider",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "utils_error_errorresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_constants_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "config_constants_http_status",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "e_github_repos_omniroute_src_sse_utils_logger_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_apikeypolicy_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "utils_apikeypolicy_enforceapikeypolicy",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "e_github_repos_omniroute_src_app_api_v1_shared_ratelimit_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "shared_ratelimit_isallratelimitedcredentials",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "shared_ratelimit_ratelimitedproviderresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "e_github_repos_omniroute_src_app_api_v1_shared_mediagenerationroute_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "shared_mediagenerationroute_failedmediagenerationresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "shared_mediagenerationroute_mediagenerationoptionsresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "shared_mediagenerationroute_promptrequiredresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "shared_mediagenerationroute_readmediagenerationbody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "shared_mediagenerationroute_successfulmediagenerationresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "e_github_repos_omniroute_src_app_api_v1_shared_specialtycatalog_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "shared_specialtycatalog_getspecialtymodelsresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "generations_route_options",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "generations_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "generations_route_posthandler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_videos_generations_route_ts",
+      "target": "generations_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L112",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "generations_route_options",
+      "callee": "mediaGenerationOptionsResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "generations_route_get",
+      "callee": "getSpecialtyModelsResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "generations_route_posthandler",
+      "callee": "readMediaGenerationBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "generations_route_posthandler",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "generations_route_posthandler",
+      "callee": "promptRequiredResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "generations_route_posthandler",
+      "callee": "enforceApiKeyPolicy",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "generations_route_posthandler",
+      "callee": "parseVideoModel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "generations_route_posthandler",
+      "callee": "errorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "generations_route_posthandler",
+      "callee": "getVideoProvider",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "generations_route_posthandler",
+      "callee": "getProviderCredentialsWithQuotaPreflight",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "generations_route_posthandler",
+      "callee": "resolveVideoCredentialProvider",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "generations_route_posthandler",
+      "callee": "errorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "generations_route_posthandler",
+      "callee": "isAllRateLimitedCredentials",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "generations_route_posthandler",
+      "callee": "rateLimitedProviderResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "generations_route_posthandler",
+      "callee": "handleVideoGeneration",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "generations_route_posthandler",
+      "callee": "clearRecoveredProviderState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "generations_route_posthandler",
+      "callee": "successfulMediaGenerationResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "generations_route_posthandler",
+      "callee": "failedMediaGenerationResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\videos\\generations\\route.ts",
+      "source_location": "L109"
+    }
+  ]
+}

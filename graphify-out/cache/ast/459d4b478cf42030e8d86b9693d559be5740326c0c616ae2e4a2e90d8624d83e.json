@@ -1,0 +1,119 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_sse_handlers_rejectedrequestusage_ts",
+      "label": "rejectedRequestUsage.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\handlers\\rejectedRequestUsage.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "handlers_rejectedrequestusage_rejectedrequestusageinput",
+      "label": "RejectedRequestUsageInput",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\handlers\\rejectedRequestUsage.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "handlers_rejectedrequestusage_recordrejectedrequestusage",
+      "label": "recordRejectedRequestUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\handlers\\rejectedRequestUsage.ts",
+      "source_location": "L40"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_sse_handlers_rejectedrequestusage_ts",
+      "target": "e_github_repos_omniroute_src_lib_usagedb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\handlers\\rejectedRequestUsage.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_handlers_rejectedrequestusage_ts",
+      "target": "lib_usagedb_savecalllog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\handlers\\rejectedRequestUsage.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_handlers_rejectedrequestusage_ts",
+      "target": "lib_usagedb_saverequestusage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\handlers\\rejectedRequestUsage.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_handlers_rejectedrequestusage_ts",
+      "target": "handlers_rejectedrequestusage_rejectedrequestusageinput",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\handlers\\rejectedRequestUsage.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_sse_handlers_rejectedrequestusage_ts",
+      "target": "handlers_rejectedrequestusage_recordrejectedrequestusage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\handlers\\rejectedRequestUsage.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "handlers_rejectedrequestusage_recordrejectedrequestusage",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\handlers\\rejectedRequestUsage.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "handlers_rejectedrequestusage_recordrejectedrequestusage",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\handlers\\rejectedRequestUsage.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "handlers_rejectedrequestusage_recordrejectedrequestusage",
+      "callee": "saveCallLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\handlers\\rejectedRequestUsage.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "handlers_rejectedrequestusage_recordrejectedrequestusage",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\handlers\\rejectedRequestUsage.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "handlers_rejectedrequestusage_recordrejectedrequestusage",
+      "callee": "saveRequestUsage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\handlers\\rejectedRequestUsage.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "handlers_rejectedrequestusage_recordrejectedrequestusage",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\sse\\handlers\\rejectedRequestUsage.ts",
+      "source_location": "L92"
+    }
+  ]
+}

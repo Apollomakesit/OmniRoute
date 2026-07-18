@@ -1,0 +1,806 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "label": "gen-provider-reference.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_gen_provider_reference_dirname",
+      "label": "__dirname",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "docs_gen_provider_reference_root",
+      "label": "ROOT",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "docs_gen_provider_reference_out_file",
+      "label": "OUT_FILE",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "docs_gen_provider_reference_providerrecord",
+      "label": "ProviderRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "docs_gen_provider_reference_asrecords",
+      "label": "asRecords()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "docs_gen_provider_reference_escapecell",
+      "label": "escapeCell()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L51"
+    },
+    {
+      "id": "docs_gen_provider_reference_row",
+      "label": "row()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L57"
+    },
+    {
+      "id": "docs_gen_provider_reference_categorytags",
+      "label": "categoryTags()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L66"
+    },
+    {
+      "id": "docs_gen_provider_reference_sortbyid",
+      "label": "sortById()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L77"
+    },
+    {
+      "id": "docs_gen_provider_reference_buildsection",
+      "label": "buildSection()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L81"
+    },
+    {
+      "id": "docs_gen_provider_reference_buildheader",
+      "label": "buildHeader()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L95"
+    },
+    {
+      "id": "docs_gen_provider_reference_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L137"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "node_url",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_providers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "constants_providers_free_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "constants_providers_oauth_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "constants_providers_web_cookie_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "constants_providers_apikey_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "constants_providers_local_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "constants_providers_search_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "constants_providers_audio_only_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "constants_providers_upstream_proxy_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "constants_providers_cloud_agent_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "constants_providers_system_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "constants_providers_image_only_provider_ids",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "constants_providers_aggregator_provider_ids",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "constants_providers_enterprise_cloud_provider_ids",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "constants_providers_video_provider_ids",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "constants_providers_embedding_rerank_provider_ids",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "constants_providers_self_hosted_chat_provider_ids",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "docs_gen_provider_reference_dirname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "docs_gen_provider_reference_root",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "docs_gen_provider_reference_out_file",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "docs_gen_provider_reference_providerrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "docs_gen_provider_reference_asrecords",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "docs_gen_provider_reference_escapecell",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "docs_gen_provider_reference_row",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "docs_gen_provider_reference_categorytags",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "docs_gen_provider_reference_sortbyid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "docs_gen_provider_reference_buildsection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "docs_gen_provider_reference_buildheader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_docs_gen_provider_reference_ts",
+      "target": "docs_gen_provider_reference_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L137",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_gen_provider_reference_row",
+      "target": "docs_gen_provider_reference_escapecell",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_gen_provider_reference_buildsection",
+      "target": "docs_gen_provider_reference_sortbyid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_gen_provider_reference_buildsection",
+      "target": "docs_gen_provider_reference_categorytags",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_gen_provider_reference_buildsection",
+      "target": "docs_gen_provider_reference_row",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_gen_provider_reference_main",
+      "target": "docs_gen_provider_reference_asrecords",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L138",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_gen_provider_reference_main",
+      "target": "docs_gen_provider_reference_buildsection",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L163",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_gen_provider_reference_main",
+      "target": "docs_gen_provider_reference_buildheader",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L191",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "docs_gen_provider_reference_asrecords",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_asrecords",
+      "callee": "values",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_escapecell",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_escapecell",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_escapecell",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_categorytags",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_categorytags",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_categorytags",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_categorytags",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_categorytags",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_categorytags",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_categorytags",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_categorytags",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_categorytags",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_categorytags",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_categorytags",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_categorytags",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_sortbyid",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_buildsection",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_buildsection",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_buildsection",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_buildsection",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_buildsection",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_buildsection",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_buildsection",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_buildheader",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_buildheader",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_buildheader",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_buildheader",
+      "callee": "readFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_buildheader",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_buildheader",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L150"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L151"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L152"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L153"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L156"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L158"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_main",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L175"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_main",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L191"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_main",
+      "callee": "writeFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L192"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L193"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L194"
+    },
+    {
+      "caller_nid": "docs_gen_provider_reference_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\docs\\gen-provider-reference.ts",
+      "source_location": "L195"
+    }
+  ]
+}

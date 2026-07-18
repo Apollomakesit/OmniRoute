@@ -1,0 +1,542 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "label": "rerank.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "handlers_rerank_buildauthheader",
+      "label": "buildAuthHeader()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "handlers_rerank_transformrequestforprovider",
+      "label": "transformRequestForProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "handlers_rerank_transformresponsefromprovider",
+      "label": "transformResponseFromProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L57"
+    },
+    {
+      "id": "handlers_rerank_handlererank",
+      "label": "handleRerank()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L113"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_cors_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "utils_cors_cors_headers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_rerankregistry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "config_rerankregistry_getrerankprovider",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "config_rerankregistry_parsererankmodel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "config_rerankregistry_rerank_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "utils_error_errorresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_domain_omnirouteresponsemeta",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "domain_omnirouteresponsemeta_attachomniroutemetaheaders",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_usage_costcalculator",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "usage_costcalculator_calculatemodalcost",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_shared_utils_requestid",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "utils_requestid_generaterequestid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_usagedb",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "lib_usagedb_savecalllog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "handlers_rerank_buildauthheader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "handlers_rerank_transformrequestforprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "handlers_rerank_transformresponsefromprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_rerank_ts",
+      "target": "handlers_rerank_handlererank",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_rerank_handlererank",
+      "target": "handlers_rerank_transformrequestforprovider",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L144",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_rerank_handlererank",
+      "target": "handlers_rerank_buildauthheader",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L164",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_rerank_handlererank",
+      "target": "handlers_rerank_transformresponsefromprovider",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L178",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "handlers_rerank_transformrequestforprovider",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "handlers_rerank_transformrequestforprovider",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "handlers_rerank_transformresponsefromprovider",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "handlers_rerank_transformresponsefromprovider",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "handlers_rerank_transformresponsefromprovider",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "handlers_rerank_transformresponsefromprovider",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "handlers_rerank_transformresponsefromprovider",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "handlers_rerank_transformresponsefromprovider",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "handlers_rerank_transformresponsefromprovider",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "handlers_rerank_transformresponsefromprovider",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "handlers_rerank_transformresponsefromprovider",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "errorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "errorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "errorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "parseRerankModel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "getRerankProvider",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "errorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "errorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L160"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L166"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L170"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L170"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "errorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L171"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L184"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "calculateModalCost",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L185"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L187"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "saveCallLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L187"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L193"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L195"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "attachOmniRouteMetaHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L199"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L203"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "generateRequestId",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L204"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L206"
+    },
+    {
+      "caller_nid": "handlers_rerank_handlererank",
+      "callee": "errorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\rerank.ts",
+      "source_location": "L208"
+    }
+  ]
+}

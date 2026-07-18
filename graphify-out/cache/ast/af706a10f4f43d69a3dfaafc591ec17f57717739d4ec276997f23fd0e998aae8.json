@@ -1,0 +1,175 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_signature_ts",
+      "label": "signature.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "toolsearch_signature_zodlike",
+      "label": "ZodLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "toolsearch_signature_unwrap",
+      "label": "unwrap()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "toolsearch_signature_isoptional",
+      "label": "isOptional()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "toolsearch_signature_zodtypetots",
+      "label": "zodTypeToTs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "toolsearch_signature_zodtotssignature",
+      "label": "zodToTsSignature()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L66"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_signature_ts",
+      "target": "toolsearch_signature_zodlike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_signature_ts",
+      "target": "toolsearch_signature_unwrap",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_signature_ts",
+      "target": "toolsearch_signature_isoptional",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_signature_ts",
+      "target": "toolsearch_signature_zodtypetots",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_mcp_server_toolsearch_signature_ts",
+      "target": "toolsearch_signature_zodtotssignature",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "toolsearch_signature_zodtypetots",
+      "target": "toolsearch_signature_unwrap",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "toolsearch_signature_zodtypetots",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "toolsearch_signature_zodtypetots",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "toolsearch_signature_zodtypetots",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "toolsearch_signature_zodtypetots",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "toolsearch_signature_zodtypetots",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "toolsearch_signature_zodtypetots",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "toolsearch_signature_zodtotssignature",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "toolsearch_signature_zodtotssignature",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "toolsearch_signature_zodtotssignature",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "toolsearch_signature_zodtotssignature",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\mcp-server\\toolSearch\\signature.ts",
+      "source_location": "L81"
+    }
+  ]
+}

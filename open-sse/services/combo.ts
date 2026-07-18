@@ -127,7 +127,7 @@ import {
   computeClosestRetryAfter,
   waitForCooldownAwareRetry,
 } from "../../src/sse/services/cooldownAwareRetry.ts";
-import { handleFusionChat, type FusionTuning } from "./fusion.ts";
+import { handleFusionChat, type FusionTuning, type FusionToolsConfig } from "./fusion.ts";
 import { handlePipelineChat, type PipelineStep } from "./pipeline.ts";
 import {
   TRANSIENT_FOR_SEMAPHORE,
@@ -695,6 +695,7 @@ export async function handleComboChat({
   signal,
   apiKeyAllowedConnections = null,
   nesting = null,
+  clientDialect = null,
 }: HandleComboChatOptions): Promise<Response> {
   const comboCtx = createComboContext({ body, combo, settings, relayOptions, log });
   const {
@@ -828,6 +829,12 @@ export async function handleComboChat({
         return null;
       })
       .filter((m): m is string => Boolean(m));
+    const fusionTools =
+      cfg.fusionTools && typeof cfg.fusionTools === "object"
+        ? (cfg.fusionTools as FusionToolsConfig)
+        : undefined;
+    const fusionStreamProgress =
+      typeof cfg.fusionStreamProgress === "boolean" ? cfg.fusionStreamProgress : undefined;
     return handleFusionChat({
       body,
       models: fusionModels,
@@ -836,6 +843,9 @@ export async function handleComboChat({
       comboName: combo.name,
       judgeModel,
       tuning: fusionTuning,
+      toolsConfig: fusionTools,
+      streamProgress: fusionStreamProgress,
+      clientDialect,
     });
   }
 

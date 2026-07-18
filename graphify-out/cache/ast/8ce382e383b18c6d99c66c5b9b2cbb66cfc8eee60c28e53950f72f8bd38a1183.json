@@ -1,0 +1,225 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_wildcardrouter_ts",
+      "label": "wildcardRouter.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_wildcardrouter_wildcardmatch",
+      "label": "wildcardMatch()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "services_wildcardrouter_getspecificity",
+      "label": "getSpecificity()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "services_wildcardrouter_resolvewildcardalias",
+      "label": "resolveWildcardAlias()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L67"
+    },
+    {
+      "id": "services_wildcardrouter_resolvemodel",
+      "label": "resolveModel()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L105"
+    },
+    {
+      "id": "services_wildcardrouter_wildcardaliasentry",
+      "label": "WildcardAliasEntry",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L122"
+    },
+    {
+      "id": "services_wildcardrouter_resolvedwildcardalias",
+      "label": "ResolvedWildcardAlias",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L132"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_wildcardrouter_ts",
+      "target": "services_wildcardrouter_wildcardmatch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_wildcardrouter_ts",
+      "target": "services_wildcardrouter_getspecificity",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_wildcardrouter_ts",
+      "target": "services_wildcardrouter_resolvewildcardalias",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_wildcardrouter_ts",
+      "target": "services_wildcardrouter_resolvemodel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_wildcardrouter_ts",
+      "target": "services_wildcardrouter_wildcardaliasentry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_wildcardrouter_ts",
+      "target": "services_wildcardrouter_resolvedwildcardalias",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "services_wildcardrouter_resolvewildcardalias",
+      "target": "services_wildcardrouter_wildcardmatch",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "services_wildcardrouter_resolvewildcardalias",
+      "target": "services_wildcardrouter_getspecificity",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "services_wildcardrouter_resolvemodel",
+      "target": "services_wildcardrouter_resolvewildcardalias",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L116",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_wildcardrouter_wildcardmatch",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "services_wildcardrouter_wildcardmatch",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "services_wildcardrouter_wildcardmatch",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "services_wildcardrouter_wildcardmatch",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "services_wildcardrouter_getspecificity",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "services_wildcardrouter_getspecificity",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "services_wildcardrouter_getspecificity",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "services_wildcardrouter_resolvewildcardalias",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "services_wildcardrouter_resolvewildcardalias",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "services_wildcardrouter_resolvewildcardalias",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "services_wildcardrouter_resolvemodel",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "services_wildcardrouter_resolvemodel",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\wildcardRouter.ts",
+      "source_location": "L110"
+    }
+  ]
+}

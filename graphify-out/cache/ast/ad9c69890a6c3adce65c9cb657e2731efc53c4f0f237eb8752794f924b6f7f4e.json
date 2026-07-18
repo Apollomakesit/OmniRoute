@@ -1,0 +1,311 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "tproxy_route_starttproxybodyschema",
+      "label": "StartTproxyBodySchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "tproxy_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "tproxy_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "tproxy_route_delete",
+      "label": "DELETE()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L71"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "target": "zod",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "target": "e_github_repos_omniroute_src_mitm_tproxy_capturemanager_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "target": "tproxy_capturemanager_startcapturemode",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "target": "tproxy_capturemanager_stopcapturemode",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "target": "tproxy_capturemanager_getcapturestatus",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "target": "e_github_repos_omniroute_src_mitm_tproxy_catrust_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "target": "tproxy_catrust_installtproxyca",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "target": "tproxy_catrust_uninstalltproxyca",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_errorresponse_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "target": "api_errorresponse_createerrorresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "target": "tproxy_route_starttproxybodyschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "target": "tproxy_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "target": "tproxy_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_tproxy_route_ts",
+      "target": "tproxy_route_delete",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L71",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "tproxy_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "tproxy_route_get",
+      "callee": "getCaptureStatus",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "tproxy_route_post",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "tproxy_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "tproxy_route_post",
+      "callee": "safeParse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "tproxy_route_post",
+      "callee": "createErrorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "tproxy_route_post",
+      "callee": "startCaptureMode",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "tproxy_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "tproxy_route_post",
+      "callee": "createErrorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "tproxy_route_post",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "tproxy_route_post",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "tproxy_route_delete",
+      "callee": "stopCaptureMode",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "tproxy_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "tproxy_route_delete",
+      "callee": "createErrorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "tproxy_route_delete",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "tproxy_route_delete",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\tproxy\\route.ts",
+      "source_location": "L78"
+    }
+  ]
+}

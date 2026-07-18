@@ -1,0 +1,188 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_ad_hoc_apply_cookie_account2_ts",
+      "label": "apply-cookie-account2.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "ad_hoc_apply_cookie_account2_updates",
+      "label": "UPDATES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "ad_hoc_apply_cookie_account2_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L12"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_apply_cookie_account2_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_providers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_apply_cookie_account2_ts",
+      "target": "db_providers_getproviderconnections",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_apply_cookie_account2_ts",
+      "target": "db_providers_updateproviderconnection",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_apply_cookie_account2_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_apply_cookie_account2_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_apply_cookie_account2_ts",
+      "target": "ad_hoc_apply_cookie_account2_updates",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_apply_cookie_account2_ts",
+      "target": "ad_hoc_apply_cookie_account2_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "ad_hoc_apply_cookie_account2_main",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_cookie_account2_main",
+      "callee": "getProviderConnections",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_cookie_account2_main",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_cookie_account2_main",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_cookie_account2_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_cookie_account2_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_cookie_account2_main",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_cookie_account2_main",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_cookie_account2_main",
+      "callee": "updateProviderConnection",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_cookie_account2_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_cookie_account2_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_cookie_account2_main",
+      "callee": "substring",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_cookie_account2_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-cookie-account2.ts",
+      "source_location": "L37"
+    }
+  ]
+}

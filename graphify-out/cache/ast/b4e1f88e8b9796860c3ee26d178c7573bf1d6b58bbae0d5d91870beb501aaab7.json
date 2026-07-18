@@ -1,0 +1,218 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_promptcache_prefixanalyzer_ts",
+      "label": "prefixAnalyzer.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "promptcache_prefixanalyzer_message",
+      "label": "Message",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "promptcache_prefixanalyzer_prefixanalysis",
+      "label": "PrefixAnalysis",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "promptcache_prefixanalyzer_normalizecontent",
+      "label": "normalizeContent()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "promptcache_prefixanalyzer_estimatetokens",
+      "label": "estimateTokens()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "promptcache_prefixanalyzer_analyzeprefix",
+      "label": "analyzePrefix()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "promptcache_prefixanalyzer_generatepromptcachekey",
+      "label": "generatePromptCacheKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L75"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_promptcache_prefixanalyzer_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_promptcache_prefixanalyzer_ts",
+      "target": "promptcache_prefixanalyzer_message",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_promptcache_prefixanalyzer_ts",
+      "target": "promptcache_prefixanalyzer_prefixanalysis",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_promptcache_prefixanalyzer_ts",
+      "target": "promptcache_prefixanalyzer_normalizecontent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_promptcache_prefixanalyzer_ts",
+      "target": "promptcache_prefixanalyzer_estimatetokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_promptcache_prefixanalyzer_ts",
+      "target": "promptcache_prefixanalyzer_analyzeprefix",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_promptcache_prefixanalyzer_ts",
+      "target": "promptcache_prefixanalyzer_generatepromptcachekey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "promptcache_prefixanalyzer_analyzeprefix",
+      "target": "promptcache_prefixanalyzer_estimatetokens",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "promptcache_prefixanalyzer_generatepromptcachekey",
+      "target": "promptcache_prefixanalyzer_analyzeprefix",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L76",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "promptcache_prefixanalyzer_normalizecontent",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "promptcache_prefixanalyzer_estimatetokens",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "promptcache_prefixanalyzer_analyzeprefix",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "promptcache_prefixanalyzer_analyzeprefix",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "promptcache_prefixanalyzer_analyzeprefix",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "promptcache_prefixanalyzer_analyzeprefix",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "promptcache_prefixanalyzer_analyzeprefix",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "promptcache_prefixanalyzer_analyzeprefix",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "promptcache_prefixanalyzer_analyzeprefix",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "promptcache_prefixanalyzer_analyzeprefix",
+      "callee": "createHash",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "promptcache_prefixanalyzer_generatepromptcachekey",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\promptCache\\prefixAnalyzer.ts",
+      "source_location": "L78"
+    }
+  ]
+}

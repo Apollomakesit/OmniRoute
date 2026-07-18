@@ -1,0 +1,135 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_cloud_ts",
+      "label": "cloud.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cloud.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_cloud_getcloudurl",
+      "label": "getCloudUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cloud.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "utils_cloud_callcloudwithmachineid",
+      "label": "callCloudWithMachineId()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cloud.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "utils_cloud_startprovidersync",
+      "label": "startProviderSync()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cloud.ts",
+      "source_location": "L37"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_cloud_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_machine_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cloud.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_cloud_ts",
+      "target": "utils_machine_getmachineid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cloud.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_cloud_ts",
+      "target": "utils_cloud_getcloudurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cloud.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_cloud_ts",
+      "target": "utils_cloud_callcloudwithmachineid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cloud.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_cloud_ts",
+      "target": "utils_cloud_startprovidersync",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cloud.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_cloud_callcloudwithmachineid",
+      "target": "utils_cloud_getcloudurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cloud.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_cloud_callcloudwithmachineid",
+      "callee": "getMachineId",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cloud.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "utils_cloud_callcloudwithmachineid",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cloud.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "utils_cloud_callcloudwithmachineid",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cloud.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "utils_cloud_callcloudwithmachineid",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cloud.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "utils_cloud_callcloudwithmachineid",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cloud.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "utils_cloud_startprovidersync",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\cloud.ts",
+      "source_location": "L39"
+    }
+  ]
+}

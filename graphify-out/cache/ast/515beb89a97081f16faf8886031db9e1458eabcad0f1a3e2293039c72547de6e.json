@@ -1,0 +1,132 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_engines_omniglyphsinglemode_ts",
+      "label": "omniglyphSingleMode.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\omniglyphSingleMode.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "engines_omniglyphsinglemode_applyomniglyphsinglemode",
+      "label": "applyOmniglyphSingleMode()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\omniglyphSingleMode.ts",
+      "source_location": "L15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_omniglyphsinglemode_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_engines_index_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\omniglyphSingleMode.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_omniglyphsinglemode_ts",
+      "target": "engines_index_registerbuiltincompressionengines",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\omniglyphSingleMode.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_omniglyphsinglemode_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_engines_registry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\omniglyphSingleMode.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_omniglyphsinglemode_ts",
+      "target": "engines_registry_getcompressionengine",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\omniglyphSingleMode.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_omniglyphsinglemode_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_engines_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\omniglyphSingleMode.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_omniglyphsinglemode_ts",
+      "target": "engines_types_compressionengineapplyoptions",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\omniglyphSingleMode.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_omniglyphsinglemode_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\omniglyphSingleMode.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_omniglyphsinglemode_ts",
+      "target": "compression_types_compressionresult",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\omniglyphSingleMode.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_omniglyphsinglemode_ts",
+      "target": "engines_omniglyphsinglemode_applyomniglyphsinglemode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\omniglyphSingleMode.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "engines_omniglyphsinglemode_applyomniglyphsinglemode",
+      "callee": "registerBuiltinCompressionEngines",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\omniglyphSingleMode.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "engines_omniglyphsinglemode_applyomniglyphsinglemode",
+      "callee": "getCompressionEngine",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\omniglyphSingleMode.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "engines_omniglyphsinglemode_applyomniglyphsinglemode",
+      "callee": "applyAsync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\omniglyphSingleMode.ts",
+      "source_location": "L22"
+    }
+  ]
+}

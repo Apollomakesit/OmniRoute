@@ -1,0 +1,201 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_apikey_ts",
+      "label": "apiKey.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_apikey_getapikeysecret",
+      "label": "getApiKeySecret()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "utils_apikey_generatekeyid",
+      "label": "generateKeyId()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "utils_apikey_generatecrc",
+      "label": "generateCrc()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "utils_apikey_generateapikeywithmachine",
+      "label": "generateApiKeyWithMachine()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L48"
+    },
+    {
+      "id": "utils_apikey_parseapikey",
+      "label": "parseApiKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L63"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_apikey_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_apikey_ts",
+      "target": "utils_apikey_getapikeysecret",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_apikey_ts",
+      "target": "utils_apikey_generatekeyid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_apikey_ts",
+      "target": "utils_apikey_generatecrc",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_apikey_ts",
+      "target": "utils_apikey_generateapikeywithmachine",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_apikey_ts",
+      "target": "utils_apikey_parseapikey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_apikey_generatecrc",
+      "target": "utils_apikey_getapikeysecret",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_apikey_generateapikeywithmachine",
+      "target": "utils_apikey_generatekeyid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_apikey_generateapikeywithmachine",
+      "target": "utils_apikey_generatecrc",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_apikey_parseapikey",
+      "target": "utils_apikey_generatecrc",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_apikey_getapikeysecret",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "utils_apikey_generatekeyid",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "utils_apikey_generatekeyid",
+      "callee": "randomBytes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "utils_apikey_generatecrc",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "utils_apikey_generatecrc",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "utils_apikey_generatecrc",
+      "callee": "pbkdf2Sync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "utils_apikey_parseapikey",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "utils_apikey_parseapikey",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\apiKey.ts",
+      "source_location": "L68"
+    }
+  ]
+}

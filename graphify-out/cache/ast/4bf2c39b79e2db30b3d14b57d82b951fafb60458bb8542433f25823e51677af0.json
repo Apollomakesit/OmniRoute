@@ -1,0 +1,173 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_utils_cursorversiondetector_ts",
+      "label": "cursorVersionDetector.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_cursorversiondetector_getcursordbpath",
+      "label": "getCursorDbPath()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "utils_cursorversiondetector_getcursorversion",
+      "label": "getCursorVersion()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "utils_cursorversiondetector_resetcursorversioncache",
+      "label": "resetCursorVersionCache()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L71"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_cursorversiondetector_ts",
+      "target": "os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_cursorversiondetector_ts",
+      "target": "path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_cursorversiondetector_ts",
+      "target": "module",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_cursorversiondetector_ts",
+      "target": "utils_cursorversiondetector_getcursordbpath",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_cursorversiondetector_ts",
+      "target": "utils_cursorversiondetector_getcursorversion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_cursorversiondetector_ts",
+      "target": "utils_cursorversiondetector_resetcursorversioncache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_cursorversiondetector_getcursorversion",
+      "target": "utils_cursorversiondetector_getcursordbpath",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_cursorversiondetector_getcursordbpath",
+      "callee": "homedir",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "utils_cursorversiondetector_getcursordbpath",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "utils_cursorversiondetector_getcursordbpath",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "utils_cursorversiondetector_getcursordbpath",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "utils_cursorversiondetector_getcursorversion",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "utils_cursorversiondetector_getcursorversion",
+      "callee": "createRequire",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "utils_cursorversiondetector_getcursorversion",
+      "callee": "esmRequire",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "utils_cursorversiondetector_getcursorversion",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "utils_cursorversiondetector_getcursorversion",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "utils_cursorversiondetector_getcursorversion",
+      "callee": "close",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\cursorVersionDetector.ts",
+      "source_location": "L61"
+    }
+  ]
+}

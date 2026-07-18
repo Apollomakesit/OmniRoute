@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_eslint_sonarjs_config_mjs",
+      "label": "eslint.sonarjs.config.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\eslint.sonarjs.config.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "omniroute_eslint_sonarjs_config_sonariscognitiveconfig",
+      "label": "sonarisCognitiveConfig",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\eslint.sonarjs.config.mjs",
+      "source_location": "L16"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_eslint_sonarjs_config_mjs",
+      "target": "typescript_eslint",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\eslint.sonarjs.config.mjs",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_eslint_sonarjs_config_mjs",
+      "target": "eslint_plugin_sonarjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\eslint.sonarjs.config.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_eslint_sonarjs_config_mjs",
+      "target": "omniroute_eslint_sonarjs_config_sonariscognitiveconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\eslint.sonarjs.config.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

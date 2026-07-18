@@ -1,0 +1,192 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_providers_codex_auth_zip_extract_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "zip_extract_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L8"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_codex_auth_zip_extract_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_codex_auth_zip_extract_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_requiremanagementauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_codex_auth_zip_extract_route_ts",
+      "target": "api_requiremanagementauth_requiremanagementauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_codex_auth_zip_extract_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_oauth_utils_codexauthzipextract_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_codex_auth_zip_extract_route_ts",
+      "target": "utils_codexauthzipextract_extractcodexauthzip",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_codex_auth_zip_extract_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_codex_auth_zip_extract_route_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_providers_codex_auth_zip_extract_route_ts",
+      "target": "zip_extract_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "zip_extract_route_post",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "zip_extract_route_post",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "zip_extract_route_post",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "zip_extract_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "zip_extract_route_post",
+      "callee": "arrayBuffer",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "zip_extract_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "zip_extract_route_post",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "zip_extract_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "zip_extract_route_post",
+      "callee": "extractCodexAuthZip",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "zip_extract_route_post",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "zip_extract_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "zip_extract_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "zip_extract_route_post",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\providers\\codex-auth\\zip-extract\\route.ts",
+      "source_location": "L48"
+    }
+  ]
+}

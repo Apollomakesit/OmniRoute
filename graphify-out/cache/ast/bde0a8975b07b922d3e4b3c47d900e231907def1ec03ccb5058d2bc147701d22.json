@@ -1,0 +1,141 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_runtime_supervisorpolicy_mjs",
+      "label": "supervisorPolicy.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "runtime_supervisorpolicy_shouldexitinsteadofrestart",
+      "label": "shouldExitInsteadOfRestart()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L17"
+    },
+    {
+      "id": "runtime_supervisorpolicy_computerestartdelayms",
+      "label": "computeRestartDelayMs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L22"
+    },
+    {
+      "id": "runtime_supervisorpolicy_isportfree",
+      "label": "isPortFree()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L27"
+    },
+    {
+      "id": "runtime_supervisorpolicy_waituntilportfree",
+      "label": "waitUntilPortFree()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L47"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_supervisorpolicy_mjs",
+      "target": "node_net",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_supervisorpolicy_mjs",
+      "target": "runtime_supervisorpolicy_shouldexitinsteadofrestart",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_supervisorpolicy_mjs",
+      "target": "runtime_supervisorpolicy_computerestartdelayms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_supervisorpolicy_mjs",
+      "target": "runtime_supervisorpolicy_isportfree",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_supervisorpolicy_mjs",
+      "target": "runtime_supervisorpolicy_waituntilportfree",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "runtime_supervisorpolicy_waituntilportfree",
+      "target": "runtime_supervisorpolicy_isportfree",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L52",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "runtime_supervisorpolicy_computerestartdelayms",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "runtime_supervisorpolicy_computerestartdelayms",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "runtime_supervisorpolicy_waituntilportfree",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "runtime_supervisorpolicy_waituntilportfree",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "runtime_supervisorpolicy_waituntilportfree",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "runtime_supervisorpolicy_waituntilportfree",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\supervisorPolicy.mjs",
+      "source_location": "L53"
+    }
+  ]
+}

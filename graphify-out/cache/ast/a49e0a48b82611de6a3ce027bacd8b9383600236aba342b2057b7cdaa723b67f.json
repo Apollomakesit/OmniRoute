@@ -1,0 +1,191 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_settings_database_vacuum_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "vacuum_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "vacuum_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L51"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_database_vacuum_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_database_vacuum_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_apiauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_database_vacuum_route_ts",
+      "target": "utils_apiauth_isauthenticated",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_database_vacuum_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_vacuumscheduler_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_database_vacuum_route_ts",
+      "target": "db_vacuumscheduler_runnow",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_database_vacuum_route_ts",
+      "target": "db_vacuumscheduler_getstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_database_vacuum_route_ts",
+      "target": "vacuum_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_settings_database_vacuum_route_ts",
+      "target": "vacuum_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "vacuum_route_post",
+      "callee": "isAuthenticated",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "vacuum_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "vacuum_route_post",
+      "callee": "runNow",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "vacuum_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "vacuum_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "vacuum_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "vacuum_route_post",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "vacuum_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "vacuum_route_get",
+      "callee": "isAuthenticated",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "vacuum_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "vacuum_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "vacuum_route_get",
+      "callee": "getState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\settings\\database\\vacuum\\route.ts",
+      "source_location": "L55"
+    }
+  ]
+}

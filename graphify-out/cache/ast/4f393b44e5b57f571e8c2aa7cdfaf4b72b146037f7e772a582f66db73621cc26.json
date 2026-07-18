@@ -1,0 +1,257 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_middleware_bodysizeguard_ts",
+      "label": "bodySizeGuard.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "middleware_bodysizeguard_max_body_bytes",
+      "label": "MAX_BODY_BYTES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "middleware_bodysizeguard_bodysizerule",
+      "label": "BodySizeRule",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "middleware_bodysizeguard_route_limits",
+      "label": "ROUTE_LIMITS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "middleware_bodysizeguard_getconfiguredbodysizelimitbytes",
+      "label": "getConfiguredBodySizeLimitBytes()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "middleware_bodysizeguard_getbodysizelimit",
+      "label": "getBodySizeLimit()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L55"
+    },
+    {
+      "id": "middleware_bodysizeguard_checkbodysize",
+      "label": "checkBodySize()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L65"
+    },
+    {
+      "id": "middleware_bodysizeguard_formatbytes",
+      "label": "formatBytes()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L93"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_bodysizeguard_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_bodysize_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_bodysizeguard_ts",
+      "target": "constants_bodysize_normalizerequestbodylimitmb",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_bodysizeguard_ts",
+      "target": "constants_bodysize_parserequestbodylimitbytes",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_bodysizeguard_ts",
+      "target": "constants_bodysize_requestbodylimitmbtobytes",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_bodysizeguard_ts",
+      "target": "middleware_bodysizeguard_max_body_bytes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_bodysizeguard_ts",
+      "target": "middleware_bodysizeguard_bodysizerule",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_bodysizeguard_ts",
+      "target": "middleware_bodysizeguard_route_limits",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_bodysizeguard_ts",
+      "target": "middleware_bodysizeguard_getconfiguredbodysizelimitbytes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_bodysizeguard_ts",
+      "target": "middleware_bodysizeguard_getbodysizelimit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_bodysizeguard_ts",
+      "target": "middleware_bodysizeguard_checkbodysize",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_bodysizeguard_ts",
+      "target": "middleware_bodysizeguard_formatbytes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "middleware_bodysizeguard_getbodysizelimit",
+      "target": "middleware_bodysizeguard_getconfiguredbodysizelimitbytes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "middleware_bodysizeguard_checkbodysize",
+      "target": "middleware_bodysizeguard_formatbytes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L74",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "middleware_bodysizeguard_getconfiguredbodysizelimitbytes",
+      "callee": "normalizeRequestBodyLimitMb",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "middleware_bodysizeguard_getconfiguredbodysizelimitbytes",
+      "callee": "requestBodyLimitMbToBytes",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "middleware_bodysizeguard_getbodysizelimit",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "middleware_bodysizeguard_getbodysizelimit",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "middleware_bodysizeguard_checkbodysize",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "middleware_bodysizeguard_checkbodysize",
+      "callee": "parseInt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "middleware_bodysizeguard_checkbodysize",
+      "callee": "isNaN",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "middleware_bodysizeguard_checkbodysize",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "middleware_bodysizeguard_formatbytes",
+      "callee": "toFixed",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "middleware_bodysizeguard_formatbytes",
+      "callee": "toFixed",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\bodySizeGuard.ts",
+      "source_location": "L95"
+    }
+  ]
+}

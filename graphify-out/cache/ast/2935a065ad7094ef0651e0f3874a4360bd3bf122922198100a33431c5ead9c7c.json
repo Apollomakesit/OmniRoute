@@ -1,0 +1,112 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_inspector_diagnostics_ts",
+      "label": "diagnostics.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\diagnostics.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "inspector_diagnostics_diagnosticinput",
+      "label": "DiagnosticInput",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\diagnostics.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "inspector_diagnostics_diagnosticcheck",
+      "label": "DiagnosticCheck",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\diagnostics.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "inspector_diagnostics_diagnosticreport",
+      "label": "DiagnosticReport",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\diagnostics.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "inspector_diagnostics_check",
+      "label": "check()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\diagnostics.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "inspector_diagnostics_summarizediagnostics",
+      "label": "summarizeDiagnostics()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\diagnostics.ts",
+      "source_location": "L38"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_diagnostics_ts",
+      "target": "inspector_diagnostics_diagnosticinput",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\diagnostics.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_diagnostics_ts",
+      "target": "inspector_diagnostics_diagnosticcheck",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\diagnostics.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_diagnostics_ts",
+      "target": "inspector_diagnostics_diagnosticreport",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\diagnostics.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_diagnostics_ts",
+      "target": "inspector_diagnostics_check",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\diagnostics.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_inspector_diagnostics_ts",
+      "target": "inspector_diagnostics_summarizediagnostics",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\diagnostics.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "inspector_diagnostics_summarizediagnostics",
+      "target": "inspector_diagnostics_check",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\diagnostics.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "inspector_diagnostics_summarizediagnostics",
+      "callee": "every",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\inspector\\diagnostics.ts",
+      "source_location": "L66"
+    }
+  ]
+}

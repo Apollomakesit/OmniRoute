@@ -1,0 +1,118 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_proxyautoselector_ts",
+      "label": "proxyAutoSelector.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\proxyAutoSelector.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_proxyautoselector_selectproxyforvalidation",
+      "label": "selectProxyForValidation()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\proxyAutoSelector.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "services_proxyautoselector_clearproxyselectioncache",
+      "label": "clearProxySelectionCache()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\proxyAutoSelector.ts",
+      "source_location": "L56"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_proxyautoselector_ts",
+      "target": "e_github_repos_omniroute_open_sse_open_sse_utils_proxyfallback_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\proxyAutoSelector.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_proxyautoselector_ts",
+      "target": "utils_proxyfallback_findworkingproxy",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\proxyAutoSelector.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_proxyautoselector_ts",
+      "target": "utils_proxyfallback_clearproxyfallbackcache",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\proxyAutoSelector.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_proxyautoselector_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_shared_utils_featureflags",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\proxyAutoSelector.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_proxyautoselector_ts",
+      "target": "utils_featureflags_isfeatureflagenabled",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\proxyAutoSelector.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_proxyautoselector_ts",
+      "target": "services_proxyautoselector_selectproxyforvalidation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\proxyAutoSelector.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_proxyautoselector_ts",
+      "target": "services_proxyautoselector_clearproxyselectioncache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\proxyAutoSelector.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_proxyautoselector_selectproxyforvalidation",
+      "callee": "isFeatureFlagEnabled",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\proxyAutoSelector.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "services_proxyautoselector_selectproxyforvalidation",
+      "callee": "findWorkingProxy",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\proxyAutoSelector.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "services_proxyautoselector_clearproxyselectioncache",
+      "callee": "clearProxyFallbackCache",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\proxyAutoSelector.ts",
+      "source_location": "L57"
+    }
+  ]
+}

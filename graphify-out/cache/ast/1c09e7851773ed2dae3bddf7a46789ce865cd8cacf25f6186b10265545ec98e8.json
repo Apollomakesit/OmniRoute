@@ -1,0 +1,373 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_tags_mjs",
+      "label": "tags.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_tags_truncate",
+      "label": "truncate()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L6"
+    },
+    {
+      "id": "commands_tags_confirm",
+      "label": "confirm()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L12"
+    },
+    {
+      "id": "commands_tags_tagschema",
+      "label": "tagSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L22"
+    },
+    {
+      "id": "commands_tags_registertags",
+      "label": "registerTags()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L30"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_tags_mjs",
+      "target": "node_readline",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_tags_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_api_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_tags_mjs",
+      "target": "cli_api_apifetch",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_tags_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_output_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_tags_mjs",
+      "target": "cli_output_emit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_tags_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_i18n_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_tags_mjs",
+      "target": "cli_i18n_t",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_tags_mjs",
+      "target": "commands_tags_truncate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_tags_mjs",
+      "target": "commands_tags_confirm",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_tags_mjs",
+      "target": "commands_tags_tagschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_tags_mjs",
+      "target": "commands_tags_registertags",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L30",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_tags_truncate",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "commands_tags_truncate",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "commands_tags_confirm",
+      "callee": "createInterface",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "requiredOption",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "requiredOption",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "requiredOption",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "requiredOption",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "commands_tags_registertags",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\tags.mjs",
+      "source_location": "L107"
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "label": "reindex.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "memory_reindex_log",
+      "label": "log",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "memory_reindex_runreindexbatch",
+      "label": "runReindexBatch()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "memory_reindex_getreindexpending",
+      "label": "getReindexPending()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L100"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "lib_localdb_getmemoryreindexqueue",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "lib_localdb_countmemoryreindexpending",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "lib_localdb_markmemoryneedsreindex",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "e_github_repos_omniroute_src_lib_memory_embedding_index_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "embedding_index_resolveembeddingsource",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "embedding_index_embed",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "e_github_repos_omniroute_src_lib_memory_vectorstore_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "memory_vectorstore_getvectorstore",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "e_github_repos_omniroute_src_lib_memory_settings_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "memory_settings_getmemorysettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_logger_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "utils_logger_logger",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "memory_reindex_log",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "memory_reindex_runreindexbatch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_reindex_ts",
+      "target": "memory_reindex_getreindexpending",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L100",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "getMemoryReindexQueue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "getMemorySettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "resolveEmbeddingSource",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "getVectorStore",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "ensureReady",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "embed",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "upsertVector",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "markMemoryNeedsReindex",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "memory_reindex_runreindexbatch",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "memory_reindex_getreindexpending",
+      "callee": "countMemoryReindexPending",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\reindex.ts",
+      "source_location": "L101"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_fetchtimeout_ts",
+      "label": "fetchTimeout.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_fetchtimeout_fetchtimeoutoptions",
+      "label": "FetchTimeoutOptions",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "utils_fetchtimeout_fetchwithtimeout",
+      "label": "fetchWithTimeout()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "utils_fetchtimeout_fetchtimeouterror",
+      "label": "FetchTimeoutError",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L60"
+    },
+    {
+      "id": "utils_fetchtimeout_fetchtimeouterror_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L64"
+    },
+    {
+      "id": "utils_fetchtimeout_getconfiguredtimeout",
+      "label": "getConfiguredTimeout()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L76"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_fetchtimeout_ts",
+      "target": "utils_fetchtimeout_fetchtimeoutoptions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_fetchtimeout_ts",
+      "target": "utils_fetchtimeout_fetchwithtimeout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_fetchtimeout_ts",
+      "target": "utils_fetchtimeout_fetchtimeouterror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_fetchtimeout_fetchtimeouterror",
+      "target": "utils_fetchtimeout_fetchtimeouterror_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_fetchtimeout_ts",
+      "target": "utils_fetchtimeout_getconfiguredtimeout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L76",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_fetchtimeout_fetchwithtimeout",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "utils_fetchtimeout_fetchwithtimeout",
+      "callee": "abort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "utils_fetchtimeout_fetchwithtimeout",
+      "callee": "addEventListener",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "utils_fetchtimeout_fetchwithtimeout",
+      "callee": "doFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "utils_fetchtimeout_fetchwithtimeout",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "utils_fetchtimeout_fetchwithtimeout",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "utils_fetchtimeout_fetchtimeouterror_constructor",
+      "callee": "super",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\fetchTimeout.ts",
+      "source_location": "L65"
+    }
+  ]
+}

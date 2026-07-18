@@ -1,0 +1,168 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_tray_index_mjs",
+      "label": "index.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "tray_index_inittray",
+      "label": "initTray()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L8"
+    },
+    {
+      "id": "tray_index_killtray",
+      "label": "killTray()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L17"
+    },
+    {
+      "id": "tray_index_istrayactive",
+      "label": "isTrayActive()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L26"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_index_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_tray_traysystray_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_index_mjs",
+      "target": "tray_traysystray_istraysupported",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_index_mjs",
+      "target": "tray_traysystray_initsystrayunix",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_index_mjs",
+      "target": "tray_traysystray_killsystrayunix",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_index_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_tray_traywindows_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_index_mjs",
+      "target": "tray_traywindows_initwintray",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_index_mjs",
+      "target": "tray_traywindows_killwintray",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_index_mjs",
+      "target": "tray_index_inittray",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_index_mjs",
+      "target": "tray_index_killtray",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tray_index_mjs",
+      "target": "tray_index_istrayactive",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L26",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "tray_index_inittray",
+      "callee": "isTraySupported",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "tray_index_inittray",
+      "callee": "initWinTray",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "tray_index_inittray",
+      "callee": "initSystrayUnix",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "tray_index_killtray",
+      "callee": "killWinTray",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "tray_index_killtray",
+      "callee": "killSystrayUnix",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tray\\index.mjs",
+      "source_location": "L21"
+    }
+  ]
+}

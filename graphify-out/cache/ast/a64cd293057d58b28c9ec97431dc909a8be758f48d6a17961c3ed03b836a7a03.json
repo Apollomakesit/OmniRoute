@@ -1,0 +1,138 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_claudeeffortvariant_ts",
+      "label": "claudeEffortVariant.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeEffortVariant.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_claudeeffortvariant_hasexplicitclaudeeffort",
+      "label": "hasExplicitClaudeEffort()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeEffortVariant.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "chatcore_claudeeffortvariant_applyclaudeeffortvariant",
+      "label": "applyClaudeEffortVariant()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeEffortVariant.ts",
+      "source_location": "L32"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_claudeeffortvariant_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_providermodels_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeEffortVariant.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_claudeeffortvariant_ts",
+      "target": "config_providermodels_splitclaudeeffortsuffix",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeEffortVariant.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_claudeeffortvariant_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_claudecodecompatible_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeEffortVariant.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_claudeeffortvariant_ts",
+      "target": "services_claudecodecompatible_isclaudecodecompatibleprovider",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeEffortVariant.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_claudeeffortvariant_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_formats_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeEffortVariant.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_claudeeffortvariant_ts",
+      "target": "translator_formats_formats",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeEffortVariant.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_claudeeffortvariant_ts",
+      "target": "chatcore_claudeeffortvariant_hasexplicitclaudeeffort",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeEffortVariant.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_claudeeffortvariant_ts",
+      "target": "chatcore_claudeeffortvariant_applyclaudeeffortvariant",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeEffortVariant.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_claudeeffortvariant_applyclaudeeffortvariant",
+      "target": "chatcore_claudeeffortvariant_hasexplicitclaudeeffort",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeEffortVariant.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_claudeeffortvariant_applyclaudeeffortvariant",
+      "callee": "isClaudeCodeCompatibleProvider",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeEffortVariant.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "chatcore_claudeeffortvariant_applyclaudeeffortvariant",
+      "callee": "splitClaudeEffortSuffix",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeEffortVariant.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "chatcore_claudeeffortvariant_applyclaudeeffortvariant",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\claudeEffortVariant.ts",
+      "source_location": "L50"
+    }
+  ]
+}

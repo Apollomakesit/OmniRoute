@@ -1,0 +1,173 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_quota_pools_id_log_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "log_route_routeparams",
+      "label": "RouteParams",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "log_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L25"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_quota_pools_id_log_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_quota_pools_id_log_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_quota_pools_id_log_route_ts",
+      "target": "utils_error_builderrorbody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_quota_pools_id_log_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_requiremanagementauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_quota_pools_id_log_route_ts",
+      "target": "api_requiremanagementauth_requiremanagementauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_quota_pools_id_log_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_quotaconsumption_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_quota_pools_id_log_route_ts",
+      "target": "db_quotaconsumption_listconsumptionforpool",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_quota_pools_id_log_route_ts",
+      "target": "log_route_routeparams",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_quota_pools_id_log_route_ts",
+      "target": "log_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "log_route_get",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "log_route_get",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "log_route_get",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "log_route_get",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "log_route_get",
+      "callee": "listConsumptionForPool",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "log_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "log_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "log_route_get",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\quota\\pools\\[id]\\log\\route.ts",
+      "source_location": "L43"
+    }
+  ]
+}

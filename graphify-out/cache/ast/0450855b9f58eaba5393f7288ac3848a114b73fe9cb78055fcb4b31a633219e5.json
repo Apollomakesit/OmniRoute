@@ -1,0 +1,151 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_proxylatency_ts",
+      "label": "proxyLatency.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_proxylatency_proxy_latency_window_hours",
+      "label": "PROXY_LATENCY_WINDOW_HOURS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "db_proxylatency_latencylogrow",
+      "label": "LatencyLogRow",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "db_proxylatency_buildlatencymap",
+      "label": "buildLatencyMap()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "db_proxylatency_pickbylatency",
+      "label": "pickByLatency()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L41"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxylatency_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxylatency_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxylatency_ts",
+      "target": "db_proxylatency_proxy_latency_window_hours",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxylatency_ts",
+      "target": "db_proxylatency_latencylogrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxylatency_ts",
+      "target": "db_proxylatency_buildlatencymap",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_proxylatency_ts",
+      "target": "db_proxylatency_pickbylatency",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "db_proxylatency_pickbylatency",
+      "target": "db_proxylatency_buildlatencymap",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_proxylatency_buildlatencymap",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "db_proxylatency_buildlatencymap",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "db_proxylatency_buildlatencymap",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "db_proxylatency_buildlatencymap",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "db_proxylatency_buildlatencymap",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "db_proxylatency_pickbylatency",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\proxyLatency.ts",
+      "source_location": "L44"
+    }
+  ]
+}

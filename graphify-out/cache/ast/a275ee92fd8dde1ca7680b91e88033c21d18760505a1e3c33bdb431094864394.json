@@ -1,0 +1,740 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "label": "setup-kilo.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_setup_kilo_ensurev1",
+      "label": "ensureV1()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L19"
+    },
+    {
+      "id": "commands_setup_kilo_resolvekilotarget",
+      "label": "resolveKiloTarget()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L25"
+    },
+    {
+      "id": "commands_setup_kilo_buildkiloauth",
+      "label": "buildKiloAuth()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L50"
+    },
+    {
+      "id": "commands_setup_kilo_buildkilovscodesettings",
+      "label": "buildKiloVscodeSettings()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L62"
+    },
+    {
+      "id": "commands_setup_kilo_readjson",
+      "label": "readJson()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L69"
+    },
+    {
+      "id": "commands_setup_kilo_fetchmodelids",
+      "label": "fetchModelIds()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L78"
+    },
+    {
+      "id": "commands_setup_kilo_runsetupkilocommand",
+      "label": "runSetupKiloCommand()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L95"
+    },
+    {
+      "id": "commands_setup_kilo_registersetupkilo",
+      "label": "registerSetupKilo()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L160"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_io_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "cli_io_printheading",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "cli_io_printinfo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "cli_io_printsuccess",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "cli_io_printerror",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "cli_io_createprompt",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_contexts_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "cli_contexts_resolveactivecontext",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "commands_setup_kilo_ensurev1",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "commands_setup_kilo_resolvekilotarget",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "commands_setup_kilo_buildkiloauth",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "commands_setup_kilo_buildkilovscodesettings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "commands_setup_kilo_readjson",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "commands_setup_kilo_fetchmodelids",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "commands_setup_kilo_runsetupkilocommand",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_setup_kilo_mjs",
+      "target": "commands_setup_kilo_registersetupkilo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L160",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_kilo_resolvekilotarget",
+      "target": "commands_setup_kilo_ensurev1",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_kilo_runsetupkilocommand",
+      "target": "commands_setup_kilo_resolvekilotarget",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_kilo_runsetupkilocommand",
+      "target": "commands_setup_kilo_fetchmodelids",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_kilo_runsetupkilocommand",
+      "target": "commands_setup_kilo_buildkiloauth",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_kilo_runsetupkilocommand",
+      "target": "commands_setup_kilo_readjson",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_setup_kilo_runsetupkilocommand",
+      "target": "commands_setup_kilo_buildkilovscodesettings",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L128",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_setup_kilo_ensurev1",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_ensurev1",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_ensurev1",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_resolvekilotarget",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_resolvekilotarget",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_resolvekilotarget",
+      "callee": "resolveActiveContext",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_resolvekilotarget",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_resolvekilotarget",
+      "callee": "resolveActiveContext",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_readjson",
+      "callee": "existsSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_readjson",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_readjson",
+      "callee": "readFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_fetchmodelids",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_fetchmodelids",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_fetchmodelids",
+      "callee": "timeout",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_fetchmodelids",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_fetchmodelids",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_fetchmodelids",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_fetchmodelids",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "Boolean",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "homedir",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "homedir",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "printHeading",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "createPrompt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "ask",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "close",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "printError",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "existsSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L140"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "mkdirSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L142"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L142"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "writeFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L143"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L143"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "printSuccess",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "writeFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L146"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L146"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "printSuccess",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L153"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_runsetupkilocommand",
+      "callee": "printInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L156"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_registersetupkilo",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_registersetupkilo",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_registersetupkilo",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_registersetupkilo",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_registersetupkilo",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_registersetupkilo",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_registersetupkilo",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_registersetupkilo",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_registersetupkilo",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_registersetupkilo",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "commands_setup_kilo_registersetupkilo",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\setup-kilo.mjs",
+      "source_location": "L161"
+    }
+  ]
+}

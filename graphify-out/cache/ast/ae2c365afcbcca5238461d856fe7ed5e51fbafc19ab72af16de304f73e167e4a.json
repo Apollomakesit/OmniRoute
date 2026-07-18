@@ -1,0 +1,319 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_models_mjs",
+      "label": "models.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_models_registermodels",
+      "label": "registerModels()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L6"
+    },
+    {
+      "id": "commands_models_runmodelscommand",
+      "label": "runModelsCommand()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L19"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_models_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_api_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_models_mjs",
+      "target": "cli_api_apifetch",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_models_mjs",
+      "target": "cli_api_isserverup",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_models_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_output_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_models_mjs",
+      "target": "cli_output_emit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_models_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_schemas_output_schemas_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_models_mjs",
+      "target": "schemas_output_schemas_modellistschema",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_models_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_i18n_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_models_mjs",
+      "target": "cli_i18n_t",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_models_mjs",
+      "target": "commands_models_registermodels",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_models_mjs",
+      "target": "commands_models_runmodelscommand",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L19",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_models_registermodels",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "commands_models_registermodels",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "commands_models_registermodels",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "commands_models_registermodels",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "commands_models_registermodels",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "commands_models_registermodels",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "commands_models_registermodels",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "isServerUp",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "apiFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "apiFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "emit",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "commands_models_runmodelscommand",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\models.mjs",
+      "source_location": "L86"
+    }
+  ]
+}

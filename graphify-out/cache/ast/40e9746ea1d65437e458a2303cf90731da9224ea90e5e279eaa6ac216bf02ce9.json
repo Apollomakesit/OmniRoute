@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_services_claudecliconfig_ts",
+      "label": "claudeCliConfig.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\claudeCliConfig.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_claudecliconfig_normalizeclaudebaseurl",
+      "label": "normalizeClaudeBaseUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\claudeCliConfig.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_claudecliconfig_getstoredclaudeauthvalue",
+      "label": "getStoredClaudeAuthValue()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\claudeCliConfig.ts",
+      "source_location": "L7"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_claudecliconfig_ts",
+      "target": "services_claudecliconfig_normalizeclaudebaseurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\claudeCliConfig.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_claudecliconfig_ts",
+      "target": "services_claudecliconfig_getstoredclaudeauthvalue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\claudeCliConfig.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_claudecliconfig_normalizeclaudebaseurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\claudeCliConfig.ts",
+      "source_location": "L2"
+    },
+    {
+      "caller_nid": "services_claudecliconfig_normalizeclaudebaseurl",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\claudeCliConfig.ts",
+      "source_location": "L2"
+    },
+    {
+      "caller_nid": "services_claudecliconfig_normalizeclaudebaseurl",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\claudeCliConfig.ts",
+      "source_location": "L2"
+    },
+    {
+      "caller_nid": "services_claudecliconfig_getstoredclaudeauthvalue",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\claudeCliConfig.ts",
+      "source_location": "L15"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_handlers_trae_ts",
+      "label": "trae.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\trae.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "handlers_trae_traehandler",
+      "label": "TraeHandler",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\trae.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "handlers_trae_traehandler_intercept",
+      "label": ".intercept()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\trae.ts",
+      "source_location": "L16"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_trae_ts",
+      "target": "node_http",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\trae.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_trae_ts",
+      "target": "e_github_repos_omniroute_src_mitm_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\trae.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_trae_ts",
+      "target": "mitm_types_agentid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\trae.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_trae_ts",
+      "target": "e_github_repos_omniroute_src_mitm_handlers_base_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\trae.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_trae_ts",
+      "target": "handlers_base_mitmhandlerbase",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\trae.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_trae_ts",
+      "target": "handlers_trae_traehandler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\trae.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_trae_traehandler",
+      "target": "handlers_trae_traehandler_intercept",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\trae.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

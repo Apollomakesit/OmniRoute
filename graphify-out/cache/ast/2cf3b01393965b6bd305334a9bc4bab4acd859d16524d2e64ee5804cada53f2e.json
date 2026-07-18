@@ -1,0 +1,246 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_versionmanager_healthmonitor_ts",
+      "label": "healthMonitor.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "versionmanager_healthmonitor_healthresult",
+      "label": "HealthResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "versionmanager_healthmonitor_monitoringintervals",
+      "label": "monitoringIntervals",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "versionmanager_healthmonitor_checkhealth",
+      "label": "checkHealth()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "versionmanager_healthmonitor_startmonitoring",
+      "label": "startMonitoring()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "versionmanager_healthmonitor_stopmonitoring",
+      "label": "stopMonitoring()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L61"
+    },
+    {
+      "id": "versionmanager_healthmonitor_ismonitoring",
+      "label": "isMonitoring()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L69"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_versionmanager_healthmonitor_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_versionmanager_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_versionmanager_healthmonitor_ts",
+      "target": "db_versionmanager_updatetoolhealth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_versionmanager_healthmonitor_ts",
+      "target": "versionmanager_healthmonitor_healthresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_versionmanager_healthmonitor_ts",
+      "target": "versionmanager_healthmonitor_monitoringintervals",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_versionmanager_healthmonitor_ts",
+      "target": "versionmanager_healthmonitor_checkhealth",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_versionmanager_healthmonitor_ts",
+      "target": "versionmanager_healthmonitor_startmonitoring",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_versionmanager_healthmonitor_ts",
+      "target": "versionmanager_healthmonitor_stopmonitoring",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_versionmanager_healthmonitor_ts",
+      "target": "versionmanager_healthmonitor_ismonitoring",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "versionmanager_healthmonitor_startmonitoring",
+      "target": "versionmanager_healthmonitor_stopmonitoring",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "versionmanager_healthmonitor_checkhealth",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "versionmanager_healthmonitor_checkhealth",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "versionmanager_healthmonitor_checkhealth",
+      "callee": "timeout",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "versionmanager_healthmonitor_checkhealth",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "versionmanager_healthmonitor_checkhealth",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "versionmanager_healthmonitor_checkhealth",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "versionmanager_healthmonitor_checkhealth",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "versionmanager_healthmonitor_checkhealth",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "versionmanager_healthmonitor_startmonitoring",
+      "callee": "doCheck",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "versionmanager_healthmonitor_startmonitoring",
+      "callee": "setInterval",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "versionmanager_healthmonitor_startmonitoring",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "versionmanager_healthmonitor_stopmonitoring",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "versionmanager_healthmonitor_stopmonitoring",
+      "callee": "clearInterval",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "versionmanager_healthmonitor_stopmonitoring",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "versionmanager_healthmonitor_ismonitoring",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\versionManager\\healthMonitor.ts",
+      "source_location": "L70"
+    }
+  ]
+}

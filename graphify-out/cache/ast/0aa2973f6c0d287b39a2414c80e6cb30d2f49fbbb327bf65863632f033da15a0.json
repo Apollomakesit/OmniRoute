@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_utils_progresstracker_ts",
+      "label": "progressTracker.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\progressTracker.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_progresstracker_createprogresstransform",
+      "label": "createProgressTransform()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\progressTracker.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "utils_progresstracker_wantsprogress",
+      "label": "wantsProgress()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\progressTracker.ts",
+      "source_location": "L108"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_progresstracker_ts",
+      "target": "utils_progresstracker_createprogresstransform",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\progressTracker.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_progresstracker_ts",
+      "target": "utils_progresstracker_wantsprogress",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\progressTracker.ts",
+      "source_location": "L108",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_progresstracker_createprogresstransform",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\progressTracker.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "utils_progresstracker_wantsprogress",
+      "callee": "get",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\progressTracker.ts",
+      "source_location": "L111"
+    }
+  ]
+}

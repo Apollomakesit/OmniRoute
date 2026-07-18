@@ -1,0 +1,136 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_utils_buildcurl_ts",
+      "label": "buildCurl.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_buildcurl_curloptions",
+      "label": "CurlOptions",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "utils_buildcurl_escsq",
+      "label": "escSq()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "utils_buildcurl_buildcurl",
+      "label": "buildCurl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L40"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_utils_buildcurl_ts",
+      "target": "utils_buildcurl_curloptions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_utils_buildcurl_ts",
+      "target": "utils_buildcurl_escsq",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_providers_utils_buildcurl_ts",
+      "target": "utils_buildcurl_buildcurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_buildcurl_buildcurl",
+      "target": "utils_buildcurl_escsq",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_buildcurl_escsq",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "utils_buildcurl_buildcurl",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "utils_buildcurl_buildcurl",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "utils_buildcurl_buildcurl",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "utils_buildcurl_buildcurl",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "utils_buildcurl_buildcurl",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "utils_buildcurl_buildcurl",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "utils_buildcurl_buildcurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "utils_buildcurl_buildcurl",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\providers\\utils\\buildCurl.ts",
+      "source_location": "L59"
+    }
+  ]
+}

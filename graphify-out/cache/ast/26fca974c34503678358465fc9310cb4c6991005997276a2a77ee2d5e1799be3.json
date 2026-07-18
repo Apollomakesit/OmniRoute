@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_eval_savings_ts",
+      "label": "savings.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\savings.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "eval_savings_savingsresult",
+      "label": "SavingsResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\savings.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "eval_savings_computesavings",
+      "label": "computeSavings()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\savings.ts",
+      "source_location": "L16"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_savings_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_stats_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\savings.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_savings_ts",
+      "target": "compression_stats_estimatecompressiontokens",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\savings.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_savings_ts",
+      "target": "eval_savings_savingsresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\savings.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_savings_ts",
+      "target": "eval_savings_computesavings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\savings.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "eval_savings_computesavings",
+      "callee": "estimateCompressionTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\savings.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "eval_savings_computesavings",
+      "callee": "estimateCompressionTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\savings.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "eval_savings_computesavings",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\savings.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "eval_savings_computesavings",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\savings.ts",
+      "source_location": "L27"
+    }
+  ]
+}

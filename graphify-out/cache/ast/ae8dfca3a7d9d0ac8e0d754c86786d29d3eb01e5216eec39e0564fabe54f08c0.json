@@ -1,0 +1,490 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "cache_route_errormessage",
+      "label": "errorMessage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "cache_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "cache_route_delete",
+      "label": "DELETE()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L49"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_semanticcache_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "lib_semanticcache_getcachestats",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "lib_semanticcache_clearcache",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "lib_semanticcache_invalidatebymodel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "lib_semanticcache_invalidatebysignature",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "lib_semanticcache_invalidatestale",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_idempotencylayer_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "lib_idempotencylayer_getidempotencystats",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_settings_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "db_settings_getcachemetrics",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "db_settings_getcachetrend",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "lib_localdb_getcachedsettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_apiauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "utils_apiauth_isauthenticated",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "cache_route_errormessage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "cache_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_cache_route_ts",
+      "target": "cache_route_delete",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "cache_route_get",
+      "target": "cache_route_errormessage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "cache_route_delete",
+      "target": "cache_route_get",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "cache_route_delete",
+      "target": "cache_route_errormessage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L98",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "cache_route_errormessage",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "cache_route_get",
+      "callee": "isAuthenticated",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "cache_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "cache_route_get",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "cache_route_get",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "cache_route_get",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "cache_route_get",
+      "callee": "isNaN",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "cache_route_get",
+      "callee": "getCacheStats",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "cache_route_get",
+      "callee": "getIdempotencyStats",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "cache_route_get",
+      "callee": "getCacheMetrics",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "cache_route_get",
+      "callee": "getCacheTrend",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "cache_route_get",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "cache_route_get",
+      "callee": "getCachedSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "cache_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "cache_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "cache_route_delete",
+      "callee": "isAuthenticated",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "cache_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "cache_route_delete",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "cache_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "cache_route_delete",
+      "callee": "invalidateByModel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "cache_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "cache_route_delete",
+      "callee": "invalidateBySignature",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "cache_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "cache_route_delete",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "cache_route_delete",
+      "callee": "isNaN",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "cache_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "cache_route_delete",
+      "callee": "invalidateStale",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "cache_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "cache_route_delete",
+      "callee": "clearCache",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "cache_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "cache_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\cache\\route.ts",
+      "source_location": "L98"
+    }
+  ]
+}

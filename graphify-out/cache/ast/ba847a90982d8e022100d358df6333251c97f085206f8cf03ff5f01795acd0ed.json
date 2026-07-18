@@ -1,0 +1,92 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_backgroundredirect_ts",
+      "label": "backgroundRedirect.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\backgroundRedirect.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_backgroundredirect_resolvebackgroundtaskredirect",
+      "label": "resolveBackgroundTaskRedirect()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\backgroundRedirect.ts",
+      "source_location": "L19"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_backgroundredirect_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_backgroundtaskdetector_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\backgroundRedirect.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_backgroundredirect_ts",
+      "target": "services_backgroundtaskdetector_getbackgrounddegradationconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\backgroundRedirect.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_backgroundredirect_ts",
+      "target": "services_backgroundtaskdetector_getbackgroundtaskreason",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\backgroundRedirect.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_backgroundredirect_ts",
+      "target": "services_backgroundtaskdetector_getdegradedmodel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\backgroundRedirect.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_backgroundredirect_ts",
+      "target": "chatcore_backgroundredirect_resolvebackgroundtaskredirect",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\backgroundRedirect.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_backgroundredirect_resolvebackgroundtaskredirect",
+      "callee": "getBackgroundDegradationConfig",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\backgroundRedirect.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "chatcore_backgroundredirect_resolvebackgroundtaskredirect",
+      "callee": "getBackgroundTaskReason",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\backgroundRedirect.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "chatcore_backgroundredirect_resolvebackgroundtaskredirect",
+      "callee": "getDegradedModel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\backgroundRedirect.ts",
+      "source_location": "L37"
+    }
+  ]
+}

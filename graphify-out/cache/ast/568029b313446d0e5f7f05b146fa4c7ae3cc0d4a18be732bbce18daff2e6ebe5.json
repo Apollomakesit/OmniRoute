@@ -1,0 +1,155 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_securerandom_ts",
+      "label": "secureRandom.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_securerandom_cryptorandomfloat",
+      "label": "cryptoRandomFloat()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "utils_securerandom_securerandomfloat",
+      "label": "secureRandomFloat()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "utils_securerandom_securerandomint",
+      "label": "secureRandomInt()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L49"
+    },
+    {
+      "id": "utils_securerandom_setsecurerandomfloatsource",
+      "label": "_setSecureRandomFloatSource()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L64"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_securerandom_ts",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_securerandom_ts",
+      "target": "utils_securerandom_cryptorandomfloat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_securerandom_ts",
+      "target": "utils_securerandom_securerandomfloat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_securerandom_ts",
+      "target": "utils_securerandom_securerandomint",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_securerandom_ts",
+      "target": "utils_securerandom_setsecurerandomfloatsource",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_securerandom_securerandomfloat",
+      "target": "utils_securerandom_cryptorandomfloat",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_securerandom_cryptorandomfloat",
+      "callee": "randomBytes",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "utils_securerandom_securerandomfloat",
+      "callee": "testFloatSource",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "utils_securerandom_securerandomint",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "utils_securerandom_securerandomint",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "utils_securerandom_securerandomint",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "utils_securerandom_securerandomint",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "utils_securerandom_securerandomint",
+      "callee": "testFloatSource",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "utils_securerandom_securerandomint",
+      "callee": "randomInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secureRandom.ts",
+      "source_location": "L56"
+    }
+  ]
+}

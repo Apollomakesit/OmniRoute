@@ -1,0 +1,170 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_cavemanrules_ts",
+      "label": "cavemanRules.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "compression_cavemanrules_caveman_rules",
+      "label": "CAVEMAN_RULES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "compression_cavemanrules_intensity_rank",
+      "label": "INTENSITY_RANK",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L392"
+    },
+    {
+      "id": "compression_cavemanrules_getrulesforcontext",
+      "label": "getRulesForContext()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L394"
+    },
+    {
+      "id": "compression_cavemanrules_getrulebyname",
+      "label": "getRuleByName()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L414"
+    },
+    {
+      "id": "compression_cavemanrules_getcavemanrulemetadata",
+      "label": "getCavemanRuleMetadata()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L418"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_cavemanrules_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_cavemanrules_ts",
+      "target": "compression_types_cavemanrule",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_cavemanrules_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_ruleloader_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_cavemanrules_ts",
+      "target": "compression_ruleloader_loadallrulesforlanguage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_cavemanrules_ts",
+      "target": "compression_cavemanrules_caveman_rules",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_cavemanrules_ts",
+      "target": "compression_cavemanrules_intensity_rank",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L392",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_cavemanrules_ts",
+      "target": "compression_cavemanrules_getrulesforcontext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L394",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_cavemanrules_ts",
+      "target": "compression_cavemanrules_getrulebyname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L414",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_cavemanrules_ts",
+      "target": "compression_cavemanrules_getcavemanrulemetadata",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L418",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "compression_cavemanrules_getrulesforcontext",
+      "callee": "loadAllRulesForLanguage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L400"
+    },
+    {
+      "caller_nid": "compression_cavemanrules_getrulesforcontext",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L402"
+    },
+    {
+      "caller_nid": "compression_cavemanrules_getrulesforcontext",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L408"
+    },
+    {
+      "caller_nid": "compression_cavemanrules_getrulebyname",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L415"
+    },
+    {
+      "caller_nid": "compression_cavemanrules_getcavemanrulemetadata",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\cavemanRules.ts",
+      "source_location": "L420"
+    }
+  ]
+}

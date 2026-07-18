@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_gamificationevent_ts",
+      "label": "gamificationEvent.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\gamificationEvent.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_gamificationevent_emitrequestgamificationevent",
+      "label": "emitRequestGamificationEvent()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\gamificationEvent.ts",
+      "source_location": "L12"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_gamificationevent_ts",
+      "target": "chatcore_gamificationevent_emitrequestgamificationevent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\gamificationEvent.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_gamificationevent_emitrequestgamificationevent",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_gamification_events",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\gamificationEvent.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_gamificationevent_emitrequestgamificationevent",
+      "callee": "emitGamificationEvent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\gamificationEvent.ts",
+      "source_location": "L20"
+    }
+  ]
+}

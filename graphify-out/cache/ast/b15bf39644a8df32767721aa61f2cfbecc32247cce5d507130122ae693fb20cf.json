@@ -1,0 +1,808 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "label": "engine.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "autocombo_engine_autocomboconfig",
+      "label": "AutoComboConfig",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "autocombo_engine_budgetexceedederror",
+      "label": "BudgetExceededError",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L53"
+    },
+    {
+      "id": "autocombo_engine_budgetexceedederror_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L54"
+    },
+    {
+      "id": "autocombo_engine_selectionresult",
+      "label": "SelectionResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L66"
+    },
+    {
+      "id": "autocombo_engine_tiername",
+      "label": "TierName",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L76"
+    },
+    {
+      "id": "autocombo_engine_tier_preferences",
+      "label": "TIER_PREFERENCES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L78"
+    },
+    {
+      "id": "autocombo_engine_tierpreferencesforname",
+      "label": "tierPreferencesForName()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L86"
+    },
+    {
+      "id": "autocombo_engine_scoretierrotator",
+      "label": "ScoreTierRotator",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L98"
+    },
+    {
+      "id": "autocombo_engine_scoretierrotator_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L102"
+    },
+    {
+      "id": "autocombo_engine_scoretierrotator_pick",
+      "label": ".pick()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L104"
+    },
+    {
+      "id": "autocombo_engine_scoretierrotator_advance",
+      "label": ".advance()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L123"
+    },
+    {
+      "id": "autocombo_engine_scoretierrotator_pickfrompool",
+      "label": ".pickFromPool()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L140"
+    },
+    {
+      "id": "autocombo_engine_groupintotiers",
+      "label": "groupIntoTiers()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L149"
+    },
+    {
+      "id": "autocombo_engine_choosetierweighted",
+      "label": "chooseTierWeighted()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L174"
+    },
+    {
+      "id": "autocombo_engine_comborotators",
+      "label": "comboRotators",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L195"
+    },
+    {
+      "id": "autocombo_engine_getrotator",
+      "label": "getRotator()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L196"
+    },
+    {
+      "id": "autocombo_engine_selectprovider",
+      "label": "selectProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L214"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_scoring_scorepool",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_scoring_validateweights",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_scoring_default_weights",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_scoring_scoringweights",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_scoring_providercandidate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_scoring_scoredprovider",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_autocombo_taskfitness_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_taskfitness_gettaskfitness",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_autocombo_modepacks_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_modepacks_getmodepack",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_autocombo_selfhealing_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_selfhealing_getselfhealingmanager",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_intentclassifier_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "services_intentclassifier_classifypromptintent",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_engine_autocomboconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_engine_budgetexceedederror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_engine_budgetexceedederror",
+      "target": "autocombo_engine_budgetexceedederror_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_engine_selectionresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_engine_tiername",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_engine_tier_preferences",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_engine_tierpreferencesforname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_engine_scoretierrotator",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_engine_scoretierrotator",
+      "target": "autocombo_engine_scoretierrotator_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_engine_scoretierrotator",
+      "target": "autocombo_engine_scoretierrotator_pick",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_engine_scoretierrotator",
+      "target": "autocombo_engine_scoretierrotator_advance",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_engine_scoretierrotator",
+      "target": "autocombo_engine_scoretierrotator_pickfrompool",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_engine_groupintotiers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L149",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_engine_choosetierweighted",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L174",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_engine_comborotators",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_engine_getrotator",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L196",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_engine_ts",
+      "target": "autocombo_engine_selectprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L214",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_engine_scoretierrotator_pick",
+      "target": "autocombo_engine_groupintotiers",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_engine_scoretierrotator_pick",
+      "target": "autocombo_engine_scoretierrotator_pickfrompool",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_engine_scoretierrotator_pick",
+      "target": "autocombo_engine_tierpreferencesforname",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_engine_scoretierrotator_pick",
+      "target": "autocombo_engine_choosetierweighted",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_engine_choosetierweighted",
+      "target": "autocombo_engine_scoretierrotator_pickfrompool",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L189",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_engine_selectprovider",
+      "target": "autocombo_engine_getrotator",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L301",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_engine_selectprovider",
+      "target": "autocombo_engine_scoretierrotator_pick",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L302",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "autocombo_engine_budgetexceedederror_constructor",
+      "callee": "super",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "autocombo_engine_budgetexceedederror_constructor",
+      "callee": "toFixed",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "autocombo_engine_budgetexceedederror_constructor",
+      "callee": "toFixed",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "autocombo_engine_tierpreferencesforname",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "autocombo_engine_tierpreferencesforname",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "autocombo_engine_tierpreferencesforname",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "autocombo_engine_tierpreferencesforname",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "autocombo_engine_scoretierrotator_advance",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "autocombo_engine_scoretierrotator_advance",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "autocombo_engine_groupintotiers",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "autocombo_engine_groupintotiers",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "autocombo_engine_groupintotiers",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "autocombo_engine_groupintotiers",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L167"
+    },
+    {
+      "caller_nid": "autocombo_engine_groupintotiers",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L168"
+    },
+    {
+      "caller_nid": "autocombo_engine_groupintotiers",
+      "callee": "splice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L168"
+    },
+    {
+      "caller_nid": "autocombo_engine_choosetierweighted",
+      "callee": "fallback",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L186"
+    },
+    {
+      "caller_nid": "autocombo_engine_choosetierweighted",
+      "callee": "random",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L187"
+    },
+    {
+      "caller_nid": "autocombo_engine_choosetierweighted",
+      "callee": "fallback",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L192"
+    },
+    {
+      "caller_nid": "autocombo_engine_getrotator",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L197"
+    },
+    {
+      "caller_nid": "autocombo_engine_getrotator",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L200"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "getSelfHealingManager",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L220"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L228"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "reverse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L228"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L233"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L234"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L234"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L234"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "classifyPromptIntent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L240"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "getModePack",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L248"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "validateWeights",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L251"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L255"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L270"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "scorePool",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L275"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L278"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "isInIncidentMode",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L290"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "random",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L295"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L298"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "random",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L298"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L309"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "estimatedCostFor",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L315"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L316"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L321"
+    },
+    {
+      "caller_nid": "autocombo_engine_selectprovider",
+      "callee": "estimatedCostFor",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\engine.ts",
+      "source_location": "L325"
+    }
+  ]
+}

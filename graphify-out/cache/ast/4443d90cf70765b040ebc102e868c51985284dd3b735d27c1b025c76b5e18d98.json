@@ -1,0 +1,1542 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "label": "pipeline.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "authz_pipeline_authzpipelineoptions",
+      "label": "AuthzPipelineOptions",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "authz_pipeline_policies",
+      "label": "POLICIES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "authz_pipeline_isstaledashboardjwterror",
+      "label": "isStaleDashboardJwtError()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L43"
+    },
+    {
+      "id": "authz_pipeline_stampsubject",
+      "label": "stampSubject()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L64"
+    },
+    {
+      "id": "authz_pipeline_rejectionresponse",
+      "label": "rejectionResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L73"
+    },
+    {
+      "id": "authz_pipeline_isdashboardpath",
+      "label": "isDashboardPath()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L93"
+    },
+    {
+      "id": "authz_pipeline_ismanagementdashboardroute",
+      "label": "isManagementDashboardRoute()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L102"
+    },
+    {
+      "id": "authz_pipeline_getcookievalue",
+      "label": "getCookieValue()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L109"
+    },
+    {
+      "id": "authz_pipeline_getjwtsecret",
+      "label": "getJwtSecret()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L125"
+    },
+    {
+      "id": "authz_pipeline_shouldusesecurecookie",
+      "label": "shouldUseSecureCookie()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L130"
+    },
+    {
+      "id": "authz_pipeline_refreshdashboardsessionifneeded",
+      "label": "refreshDashboardSessionIfNeeded()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L139"
+    },
+    {
+      "id": "authz_pipeline_dashboardloginredirect",
+      "label": "dashboardLoginRedirect()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L183"
+    },
+    {
+      "id": "authz_pipeline_drainingresponse",
+      "label": "drainingResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L191"
+    },
+    {
+      "id": "authz_pipeline_invalidoriginresponse",
+      "label": "invalidOriginResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L206"
+    },
+    {
+      "id": "authz_pipeline_isunsafemutationmethod",
+      "label": "isUnsafeMutationMethod()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L223"
+    },
+    {
+      "id": "authz_pipeline_stamprouteresponse",
+      "label": "stampRouteResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L227"
+    },
+    {
+      "id": "authz_pipeline_getbodysizesettings",
+      "label": "getBodySizeSettings()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L237"
+    },
+    {
+      "id": "authz_pipeline_runauthzpipeline",
+      "label": "runAuthzPipeline()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L249"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "jose",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_readcache_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "db_readcache_getcachedsettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "e_github_repos_omniroute_src_lib_gracefulshutdown_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "lib_gracefulshutdown_isdraining",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "e_github_repos_omniroute_src_shared_middleware_bodysizeguard_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "middleware_bodysizeguard_checkbodysize",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "middleware_bodysizeguard_getbodysizelimit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_requestid_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "utils_requestid_generaterequestid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "e_github_repos_omniroute_src_server_cors_origins_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "cors_origins_applycorsheaders",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "e_github_repos_omniroute_src_server_origin_publicorigin_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "origin_publicorigin_validatebrowsermutationorigin",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "e_github_repos_omniroute_src_server_authz_classify_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_classify_classifyroute",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "e_github_repos_omniroute_src_server_authz_csrf_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_csrf_validatedashboardcsrftoken",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "e_github_repos_omniroute_src_server_authz_peerstamp_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_peerstamp_classifystampedpeerlocality",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_ipfilter_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "services_ipfilter_checkrequestip",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "e_github_repos_omniroute_src_server_authz_policies_clientapi_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "policies_clientapi_clientapipolicy",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "e_github_repos_omniroute_src_server_authz_policies_management_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "policies_management_managementpolicy",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "e_github_repos_omniroute_src_server_authz_policies_public_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "policies_public_publicpolicy",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "e_github_repos_omniroute_src_server_authz_headers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_headers_authz_header_auth_id",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_headers_authz_header_auth_kind",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_headers_authz_header_auth_label",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_headers_authz_header_auth_scopes",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_headers_authz_header_peer_locality",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_headers_authz_header_request_id",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_headers_authz_header_route_class",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_headers_authz_trusted_headers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_headers_peer_ip_header",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_headers_via_proxy_header",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "e_github_repos_omniroute_src_server_authz_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_types_authsubject",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_types_routeclass",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_types_routeclassification",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "e_github_repos_omniroute_src_server_authz_context_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_context_authoutcome",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_context_routepolicy",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_authzpipelineoptions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_policies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_isstaledashboardjwterror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_stampsubject",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_rejectionresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_isdashboardpath",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_ismanagementdashboardroute",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_getcookievalue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L109",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_getjwtsecret",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_shouldusesecurecookie",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L130",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_refreshdashboardsessionifneeded",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L139",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_dashboardloginredirect",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L183",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_drainingresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L191",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_invalidoriginresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L206",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_isunsafemutationmethod",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L223",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_stamprouteresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L227",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_getbodysizesettings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L237",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_pipeline_ts",
+      "target": "authz_pipeline_runauthzpipeline",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L249",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_pipeline_ismanagementdashboardroute",
+      "target": "authz_pipeline_isdashboardpath",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_pipeline_refreshdashboardsessionifneeded",
+      "target": "authz_pipeline_getjwtsecret",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L143",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_pipeline_refreshdashboardsessionifneeded",
+      "target": "authz_pipeline_getcookievalue",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L146",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_pipeline_refreshdashboardsessionifneeded",
+      "target": "authz_pipeline_shouldusesecurecookie",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L165",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_pipeline_refreshdashboardsessionifneeded",
+      "target": "authz_pipeline_isstaledashboardjwterror",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L170",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_pipeline_dashboardloginredirect",
+      "target": "authz_pipeline_stamprouteresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L186",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_pipeline_runauthzpipeline",
+      "target": "authz_pipeline_stamprouteresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L262",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_pipeline_runauthzpipeline",
+      "target": "authz_pipeline_ismanagementdashboardroute",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L267",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_pipeline_runauthzpipeline",
+      "target": "authz_pipeline_drainingresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L283",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_pipeline_runauthzpipeline",
+      "target": "authz_pipeline_getbodysizesettings",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L290",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_pipeline_runauthzpipeline",
+      "target": "authz_pipeline_dashboardloginredirect",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L368",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_pipeline_runauthzpipeline",
+      "target": "authz_pipeline_rejectionresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L371",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_pipeline_runauthzpipeline",
+      "target": "authz_pipeline_isunsafemutationmethod",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L379",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_pipeline_runauthzpipeline",
+      "target": "authz_pipeline_invalidoriginresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L385",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_pipeline_runauthzpipeline",
+      "target": "authz_pipeline_stampsubject",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L392",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_pipeline_runauthzpipeline",
+      "target": "authz_pipeline_refreshdashboardsessionifneeded",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L399",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "authz_pipeline_isstaledashboardjwterror",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "authz_pipeline_stampsubject",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "authz_pipeline_stampsubject",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "authz_pipeline_stampsubject",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "authz_pipeline_stampsubject",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "authz_pipeline_stampsubject",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "authz_pipeline_rejectionresponse",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "authz_pipeline_rejectionresponse",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "authz_pipeline_rejectionresponse",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "authz_pipeline_isdashboardpath",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "authz_pipeline_isdashboardpath",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "authz_pipeline_getcookievalue",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "authz_pipeline_getcookievalue",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "authz_pipeline_getcookievalue",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "authz_pipeline_getcookievalue",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "authz_pipeline_getcookievalue",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L117"
+    },
+    {
+      "caller_nid": "authz_pipeline_getcookievalue",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "authz_pipeline_getcookievalue",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "authz_pipeline_getcookievalue",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "authz_pipeline_getjwtsecret",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "authz_pipeline_getjwtsecret",
+      "callee": "encode",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "authz_pipeline_shouldusesecurecookie",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "authz_pipeline_shouldusesecurecookie",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "authz_pipeline_shouldusesecurecookie",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "authz_pipeline_shouldusesecurecookie",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "authz_pipeline_refreshdashboardsessionifneeded",
+      "callee": "jwtVerify",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L150"
+    },
+    {
+      "caller_nid": "authz_pipeline_refreshdashboardsessionifneeded",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "authz_pipeline_refreshdashboardsessionifneeded",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "authz_pipeline_refreshdashboardsessionifneeded",
+      "callee": "sign",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L158"
+    },
+    {
+      "caller_nid": "authz_pipeline_refreshdashboardsessionifneeded",
+      "callee": "setExpirationTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L158"
+    },
+    {
+      "caller_nid": "authz_pipeline_refreshdashboardsessionifneeded",
+      "callee": "setProtectedHeader",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L158"
+    },
+    {
+      "caller_nid": "authz_pipeline_refreshdashboardsessionifneeded",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "authz_pipeline_refreshdashboardsessionifneeded",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L171"
+    },
+    {
+      "caller_nid": "authz_pipeline_refreshdashboardsessionifneeded",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L174"
+    },
+    {
+      "caller_nid": "authz_pipeline_refreshdashboardsessionifneeded",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L179"
+    },
+    {
+      "caller_nid": "authz_pipeline_dashboardloginredirect",
+      "callee": "redirect",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L184"
+    },
+    {
+      "caller_nid": "authz_pipeline_dashboardloginredirect",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L185"
+    },
+    {
+      "caller_nid": "authz_pipeline_dashboardloginredirect",
+      "callee": "applyCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L187"
+    },
+    {
+      "caller_nid": "authz_pipeline_drainingresponse",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L192"
+    },
+    {
+      "caller_nid": "authz_pipeline_drainingresponse",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L202"
+    },
+    {
+      "caller_nid": "authz_pipeline_invalidoriginresponse",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L207"
+    },
+    {
+      "caller_nid": "authz_pipeline_invalidoriginresponse",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L219"
+    },
+    {
+      "caller_nid": "authz_pipeline_isunsafemutationmethod",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L224"
+    },
+    {
+      "caller_nid": "authz_pipeline_isunsafemutationmethod",
+      "callee": "toUpperCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L224"
+    },
+    {
+      "caller_nid": "authz_pipeline_stamprouteresponse",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L232"
+    },
+    {
+      "caller_nid": "authz_pipeline_stamprouteresponse",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L233"
+    },
+    {
+      "caller_nid": "authz_pipeline_getbodysizesettings",
+      "callee": "getCachedSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L239"
+    },
+    {
+      "caller_nid": "authz_pipeline_getbodysizesettings",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L241"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "generateRequestId",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L256"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "redirect",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L259"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "classifyRoute",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L265"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L282"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "isDraining",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L282"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "applyCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L285"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L289"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "checkBodySize",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L291"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "getBodySizeLimit",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L293"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "applyCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L297"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L304"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L309"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L310"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L312"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L313"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "classifyStampedPeerLocality",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L323"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L324"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L325"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L328"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L332"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L333"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "applyCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L334"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "next",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L339"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L340"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L341"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "applyCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L342"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "checkRequestIP",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L351"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L353"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "applyCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L358"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "evaluate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L364"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "applyCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L372"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "validateBrowserMutationOrigin",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L381"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "validateDashboardCsrfToken",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L383"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L386"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "applyCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L387"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "next",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L394"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L395"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L396"
+    },
+    {
+      "caller_nid": "authz_pipeline_runauthzpipeline",
+      "callee": "applyCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\pipeline.ts",
+      "source_location": "L397"
+    }
+  ]
+}

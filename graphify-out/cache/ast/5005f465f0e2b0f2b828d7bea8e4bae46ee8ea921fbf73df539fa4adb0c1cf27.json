@@ -1,0 +1,113 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_utils_headers_ts",
+      "label": "headers.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\headers.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_headers_normalizeheaders",
+      "label": "normalizeHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\headers.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "utils_headers_getheader",
+      "label": "getHeader()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\headers.ts",
+      "source_location": "L58"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_headers_ts",
+      "target": "utils_headers_normalizeheaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\headers.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_headers_ts",
+      "target": "utils_headers_getheader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\headers.ts",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_headers_getheader",
+      "target": "utils_headers_normalizeheaders",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\headers.ts",
+      "source_location": "L59",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_headers_normalizeheaders",
+      "callee": "forEach",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\headers.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "utils_headers_normalizeheaders",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\headers.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "utils_headers_normalizeheaders",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\headers.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "utils_headers_normalizeheaders",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\headers.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "utils_headers_normalizeheaders",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\headers.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "utils_headers_normalizeheaders",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\headers.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "utils_headers_normalizeheaders",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\headers.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "utils_headers_getheader",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\headers.ts",
+      "source_location": "L60"
+    }
+  ]
+}

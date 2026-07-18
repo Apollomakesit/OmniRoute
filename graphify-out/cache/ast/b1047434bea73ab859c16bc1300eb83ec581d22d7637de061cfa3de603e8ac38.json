@@ -1,0 +1,182 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_dev_turbopackcacheheal_mjs",
+      "label": "turbopackCacheHeal.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "dev_turbopackcacheheal_isturbopackcachecorruption",
+      "label": "isTurbopackCacheCorruption()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L27"
+    },
+    {
+      "id": "dev_turbopackcacheheal_turbopackcachedirs",
+      "label": "turbopackCacheDirs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L40"
+    },
+    {
+      "id": "dev_turbopackcacheheal_purgeturbopackcache",
+      "label": "purgeTurbopackCache()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L56"
+    },
+    {
+      "id": "dev_turbopackcacheheal_purgeallturbopackcaches",
+      "label": "purgeAllTurbopackCaches()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L68"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_turbopackcacheheal_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_turbopackcacheheal_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_turbopackcacheheal_mjs",
+      "target": "dev_turbopackcacheheal_isturbopackcachecorruption",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_turbopackcacheheal_mjs",
+      "target": "dev_turbopackcacheheal_turbopackcachedirs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_turbopackcacheheal_mjs",
+      "target": "dev_turbopackcacheheal_purgeturbopackcache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_turbopackcacheheal_mjs",
+      "target": "dev_turbopackcacheheal_purgeallturbopackcaches",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "dev_turbopackcacheheal_purgeallturbopackcaches",
+      "target": "dev_turbopackcacheheal_turbopackcachedirs",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "dev_turbopackcacheheal_purgeallturbopackcaches",
+      "target": "dev_turbopackcacheheal_purgeturbopackcache",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L71",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "dev_turbopackcacheheal_isturbopackcachecorruption",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "dev_turbopackcacheheal_isturbopackcachecorruption",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "dev_turbopackcacheheal_turbopackcachedirs",
+      "callee": "isAbsolute",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "dev_turbopackcacheheal_turbopackcachedirs",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "dev_turbopackcacheheal_turbopackcachedirs",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "dev_turbopackcacheheal_turbopackcachedirs",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "dev_turbopackcacheheal_purgeturbopackcache",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "dev_turbopackcacheheal_purgeturbopackcache",
+      "callee": "rmSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "dev_turbopackcacheheal_purgeallturbopackcaches",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\turbopackCacheHeal.mjs",
+      "source_location": "L71"
+    }
+  ]
+}

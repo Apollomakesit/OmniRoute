@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_i18n_merge_keys_mjs",
+      "label": "merge-keys.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\i18n\\merge-keys.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "i18n_merge_keys_enjson",
+      "label": "enJson",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\i18n\\merge-keys.mjs",
+      "source_location": "L16"
+    },
+    {
+      "id": "i18n_merge_keys_pending",
+      "label": "pending",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\i18n\\merge-keys.mjs",
+      "source_location": "L17"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_i18n_merge_keys_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\i18n\\merge-keys.mjs",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_i18n_merge_keys_mjs",
+      "target": "i18n_merge_keys_enjson",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\i18n\\merge-keys.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_i18n_merge_keys_mjs",
+      "target": "i18n_merge_keys_pending",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\i18n\\merge-keys.mjs",
+      "source_location": "L17",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

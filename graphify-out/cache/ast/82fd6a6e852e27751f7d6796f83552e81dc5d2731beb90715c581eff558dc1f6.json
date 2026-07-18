@@ -1,0 +1,582 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "label": "run-next.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "dev_run_next_raw",
+      "label": "raw",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L24"
+    },
+    {
+      "id": "dev_run_next_match",
+      "label": "match",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L25"
+    },
+    {
+      "id": "dev_run_next_rootappdir",
+      "label": "rootAppDir",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L33"
+    },
+    {
+      "id": "dev_run_next_bootstrappedenv",
+      "label": "bootstrappedEnv",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L52"
+    },
+    {
+      "id": "dev_run_next_runtimeports",
+      "label": "runtimePorts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L53"
+    },
+    {
+      "id": "dev_run_next_mergedenv",
+      "label": "mergedEnv",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L54"
+    },
+    {
+      "id": "dev_run_next_createnextapp",
+      "label": "createNextApp()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L95"
+    },
+    {
+      "id": "dev_run_next_nextapp",
+      "label": "nextApp",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L106"
+    },
+    {
+      "id": "dev_run_next_preparewithheal",
+      "label": "prepareWithHeal()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L116"
+    },
+    {
+      "id": "dev_run_next_start",
+      "label": "start()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L134"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "node_http",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "next",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "e_github_repos_omniroute_scripts_build_bootstrap_env_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "build_bootstrap_env_bootstrapenv",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "e_github_repos_omniroute_scripts_build_runtime_env_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "build_runtime_env_resolveruntimeports",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "build_runtime_env_withruntimeportenv",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "e_github_repos_omniroute_scripts_dev_v1_ws_bridge_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_v1_ws_bridge_createomniroutewsbridge",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "e_github_repos_omniroute_scripts_dev_responses_ws_proxy_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_responses_ws_proxy_createresponseswsproxy",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "e_github_repos_omniroute_scripts_dev_peer_stamp_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_peer_stamp_ensurepeerstamptoken",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_peer_stamp_stamppeerip",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "e_github_repos_omniroute_scripts_dev_http_method_guard_cjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "e_github_repos_omniroute_scripts_dev_head_response_guard_cjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "e_github_repos_omniroute_scripts_dev_ensure_native_sqlite_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_ensure_native_sqlite_ensurenativesqlite",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "e_github_repos_omniroute_scripts_dev_turbopackcacheheal_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_turbopackcacheheal_isturbopackcachecorruption",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_turbopackcacheheal_purgeallturbopackcaches",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_run_next_raw",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_run_next_match",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_run_next_rootappdir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_run_next_bootstrappedenv",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_run_next_runtimeports",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_run_next_mergedenv",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_run_next_createnextapp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_run_next_nextapp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_run_next_preparewithheal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_dev_run_next_mjs",
+      "target": "dev_run_next_start",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "dev_run_next_preparewithheal",
+      "target": "dev_run_next_createnextapp",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "dev_run_next_start",
+      "target": "dev_run_next_preparewithheal",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L135",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "dev_run_next_createnextapp",
+      "callee": "next",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "dev_run_next_createnextapp",
+      "callee": "cwd",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "dev_run_next_preparewithheal",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L118"
+    },
+    {
+      "caller_nid": "dev_run_next_preparewithheal",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "dev_run_next_preparewithheal",
+      "callee": "isTurbopackCacheCorruption",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "dev_run_next_preparewithheal",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "dev_run_next_preparewithheal",
+      "callee": "purgeAllTurbopackCaches",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "dev_run_next_preparewithheal",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "dev_run_next_preparewithheal",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "dev_run_next_preparewithheal",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "dev_run_next_start",
+      "callee": "getRequestHandler",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L137"
+    },
+    {
+      "caller_nid": "dev_run_next_start",
+      "callee": "getUpgradeHandler",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "dev_run_next_start",
+      "callee": "createResponsesWsProxy",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L139"
+    },
+    {
+      "caller_nid": "dev_run_next_start",
+      "callee": "createOmnirouteWsBridge",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L143"
+    },
+    {
+      "caller_nid": "dev_run_next_start",
+      "callee": "createServer",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "dev_run_next_start",
+      "callee": "wrapRequestListenerWithHeadResponseGuard",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "dev_run_next_start",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L156"
+    },
+    {
+      "caller_nid": "dev_run_next_start",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L171"
+    },
+    {
+      "caller_nid": "dev_run_next_start",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L187"
+    },
+    {
+      "caller_nid": "dev_run_next_start",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L188"
+    },
+    {
+      "caller_nid": "dev_run_next_start",
+      "callee": "listen",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\dev\\run-next.mjs",
+      "source_location": "L190"
+    }
+  ]
+}

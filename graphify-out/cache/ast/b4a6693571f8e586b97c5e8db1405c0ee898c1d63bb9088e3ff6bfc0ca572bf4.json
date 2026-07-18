@@ -1,0 +1,168 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_domain_modelavailability_ts",
+      "label": "modelAvailability.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "domain_modelavailability_availabilityreportitem",
+      "label": "AvailabilityReportItem",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "domain_modelavailability_getavailabilityreport",
+      "label": "getAvailabilityReport()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "domain_modelavailability_clearmodelunavailability",
+      "label": "clearModelUnavailability()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "domain_modelavailability_resetallavailability",
+      "label": "resetAllAvailability()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L36"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_domain_modelavailability_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_accountfallback_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_modelavailability_ts",
+      "target": "services_accountfallback_getallmodellockouts",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_modelavailability_ts",
+      "target": "services_accountfallback_clearmodellock",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_modelavailability_ts",
+      "target": "services_accountfallback_modellockoutinfo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_modelavailability_ts",
+      "target": "domain_modelavailability_availabilityreportitem",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_modelavailability_ts",
+      "target": "domain_modelavailability_getavailabilityreport",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_modelavailability_ts",
+      "target": "domain_modelavailability_clearmodelunavailability",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_modelavailability_ts",
+      "target": "domain_modelavailability_resetallavailability",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "domain_modelavailability_getavailabilityreport",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "domain_modelavailability_getavailabilityreport",
+      "callee": "getAllModelLockouts",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "domain_modelavailability_clearmodelunavailability",
+      "callee": "getAllModelLockouts",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "domain_modelavailability_clearmodelunavailability",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "domain_modelavailability_clearmodelunavailability",
+      "callee": "clearModelLock",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "domain_modelavailability_resetallavailability",
+      "callee": "getAllModelLockouts",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "domain_modelavailability_resetallavailability",
+      "callee": "clearModelLock",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\modelAvailability.ts",
+      "source_location": "L39"
+    }
+  ]
+}

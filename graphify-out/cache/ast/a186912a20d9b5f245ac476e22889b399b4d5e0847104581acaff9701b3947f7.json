@@ -1,0 +1,92 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_check_lib_allowlist_mjs",
+      "label": "allowlist.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\allowlist.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_allowlist_reportstaleentries",
+      "label": "reportStaleEntries()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\allowlist.mjs",
+      "source_location": "L25"
+    },
+    {
+      "id": "lib_allowlist_assertnostale",
+      "label": "assertNoStale()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\allowlist.mjs",
+      "source_location": "L46"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_check_lib_allowlist_mjs",
+      "target": "lib_allowlist_reportstaleentries",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\allowlist.mjs",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_check_lib_allowlist_mjs",
+      "target": "lib_allowlist_assertnostale",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\allowlist.mjs",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_allowlist_assertnostale",
+      "target": "lib_allowlist_reportstaleentries",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\allowlist.mjs",
+      "source_location": "L47",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_allowlist_reportstaleentries",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\allowlist.mjs",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "lib_allowlist_reportstaleentries",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\allowlist.mjs",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "lib_allowlist_assertnostale",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\allowlist.mjs",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "lib_allowlist_assertnostale",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\allowlist.mjs",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "lib_allowlist_assertnostale",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\check\\lib\\allowlist.mjs",
+      "source_location": "L52"
+    }
+  ]
+}

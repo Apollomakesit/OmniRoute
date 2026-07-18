@@ -1,0 +1,128 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_providers_servicekindindex_ts",
+      "label": "serviceKindIndex.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\serviceKindIndex.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "providers_servicekindindex_cache",
+      "label": "_cache",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\serviceKindIndex.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "providers_servicekindindex_getproviderservicekinds",
+      "label": "getProviderServiceKinds()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\serviceKindIndex.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "providers_servicekindindex_providerhasservicekind",
+      "label": "providerHasServiceKind()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\serviceKindIndex.ts",
+      "source_location": "L28"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_providers_servicekindindex_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_mediaservicekinds_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\serviceKindIndex.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_providers_servicekindindex_ts",
+      "target": "config_mediaservicekinds_resolveproviderservicekinds",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\serviceKindIndex.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_providers_servicekindindex_ts",
+      "target": "providers_servicekindindex_cache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\serviceKindIndex.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_providers_servicekindindex_ts",
+      "target": "providers_servicekindindex_getproviderservicekinds",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\serviceKindIndex.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_providers_servicekindindex_ts",
+      "target": "providers_servicekindindex_providerhasservicekind",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\serviceKindIndex.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "providers_servicekindindex_providerhasservicekind",
+      "target": "providers_servicekindindex_getproviderservicekinds",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\serviceKindIndex.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "providers_servicekindindex_getproviderservicekinds",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\serviceKindIndex.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "providers_servicekindindex_getproviderservicekinds",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\serviceKindIndex.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "providers_servicekindindex_getproviderservicekinds",
+      "callee": "resolveProviderServiceKinds",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\serviceKindIndex.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "providers_servicekindindex_getproviderservicekinds",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\serviceKindIndex.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "providers_servicekindindex_providerhasservicekind",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\serviceKindIndex.ts",
+      "source_location": "L33"
+    }
+  ]
+}

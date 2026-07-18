@@ -1,0 +1,127 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_security_localendpoints_ts",
+      "label": "localEndpoints.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\security\\localEndpoints.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "security_localendpoints_islocalrequestallowed",
+      "label": "isLocalRequestAllowed()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\security\\localEndpoints.ts",
+      "source_location": "L43"
+    },
+    {
+      "id": "security_localendpoints_constanttimeequal",
+      "label": "constantTimeEqual()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\security\\localEndpoints.ts",
+      "source_location": "L75"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_security_localendpoints_ts",
+      "target": "security_localendpoints_islocalrequestallowed",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\security\\localEndpoints.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_security_localendpoints_ts",
+      "target": "security_localendpoints_constanttimeequal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\security\\localEndpoints.ts",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "security_localendpoints_islocalrequestallowed",
+      "target": "security_localendpoints_constanttimeequal",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\security\\localEndpoints.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "security_localendpoints_islocalrequestallowed",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\security\\localEndpoints.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "security_localendpoints_islocalrequestallowed",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\security\\localEndpoints.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "security_localendpoints_islocalrequestallowed",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\security\\localEndpoints.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "security_localendpoints_islocalrequestallowed",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\security\\localEndpoints.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "security_localendpoints_islocalrequestallowed",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\security\\localEndpoints.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "security_localendpoints_islocalrequestallowed",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\security\\localEndpoints.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "security_localendpoints_islocalrequestallowed",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\security\\localEndpoints.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "security_localendpoints_islocalrequestallowed",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\security\\localEndpoints.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "security_localendpoints_constanttimeequal",
+      "callee": "charCodeAt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\security\\localEndpoints.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "security_localendpoints_constanttimeequal",
+      "callee": "charCodeAt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\security\\localEndpoints.ts",
+      "source_location": "L79"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_webhooks_integrations_slack_ts",
+      "label": "slack.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhooks\\integrations\\slack.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "integrations_slack_slackpayload",
+      "label": "SlackPayload",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhooks\\integrations\\slack.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "integrations_slack_buildslackpayload",
+      "label": "buildSlackPayload()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhooks\\integrations\\slack.ts",
+      "source_location": "L9"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhooks_integrations_slack_ts",
+      "target": "e_github_repos_omniroute_src_lib_webhooks_eventdescriptions_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhooks\\integrations\\slack.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhooks_integrations_slack_ts",
+      "target": "webhooks_eventdescriptions_webhookevent",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhooks\\integrations\\slack.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhooks_integrations_slack_ts",
+      "target": "e_github_repos_omniroute_src_lib_webhooks_eventdescriptions_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhooks\\integrations\\slack.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhooks_integrations_slack_ts",
+      "target": "webhooks_eventdescriptions_event_descriptions",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhooks\\integrations\\slack.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhooks_integrations_slack_ts",
+      "target": "integrations_slack_slackpayload",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhooks\\integrations\\slack.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_webhooks_integrations_slack_ts",
+      "target": "integrations_slack_buildslackpayload",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhooks\\integrations\\slack.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "integrations_slack_buildslackpayload",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhooks\\integrations\\slack.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "integrations_slack_buildslackpayload",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhooks\\integrations\\slack.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "integrations_slack_buildslackpayload",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhooks\\integrations\\slack.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "integrations_slack_buildslackpayload",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhooks\\integrations\\slack.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "integrations_slack_buildslackpayload",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhooks\\integrations\\slack.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "integrations_slack_buildslackpayload",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\webhooks\\integrations\\slack.ts",
+      "source_location": "L39"
+    }
+  ]
+}

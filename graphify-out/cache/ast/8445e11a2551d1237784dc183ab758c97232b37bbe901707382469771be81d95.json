@@ -1,0 +1,492 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_ad_hoc_apply_fable5_config_mjs",
+      "label": "apply-fable5-config.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "ad_hoc_apply_fable5_config_hdrs",
+      "label": "HDRS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L16"
+    },
+    {
+      "id": "ad_hoc_apply_fable5_config_api",
+      "label": "api()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L18"
+    },
+    {
+      "id": "ad_hoc_apply_fable5_config_panel",
+      "label": "PANEL",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L37"
+    },
+    {
+      "id": "ad_hoc_apply_fable5_config_patternsfor",
+      "label": "patternsFor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L48"
+    },
+    {
+      "id": "ad_hoc_apply_fable5_config_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L53"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_apply_fable5_config_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_apply_fable5_config_mjs",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_apply_fable5_config_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_apply_fable5_config_mjs",
+      "target": "ad_hoc_apply_fable5_config_hdrs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_apply_fable5_config_mjs",
+      "target": "ad_hoc_apply_fable5_config_api",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_apply_fable5_config_mjs",
+      "target": "ad_hoc_apply_fable5_config_panel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_apply_fable5_config_mjs",
+      "target": "ad_hoc_apply_fable5_config_patternsfor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_apply_fable5_config_mjs",
+      "target": "ad_hoc_apply_fable5_config_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "ad_hoc_apply_fable5_config_main",
+      "target": "ad_hoc_apply_fable5_config_api",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L55",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_api",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_api",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_api",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_api",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_api",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_patternsfor",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_patternsfor",
+      "callee": "lastIndexOf",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "byProviderName",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "flatMap",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "byProviderName",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L108"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L164"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L165"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L166"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L179"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L180"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L193"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "step",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L193"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "comboByName",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L200"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L203"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L206"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L235"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L241"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "homedir",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L241"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L244"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L245"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L248"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L248"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "readFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L248"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L251"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L254"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L259"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "writeFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L265"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L266"
+    },
+    {
+      "caller_nid": "ad_hoc_apply_fable5_config_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\apply-fable5-config.mjs",
+      "source_location": "L269"
+    }
+  ]
+}

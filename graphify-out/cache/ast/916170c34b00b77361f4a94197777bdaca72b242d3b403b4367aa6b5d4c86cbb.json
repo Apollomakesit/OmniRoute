@@ -1,0 +1,465 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_monitoring_health_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "health_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "health_route_delete",
+      "label": "DELETE()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L200"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_monitoring_health_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_monitoring_health_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_monitoring_health_route_ts",
+      "target": "lib_localdb_getproviderconnections",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_monitoring_health_route_ts",
+      "target": "lib_localdb_getsettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_monitoring_health_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_monitoring_observability_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_monitoring_health_route_ts",
+      "target": "monitoring_observability_buildhealthpayload",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_monitoring_health_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_config_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_monitoring_health_route_ts",
+      "target": "constants_config_app_config",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_monitoring_health_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_providers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_monitoring_health_route_ts",
+      "target": "constants_providers_ai_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_monitoring_health_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_apiauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_monitoring_health_route_ts",
+      "target": "utils_apiauth_isauthenticated",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_monitoring_health_route_ts",
+      "target": "health_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_monitoring_health_route_ts",
+      "target": "health_route_delete",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L200",
+      "weight": 1.0
+    },
+    {
+      "source": "health_route_get",
+      "target": "e_github_repos_omniroute_src_shared_utils_circuitbreaker_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "health_route_get",
+      "target": "e_github_repos_omniroute_open_sse_services_ratelimitmanager_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "health_route_get",
+      "target": "e_github_repos_omniroute_open_sse_services_accountfallback_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "health_route_get",
+      "target": "e_github_repos_omniroute_open_sse_services_requestdedup_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "health_route_get",
+      "target": "e_github_repos_omniroute_open_sse_services_quotamonitor_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "health_route_get",
+      "target": "e_github_repos_omniroute_open_sse_services_sessionmanager_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "health_route_get",
+      "target": "e_github_repos_omniroute_src_lib_credentialhealth_cache_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "health_route_get",
+      "target": "e_github_repos_omniroute_src_lib_localhealthcheck_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "health_route_delete",
+      "target": "e_github_repos_omniroute_src_shared_utils_circuitbreaker_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L207",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "health_route_get",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "allSettled",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "getProviderConnections",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "readHealthValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "readHealthValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "readHealthValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "readHealthValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "readHealthValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "readHealthValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L108"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "readHealthValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "readHealthValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "readHealthValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "readHealthValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L140"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "buildHealthPayload",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L151"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "readHealthValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L174"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L175"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L178"
+    },
+    {
+      "caller_nid": "health_route_get",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "health_route_delete",
+      "callee": "isAuthenticated",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L201"
+    },
+    {
+      "caller_nid": "health_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L202"
+    },
+    {
+      "caller_nid": "health_route_delete",
+      "callee": "getAllCircuitBreakerStatuses",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L209"
+    },
+    {
+      "caller_nid": "health_route_delete",
+      "callee": "resetAllCircuitBreakers",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L212"
+    },
+    {
+      "caller_nid": "health_route_delete",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L215"
+    },
+    {
+      "caller_nid": "health_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L217"
+    },
+    {
+      "caller_nid": "health_route_delete",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L223"
+    },
+    {
+      "caller_nid": "health_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\monitoring\\health\\route.ts",
+      "source_location": "L224"
+    }
+  ]
+}

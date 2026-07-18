@@ -1,0 +1,180 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_usage_quota_ts",
+      "label": "quota.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "usage_quota_usagequota",
+      "label": "UsageQuota",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "usage_quota_parseresettime",
+      "label": "parseResetTime()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "usage_quota_createquotafromusage",
+      "label": "createQuotaFromUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L68"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_quota_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_usage_scalars_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_quota_ts",
+      "target": "usage_scalars_tonumber",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_quota_ts",
+      "target": "usage_scalars_clamppercentage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_quota_ts",
+      "target": "usage_quota_usagequota",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_quota_ts",
+      "target": "usage_quota_parseresettime",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_quota_ts",
+      "target": "usage_quota_createquotafromusage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_quota_createquotafromusage",
+      "target": "usage_quota_parseresettime",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L82",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "usage_quota_parseresettime",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "usage_quota_parseresettime",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "usage_quota_parseresettime",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "usage_quota_parseresettime",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "usage_quota_createquotafromusage",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "usage_quota_createquotafromusage",
+      "callee": "toNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "usage_quota_createquotafromusage",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "usage_quota_createquotafromusage",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "usage_quota_createquotafromusage",
+      "callee": "toNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "usage_quota_createquotafromusage",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "usage_quota_createquotafromusage",
+      "callee": "clampPercentage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\quota.ts",
+      "source_location": "L81"
+    }
+  ]
+}

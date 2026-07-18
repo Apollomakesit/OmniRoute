@@ -1,0 +1,668 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "label": "provider-store.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "cli_provider_store_required_provider_columns",
+      "label": "REQUIRED_PROVIDER_COLUMNS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L4"
+    },
+    {
+      "id": "cli_provider_store_ensureprovidercolumns",
+      "label": "ensureProviderColumns()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L44"
+    },
+    {
+      "id": "cli_provider_store_ensureproviderschema",
+      "label": "ensureProviderSchema()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L66"
+    },
+    {
+      "id": "cli_provider_store_nextpriority",
+      "label": "nextPriority()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L118"
+    },
+    {
+      "id": "cli_provider_store_parsejsonobject",
+      "label": "parseJsonObject()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L125"
+    },
+    {
+      "id": "cli_provider_store_rowtoconnection",
+      "label": "rowToConnection()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L135"
+    },
+    {
+      "id": "cli_provider_store_listproviderconnections",
+      "label": "listProviderConnections()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L158"
+    },
+    {
+      "id": "cli_provider_store_findproviderconnection",
+      "label": "findProviderConnection()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L169"
+    },
+    {
+      "id": "cli_provider_store_getproviderapikey",
+      "label": "getProviderApiKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L185"
+    },
+    {
+      "id": "cli_provider_store_upsertapikeyproviderconnection",
+      "label": "upsertApiKeyProviderConnection()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L195"
+    },
+    {
+      "id": "cli_provider_store_removeproviderconnectionbyprovider",
+      "label": "removeProviderConnectionByProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L244"
+    },
+    {
+      "id": "cli_provider_store_updateproviderapikey",
+      "label": "updateProviderApiKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L258"
+    },
+    {
+      "id": "cli_provider_store_updateprovidertestresult",
+      "label": "updateProviderTestResult()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L280"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_encryption_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "cli_encryption_decryptcredential",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "cli_encryption_encryptcredential",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "cli_provider_store_required_provider_columns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "cli_provider_store_ensureprovidercolumns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "cli_provider_store_ensureproviderschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "cli_provider_store_nextpriority",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "cli_provider_store_parsejsonobject",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "cli_provider_store_rowtoconnection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L135",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "cli_provider_store_listproviderconnections",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L158",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "cli_provider_store_findproviderconnection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L169",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "cli_provider_store_getproviderapikey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L185",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "cli_provider_store_upsertapikeyproviderconnection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "cli_provider_store_removeproviderconnectionbyprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L244",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "cli_provider_store_updateproviderapikey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L258",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_provider_store_mjs",
+      "target": "cli_provider_store_updateprovidertestresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L280",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_provider_store_ensureproviderschema",
+      "target": "cli_provider_store_ensureprovidercolumns",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_provider_store_rowtoconnection",
+      "target": "cli_provider_store_parsejsonobject",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L148",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_provider_store_listproviderconnections",
+      "target": "cli_provider_store_ensureproviderschema",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L159",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_provider_store_findproviderconnection",
+      "target": "cli_provider_store_listproviderconnections",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L175",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_provider_store_upsertapikeyproviderconnection",
+      "target": "cli_provider_store_ensureproviderschema",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L196",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_provider_store_upsertapikeyproviderconnection",
+      "target": "cli_provider_store_nextpriority",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L212",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_provider_store_removeproviderconnectionbyprovider",
+      "target": "cli_provider_store_ensureproviderschema",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L245",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_provider_store_updateproviderapikey",
+      "target": "cli_provider_store_ensureproviderschema",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L259",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_provider_store_updateprovidertestresult",
+      "target": "cli_provider_store_ensureproviderschema",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L281",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "cli_provider_store_ensureprovidercolumns",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "cli_provider_store_ensureprovidercolumns",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "cli_provider_store_ensureprovidercolumns",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "cli_provider_store_ensureprovidercolumns",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "cli_provider_store_ensureprovidercolumns",
+      "callee": "db.transaction(() => {\n    for (const [name, type] of missingColumns) {\n      db.prepare(`ALTER TABLE provider_connections ADD COLUMN ${name} ${type}`).run();\n    }\n  })",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "cli_provider_store_ensureprovidercolumns",
+      "callee": "transaction",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "cli_provider_store_ensureproviderschema",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "cli_provider_store_ensureproviderschema",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "cli_provider_store_ensureproviderschema",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "cli_provider_store_ensureproviderschema",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "cli_provider_store_ensureproviderschema",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "cli_provider_store_ensureproviderschema",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "cli_provider_store_ensureproviderschema",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "cli_provider_store_ensureproviderschema",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "cli_provider_store_nextpriority",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "cli_provider_store_nextpriority",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "cli_provider_store_nextpriority",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "cli_provider_store_parsejsonobject",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "cli_provider_store_listproviderconnections",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L160"
+    },
+    {
+      "caller_nid": "cli_provider_store_listproviderconnections",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L160"
+    },
+    {
+      "caller_nid": "cli_provider_store_listproviderconnections",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L160"
+    },
+    {
+      "caller_nid": "cli_provider_store_findproviderconnection",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L170"
+    },
+    {
+      "caller_nid": "cli_provider_store_findproviderconnection",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L170"
+    },
+    {
+      "caller_nid": "cli_provider_store_findproviderconnection",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L170"
+    },
+    {
+      "caller_nid": "cli_provider_store_findproviderconnection",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "cli_provider_store_findproviderconnection",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L178"
+    },
+    {
+      "caller_nid": "cli_provider_store_findproviderconnection",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L179"
+    },
+    {
+      "caller_nid": "cli_provider_store_findproviderconnection",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L180"
+    },
+    {
+      "caller_nid": "cli_provider_store_getproviderapikey",
+      "callee": "decryptCredential",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L192"
+    },
+    {
+      "caller_nid": "cli_provider_store_upsertapikeyproviderconnection",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L200"
+    },
+    {
+      "caller_nid": "cli_provider_store_upsertapikeyproviderconnection",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L201"
+    },
+    {
+      "caller_nid": "cli_provider_store_upsertapikeyproviderconnection",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L201"
+    },
+    {
+      "caller_nid": "cli_provider_store_upsertapikeyproviderconnection",
+      "callee": "randomUUID",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L208"
+    },
+    {
+      "caller_nid": "cli_provider_store_upsertapikeyproviderconnection",
+      "callee": "encryptCredential",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L214"
+    },
+    {
+      "caller_nid": "cli_provider_store_upsertapikeyproviderconnection",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L218"
+    },
+    {
+      "caller_nid": "cli_provider_store_upsertapikeyproviderconnection",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L224"
+    },
+    {
+      "caller_nid": "cli_provider_store_upsertapikeyproviderconnection",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L224"
+    },
+    {
+      "caller_nid": "cli_provider_store_removeproviderconnectionbyprovider",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L246"
+    },
+    {
+      "caller_nid": "cli_provider_store_removeproviderconnectionbyprovider",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L246"
+    },
+    {
+      "caller_nid": "cli_provider_store_updateproviderapikey",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L260"
+    },
+    {
+      "caller_nid": "cli_provider_store_updateproviderapikey",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L261"
+    },
+    {
+      "caller_nid": "cli_provider_store_updateproviderapikey",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L261"
+    },
+    {
+      "caller_nid": "cli_provider_store_updateprovidertestresult",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L282"
+    },
+    {
+      "caller_nid": "cli_provider_store_updateprovidertestresult",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L285"
+    },
+    {
+      "caller_nid": "cli_provider_store_updateprovidertestresult",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\provider-store.mjs",
+      "source_location": "L285"
+    }
+  ]
+}

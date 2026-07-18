@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_injection_system_prompt_leak_heuristic_4041_test_ts",
+      "label": "injection-system-prompt-leak-heuristic-4041.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\injection-system-prompt-leak-heuristic-4041.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_injection_system_prompt_leak_heuristic_4041_test_flagsleak",
+      "label": "flagsLeak()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\injection-system-prompt-leak-heuristic-4041.test.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "unit_injection_system_prompt_leak_heuristic_4041_test_benign",
+      "label": "benign",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\injection-system-prompt-leak-heuristic-4041.test.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "unit_injection_system_prompt_leak_heuristic_4041_test_attacks",
+      "label": "attacks",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\injection-system-prompt-leak-heuristic-4041.test.ts",
+      "source_location": "L30"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_injection_system_prompt_leak_heuristic_4041_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\injection-system-prompt-leak-heuristic-4041.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_injection_system_prompt_leak_heuristic_4041_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\injection-system-prompt-leak-heuristic-4041.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_injection_system_prompt_leak_heuristic_4041_test_ts",
+      "target": "unit_injection_system_prompt_leak_heuristic_4041_test_flagsleak",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\injection-system-prompt-leak-heuristic-4041.test.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_injection_system_prompt_leak_heuristic_4041_test_ts",
+      "target": "unit_injection_system_prompt_leak_heuristic_4041_test_benign",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\injection-system-prompt-leak-heuristic-4041.test.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_injection_system_prompt_leak_heuristic_4041_test_ts",
+      "target": "unit_injection_system_prompt_leak_heuristic_4041_test_attacks",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\injection-system-prompt-leak-heuristic-4041.test.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_injection_system_prompt_leak_heuristic_4041_test_flagsleak",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\injection-system-prompt-leak-heuristic-4041.test.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "unit_injection_system_prompt_leak_heuristic_4041_test_flagsleak",
+      "callee": "detectInjection",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\injection-system-prompt-leak-heuristic-4041.test.ts",
+      "source_location": "L14"
+    }
+  ]
+}

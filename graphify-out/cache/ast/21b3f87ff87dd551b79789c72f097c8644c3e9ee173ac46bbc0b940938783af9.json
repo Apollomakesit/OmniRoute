@@ -1,0 +1,92 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_context_settings_adaptivetargetlabel_ts",
+      "label": "adaptiveTargetLabel.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\context\\settings\\adaptiveTargetLabel.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "settings_adaptivetargetlabel_formatadaptivetarget",
+      "label": "formatAdaptiveTarget()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\context\\settings\\adaptiveTargetLabel.ts",
+      "source_location": "L10"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_context_settings_adaptivetargetlabel_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_adaptivecompression_computetarget_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\context\\settings\\adaptiveTargetLabel.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_context_settings_adaptivetargetlabel_ts",
+      "target": "adaptivecompression_computetarget_computetarget",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\context\\settings\\adaptiveTargetLabel.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_context_settings_adaptivetargetlabel_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_adaptivecompression_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\context\\settings\\adaptiveTargetLabel.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_context_settings_adaptivetargetlabel_ts",
+      "target": "adaptivecompression_types_contextbudgetconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\context\\settings\\adaptiveTargetLabel.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_context_settings_adaptivetargetlabel_ts",
+      "target": "settings_adaptivetargetlabel_formatadaptivetarget",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\context\\settings\\adaptiveTargetLabel.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "settings_adaptivetargetlabel_formatadaptivetarget",
+      "callee": "computeTarget",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\context\\settings\\adaptiveTargetLabel.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "settings_adaptivetargetlabel_formatadaptivetarget",
+      "callee": "toLocaleString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\context\\settings\\adaptiveTargetLabel.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "settings_adaptivetargetlabel_formatadaptivetarget",
+      "callee": "toLocaleString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\context\\settings\\adaptiveTargetLabel.ts",
+      "source_location": "L16"
+    }
+  ]
+}

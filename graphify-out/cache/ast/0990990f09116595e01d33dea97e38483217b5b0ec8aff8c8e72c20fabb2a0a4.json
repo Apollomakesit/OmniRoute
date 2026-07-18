@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_utils_environment_mjs",
+      "label": "environment.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\environment.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_environment_detectrestrictedenvironment",
+      "label": "detectRestrictedEnvironment()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\environment.mjs",
+      "source_location": "L3"
+    },
+    {
+      "id": "utils_environment_getenvbanner",
+      "label": "getEnvBanner()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\environment.mjs",
+      "source_location": "L46"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_utils_environment_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\environment.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_utils_environment_mjs",
+      "target": "utils_environment_detectrestrictedenvironment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\environment.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_utils_environment_mjs",
+      "target": "utils_environment_getenvbanner",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\environment.mjs",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_environment_getenvbanner",
+      "target": "utils_environment_detectrestrictedenvironment",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\environment.mjs",
+      "source_location": "L47",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_environment_detectrestrictedenvironment",
+      "callee": "existsSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\environment.mjs",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "utils_environment_detectrestrictedenvironment",
+      "callee": "existsSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\environment.mjs",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "utils_environment_detectrestrictedenvironment",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\environment.mjs",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "utils_environment_detectrestrictedenvironment",
+      "callee": "readFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\environment.mjs",
+      "source_location": "L34"
+    }
+  ]
+}

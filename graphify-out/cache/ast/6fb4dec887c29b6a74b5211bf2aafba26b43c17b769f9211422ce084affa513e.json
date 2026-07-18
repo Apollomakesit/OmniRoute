@@ -1,0 +1,184 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_utils_socksconnectorwithfamily_ts",
+      "label": "socksConnectorWithFamily.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_socksconnectorwithfamily_resolvesockshandshaketimeoutms",
+      "label": "resolveSocksHandshakeTimeoutMs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "utils_socksconnectorwithfamily_buildsocksfamilysocketoptions",
+      "label": "buildSocksFamilySocketOptions()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "utils_socksconnectorwithfamily_resolveport",
+      "label": "resolvePort()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "utils_socksconnectorwithfamily_socksconnectorwithfamily",
+      "label": "socksConnectorWithFamily()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "utils_socksconnectorwithfamily_createsocksdispatcherwithfamily",
+      "label": "createSocksDispatcherWithFamily()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L77"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_socksconnectorwithfamily_ts",
+      "target": "undici",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_socksconnectorwithfamily_ts",
+      "target": "socks",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_socksconnectorwithfamily_ts",
+      "target": "utils_socksconnectorwithfamily_resolvesockshandshaketimeoutms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_socksconnectorwithfamily_ts",
+      "target": "utils_socksconnectorwithfamily_buildsocksfamilysocketoptions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_socksconnectorwithfamily_ts",
+      "target": "utils_socksconnectorwithfamily_resolveport",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_socksconnectorwithfamily_ts",
+      "target": "utils_socksconnectorwithfamily_socksconnectorwithfamily",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_socksconnectorwithfamily_ts",
+      "target": "utils_socksconnectorwithfamily_createsocksdispatcherwithfamily",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_socksconnectorwithfamily_socksconnectorwithfamily",
+      "target": "utils_socksconnectorwithfamily_buildsocksfamilysocketoptions",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_socksconnectorwithfamily_createsocksdispatcherwithfamily",
+      "target": "utils_socksconnectorwithfamily_socksconnectorwithfamily",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L87",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_socksconnectorwithfamily_resolvesockshandshaketimeoutms",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "utils_socksconnectorwithfamily_resolvesockshandshaketimeoutms",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "utils_socksconnectorwithfamily_resolvesockshandshaketimeoutms",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "utils_socksconnectorwithfamily_resolvesockshandshaketimeoutms",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "utils_socksconnectorwithfamily_resolvesockshandshaketimeoutms",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "utils_socksconnectorwithfamily_resolveport",
+      "callee": "parseInt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "utils_socksconnectorwithfamily_socksconnectorwithfamily",
+      "callee": "buildConnector",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\socksConnectorWithFamily.ts",
+      "source_location": "L47"
+    }
+  ]
+}

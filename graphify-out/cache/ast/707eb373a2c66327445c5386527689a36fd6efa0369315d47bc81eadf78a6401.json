@@ -1,0 +1,85 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_utils_clitoken_mjs",
+      "label": "cliToken.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\cliToken.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_clitoken_getclitoken",
+      "label": "getCliToken()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\cliToken.mjs",
+      "source_location": "L8"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_utils_clitoken_mjs",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\cliToken.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_utils_clitoken_mjs",
+      "target": "utils_clitoken_getclitoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\cliToken.mjs",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_clitoken_getclitoken",
+      "target": "node_machine_id",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\cliToken.mjs",
+      "source_location": "L11",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_clitoken_getclitoken",
+      "callee": "machineIdSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\cliToken.mjs",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "utils_clitoken_getclitoken",
+      "callee": "substring",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\cliToken.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "utils_clitoken_getclitoken",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\cliToken.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "utils_clitoken_getclitoken",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\cliToken.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "utils_clitoken_getclitoken",
+      "callee": "createHash",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\utils\\cliToken.mjs",
+      "source_location": "L13"
+    }
+  ]
+}

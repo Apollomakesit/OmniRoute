@@ -1,0 +1,196 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_helpers_managementsession_ts",
+      "label": "managementSession.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "helpers_managementsession_appendcookie",
+      "label": "appendCookie()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "helpers_managementsession_createmanagementsessiontoken",
+      "label": "createManagementSessionToken()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "helpers_managementsession_createmanagementsessionheaders",
+      "label": "createManagementSessionHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "helpers_managementsession_makemanagementsessionrequest",
+      "label": "makeManagementSessionRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L29"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_managementsession_ts",
+      "target": "jose",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_managementsession_ts",
+      "target": "helpers_managementsession_appendcookie",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_managementsession_ts",
+      "target": "helpers_managementsession_createmanagementsessiontoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_managementsession_ts",
+      "target": "helpers_managementsession_createmanagementsessionheaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_helpers_managementsession_ts",
+      "target": "helpers_managementsession_makemanagementsessionrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "helpers_managementsession_createmanagementsessionheaders",
+      "target": "helpers_managementsession_createmanagementsessiontoken",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "helpers_managementsession_createmanagementsessionheaders",
+      "target": "helpers_managementsession_appendcookie",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "helpers_managementsession_makemanagementsessionrequest",
+      "target": "helpers_managementsession_createmanagementsessionheaders",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "helpers_managementsession_createmanagementsessiontoken",
+      "callee": "sign",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "helpers_managementsession_createmanagementsessiontoken",
+      "callee": "setExpirationTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "helpers_managementsession_createmanagementsessiontoken",
+      "callee": "setIssuedAt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "helpers_managementsession_createmanagementsessiontoken",
+      "callee": "setProtectedHeader",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "helpers_managementsession_createmanagementsessiontoken",
+      "callee": "encode",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "helpers_managementsession_createmanagementsessionheaders",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "helpers_managementsession_createmanagementsessionheaders",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "helpers_managementsession_makemanagementsessionrequest",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "helpers_managementsession_makemanagementsessionrequest",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "helpers_managementsession_makemanagementsessionrequest",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "helpers_managementsession_makemanagementsessionrequest",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\helpers\\managementSession.ts",
+      "source_location": "L62"
+    }
+  ]
+}

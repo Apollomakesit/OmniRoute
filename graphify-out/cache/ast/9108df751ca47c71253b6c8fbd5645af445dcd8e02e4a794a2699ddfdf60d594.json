@@ -1,0 +1,565 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "label": "pipelineRouter.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "autocombo_pipelinerouter_fitnesstierconfig",
+      "label": "FitnessTierConfig",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "autocombo_pipelinerouter_fitness_tiers",
+      "label": "FITNESS_TIERS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "autocombo_pipelinerouter_intent_to_task",
+      "label": "INTENT_TO_TASK",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "autocombo_pipelinerouter_pipelinecomboparams",
+      "label": "PipelineComboParams",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L54"
+    },
+    {
+      "id": "autocombo_pipelinerouter_stageexecutorargs",
+      "label": "StageExecutorArgs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L67"
+    },
+    {
+      "id": "autocombo_pipelinerouter_stageexecutorresult",
+      "label": "StageExecutorResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L73"
+    },
+    {
+      "id": "autocombo_pipelinerouter_resolvemodelfortier",
+      "label": "resolveModelForTier()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L86"
+    },
+    {
+      "id": "autocombo_pipelinerouter_createstageexecutor",
+      "label": "createStageExecutor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L124"
+    },
+    {
+      "id": "autocombo_pipelinerouter_estimatetokens",
+      "label": "estimateTokens()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L186"
+    },
+    {
+      "id": "autocombo_pipelinerouter_handlepipelinecombo",
+      "label": "handlePipelineCombo()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L222"
+    },
+    {
+      "id": "autocombo_pipelinerouter_buildpipelineresponse",
+      "label": "buildPipelineResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L367"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_intentclassifier_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "services_intentclassifier_classifypromptintent",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "services_intentclassifier_intenttype",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "e_github_repos_omniroute_src_domain_pipeline_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "domain_pipeline_executepipeline",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "domain_pipeline_buildpipelineconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "domain_pipeline_tasktype",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "domain_pipeline_pipelineresult",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "domain_pipeline_fitnesstier",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "e_github_repos_omniroute_src_domain_prompts_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "domain_prompts_renderprompt",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_autocombo_taskfitness_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "autocombo_taskfitness_gettaskfitness",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "autocombo_pipelinerouter_fitnesstierconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "autocombo_pipelinerouter_fitness_tiers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "autocombo_pipelinerouter_intent_to_task",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "autocombo_pipelinerouter_pipelinecomboparams",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "autocombo_pipelinerouter_stageexecutorargs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "autocombo_pipelinerouter_stageexecutorresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "autocombo_pipelinerouter_resolvemodelfortier",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "autocombo_pipelinerouter_createstageexecutor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L124",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "autocombo_pipelinerouter_estimatetokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L186",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "autocombo_pipelinerouter_handlepipelinecombo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L222",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_autocombo_pipelinerouter_ts",
+      "target": "autocombo_pipelinerouter_buildpipelineresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L367",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_pipelinerouter_handlepipelinecombo",
+      "target": "autocombo_pipelinerouter_estimatetokens",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L242",
+      "weight": 1.0
+    },
+    {
+      "source": "autocombo_pipelinerouter_handlepipelinecombo",
+      "target": "autocombo_pipelinerouter_createstageexecutor",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L297",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "autocombo_pipelinerouter_resolvemodelfortier",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_resolvemodelfortier",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_resolvemodelfortier",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_estimatetokens",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L190"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_estimatetokens",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L191"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_estimatetokens",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L198"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L235"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L249"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L257"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "reverse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L257"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L261"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L262"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L262"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L262"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L268"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "classifyPromptIntent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L271"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L274"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "buildPipelineConfig",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L277"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L285"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L286"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L286"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "executePipeline",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L310"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L322"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "buildPipelineConfig",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L327"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "executePipeline",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L328"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_handlepipelinecombo",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L349"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_buildpipelineresponse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L372"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_buildpipelineresponse",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L373"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_buildpipelineresponse",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L373"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_buildpipelineresponse",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L392"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_buildpipelineresponse",
+      "callee": "chunk",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L408"
+    },
+    {
+      "caller_nid": "autocombo_pipelinerouter_buildpipelineresponse",
+      "callee": "chunk",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\autoCombo\\pipelineRouter.ts",
+      "source_location": "L408"
+    }
+  ]
+}

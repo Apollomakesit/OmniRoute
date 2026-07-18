@@ -1,0 +1,215 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_docs_components_docspageanalytics_tsx",
+      "label": "DocsPageAnalytics.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_docspageanalytics_pageanalyticsprops",
+      "label": "PageAnalyticsProps",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L5"
+    },
+    {
+      "id": "components_docspageanalytics_analyticsevent",
+      "label": "AnalyticsEvent",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L14"
+    },
+    {
+      "id": "components_docspageanalytics_getevents",
+      "label": "getEvents()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L22"
+    },
+    {
+      "id": "components_docspageanalytics_pruneevents",
+      "label": "pruneEvents()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L32"
+    },
+    {
+      "id": "components_docspageanalytics_docspageanalytics",
+      "label": "DocsPageAnalytics()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L36"
+    },
+    {
+      "id": "components_docspageanalytics_getpopularpages",
+      "label": "getPopularPages()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L65"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_docs_components_docspageanalytics_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_docs_components_docspageanalytics_tsx",
+      "target": "components_docspageanalytics_pageanalyticsprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_docs_components_docspageanalytics_tsx",
+      "target": "components_docspageanalytics_analyticsevent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_docs_components_docspageanalytics_tsx",
+      "target": "components_docspageanalytics_getevents",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_docs_components_docspageanalytics_tsx",
+      "target": "components_docspageanalytics_pruneevents",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_docs_components_docspageanalytics_tsx",
+      "target": "components_docspageanalytics_docspageanalytics",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_docs_components_docspageanalytics_tsx",
+      "target": "components_docspageanalytics_getpopularpages",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "components_docspageanalytics_getpopularpages",
+      "target": "components_docspageanalytics_getevents",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L71",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "components_docspageanalytics_getevents",
+      "callee": "getItem",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "components_docspageanalytics_getevents",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "components_docspageanalytics_pruneevents",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "components_docspageanalytics_docspageanalytics",
+      "callee": "useRef",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "components_docspageanalytics_docspageanalytics",
+      "callee": "useCallback",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "components_docspageanalytics_docspageanalytics",
+      "callee": "useEffect",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "components_docspageanalytics_getpopularpages",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "components_docspageanalytics_getpopularpages",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "components_docspageanalytics_getpopularpages",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "components_docspageanalytics_getpopularpages",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "components_docspageanalytics_getpopularpages",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "components_docspageanalytics_getpopularpages",
+      "callee": "values",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\docs\\components\\DocsPageAnalytics.tsx",
+      "source_location": "L88"
+    }
+  ]
+}

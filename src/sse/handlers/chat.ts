@@ -53,7 +53,8 @@ import { checkAndRefreshToken } from "../services/tokenRefresh";
 import { createHookContext, runHooks, initPreRequestRegistry } from "@/lib/middleware/registry";
 import { deleteHandoff, getHandoff } from "@/lib/db/contextHandoffs";
 import { updateCombo } from "@/lib/db/combos";
-import { isModelAllowedForKey } from "@/lib/db/apiKeys";
+import { isModelAllowedForKey, getApiKeyMetadata } from "@/lib/db/apiKeys";
+import { resolveKeyRoute } from "@/shared/utils/keyRouteBinding";
 import { promoteSuccessfulComboModel } from "@/lib/combos/autoPromote";
 import {
   deleteSessionAccountAffinity,
@@ -430,6 +431,27 @@ export async function handleChat(
     touchSession(sessionId);
   }
 
+  // Per-key route binding: an operator-configured rewrite map / default route
+  // on the API key retargets the request BEFORE policy enforcement, so the
+  // allowlist/budget checks below validate the model that will actually run.
+  if (apiKey) {
+    const bindingKey = await getApiKeyMetadata(apiKey);
+    const routeResolution = resolveKeyRoute(modelStr, bindingKey);
+    if (routeResolution.rewritten && routeResolution.model) {
+      log.info(
+        "ROUTE",
+        `Key route binding (${routeResolution.reason}): ${modelStr} → ${routeResolution.model} (key=${bindingKey?.id || "unknown"})`
+      );
+      logAuditEvent({
+        action: "routing.key_route_binding",
+        target: bindingKey?.id || "unknown",
+        details: { from: modelStr, to: routeResolution.model, reason: routeResolution.reason },
+      });
+      modelStr = routeResolution.model;
+      body = { ...body, model: routeResolution.model };
+    }
+  }
+
   // Pipeline: API key policy enforcement (model restrictions + budget limits)
   telemetry.startPhase("policy");
   const policy = await enforceApiKeyPolicy(request, modelStr);
@@ -792,11 +814,20 @@ export async function handleChat(
         : undefined;
     telemetry.endPhase();
 
+    // Fusion progress streaming needs the client dialect to synthesize SSE frames.
+    const clientEndpoint = clientRawRequest?.endpoint ?? "";
+    const clientDialect = clientEndpoint.includes("/messages")
+      ? "claude"
+      : clientEndpoint.includes("/chat/completions")
+        ? "openai"
+        : null;
+
     // Context-relay keeps generation in combo.ts, but handoff injection lives here
     // because only this layer knows which connectionId was actually selected.
     const response = await (handleComboChat as any)({
       body,
       combo,
+      clientDialect,
       handleSingleModel: (
         b: any,
         m: string,

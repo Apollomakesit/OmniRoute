@@ -1,0 +1,129 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_tui_components_datatable_jsx",
+      "label": "DataTable.jsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\DataTable.jsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "tui_components_datatable_formatcell",
+      "label": "formatCell()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\DataTable.jsx",
+      "source_location": "L5"
+    },
+    {
+      "id": "tui_components_datatable_datatable",
+      "label": "DataTable()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\DataTable.jsx",
+      "source_location": "L11"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tui_components_datatable_jsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\DataTable.jsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tui_components_datatable_jsx",
+      "target": "ink",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\DataTable.jsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tui_components_datatable_jsx",
+      "target": "e_github_repos_omniroute_bin_cli_tui_components_theme_jsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\DataTable.jsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tui_components_datatable_jsx",
+      "target": "tui_components_theme_theme",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\DataTable.jsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tui_components_datatable_jsx",
+      "target": "tui_components_datatable_formatcell",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\DataTable.jsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_tui_components_datatable_jsx",
+      "target": "tui_components_datatable_datatable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\DataTable.jsx",
+      "source_location": "L11",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "tui_components_datatable_formatcell",
+      "callee": "formatter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\DataTable.jsx",
+      "source_location": "L7"
+    },
+    {
+      "caller_nid": "tui_components_datatable_formatcell",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\DataTable.jsx",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "tui_components_datatable_datatable",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\DataTable.jsx",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "tui_components_datatable_datatable",
+      "callee": "useInput",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\DataTable.jsx",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "tui_components_datatable_datatable",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\DataTable.jsx",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "tui_components_datatable_datatable",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\tui-components\\DataTable.jsx",
+      "source_location": "L36"
+    }
+  ]
+}

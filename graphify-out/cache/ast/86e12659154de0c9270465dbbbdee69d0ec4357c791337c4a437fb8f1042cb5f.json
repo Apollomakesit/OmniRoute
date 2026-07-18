@@ -1,0 +1,192 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_mocks_settings_ts",
+      "label": "settings.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "mocks_settings_settingspatch",
+      "label": "SettingsPatch",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "mocks_settings_settingsfixture",
+      "label": "SettingsFixture",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "mocks_settings_setupsettingsfixture",
+      "label": "setupSettingsFixture()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "mocks_settings_mocksettings",
+      "label": "mockSettings()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L65"
+    },
+    {
+      "id": "mocks_settings_resetsettingsmock",
+      "label": "resetSettingsMock()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L75"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_mocks_settings_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_mocks_settings_ts",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_mocks_settings_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_mocks_settings_ts",
+      "target": "mocks_settings_settingspatch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_mocks_settings_ts",
+      "target": "mocks_settings_settingsfixture",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_mocks_settings_ts",
+      "target": "mocks_settings_setupsettingsfixture",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_mocks_settings_ts",
+      "target": "mocks_settings_mocksettings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_mocks_settings_ts",
+      "target": "mocks_settings_resetsettingsmock",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "mocks_settings_mocksettings",
+      "target": "e_github_repos_omniroute_src_lib_db_settings_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "mocks_settings_resetsettingsmock",
+      "target": "e_github_repos_omniroute_src_lib_config_runtimesettings_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L76",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "mocks_settings_setupsettingsfixture",
+      "callee": "mkdtempSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "mocks_settings_setupsettingsfixture",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "mocks_settings_setupsettingsfixture",
+      "callee": "tmpdir",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "mocks_settings_setupsettingsfixture",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "mocks_settings_mocksettings",
+      "callee": "updateSettings",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "mocks_settings_resetsettingsmock",
+      "callee": "resetRuntimeSettingsStateForTests",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "mocks_settings_resetsettingsmock",
+      "callee": "resetStorage",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\_mocks\\settings.ts",
+      "source_location": "L79"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_oauth_utils_jsonzipextract_ts",
+      "label": "jsonZipExtract.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_jsonzipextract_extractedzipfile",
+      "label": "ExtractedZipFile",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "utils_jsonzipextract_extractzipoptions",
+      "label": "ExtractZipOptions",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "utils_jsonzipextract_issafeentryname",
+      "label": "isSafeEntryName()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "utils_jsonzipextract_extractjsonzip",
+      "label": "extractJsonZip()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L27"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_utils_jsonzipextract_ts",
+      "target": "path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_utils_jsonzipextract_ts",
+      "target": "fflate",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_utils_jsonzipextract_ts",
+      "target": "utils_jsonzipextract_extractedzipfile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_utils_jsonzipextract_ts",
+      "target": "utils_jsonzipextract_extractzipoptions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_utils_jsonzipextract_ts",
+      "target": "utils_jsonzipextract_issafeentryname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_utils_jsonzipextract_ts",
+      "target": "utils_jsonzipextract_extractjsonzip",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_jsonzipextract_extractjsonzip",
+      "target": "utils_jsonzipextract_issafeentryname",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L61",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_jsonzipextract_issafeentryname",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "utils_jsonzipextract_issafeentryname",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "utils_jsonzipextract_issafeentryname",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "utils_jsonzipextract_issafeentryname",
+      "callee": "isAbsolute",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "utils_jsonzipextract_issafeentryname",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "utils_jsonzipextract_extractjsonzip",
+      "callee": "unzipSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "utils_jsonzipextract_extractjsonzip",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "utils_jsonzipextract_extractjsonzip",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "utils_jsonzipextract_extractjsonzip",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "utils_jsonzipextract_extractjsonzip",
+      "callee": "basename",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "utils_jsonzipextract_extractjsonzip",
+      "callee": "decode",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "utils_jsonzipextract_extractjsonzip",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\utils\\jsonZipExtract.ts",
+      "source_location": "L85"
+    }
+  ]
+}

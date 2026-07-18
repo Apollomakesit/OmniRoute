@@ -1,0 +1,763 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "label": "usageTracking.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_usagetracking_colors",
+      "label": "COLORS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "utils_usagetracking_getbuffertokens",
+      "label": "getBufferTokens()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "utils_usagetracking_loadbufferfromdb",
+      "label": "_loadBufferFromDb()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L75"
+    },
+    {
+      "id": "utils_usagetracking_invalidatebuffertokenscache",
+      "label": "invalidateBufferTokensCache()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L90"
+    },
+    {
+      "id": "utils_usagetracking_setbuffertokenscache",
+      "label": "setBufferTokensCache()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L100"
+    },
+    {
+      "id": "utils_usagetracking_gettimestring",
+      "label": "getTimeString()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L106"
+    },
+    {
+      "id": "utils_usagetracking_addbuffertousage",
+      "label": "addBufferToUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L120"
+    },
+    {
+      "id": "utils_usagetracking_filterusageforformat",
+      "label": "filterUsageForFormat()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L149"
+    },
+    {
+      "id": "utils_usagetracking_normalizeusage",
+      "label": "normalizeUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L253"
+    },
+    {
+      "id": "utils_usagetracking_hasvalidusage",
+      "label": "hasValidUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L292"
+    },
+    {
+      "id": "utils_usagetracking_extractusage",
+      "label": "extractUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L318"
+    },
+    {
+      "id": "utils_usagetracking_estimatetokencount",
+      "label": "estimateTokenCount()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L449"
+    },
+    {
+      "id": "utils_usagetracking_estimateinputtokens",
+      "label": "estimateInputTokens()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L477"
+    },
+    {
+      "id": "utils_usagetracking_estimateoutputtokens",
+      "label": "estimateOutputTokens()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L506"
+    },
+    {
+      "id": "utils_usagetracking_formatusage",
+      "label": "formatUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L518"
+    },
+    {
+      "id": "utils_usagetracking_estimateusage",
+      "label": "estimateUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L543"
+    },
+    {
+      "id": "utils_usagetracking_logusage",
+      "label": "logUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L550"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_usagedb",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "lib_usagedb_appendrequestlog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_usage_tokenaccounting",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "usage_tokenaccounting_getloggedinputtokens",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "usage_tokenaccounting_getloggedoutputtokens",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "usage_tokenaccounting_getpromptcachecreationtokens",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "usage_tokenaccounting_getpromptcachereadtokens",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_formats_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "translator_formats_formats",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_colors",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_getbuffertokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_loadbufferfromdb",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_invalidatebuffertokenscache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_setbuffertokenscache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_gettimestring",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_addbuffertousage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_filterusageforformat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L149",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_normalizeusage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L253",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_hasvalidusage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L292",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_extractusage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L318",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_estimatetokencount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L449",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_estimateinputtokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L477",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_estimateoutputtokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L506",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_formatusage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L518",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_estimateusage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L543",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "target": "utils_usagetracking_logusage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L550",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_usagetracking_getbuffertokens",
+      "target": "utils_usagetracking_loadbufferfromdb",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_usagetracking_loadbufferfromdb",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_db_settings",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_usagetracking_addbuffertousage",
+      "target": "utils_usagetracking_getbuffertokens",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_usagetracking_extractusage",
+      "target": "utils_usagetracking_normalizeusage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L334",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_usagetracking_estimateinputtokens",
+      "target": "utils_usagetracking_estimatetokencount",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L490",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_usagetracking_formatusage",
+      "target": "utils_usagetracking_addbuffertousage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L521",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_usagetracking_estimateusage",
+      "target": "utils_usagetracking_formatusage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L544",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_usagetracking_estimateusage",
+      "target": "utils_usagetracking_estimateinputtokens",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L544",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_usagetracking_estimateusage",
+      "target": "utils_usagetracking_estimateoutputtokens",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L544",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_usagetracking_logusage",
+      "target": "utils_usagetracking_gettimestring",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L572",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_usagetracking_getbuffertokens",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "utils_usagetracking_getbuffertokens",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "utils_usagetracking_getbuffertokens",
+      "callee": "isNaN",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "utils_usagetracking_loadbufferfromdb",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "utils_usagetracking_loadbufferfromdb",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "utils_usagetracking_setbuffertokenscache",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "utils_usagetracking_gettimestring",
+      "callee": "toLocaleTimeString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "utils_usagetracking_filterusageforformat",
+      "callee": "pickFields",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L247"
+    },
+    {
+      "caller_nid": "utils_usagetracking_normalizeusage",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L254"
+    },
+    {
+      "caller_nid": "utils_usagetracking_normalizeusage",
+      "callee": "assignNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L263"
+    },
+    {
+      "caller_nid": "utils_usagetracking_normalizeusage",
+      "callee": "assignNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L264"
+    },
+    {
+      "caller_nid": "utils_usagetracking_normalizeusage",
+      "callee": "assignNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L265"
+    },
+    {
+      "caller_nid": "utils_usagetracking_normalizeusage",
+      "callee": "assignNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L266"
+    },
+    {
+      "caller_nid": "utils_usagetracking_normalizeusage",
+      "callee": "assignNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L267"
+    },
+    {
+      "caller_nid": "utils_usagetracking_normalizeusage",
+      "callee": "assignNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L268"
+    },
+    {
+      "caller_nid": "utils_usagetracking_normalizeusage",
+      "callee": "assignNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L269"
+    },
+    {
+      "caller_nid": "utils_usagetracking_normalizeusage",
+      "callee": "assignNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L270"
+    },
+    {
+      "caller_nid": "utils_usagetracking_normalizeusage",
+      "callee": "assignNumber",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L271"
+    },
+    {
+      "caller_nid": "utils_usagetracking_normalizeusage",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L277"
+    },
+    {
+      "caller_nid": "utils_usagetracking_normalizeusage",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L283"
+    },
+    {
+      "caller_nid": "utils_usagetracking_estimatetokencount",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L453"
+    },
+    {
+      "caller_nid": "utils_usagetracking_estimatetokencount",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L457"
+    },
+    {
+      "caller_nid": "utils_usagetracking_estimatetokencount",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L460"
+    },
+    {
+      "caller_nid": "utils_usagetracking_estimatetokencount",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L460"
+    },
+    {
+      "caller_nid": "utils_usagetracking_estimatetokencount",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L466"
+    },
+    {
+      "caller_nid": "utils_usagetracking_estimateinputtokens",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L485"
+    },
+    {
+      "caller_nid": "utils_usagetracking_estimateinputtokens",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L486"
+    },
+    {
+      "caller_nid": "utils_usagetracking_estimateinputtokens",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L487"
+    },
+    {
+      "caller_nid": "utils_usagetracking_estimateinputtokens",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L490"
+    },
+    {
+      "caller_nid": "utils_usagetracking_estimateinputtokens",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L492"
+    },
+    {
+      "caller_nid": "utils_usagetracking_estimateoutputtokens",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L509"
+    },
+    {
+      "caller_nid": "utils_usagetracking_estimateoutputtokens",
+      "callee": "ceil",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L509"
+    },
+    {
+      "caller_nid": "utils_usagetracking_logusage",
+      "callee": "toUpperCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L559"
+    },
+    {
+      "caller_nid": "utils_usagetracking_logusage",
+      "callee": "getLoggedInputTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L564"
+    },
+    {
+      "caller_nid": "utils_usagetracking_logusage",
+      "callee": "getLoggedOutputTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L565"
+    },
+    {
+      "caller_nid": "utils_usagetracking_logusage",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L569"
+    },
+    {
+      "caller_nid": "utils_usagetracking_logusage",
+      "callee": "getPromptCacheReadTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L580"
+    },
+    {
+      "caller_nid": "utils_usagetracking_logusage",
+      "callee": "getPromptCacheCreationTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L583"
+    },
+    {
+      "caller_nid": "utils_usagetracking_logusage",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L589"
+    },
+    {
+      "caller_nid": "utils_usagetracking_logusage",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L600"
+    },
+    {
+      "caller_nid": "utils_usagetracking_logusage",
+      "callee": "appendRequestLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\usageTracking.ts",
+      "source_location": "L600"
+    }
+  ]
+}

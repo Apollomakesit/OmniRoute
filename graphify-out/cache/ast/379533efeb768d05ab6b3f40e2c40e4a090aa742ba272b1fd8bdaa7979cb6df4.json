@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_constants_pricing_regional_ts",
+      "label": "regional.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\pricing\\regional.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "pricing_regional_default_pricing_regional",
+      "label": "DEFAULT_PRICING_REGIONAL",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\pricing\\regional.ts",
+      "source_location": "L9"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_pricing_regional_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_pricing_shared_tiers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\pricing\\regional.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_pricing_regional_ts",
+      "target": "pricing_shared_tiers_glm_pricing",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\pricing\\regional.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_pricing_regional_ts",
+      "target": "pricing_regional_default_pricing_regional",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\pricing\\regional.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

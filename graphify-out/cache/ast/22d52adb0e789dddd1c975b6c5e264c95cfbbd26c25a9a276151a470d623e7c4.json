@@ -1,0 +1,79 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_usage_connectionid_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\[connectionId]\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "connectionid_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\[connectionId]\\route.ts",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_connectionid_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_usage_providerlimits_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\[connectionId]\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_connectionid_route_ts",
+      "target": "usage_providerlimits_fetchandpersistproviderlimits",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\[connectionId]\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_usage_connectionid_route_ts",
+      "target": "connectionid_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\[connectionId]\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "connectionid_route_get",
+      "callee": "fetchAndPersistProviderLimits",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\[connectionId]\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "connectionid_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\[connectionId]\\route.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "connectionid_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\[connectionId]\\route.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "connectionid_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\usage\\[connectionId]\\route.ts",
+      "source_location": "L31"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_oauth_config_index_ts",
+      "label": "index.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\config\\index.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "config_index_servercredentials",
+      "label": "ServerCredentials",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\config\\index.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "config_index_getdefaultapiserver",
+      "label": "getDefaultApiServer()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\config\\index.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "config_index_getservercredentials",
+      "label": "getServerCredentials()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\config\\index.ts",
+      "source_location": "L25"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_config_index_ts",
+      "target": "e_github_repos_omniroute_src_lib_runtime_ports_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\config\\index.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_config_index_ts",
+      "target": "runtime_ports_getruntimeports",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\config\\index.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_config_index_ts",
+      "target": "config_index_servercredentials",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\config\\index.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_config_index_ts",
+      "target": "config_index_getdefaultapiserver",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\config\\index.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oauth_config_index_ts",
+      "target": "config_index_getservercredentials",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\config\\index.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "config_index_getservercredentials",
+      "target": "config_index_getdefaultapiserver",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\config\\index.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "config_index_getdefaultapiserver",
+      "callee": "getRuntimePorts",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oauth\\config\\index.ts",
+      "source_location": "L17"
+    }
+  ]
+}

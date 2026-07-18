@@ -1,0 +1,199 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_memory_summarization_test_ts",
+      "label": "memory-summarization.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_memory_summarization_test_test_data_dir",
+      "label": "TEST_DATA_DIR",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "unit_memory_summarization_test_resetstorage",
+      "label": "resetStorage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "unit_memory_summarization_test_insertmemory",
+      "label": "insertMemory()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "unit_memory_summarization_test_getcontent",
+      "label": "getContent()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L54"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_summarization_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_summarization_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_summarization_test_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_summarization_test_ts",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_summarization_test_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_summarization_test_ts",
+      "target": "unit_memory_summarization_test_test_data_dir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_summarization_test_ts",
+      "target": "unit_memory_summarization_test_resetstorage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_summarization_test_ts",
+      "target": "unit_memory_summarization_test_insertmemory",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_memory_summarization_test_ts",
+      "target": "unit_memory_summarization_test_getcontent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_memory_summarization_test_resetstorage",
+      "callee": "resetDbInstance",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "unit_memory_summarization_test_resetstorage",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "unit_memory_summarization_test_resetstorage",
+      "callee": "rmSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "unit_memory_summarization_test_resetstorage",
+      "callee": "mkdirSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "unit_memory_summarization_test_insertmemory",
+      "callee": "getDbInstance",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "unit_memory_summarization_test_insertmemory",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "unit_memory_summarization_test_insertmemory",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "unit_memory_summarization_test_getcontent",
+      "callee": "getDbInstance",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "unit_memory_summarization_test_getcontent",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "unit_memory_summarization_test_getcontent",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\memory-summarization.test.ts",
+      "source_location": "L56"
+    }
+  ]
+}

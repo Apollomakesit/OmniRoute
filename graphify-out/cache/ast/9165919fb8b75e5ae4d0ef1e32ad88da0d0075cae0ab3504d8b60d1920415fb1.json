@@ -1,0 +1,225 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_combo_autoconfig_ts",
+      "label": "autoConfig.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "combo_autoconfig_parseautoconfig",
+      "label": "parseAutoConfig()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_autoconfig_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_autocombo_scoring_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_autoconfig_ts",
+      "target": "autocombo_scoring_default_weights",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_autoconfig_ts",
+      "target": "autocombo_scoring_scoringweights",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_autoconfig_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_combo_combodata_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_autoconfig_ts",
+      "target": "combo_combodata_isrecord",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_autoconfig_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_combo_quotascoring_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_autoconfig_ts",
+      "target": "combo_quotascoring_resolveresetwindowconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_autoconfig_ts",
+      "target": "combo_quotascoring_resolveslaroutingpolicy",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_autoconfig_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_combo_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_autoconfig_ts",
+      "target": "combo_types_combolike",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_autoconfig_ts",
+      "target": "combo_types_resolvedcombotarget",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_autoconfig_ts",
+      "target": "combo_autoconfig_parseautoconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "combo_autoconfig_parseautoconfig",
+      "callee": "isRecord",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "combo_autoconfig_parseautoconfig",
+      "callee": "isRecord",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "combo_autoconfig_parseautoconfig",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "combo_autoconfig_parseautoconfig",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "combo_autoconfig_parseautoconfig",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "combo_autoconfig_parseautoconfig",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "combo_autoconfig_parseautoconfig",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "combo_autoconfig_parseautoconfig",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "combo_autoconfig_parseautoconfig",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "combo_autoconfig_parseautoconfig",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "combo_autoconfig_parseautoconfig",
+      "callee": "resolveResetWindowConfig",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "combo_autoconfig_parseautoconfig",
+      "callee": "resolveSlaRoutingPolicy",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\autoConfig.ts",
+      "source_location": "L56"
+    }
+  ]
+}

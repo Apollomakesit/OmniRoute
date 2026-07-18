@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_compressionsettings_ts",
+      "label": "compressionSettings.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionSettings.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_compressionsettings_loggerlike",
+      "label": "LoggerLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionSettings.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "chatcore_compressionsettings_resolvecompressionsettings",
+      "label": "resolveCompressionSettings()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionSettings.ts",
+      "source_location": "L15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_compressionsettings_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionSettings.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_compressionsettings_ts",
+      "target": "compression_types_compressionconfig",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionSettings.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_compressionsettings_ts",
+      "target": "chatcore_compressionsettings_loggerlike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionSettings.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_compressionsettings_ts",
+      "target": "chatcore_compressionsettings_resolvecompressionsettings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionSettings.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_compressionsettings_resolvecompressionsettings",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_db_compression",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionSettings.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_compressionsettings_resolvecompressionsettings",
+      "callee": "getCompressionSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionSettings.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "chatcore_compressionsettings_resolvecompressionsettings",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionSettings.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "chatcore_compressionsettings_resolvecompressionsettings",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionSettings.ts",
+      "source_location": "L31"
+    }
+  ]
+}

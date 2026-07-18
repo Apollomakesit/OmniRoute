@@ -1,0 +1,94 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_tool_call_arguments_test_ts",
+      "label": "tool-call-arguments.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tool-call-arguments.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_tool_call_arguments_test_accumulate",
+      "label": "accumulate()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tool-call-arguments.test.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "unit_tool_call_arguments_test_args",
+      "label": "args",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tool-call-arguments.test.ts",
+      "source_location": "L30"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_tool_call_arguments_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tool-call-arguments.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_tool_call_arguments_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tool-call-arguments.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_tool_call_arguments_test_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_toolcallarguments_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tool-call-arguments.test.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_tool_call_arguments_test_ts",
+      "target": "utils_toolcallarguments_appendtoolcallargumentdelta",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tool-call-arguments.test.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_tool_call_arguments_test_ts",
+      "target": "unit_tool_call_arguments_test_accumulate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tool-call-arguments.test.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_tool_call_arguments_test_ts",
+      "target": "unit_tool_call_arguments_test_args",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tool-call-arguments.test.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_tool_call_arguments_test_accumulate",
+      "callee": "reduce",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\tool-call-arguments.test.ts",
+      "source_location": "L11"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_models_mitmalias_ts",
+      "label": "mitmAlias.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "models_mitmalias_getmitmalias",
+      "label": "getMitmAlias()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "models_mitmalias_setmitmaliasall",
+      "label": "setMitmAliasAll()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L26"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_mitmalias_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_mitmalias_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_mitmalias_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_backup_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_mitmalias_ts",
+      "target": "db_backup_backupdbfile",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_mitmalias_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_models_shared_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_mitmalias_ts",
+      "target": "models_shared_getkeyvalue",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_mitmalias_ts",
+      "target": "models_mitmalias_getmitmalias",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_models_mitmalias_ts",
+      "target": "models_mitmalias_setmitmaliasall",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "models_mitmalias_getmitmalias",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "models_mitmalias_getmitmalias",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "models_mitmalias_getmitmalias",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "models_mitmalias_getmitmalias",
+      "callee": "getKeyValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "models_mitmalias_getmitmalias",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "models_mitmalias_getmitmalias",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "models_mitmalias_getmitmalias",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "models_mitmalias_getmitmalias",
+      "callee": "getKeyValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "models_mitmalias_getmitmalias",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "models_mitmalias_setmitmaliasall",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "models_mitmalias_setmitmaliasall",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "models_mitmalias_setmitmaliasall",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "models_mitmalias_setmitmaliasall",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "models_mitmalias_setmitmaliasall",
+      "callee": "backupDbFile",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\models\\mitmAlias.ts",
+      "source_location": "L31"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_constants_models_ts",
+      "label": "models.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "constants_models_passthrough_providers",
+      "label": "PASSTHROUGH_PROVIDERS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "constants_models_isvalidmodel",
+      "label": "isValidModel()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "constants_models_ai_models",
+      "label": "AI_MODELS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L38"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_models_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_providers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_models_ts",
+      "target": "constants_providers_ai_providers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_models_ts",
+      "target": "constants_providers_isanthropiccompatibleprovider",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_models_ts",
+      "target": "constants_providers_isopenaicompatibleprovider",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_models_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_providermodels_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_models_ts",
+      "target": "config_providermodels_provider_models",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_models_ts",
+      "target": "constants_models_passthrough_providers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_models_ts",
+      "target": "constants_models_isvalidmodel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_constants_models_ts",
+      "target": "constants_models_ai_models",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "constants_models_isvalidmodel",
+      "callee": "isOpenAICompatibleProvider",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "constants_models_isvalidmodel",
+      "callee": "isAnthropicCompatibleProvider",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "constants_models_isvalidmodel",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "constants_models_isvalidmodel",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\constants\\models.ts",
+      "source_location": "L34"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_data_dir_mjs",
+      "label": "data-dir.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "cli_data_dir_normalizeconfiguredpath",
+      "label": "normalizeConfiguredPath()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L7"
+    },
+    {
+      "id": "cli_data_dir_safehomedir",
+      "label": "safeHomeDir()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L13"
+    },
+    {
+      "id": "cli_data_dir_getlegacydotdatadir",
+      "label": "getLegacyDotDataDir()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L21"
+    },
+    {
+      "id": "cli_data_dir_getdefaultdatadir",
+      "label": "getDefaultDataDir()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L25"
+    },
+    {
+      "id": "cli_data_dir_resolvedatadir",
+      "label": "resolveDataDir()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L50"
+    },
+    {
+      "id": "cli_data_dir_resolvestoragepath",
+      "label": "resolveStoragePath()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L57"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_data_dir_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_data_dir_mjs",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_data_dir_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_data_dir_mjs",
+      "target": "cli_data_dir_normalizeconfiguredpath",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_data_dir_mjs",
+      "target": "cli_data_dir_safehomedir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_data_dir_mjs",
+      "target": "cli_data_dir_getlegacydotdatadir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_data_dir_mjs",
+      "target": "cli_data_dir_getdefaultdatadir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_data_dir_mjs",
+      "target": "cli_data_dir_resolvedatadir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_data_dir_mjs",
+      "target": "cli_data_dir_resolvestoragepath",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_data_dir_getdefaultdatadir",
+      "target": "cli_data_dir_safehomedir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_data_dir_getdefaultdatadir",
+      "target": "cli_data_dir_getlegacydotdatadir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_data_dir_getdefaultdatadir",
+      "target": "cli_data_dir_normalizeconfiguredpath",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_data_dir_resolvedatadir",
+      "target": "cli_data_dir_normalizeconfiguredpath",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_data_dir_resolvedatadir",
+      "target": "cli_data_dir_getdefaultdatadir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L54",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "cli_data_dir_normalizeconfiguredpath",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "cli_data_dir_normalizeconfiguredpath",
+      "callee": "resolve",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "cli_data_dir_safehomedir",
+      "callee": "homedir",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "cli_data_dir_safehomedir",
+      "callee": "tmpdir",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "cli_data_dir_getlegacydotdatadir",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "cli_data_dir_getdefaultdatadir",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "cli_data_dir_getdefaultdatadir",
+      "callee": "isDirectory",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "cli_data_dir_getdefaultdatadir",
+      "callee": "statSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "cli_data_dir_getdefaultdatadir",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "cli_data_dir_getdefaultdatadir",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "cli_data_dir_getdefaultdatadir",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "cli_data_dir_resolvestoragepath",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\data-dir.mjs",
+      "source_location": "L58"
+    }
+  ]
+}

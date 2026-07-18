@@ -1,0 +1,186 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_sanitizeheaders_ts",
+      "label": "sanitizeHeaders.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "mitm_sanitizeheaders_secret_header_names",
+      "label": "SECRET_HEADER_NAMES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "mitm_sanitizeheaders_issecretheader",
+      "label": "isSecretHeader()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "mitm_sanitizeheaders_sanitizeheaders",
+      "label": "sanitizeHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L33"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_sanitizeheaders_ts",
+      "target": "node_http",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_sanitizeheaders_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_upstreamheaders_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_sanitizeheaders_ts",
+      "target": "constants_upstreamheaders_isforbiddenupstreamheadername",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_sanitizeheaders_ts",
+      "target": "e_github_repos_omniroute_src_mitm_masksecrets_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_sanitizeheaders_ts",
+      "target": "mitm_masksecrets_masksecret",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_sanitizeheaders_ts",
+      "target": "mitm_sanitizeheaders_secret_header_names",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_sanitizeheaders_ts",
+      "target": "mitm_sanitizeheaders_issecretheader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_sanitizeheaders_ts",
+      "target": "mitm_sanitizeheaders_sanitizeheaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "mitm_sanitizeheaders_sanitizeheaders",
+      "target": "mitm_sanitizeheaders_issecretheader",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "mitm_sanitizeheaders_issecretheader",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "mitm_sanitizeheaders_issecretheader",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "mitm_sanitizeheaders_sanitizeheaders",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "mitm_sanitizeheaders_sanitizeheaders",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "mitm_sanitizeheaders_sanitizeheaders",
+      "callee": "isForbiddenUpstreamHeaderName",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "mitm_sanitizeheaders_sanitizeheaders",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "mitm_sanitizeheaders_sanitizeheaders",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "mitm_sanitizeheaders_sanitizeheaders",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "mitm_sanitizeheaders_sanitizeheaders",
+      "callee": "maskSecret",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\sanitizeHeaders.ts",
+      "source_location": "L54"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_usage_codex_ts",
+      "label": "codex.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\codex.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "usage_codex_codex_config",
+      "label": "CODEX_CONFIG",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\codex.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "usage_codex_getcodexusage",
+      "label": "getCodexUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\codex.ts",
+      "source_location": "L24"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_codex_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_codexusagequotas_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\codex.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_codex_ts",
+      "target": "services_codexusagequotas_buildcodexusagequotas",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\codex.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_codex_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_usage_scalars_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\codex.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_codex_ts",
+      "target": "usage_scalars_getfieldvalue",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\codex.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_codex_ts",
+      "target": "usage_codex_codex_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\codex.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_usage_codex_ts",
+      "target": "usage_codex_getcodexusage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\codex.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "usage_codex_getcodexusage",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\codex.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "usage_codex_getcodexusage",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\codex.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "usage_codex_getcodexusage",
+      "callee": "buildCodexUsageQuotas",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\codex.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "usage_codex_getcodexusage",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\codex.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "usage_codex_getcodexusage",
+      "callee": "getFieldValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\codex.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "usage_codex_getcodexusage",
+      "callee": "Boolean",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\codex.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "usage_codex_getcodexusage",
+      "callee": "getFieldValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\usage\\codex.ts",
+      "source_location": "L65"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_jobs_budgetresetjob_ts",
+      "label": "budgetResetJob.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\budgetResetJob.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "jobs_budgetresetjob_getintervalms",
+      "label": "getIntervalMs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\budgetResetJob.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "jobs_budgetresetjob_startbudgetresetjob",
+      "label": "startBudgetResetJob()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\budgetResetJob.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "jobs_budgetresetjob_stopbudgetresetjob",
+      "label": "stopBudgetResetJob()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\budgetResetJob.ts",
+      "source_location": "L35"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_jobs_budgetresetjob_ts",
+      "target": "e_github_repos_omniroute_src_domain_costrules_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\budgetResetJob.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_jobs_budgetresetjob_ts",
+      "target": "domain_costrules_syncallbudgetschedules",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\budgetResetJob.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_jobs_budgetresetjob_ts",
+      "target": "jobs_budgetresetjob_getintervalms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\budgetResetJob.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_jobs_budgetresetjob_ts",
+      "target": "jobs_budgetresetjob_startbudgetresetjob",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\budgetResetJob.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_jobs_budgetresetjob_ts",
+      "target": "jobs_budgetresetjob_stopbudgetresetjob",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\budgetResetJob.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "jobs_budgetresetjob_startbudgetresetjob",
+      "target": "jobs_budgetresetjob_getintervalms",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\budgetResetJob.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "jobs_budgetresetjob_getintervalms",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\budgetResetJob.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "jobs_budgetresetjob_getintervalms",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\budgetResetJob.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "jobs_budgetresetjob_startbudgetresetjob",
+      "callee": "run",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\budgetResetJob.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "jobs_budgetresetjob_startbudgetresetjob",
+      "callee": "setInterval",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\budgetResetJob.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "jobs_budgetresetjob_startbudgetresetjob",
+      "callee": "unref",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\budgetResetJob.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "jobs_budgetresetjob_stopbudgetresetjob",
+      "callee": "clearInterval",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\jobs\\budgetResetJob.ts",
+      "source_location": "L37"
+    }
+  ]
+}

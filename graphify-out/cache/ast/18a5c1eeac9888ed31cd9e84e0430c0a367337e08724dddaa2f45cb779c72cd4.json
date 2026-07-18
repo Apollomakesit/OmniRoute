@@ -1,0 +1,141 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_providerstats_ts",
+      "label": "providerStats.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_providerstats_providercallstat",
+      "label": "ProviderCallStat",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "db_providerstats_modelcallstat",
+      "label": "ModelCallStat",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "db_providerstats_getprovidercallstats",
+      "label": "getProviderCallStats()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "db_providerstats_getmodelcallstats",
+      "label": "getModelCallStats()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L50"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_providerstats_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_providerstats_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_providerstats_ts",
+      "target": "db_providerstats_providercallstat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_providerstats_ts",
+      "target": "db_providerstats_modelcallstat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_providerstats_ts",
+      "target": "db_providerstats_getprovidercallstats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_providerstats_ts",
+      "target": "db_providerstats_getmodelcallstats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_providerstats_getprovidercallstats",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "db_providerstats_getprovidercallstats",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "db_providerstats_getprovidercallstats",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "db_providerstats_getmodelcallstats",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "db_providerstats_getmodelcallstats",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "db_providerstats_getmodelcallstats",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\providerStats.ts",
+      "source_location": "L52"
+    }
+  ]
+}

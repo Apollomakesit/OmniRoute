@@ -1,0 +1,120 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_claudehaikuconstraints_ts",
+      "label": "claudeHaikuConstraints.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeHaikuConstraints.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_claudehaikuconstraints_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeHaikuConstraints.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_claudehaikuconstraints_asrecord",
+      "label": "asRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeHaikuConstraints.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "services_claudehaikuconstraints_modelrejectsadaptiveandeffort",
+      "label": "modelRejectsAdaptiveAndEffort()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeHaikuConstraints.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "services_claudehaikuconstraints_normalizeclaudehaikuconstraints",
+      "label": "normalizeClaudeHaikuConstraints()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeHaikuConstraints.ts",
+      "source_location": "L52"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudehaikuconstraints_ts",
+      "target": "services_claudehaikuconstraints_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeHaikuConstraints.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudehaikuconstraints_ts",
+      "target": "services_claudehaikuconstraints_asrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeHaikuConstraints.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudehaikuconstraints_ts",
+      "target": "services_claudehaikuconstraints_modelrejectsadaptiveandeffort",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeHaikuConstraints.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudehaikuconstraints_ts",
+      "target": "services_claudehaikuconstraints_normalizeclaudehaikuconstraints",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeHaikuConstraints.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "services_claudehaikuconstraints_normalizeclaudehaikuconstraints",
+      "target": "services_claudehaikuconstraints_modelrejectsadaptiveandeffort",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeHaikuConstraints.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "services_claudehaikuconstraints_normalizeclaudehaikuconstraints",
+      "target": "services_claudehaikuconstraints_asrecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeHaikuConstraints.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_claudehaikuconstraints_asrecord",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeHaikuConstraints.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "services_claudehaikuconstraints_modelrejectsadaptiveandeffort",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeHaikuConstraints.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "services_claudehaikuconstraints_normalizeclaudehaikuconstraints",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeHaikuConstraints.ts",
+      "source_location": "L80"
+    }
+  ]
+}

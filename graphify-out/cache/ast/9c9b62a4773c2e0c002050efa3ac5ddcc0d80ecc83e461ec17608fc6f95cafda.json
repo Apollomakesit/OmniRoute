@@ -1,0 +1,209 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_handlers_copilot_ts",
+      "label": "copilot.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "handlers_copilot_copilothandler",
+      "label": "CopilotHandler",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "handlers_copilot_copilothandler_intercept",
+      "label": ".intercept()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_copilot_ts",
+      "target": "node_http",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_copilot_ts",
+      "target": "e_github_repos_omniroute_src_mitm_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_copilot_ts",
+      "target": "mitm_types_agentid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_copilot_ts",
+      "target": "e_github_repos_omniroute_src_mitm_handlers_base_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_copilot_ts",
+      "target": "handlers_base_mitmhandlerbase",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_handlers_copilot_ts",
+      "target": "handlers_copilot_copilothandler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "handlers_copilot_copilothandler",
+      "target": "handlers_copilot_copilothandler_intercept",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "handlers_copilot_copilothandler_intercept",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "handlers_copilot_copilothandler_intercept",
+      "callee": "hookBufferStart",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "handlers_copilot_copilothandler_intercept",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "handlers_copilot_copilothandler_intercept",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "handlers_copilot_copilothandler_intercept",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "handlers_copilot_copilothandler_intercept",
+      "callee": "fetchRouter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "handlers_copilot_copilothandler_intercept",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "handlers_copilot_copilothandler_intercept",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "handlers_copilot_copilothandler_intercept",
+      "callee": "pipeSSE",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "handlers_copilot_copilothandler_intercept",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "handlers_copilot_copilothandler_intercept",
+      "callee": "hookBufferUpdate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "handlers_copilot_copilothandler_intercept",
+      "callee": "fromEntries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "handlers_copilot_copilothandler_intercept",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "handlers_copilot_copilothandler_intercept",
+      "callee": "byteLength",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "handlers_copilot_copilothandler_intercept",
+      "callee": "hookBufferError",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "handlers_copilot_copilothandler_intercept",
+      "callee": "writeError",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\handlers\\copilot.ts",
+      "source_location": "L52"
+    }
+  ]
+}

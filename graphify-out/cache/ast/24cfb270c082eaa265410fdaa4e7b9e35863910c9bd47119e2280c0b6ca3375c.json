@@ -1,0 +1,136 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_quotaresetparsing_ts",
+      "label": "quotaResetParsing.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\quotaResetParsing.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_quotaresetparsing_shouldpreservequotasignals",
+      "label": "shouldPreserveQuotaSignals()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\quotaResetParsing.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "services_quotaresetparsing_parsedaygranularityresetms",
+      "label": "parseDayGranularityResetMs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\quotaResetParsing.ts",
+      "source_location": "L38"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_quotaresetparsing_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_classify429_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\quotaResetParsing.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_quotaresetparsing_ts",
+      "target": "utils_classify429_lookslikequotaexhausted",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\quotaResetParsing.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_quotaresetparsing_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_providerregistry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\quotaResetParsing.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_quotaresetparsing_ts",
+      "target": "config_providerregistry_getprovidercategory",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\quotaResetParsing.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_quotaresetparsing_ts",
+      "target": "services_quotaresetparsing_shouldpreservequotasignals",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\quotaResetParsing.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_quotaresetparsing_ts",
+      "target": "services_quotaresetparsing_parsedaygranularityresetms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\quotaResetParsing.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_quotaresetparsing_shouldpreservequotasignals",
+      "callee": "getProviderCategory",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\quotaResetParsing.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "services_quotaresetparsing_shouldpreservequotasignals",
+      "callee": "Boolean",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\quotaResetParsing.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "services_quotaresetparsing_shouldpreservequotasignals",
+      "callee": "looksLikeQuotaExhausted",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\quotaResetParsing.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "services_quotaresetparsing_parsedaygranularityresetms",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\quotaResetParsing.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "services_quotaresetparsing_parsedaygranularityresetms",
+      "callee": "parseInt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\quotaResetParsing.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "services_quotaresetparsing_parsedaygranularityresetms",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\quotaResetParsing.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "services_quotaresetparsing_parsedaygranularityresetms",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\quotaResetParsing.ts",
+      "source_location": "L43"
+    }
+  ]
+}

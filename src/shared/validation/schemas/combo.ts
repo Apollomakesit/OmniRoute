@@ -230,6 +230,20 @@ export const comboRuntimeConfigSchema = z
       })
       .strict()
       .optional(),
+    // Server-side agentic tools for fusion panel/judge (fusionTools/agenticLoop.ts):
+    // web search + read-only file exploration sandboxed to sandboxRoots.
+    fusionTools: z
+      .object({
+        enabled: z.boolean().optional(),
+        webSearch: z.boolean().optional(),
+        fileTools: z.boolean().optional(),
+        sandboxRoots: z.array(z.string().trim().min(1).max(500)).max(20).optional(),
+        maxIterations: z.coerce.number().int().min(1).max(20).optional(),
+      })
+      .strict()
+      .optional(),
+    // Stream fusion panel/judge progress on the reasoning channel (default on).
+    fusionStreamProgress: z.boolean().optional(),
     // Context window requirements for combo target filtering and sorting.
     // minContextWindow: filters out models with context windows below this threshold.
     // preferLargeContext: sorts remaining targets by context size (descending).

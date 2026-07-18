@@ -1,0 +1,120 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_api_errorresponse_ts",
+      "label": "errorResponse.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\errorResponse.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "api_errorresponse_apierrortype",
+      "label": "ApiErrorType",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\errorResponse.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "api_errorresponse_apierrorpayload",
+      "label": "ApiErrorPayload",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\errorResponse.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "api_errorresponse_createerrorresponse",
+      "label": "createErrorResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\errorResponse.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "api_errorresponse_createerrorresponsefromunknown",
+      "label": "createErrorResponseFromUnknown()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\errorResponse.ts",
+      "source_location": "L37"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_api_errorresponse_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\errorResponse.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_api_errorresponse_ts",
+      "target": "api_errorresponse_apierrortype",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\errorResponse.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_api_errorresponse_ts",
+      "target": "api_errorresponse_apierrorpayload",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\errorResponse.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_api_errorresponse_ts",
+      "target": "api_errorresponse_createerrorresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\errorResponse.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_api_errorresponse_ts",
+      "target": "api_errorresponse_createerrorresponsefromunknown",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\errorResponse.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "api_errorresponse_createerrorresponsefromunknown",
+      "target": "api_errorresponse_createerrorresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\errorResponse.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "api_errorresponse_createerrorresponse",
+      "callee": "randomUUID",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\errorResponse.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "api_errorresponse_createerrorresponse",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\errorResponse.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "api_errorresponse_createerrorresponsefromunknown",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\api\\errorResponse.ts",
+      "source_location": "L47"
+    }
+  ]
+}

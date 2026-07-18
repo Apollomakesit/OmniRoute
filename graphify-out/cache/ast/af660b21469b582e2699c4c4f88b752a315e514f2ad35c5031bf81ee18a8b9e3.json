@@ -1,0 +1,228 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_azure_openai_ts",
+      "label": "azure-openai.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "executors_azure_openai_normalizeazurebaseurl",
+      "label": "normalizeAzureBaseUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "executors_azure_openai_azureopenaiexecutor",
+      "label": "AzureOpenAIExecutor",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "executors_azure_openai_azureopenaiexecutor_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "executors_azure_openai_azureopenaiexecutor_buildurl",
+      "label": ".buildUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "executors_azure_openai_azureopenaiexecutor_buildheaders",
+      "label": ".buildHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L38"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_azure_openai_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_default_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_azure_openai_ts",
+      "target": "executors_default_defaultexecutor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_azure_openai_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_base_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_azure_openai_ts",
+      "target": "executors_base_providercredentials",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_azure_openai_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_urlsanitize_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_azure_openai_ts",
+      "target": "utils_urlsanitize_striptrailingslashes",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_azure_openai_ts",
+      "target": "executors_azure_openai_normalizeazurebaseurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_azure_openai_ts",
+      "target": "executors_azure_openai_azureopenaiexecutor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_azure_openai_azureopenaiexecutor",
+      "target": "executors_azure_openai_azureopenaiexecutor_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_azure_openai_azureopenaiexecutor",
+      "target": "executors_azure_openai_azureopenaiexecutor_buildurl",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_azure_openai_azureopenaiexecutor",
+      "target": "executors_azure_openai_azureopenaiexecutor_buildheaders",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_azure_openai_azureopenaiexecutor_buildurl",
+      "target": "executors_azure_openai_normalizeazurebaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "executors_azure_openai_normalizeazurebaseurl",
+      "callee": "stripTrailingSlashes",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "executors_azure_openai_normalizeazurebaseurl",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "executors_azure_openai_normalizeazurebaseurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "executors_azure_openai_normalizeazurebaseurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "executors_azure_openai_azureopenaiexecutor_constructor",
+      "callee": "super",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "executors_azure_openai_azureopenaiexecutor_buildurl",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "executors_azure_openai_azureopenaiexecutor_buildurl",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "executors_azure_openai_azureopenaiexecutor_buildurl",
+      "callee": "encodeURIComponent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "executors_azure_openai_azureopenaiexecutor_buildurl",
+      "callee": "encodeURIComponent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\azure-openai.ts",
+      "source_location": "L35"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_pluginonrequest_ts",
+      "label": "pluginOnRequest.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_pluginonrequest_loggerlike",
+      "label": "LoggerLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "chatcore_pluginonrequest_pluginonrequestgate",
+      "label": "PluginOnRequestGate",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "chatcore_pluginonrequest_json_headers",
+      "label": "JSON_HEADERS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "chatcore_pluginonrequest_runpluginonrequesthook",
+      "label": "runPluginOnRequestHook()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L23"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_pluginonrequest_ts",
+      "target": "chatcore_pluginonrequest_loggerlike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_pluginonrequest_ts",
+      "target": "chatcore_pluginonrequest_pluginonrequestgate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_pluginonrequest_ts",
+      "target": "chatcore_pluginonrequest_json_headers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_pluginonrequest_ts",
+      "target": "chatcore_pluginonrequest_runpluginonrequesthook",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_pluginonrequest_runpluginonrequesthook",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_plugins_hooks",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_pluginonrequest_runpluginonrequesthook",
+      "callee": "runOnRequest",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "chatcore_pluginonrequest_runpluginonrequesthook",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "chatcore_pluginonrequest_runpluginonrequesthook",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "chatcore_pluginonrequest_runpluginonrequesthook",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "chatcore_pluginonrequest_runpluginonrequesthook",
+      "callee": "assign",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "chatcore_pluginonrequest_runpluginonrequesthook",
+      "callee": "debug",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "chatcore_pluginonrequest_runpluginonrequesthook",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\pluginOnRequest.ts",
+      "source_location": "L61"
+    }
+  ]
+}

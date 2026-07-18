@@ -1,0 +1,93 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_translator_streamtransform_ts",
+      "label": "streamTransform.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\translator\\streamTransform.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "translator_streamtransform_transformchatcompletionssetoresponses",
+      "label": "transformChatCompletionSseToResponses()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\translator\\streamTransform.ts",
+      "source_location": "L3"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_translator_streamtransform_ts",
+      "target": "e_github_repos_omniroute_open_sse_transformer_responsestransformer_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\translator\\streamTransform.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_translator_streamtransform_ts",
+      "target": "transformer_responsestransformer_createresponsesapitransformstream",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\translator\\streamTransform.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_translator_streamtransform_ts",
+      "target": "translator_streamtransform_transformchatcompletionssetoresponses",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\translator\\streamTransform.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "translator_streamtransform_transformchatcompletionssetoresponses",
+      "callee": "pipeThrough",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\translator\\streamTransform.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "translator_streamtransform_transformchatcompletionssetoresponses",
+      "callee": "createResponsesApiTransformStream",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\translator\\streamTransform.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "translator_streamtransform_transformchatcompletionssetoresponses",
+      "callee": "getReader",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\translator\\streamTransform.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "translator_streamtransform_transformchatcompletionssetoresponses",
+      "callee": "read",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\translator\\streamTransform.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "translator_streamtransform_transformchatcompletionssetoresponses",
+      "callee": "decode",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\translator\\streamTransform.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "translator_streamtransform_transformchatcompletionssetoresponses",
+      "callee": "decode",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\translator\\streamTransform.ts",
+      "source_location": "L25"
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "label": "sessionAccountAffinity.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_sessionaccountaffinity_sessionaccountaffinityrecord",
+      "label": "SessionAccountAffinityRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "db_sessionaccountaffinity_normalizepositivettl",
+      "label": "normalizePositiveTtl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "db_sessionaccountaffinity_affinitykey",
+      "label": "affinityKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "db_sessionaccountaffinity_isofromms",
+      "label": "isoFromMs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "db_sessionaccountaffinity_parserecord",
+      "label": "parseRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "db_sessionaccountaffinity_deleteaffinitykey",
+      "label": "deleteAffinityKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L57"
+    },
+    {
+      "id": "db_sessionaccountaffinity_getsessionaccountaffinity",
+      "label": "getSessionAccountAffinity()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L63"
+    },
+    {
+      "id": "db_sessionaccountaffinity_upsertsessionaccountaffinity",
+      "label": "upsertSessionAccountAffinity()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L86"
+    },
+    {
+      "id": "db_sessionaccountaffinity_touchsessionaccountaffinity",
+      "label": "touchSessionAccountAffinity()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L111"
+    },
+    {
+      "id": "db_sessionaccountaffinity_deletesessionaccountaffinity",
+      "label": "deleteSessionAccountAffinity()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L126"
+    },
+    {
+      "id": "db_sessionaccountaffinity_evictsessionaccountaffinityforconnection",
+      "label": "evictSessionAccountAffinityForConnection()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L146"
+    },
+    {
+      "id": "db_sessionaccountaffinity_cleanupstalesessionaccountaffinities",
+      "label": "cleanupStaleSessionAccountAffinities()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L164"
+    },
+    {
+      "id": "db_sessionaccountaffinity_startsessionaccountaffinitycleanup",
+      "label": "startSessionAccountAffinityCleanup()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L189"
+    },
+    {
+      "id": "db_sessionaccountaffinity_stopsessionaccountaffinitycleanupfortests",
+      "label": "stopSessionAccountAffinityCleanupForTests()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L208"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "db_sessionaccountaffinity_sessionaccountaffinityrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "db_sessionaccountaffinity_normalizepositivettl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "db_sessionaccountaffinity_affinitykey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "db_sessionaccountaffinity_isofromms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "db_sessionaccountaffinity_parserecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "db_sessionaccountaffinity_deleteaffinitykey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "db_sessionaccountaffinity_getsessionaccountaffinity",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "db_sessionaccountaffinity_upsertsessionaccountaffinity",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "db_sessionaccountaffinity_touchsessionaccountaffinity",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "db_sessionaccountaffinity_deletesessionaccountaffinity",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L126",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "db_sessionaccountaffinity_evictsessionaccountaffinityforconnection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L146",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "db_sessionaccountaffinity_cleanupstalesessionaccountaffinities",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L164",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "db_sessionaccountaffinity_startsessionaccountaffinitycleanup",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L189",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_sessionaccountaffinity_ts",
+      "target": "db_sessionaccountaffinity_stopsessionaccountaffinitycleanupfortests",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L208",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_getsessionaccountaffinity",
+      "target": "db_sessionaccountaffinity_normalizepositivettl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_getsessionaccountaffinity",
+      "target": "db_sessionaccountaffinity_affinitykey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_getsessionaccountaffinity",
+      "target": "db_sessionaccountaffinity_parserecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_getsessionaccountaffinity",
+      "target": "db_sessionaccountaffinity_deleteaffinitykey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_upsertsessionaccountaffinity",
+      "target": "db_sessionaccountaffinity_normalizepositivettl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_upsertsessionaccountaffinity",
+      "target": "db_sessionaccountaffinity_affinitykey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_upsertsessionaccountaffinity",
+      "target": "db_sessionaccountaffinity_getsessionaccountaffinity",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_upsertsessionaccountaffinity",
+      "target": "db_sessionaccountaffinity_isofromms",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_touchsessionaccountaffinity",
+      "target": "db_sessionaccountaffinity_normalizepositivettl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_touchsessionaccountaffinity",
+      "target": "db_sessionaccountaffinity_getsessionaccountaffinity",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_touchsessionaccountaffinity",
+      "target": "db_sessionaccountaffinity_upsertsessionaccountaffinity",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_deletesessionaccountaffinity",
+      "target": "db_sessionaccountaffinity_deleteaffinitykey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_deletesessionaccountaffinity",
+      "target": "db_sessionaccountaffinity_affinitykey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_evictsessionaccountaffinityforconnection",
+      "target": "db_sessionaccountaffinity_affinitykey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_evictsessionaccountaffinityforconnection",
+      "target": "db_sessionaccountaffinity_parserecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L157",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_evictsessionaccountaffinityforconnection",
+      "target": "db_sessionaccountaffinity_deleteaffinitykey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L160",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sessionaccountaffinity_startsessionaccountaffinitycleanup",
+      "target": "db_sessionaccountaffinity_cleanupstalesessionaccountaffinities",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L193",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_sessionaccountaffinity_normalizepositivettl",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_normalizepositivettl",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_normalizepositivettl",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_affinitykey",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_affinitykey",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_affinitykey",
+      "callee": "createHash",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_isofromms",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_parserecord",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_parserecord",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_parserecord",
+      "callee": "isNaN",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_parserecord",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_parserecord",
+      "callee": "isNaN",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_parserecord",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_parserecord",
+      "callee": "isNaN",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_parserecord",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_deleteaffinitykey",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_deleteaffinitykey",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_deleteaffinitykey",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_getsessionaccountaffinity",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_getsessionaccountaffinity",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_getsessionaccountaffinity",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_getsessionaccountaffinity",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_upsertsessionaccountaffinity",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_upsertsessionaccountaffinity",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_upsertsessionaccountaffinity",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_upsertsessionaccountaffinity",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L108"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_evictsessionaccountaffinityforconnection",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_evictsessionaccountaffinityforconnection",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_evictsessionaccountaffinityforconnection",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_cleanupstalesessionaccountaffinities",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L168"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_cleanupstalesessionaccountaffinities",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L169"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_cleanupstalesessionaccountaffinities",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L169"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_cleanupstalesessionaccountaffinities",
+      "callee": "transaction",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L174"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_cleanupstalesessionaccountaffinities",
+      "callee": "tx",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L185"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_startsessionaccountaffinitycleanup",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L195"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_startsessionaccountaffinitycleanup",
+      "callee": "setInterval",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L198"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_startsessionaccountaffinitycleanup",
+      "callee": "unref",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L205"
+    },
+    {
+      "caller_nid": "db_sessionaccountaffinity_stopsessionaccountaffinitycleanupfortests",
+      "callee": "clearInterval",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\sessionAccountAffinity.ts",
+      "source_location": "L210"
+    }
+  ]
+}

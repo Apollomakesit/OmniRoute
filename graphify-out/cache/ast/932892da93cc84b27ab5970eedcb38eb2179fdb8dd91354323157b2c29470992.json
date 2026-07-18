@@ -1,0 +1,191 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_eval_corpus_ts",
+      "label": "corpus.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "eval_corpus_kinds",
+      "label": "KINDS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "eval_corpus_pii_patterns",
+      "label": "PII_PATTERNS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "eval_corpus_lookslikepii",
+      "label": "looksLikePII()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "eval_corpus_loadcorpus",
+      "label": "loadCorpus()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "eval_corpus_hashcorpus",
+      "label": "hashCorpus()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L39"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_corpus_ts",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_corpus_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_eval_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_corpus_ts",
+      "target": "eval_types_evalcase",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_corpus_ts",
+      "target": "eval_types_contentkind",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_corpus_ts",
+      "target": "eval_corpus_kinds",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_corpus_ts",
+      "target": "eval_corpus_pii_patterns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_corpus_ts",
+      "target": "eval_corpus_lookslikepii",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_corpus_ts",
+      "target": "eval_corpus_loadcorpus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_eval_corpus_ts",
+      "target": "eval_corpus_hashcorpus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "eval_corpus_lookslikepii",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "eval_corpus_loadcorpus",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "eval_corpus_hashcorpus",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "eval_corpus_hashcorpus",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "eval_corpus_hashcorpus",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "eval_corpus_hashcorpus",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "eval_corpus_hashcorpus",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "eval_corpus_hashcorpus",
+      "callee": "createHash",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\eval\\corpus.ts",
+      "source_location": "L44"
+    }
+  ]
+}

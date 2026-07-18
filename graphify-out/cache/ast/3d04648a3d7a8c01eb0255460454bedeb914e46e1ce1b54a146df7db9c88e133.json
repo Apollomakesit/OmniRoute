@@ -1,0 +1,213 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_components_systemmonitor_tsx",
+      "label": "SystemMonitor.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_systemmonitor_formatuptime",
+      "label": "formatUptime()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L19"
+    },
+    {
+      "id": "components_systemmonitor_formatbytes",
+      "label": "formatBytes()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L29"
+    },
+    {
+      "id": "components_systemmonitor_metricrow",
+      "label": "MetricRow()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L41"
+    },
+    {
+      "id": "components_systemmonitor_systemmonitor",
+      "label": "SystemMonitor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L55"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_systemmonitor_tsx",
+      "target": "next_intl",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_systemmonitor_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_systemmonitor_tsx",
+      "target": "e_github_repos_omniroute_src_shared_components_card_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_systemmonitor_tsx",
+      "target": "components_systemmonitor_formatuptime",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_systemmonitor_tsx",
+      "target": "components_systemmonitor_formatbytes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_systemmonitor_tsx",
+      "target": "components_systemmonitor_metricrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_components_systemmonitor_tsx",
+      "target": "components_systemmonitor_systemmonitor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "components_systemmonitor_systemmonitor",
+      "target": "components_systemmonitor_formatuptime",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "components_systemmonitor_systemmonitor",
+      "target": "components_systemmonitor_formatbytes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L142",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "components_systemmonitor_formatuptime",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "components_systemmonitor_formatuptime",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "components_systemmonitor_formatuptime",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "components_systemmonitor_formatbytes",
+      "callee": "toFixed",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "components_systemmonitor_systemmonitor",
+      "callee": "useTranslations",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "components_systemmonitor_systemmonitor",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "components_systemmonitor_systemmonitor",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "components_systemmonitor_systemmonitor",
+      "callee": "useRef",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "components_systemmonitor_systemmonitor",
+      "callee": "useEffect",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "components_systemmonitor_systemmonitor",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "components_systemmonitor_systemmonitor",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "components_systemmonitor_systemmonitor",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\components\\SystemMonitor.tsx",
+      "source_location": "L149"
+    }
+  ]
+}

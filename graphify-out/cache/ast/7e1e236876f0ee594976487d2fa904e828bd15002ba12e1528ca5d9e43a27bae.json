@@ -1,0 +1,345 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreamtimeouts_ts",
+      "label": "upstreamTimeouts.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_upstreamtimeouts_createbodytimeouterror",
+      "label": "createBodyTimeoutError()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "chatcore_upstreamtimeouts_readstreamchunkwithtimeout",
+      "label": "readStreamChunkWithTimeout()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "chatcore_upstreamtimeouts_createupstreamstarttimeouterror",
+      "label": "createUpstreamStartTimeoutError()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "chatcore_upstreamtimeouts_createaborterror",
+      "label": "createAbortError()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "chatcore_upstreamtimeouts_computebillabletokens",
+      "label": "computeBillableTokens()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L57"
+    },
+    {
+      "id": "chatcore_upstreamtimeouts_getexecutortimeoutms",
+      "label": "getExecutorTimeoutMs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L65"
+    },
+    {
+      "id": "chatcore_upstreamtimeouts_normalizeexecutorresult",
+      "label": "normalizeExecutorResult()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L78"
+    },
+    {
+      "id": "chatcore_upstreamtimeouts_executewithupstreamstarttimeout",
+      "label": "executeWithUpstreamStartTimeout()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L99"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreamtimeouts_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_constants_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreamtimeouts_ts",
+      "target": "config_constants_fetch_timeout_ms",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreamtimeouts_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_usage_tokenaccounting",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreamtimeouts_ts",
+      "target": "usage_tokenaccounting_getloggedinputtokens",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreamtimeouts_ts",
+      "target": "usage_tokenaccounting_getloggedoutputtokens",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreamtimeouts_ts",
+      "target": "usage_tokenaccounting_getreasoningtokens",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreamtimeouts_ts",
+      "target": "chatcore_upstreamtimeouts_createbodytimeouterror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreamtimeouts_ts",
+      "target": "chatcore_upstreamtimeouts_readstreamchunkwithtimeout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreamtimeouts_ts",
+      "target": "chatcore_upstreamtimeouts_createupstreamstarttimeouterror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreamtimeouts_ts",
+      "target": "chatcore_upstreamtimeouts_createaborterror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreamtimeouts_ts",
+      "target": "chatcore_upstreamtimeouts_computebillabletokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreamtimeouts_ts",
+      "target": "chatcore_upstreamtimeouts_getexecutortimeoutms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreamtimeouts_ts",
+      "target": "chatcore_upstreamtimeouts_normalizeexecutorresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_upstreamtimeouts_ts",
+      "target": "chatcore_upstreamtimeouts_executewithupstreamstarttimeout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_upstreamtimeouts_executewithupstreamstarttimeout",
+      "target": "chatcore_upstreamtimeouts_getexecutortimeoutms",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_upstreamtimeouts_executewithupstreamstarttimeout",
+      "target": "chatcore_upstreamtimeouts_createaborterror",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "chatcore_upstreamtimeouts_executewithupstreamstarttimeout",
+      "target": "chatcore_upstreamtimeouts_createupstreamstarttimeouterror",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L120",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_upstreamtimeouts_readstreamchunkwithtimeout",
+      "callee": "read",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "chatcore_upstreamtimeouts_computebillabletokens",
+      "callee": "getLoggedInputTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "chatcore_upstreamtimeouts_computebillabletokens",
+      "callee": "getLoggedOutputTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "chatcore_upstreamtimeouts_computebillabletokens",
+      "callee": "getReasoningTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "chatcore_upstreamtimeouts_getexecutortimeoutms",
+      "callee": "call",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "chatcore_upstreamtimeouts_getexecutortimeoutms",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "chatcore_upstreamtimeouts_getexecutortimeoutms",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "chatcore_upstreamtimeouts_getexecutortimeoutms",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "chatcore_upstreamtimeouts_executewithupstreamstarttimeout",
+      "callee": "execute",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "chatcore_upstreamtimeouts_executewithupstreamstarttimeout",
+      "callee": "addEventListener",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "chatcore_upstreamtimeouts_executewithupstreamstarttimeout",
+      "callee": "addEventListener",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "chatcore_upstreamtimeouts_executewithupstreamstarttimeout",
+      "callee": "race",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L150"
+    },
+    {
+      "caller_nid": "chatcore_upstreamtimeouts_executewithupstreamstarttimeout",
+      "callee": "execute",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L150"
+    },
+    {
+      "caller_nid": "chatcore_upstreamtimeouts_executewithupstreamstarttimeout",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L152"
+    },
+    {
+      "caller_nid": "chatcore_upstreamtimeouts_executewithupstreamstarttimeout",
+      "callee": "removeEventListener",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L153"
+    },
+    {
+      "caller_nid": "chatcore_upstreamtimeouts_executewithupstreamstarttimeout",
+      "callee": "removeEventListener",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\upstreamTimeouts.ts",
+      "source_location": "L155"
+    }
+  ]
+}

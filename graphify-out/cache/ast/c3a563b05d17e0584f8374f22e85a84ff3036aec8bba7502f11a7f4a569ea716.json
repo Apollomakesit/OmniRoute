@@ -1,0 +1,58 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_socks5_default_on_test_ts",
+      "label": "socks5-default-on.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\socks5-default-on.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_socks5_default_on_test_withenv",
+      "label": "withEnv()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\socks5-default-on.test.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_socks5_default_on_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\socks5-default-on.test.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_socks5_default_on_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\socks5-default-on.test.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_socks5_default_on_test_ts",
+      "target": "unit_socks5_default_on_test_withenv",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\socks5-default-on.test.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_socks5_default_on_test_withenv",
+      "callee": "fn",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\socks5-default-on.test.ts",
+      "source_location": "L18"
+    }
+  ]
+}

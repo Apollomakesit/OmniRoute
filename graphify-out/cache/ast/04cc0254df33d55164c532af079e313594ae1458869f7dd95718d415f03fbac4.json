@@ -1,0 +1,191 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_releasenotes_ts",
+      "label": "releaseNotes.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_releasenotes_activenewsschema",
+      "label": "activeNewsSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "utils_releasenotes_inactivenewsschema",
+      "label": "inactiveNewsSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "utils_releasenotes_newspayloadschema",
+      "label": "newsPayloadSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "utils_releasenotes_newsannouncement",
+      "label": "NewsAnnouncement",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "utils_releasenotes_parseactivenewspayload",
+      "label": "parseActiveNewsPayload()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "utils_releasenotes_getlatestchangelogmarkdown",
+      "label": "getLatestChangelogMarkdown()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L39"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_releasenotes_ts",
+      "target": "zod",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_releasenotes_ts",
+      "target": "utils_releasenotes_activenewsschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_releasenotes_ts",
+      "target": "utils_releasenotes_inactivenewsschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_releasenotes_ts",
+      "target": "utils_releasenotes_newspayloadschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_releasenotes_ts",
+      "target": "utils_releasenotes_newsannouncement",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_releasenotes_ts",
+      "target": "utils_releasenotes_parseactivenewspayload",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_releasenotes_ts",
+      "target": "utils_releasenotes_getlatestchangelogmarkdown",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_releasenotes_parseactivenewspayload",
+      "callee": "safeParse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "utils_releasenotes_getlatestchangelogmarkdown",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "utils_releasenotes_getlatestchangelogmarkdown",
+      "callee": "trimEnd",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "utils_releasenotes_getlatestchangelogmarkdown",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "utils_releasenotes_getlatestchangelogmarkdown",
+      "callee": "trimEnd",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "utils_releasenotes_getlatestchangelogmarkdown",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "utils_releasenotes_getlatestchangelogmarkdown",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "utils_releasenotes_getlatestchangelogmarkdown",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "utils_releasenotes_getlatestchangelogmarkdown",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "utils_releasenotes_getlatestchangelogmarkdown",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\releaseNotes.ts",
+      "source_location": "L52"
+    }
+  ]
+}

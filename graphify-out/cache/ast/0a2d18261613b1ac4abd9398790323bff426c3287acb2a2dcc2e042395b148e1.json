@@ -1,0 +1,58 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_translator_helpers_responsesapihelper_ts",
+      "label": "responsesApiHelper.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\responsesApiHelper.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "helpers_responsesapihelper_convertresponsesapiformat",
+      "label": "convertResponsesApiFormat()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\responsesApiHelper.ts",
+      "source_location": "L7"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_responsesapihelper_ts",
+      "target": "e_github_repos_omniroute_open_sse_translator_request_openai_responses_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\responsesApiHelper.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_responsesapihelper_ts",
+      "target": "request_openai_responses_openairesponsestoopenairequest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\responsesApiHelper.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_responsesapihelper_ts",
+      "target": "helpers_responsesapihelper_convertresponsesapiformat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\responsesApiHelper.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "helpers_responsesapihelper_convertresponsesapiformat",
+      "callee": "openaiResponsesToOpenAIRequest",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\responsesApiHelper.ts",
+      "source_location": "L8"
+    }
+  ]
+}

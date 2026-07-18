@@ -1,0 +1,208 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_machinetoken_ts",
+      "label": "machineToken.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_machinetoken_mod",
+      "label": "mod",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "lib_machinetoken_getactivesalt",
+      "label": "getActiveSalt()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "lib_machinetoken_derivetoken",
+      "label": "deriveToken()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "lib_machinetoken_getmachinetokensync",
+      "label": "getMachineTokenSync()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "lib_machinetoken_getlegacyclitokensync",
+      "label": "getLegacyCliTokenSync()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L42"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_machinetoken_ts",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_machinetoken_ts",
+      "target": "node_machine_id",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_machinetoken_ts",
+      "target": "lib_machinetoken_mod",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_machinetoken_ts",
+      "target": "lib_machinetoken_getactivesalt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_machinetoken_ts",
+      "target": "lib_machinetoken_derivetoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_machinetoken_ts",
+      "target": "lib_machinetoken_getmachinetokensync",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_machinetoken_ts",
+      "target": "lib_machinetoken_getlegacyclitokensync",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_machinetoken_getmachinetokensync",
+      "target": "lib_machinetoken_getactivesalt",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_machinetoken_getmachinetokensync",
+      "target": "lib_machinetoken_derivetoken",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_machinetoken_getlegacyclitokensync",
+      "target": "lib_machinetoken_getactivesalt",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_machinetoken_derivetoken",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "lib_machinetoken_derivetoken",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "lib_machinetoken_derivetoken",
+      "callee": "createHmac",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "lib_machinetoken_getmachinetokensync",
+      "callee": "machineIdSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "lib_machinetoken_getlegacyclitokensync",
+      "callee": "machineIdSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "lib_machinetoken_getlegacyclitokensync",
+      "callee": "substring",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "lib_machinetoken_getlegacyclitokensync",
+      "callee": "digest",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "lib_machinetoken_getlegacyclitokensync",
+      "callee": "update",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "lib_machinetoken_getlegacyclitokensync",
+      "callee": "createHash",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\machineToken.ts",
+      "source_location": "L46"
+    }
+  ]
+}

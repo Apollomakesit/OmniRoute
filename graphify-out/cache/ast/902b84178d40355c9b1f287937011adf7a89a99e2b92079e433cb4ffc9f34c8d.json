@@ -1,0 +1,389 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "suggested_models_route_queryschema",
+      "label": "querySchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "suggested_models_route_options",
+      "label": "OPTIONS()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "suggested_models_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L41"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "target": "zod",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_cors_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "target": "utils_cors_cors_headers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "target": "utils_cors_handlecorsoptions",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_apiauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "target": "utils_apiauth_isauthenticated",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "target": "utils_error_builderrorbody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_hfmodelsuggestions_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "target": "services_hfmodelsuggestions_resolvehfpipelinetag",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "target": "services_hfmodelsuggestions_sorthfsuggestedmodels",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "target": "services_hfmodelsuggestions_hfmodelsummary",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "target": "suggested_models_route_queryschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "target": "suggested_models_route_options",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_providers_suggested_models_route_ts",
+      "target": "suggested_models_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "suggested_models_route_options",
+      "callee": "handleCorsOptions",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "isAuthenticated",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "safeParse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "resolveHfPipelineTag",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "timeout",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "sortHfSuggestedModels",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L120"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "suggested_models_route_get",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\providers\\suggested-models\\route.ts",
+      "source_location": "L121"
+    }
+  ]
+}

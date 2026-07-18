@@ -97,6 +97,8 @@ export interface ApiKeyMetadata {
   usageLimitEnabled?: boolean;
   dailyUsageLimitUsd?: number | null;
   weeklyUsageLimitUsd?: number | null;
+  defaultRoute?: string | null;
+  modelRewrites?: Record<string, string> | null;
 }
 
 /**

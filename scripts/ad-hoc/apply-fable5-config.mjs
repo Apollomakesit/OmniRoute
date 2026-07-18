@@ -34,14 +34,31 @@ async function api(method, url, body) {
   return json;
 }
 
+// OpenRouter free-tier panel members (pinned per-key via excludedModels)
 const PANEL = [
   { model: "tencent/hy3:free", connName: "tencent/hy3:free" },
   { model: "qwen/qwen3-coder:free", connName: "qwen/qwen3-coder:free" },
-  { model: "nvidia/nemotron-3-ultra-550b-a55b:free", connName: "nvidia/nemotron-3-ultra-550b-a55b:free" },
+  {
+    model: "nvidia/nemotron-3-ultra-550b-a55b:free",
+    connName: "nvidia/nemotron-3-ultra-550b-a55b:free",
+  },
   { model: "poolside/laguna-m.1:free", connName: "poolside/laguna-m.1:free" },
-  { model: "cohere/north-mini-code:free", connName: "cohere/north-mini-code:free" },
 ];
-const NOUS_MODEL = "stepfun/step-3.7-flash:free";
+// Additional free-tier panel members from non-OpenRouter providers.
+// Chosen for reasoning quality AND architectural diversity across model families.
+const EXTRA_PANEL = [
+  // Tier-S reasoning replacements (replaced cohere-mini, stepfun-flash, deepseek-flash)
+  { model: "sambanova/gpt-oss-120b",                  providerId: "sambanova",    label: "SambaNova GPT-OSS-120B" },
+  { model: "huggingchat/Qwen/Qwen3.5-397B-A17B",      providerId: "huggingchat",  label: "HF Qwen3.5-397B" },
+  { model: "nvidia/deepseek-ai/deepseek-v4-pro",      providerId: "nvidia",       label: "NVIDIA DeepSeek-V4-Pro" },
+  // Diversity additions — architecturally distinct from all above
+  // Kiro: kr/claude-sonnet-5 not yet available; 4.5 is Kiro's flagship (Anthropic Claude family)
+  { model: "kr/claude-sonnet-4.5",                    providerId: "kiro",         label: "Kiro Claude Sonnet 4.5" },
+  // Mistral Large: Mistral architecture, 262k ctx
+  { model: "mistral/mistral-large-latest",            providerId: "mistral",      label: "Mistral Large" },
+  // GLM-5.2: nvidia/z-ai/glm-5.2 doesn't exist; best route is HuggingChat (ZhipuAI GLM family)
+  { model: "huggingchat/zai-org/GLM-5.2",             providerId: "huggingchat",  label: "HF GLM-5.2" },
+];
 const JUDGE = "antigravity/gemini-3.1-pro-high";
 
 // All match-candidate forms connectionModelRules can see for an excluded model.
@@ -79,11 +96,16 @@ async function main() {
   const combos = combosRes.combos || [];
   const comboByName = (n) => combos.find((c) => c.name === n);
 
-  const nousConn = byProviderName("nous-research", "nous/stepfun/step-3.7-flash:free");
   const step = (model, connectionId, label) => ({
     kind: "model",
     model,
     ...(connectionId ? { connectionId } : {}),
+    ...(label ? { label } : {}),
+    weight: 0,
+  });
+  const stepByProvider = (model, providerId, label) => ({
+    kind: "model", model,
+    ...(providerId ? { providerId } : {}),
     ...(label ? { label } : {}),
     weight: 0,
   });
@@ -102,17 +124,27 @@ async function main() {
       body: {
         name: "fusion-free",
         description:
-          "Free 6-model research panel (5 OpenRouter free keys + Nous) synthesized by Gemini 3.1 Pro High (Antigravity). Panel tokens are free; judge rotates across 3 Google AI Pro accounts.",
+          "Free 10-model research panel: diverse architectures (Qwen, Hunyuan, Nemotron, Poolside, GPT-OSS, DeepSeek, Claude via Kiro, Mistral Large, GLM-5.2) synthesized by Gemini 3.1 Pro High (Antigravity).",
         strategy: "fusion",
         models: [
           ...PANEL.map((p) =>
             step(`openrouter/${p.model}`, byProviderName("openrouter", p.connName)?.id, p.model)
           ),
-          step(`nous-research/${NOUS_MODEL}`, nousConn?.id, "nous " + NOUS_MODEL),
+          ...EXTRA_PANEL.map((p) => stepByProvider(p.model, p.providerId, p.label)),
         ],
         config: {
           judgeModel: JUDGE,
           fusionTuning: { minPanel: 3, stragglerGraceMs: 20000, panelHardTimeoutMs: 180000 },
+          // Server-side agentic tools: panel + judge can web-search and explore
+          // the sandboxed local repos; progress streams on the reasoning channel.
+          fusionTools: {
+            enabled: true,
+            webSearch: true,
+            fileTools: true,
+            sandboxRoots: ["E:/Github Repos"],
+            maxIterations: 6,
+          },
+          fusionStreamProgress: true,
           compressionMode: "lite",
           maxComboDepth: 5,
         },
@@ -173,12 +205,14 @@ async function main() {
       body: {
         name: "routing-fast",
         description:
-          "Cheap/fast small-model lane (Claude Code background tasks, summaries): Gemini flash tiers.",
+          "Cheap/fast small-model lane (Claude Code background tasks, summaries): Gemini flash tiers, " +
+          "falling back to a free pinned OpenRouter model if all Antigravity/Gemini Web flash tiers are down.",
         strategy: "priority",
         models: [
           step("antigravity/gemini-3.5-flash-low"),
           step("antigravity/gemini-3.1-flash-lite"),
           step("gemini-web/gemini-3.5-flash"),
+          step("openrouter/tencent/hy3:free"),
         ],
         config: { maxComboDepth: 5 },
       },
@@ -191,7 +225,7 @@ async function main() {
           "Opt-in long-session lane using the context-relay strategy (delta context between turns).",
         strategy: "context-relay",
         models: [step("antigravity/gemini-3.1-pro-high"), step("antigravity/claude-sonnet-4-6")],
-        config: { maxComboDepth: 5, handoffThreshold: 0.9, maxMessagesForSummary: 30 },
+        config: { maxComboDepth: 5, handoffThreshold: 0.9, maxMessagesForSummary: 30, compressionMode: "stacked" },
       },
     },
   ];
@@ -225,7 +259,13 @@ async function main() {
       aggressive: { ...(cur.engines?.aggressive || {}), enabled: false },
       llmlingua: { ...(cur.engines?.llmlingua || {}), enabled: false },
       ultra: { ...(cur.engines?.ultra || {}), enabled: false },
-      omniglyph: { ...(cur.engines?.omniglyph || {}), enabled: false },
+      // Context-as-image for Claude Fable 5 (self-gates to fable-5/gpt-5.6 via the
+      // engine's own allowlist; other models pass through untouched). Fires only on
+      // the direct Anthropic route AND the Claude Pro OAuth route (both hit
+      // api.anthropic.com un-resized — see chatCore.ts providerTransport). Preview
+      // engine (stable:false) + intentionally lossy (sampling:true) — verify with
+      // per-request `skip:*` / `omniglyph:context-as-image` compression telemetry.
+      omniglyph: { ...(cur.engines?.omniglyph || {}), enabled: true },
       ccr: { ...(cur.engines?.ccr || {}), enabled: false },
       relevance: { ...(cur.engines?.relevance || {}), enabled: false },
     },

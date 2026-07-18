@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_quota_connectionprovider_ts",
+      "label": "connectionProvider.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\connectionProvider.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "quota_connectionprovider_resolveconnectionprovider",
+      "label": "resolveConnectionProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\connectionProvider.ts",
+      "source_location": "L18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_connectionprovider_ts",
+      "target": "quota_connectionprovider_resolveconnectionprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\connectionProvider.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "quota_connectionprovider_resolveconnectionprovider",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\connectionProvider.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "quota_connectionprovider_resolveconnectionprovider",
+      "callee": "getProviderConnectionById",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\connectionProvider.ts",
+      "source_location": "L23"
+    }
+  ]
+}

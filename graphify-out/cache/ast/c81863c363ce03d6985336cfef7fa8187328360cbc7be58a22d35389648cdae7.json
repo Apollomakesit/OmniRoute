@@ -1,0 +1,123 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_clineauth_ts",
+      "label": "clineAuth.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\clineAuth.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_clineauth_getclineaccesstoken",
+      "label": "getClineAccessToken()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\clineAuth.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "utils_clineauth_getclineauthorizationheader",
+      "label": "getClineAuthorizationHeader()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\clineAuth.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "utils_clineauth_buildclineheaders",
+      "label": "buildClineHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\clineAuth.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "utils_clineauth_buildclinepassheaders",
+      "label": "buildClinepassHeaders()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\clineAuth.ts",
+      "source_location": "L71"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_clineauth_ts",
+      "target": "utils_clineauth_getclineaccesstoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\clineAuth.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_clineauth_ts",
+      "target": "utils_clineauth_getclineauthorizationheader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\clineAuth.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_clineauth_ts",
+      "target": "utils_clineauth_buildclineheaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\clineAuth.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_clineauth_ts",
+      "target": "utils_clineauth_buildclinepassheaders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\clineAuth.ts",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_clineauth_getclineauthorizationheader",
+      "target": "utils_clineauth_getclineaccesstoken",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\clineAuth.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_clineauth_buildclineheaders",
+      "target": "utils_clineauth_getclineauthorizationheader",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\clineAuth.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_clineauth_buildclinepassheaders",
+      "target": "utils_clineauth_buildclineheaders",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\clineAuth.ts",
+      "source_location": "L76",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_clineauth_getclineaccesstoken",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\clineAuth.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "utils_clineauth_getclineaccesstoken",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\clineAuth.ts",
+      "source_location": "L22"
+    }
+  ]
+}

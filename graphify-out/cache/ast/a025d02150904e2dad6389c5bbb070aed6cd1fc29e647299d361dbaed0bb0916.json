@@ -1,0 +1,366 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "model_cooldowns_route_deletecooldownschema",
+      "label": "deleteCooldownSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "model_cooldowns_route_geterrormessage",
+      "label": "getErrorMessage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "model_cooldowns_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "model_cooldowns_route_delete",
+      "label": "DELETE()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L40"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "target": "zod",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "target": "e_github_repos_omniroute_src_domain_modelavailability_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "target": "domain_modelavailability_clearmodelunavailability",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "target": "domain_modelavailability_getavailabilityreport",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "target": "domain_modelavailability_resetallavailability",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_requiremanagementauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "target": "api_requiremanagementauth_requiremanagementauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_helpers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "target": "validation_helpers_validatebody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "target": "model_cooldowns_route_deletecooldownschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "target": "model_cooldowns_route_geterrormessage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "target": "model_cooldowns_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_resilience_model_cooldowns_route_ts",
+      "target": "model_cooldowns_route_delete",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "model_cooldowns_route_get",
+      "target": "model_cooldowns_route_geterrormessage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "model_cooldowns_route_delete",
+      "target": "model_cooldowns_route_geterrormessage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L68",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "model_cooldowns_route_geterrormessage",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_get",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_get",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_get",
+      "callee": "getAvailabilityReport",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_delete",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_delete",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_delete",
+      "callee": "validateBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_delete",
+      "callee": "resetAllAvailability",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_delete",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_delete",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_delete",
+      "callee": "clearModelUnavailability",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_delete",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "model_cooldowns_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\resilience\\model-cooldowns\\route.ts",
+      "source_location": "L67"
+    }
+  ]
+}

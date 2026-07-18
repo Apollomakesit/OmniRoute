@@ -1,0 +1,447 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_ad_hoc_extract_gemini_cookies_live_mjs",
+      "label": "extract-gemini-cookies-live.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "ad_hoc_extract_gemini_cookies_live_chrome_user_data",
+      "label": "CHROME_USER_DATA",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L14"
+    },
+    {
+      "id": "ad_hoc_extract_gemini_cookies_live_accounts",
+      "label": "ACCOUNTS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L23"
+    },
+    {
+      "id": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "label": "extractForAccount()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L29"
+    },
+    {
+      "id": "ad_hoc_extract_gemini_cookies_live_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L98"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_extract_gemini_cookies_live_mjs",
+      "target": "playwright",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_extract_gemini_cookies_live_mjs",
+      "target": "child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_extract_gemini_cookies_live_mjs",
+      "target": "fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_extract_gemini_cookies_live_mjs",
+      "target": "path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_extract_gemini_cookies_live_mjs",
+      "target": "os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_extract_gemini_cookies_live_mjs",
+      "target": "ad_hoc_extract_gemini_cookies_live_chrome_user_data",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_extract_gemini_cookies_live_mjs",
+      "target": "ad_hoc_extract_gemini_cookies_live_accounts",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_extract_gemini_cookies_live_mjs",
+      "target": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_extract_gemini_cookies_live_mjs",
+      "target": "ad_hoc_extract_gemini_cookies_live_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "ad_hoc_extract_gemini_cookies_live_main",
+      "target": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L115",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "mkdirSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "launchPersistentContext",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "newPage",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "goto",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "cookies",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "waitForTimeout",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "close",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "cookies",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "close",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_extractforaccount",
+      "callee": "close",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "execSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L120"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "resolve",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "writeFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "substring",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "ad_hoc_extract_gemini_cookies_live_main",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\extract-gemini-cookies-live.mjs",
+      "source_location": "L136"
+    }
+  ]
+}

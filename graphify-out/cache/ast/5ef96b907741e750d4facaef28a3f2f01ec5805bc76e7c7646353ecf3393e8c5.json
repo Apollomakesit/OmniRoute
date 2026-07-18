@@ -1,0 +1,369 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "credentials_route_logger",
+      "label": "logger",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "credentials_route_savecredentialschema",
+      "label": "SaveCredentialSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "credentials_route_options",
+      "label": "OPTIONS()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "credentials_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "credentials_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L45"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "zod",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_cloudagent_credentials_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "cloudagent_credentials_listcloudagentcredentials",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "cloudagent_credentials_savecloudagentcredential",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "cloudagent_credentials_maskapikey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_cloudagent_api_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "cloudagent_api_getcloudagentcorsheaders",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "cloudagent_api_requirecloudagentmanagementauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "pino",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "credentials_route_logger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "credentials_route_savecredentialschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "credentials_route_options",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "credentials_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_credentials_route_ts",
+      "target": "credentials_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "credentials_route_options",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "credentials_route_get",
+      "callee": "requireCloudAgentManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "credentials_route_get",
+      "callee": "listCloudAgentCredentials",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "credentials_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "credentials_route_get",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "credentials_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "credentials_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "credentials_route_get",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "credentials_route_get",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "credentials_route_post",
+      "callee": "requireCloudAgentManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "credentials_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "credentials_route_post",
+      "callee": "safeParse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "credentials_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "credentials_route_post",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "credentials_route_post",
+      "callee": "saveCloudAgentCredential",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "credentials_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "credentials_route_post",
+      "callee": "maskApiKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "credentials_route_post",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "credentials_route_post",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "credentials_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "credentials_route_post",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "credentials_route_post",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\credentials\\route.ts",
+      "source_location": "L81"
+    }
+  ]
+}

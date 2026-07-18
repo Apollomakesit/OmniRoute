@@ -1,0 +1,90 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_postcallguardrailcontext_ts",
+      "label": "postCallGuardrailContext.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\postCallGuardrailContext.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_postcallguardrailcontext_loggerlike",
+      "label": "LoggerLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\postCallGuardrailContext.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "chatcore_postcallguardrailcontext_headerslike",
+      "label": "HeadersLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\postCallGuardrailContext.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "chatcore_postcallguardrailcontext_buildpostcallguardrailcontext",
+      "label": "buildPostCallGuardrailContext()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\postCallGuardrailContext.ts",
+      "source_location": "L16"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_postcallguardrailcontext_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_lib_guardrails",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\postCallGuardrailContext.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_postcallguardrailcontext_ts",
+      "target": "lib_guardrails_resolvedisabledguardrails",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\postCallGuardrailContext.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_postcallguardrailcontext_ts",
+      "target": "chatcore_postcallguardrailcontext_loggerlike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\postCallGuardrailContext.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_postcallguardrailcontext_ts",
+      "target": "chatcore_postcallguardrailcontext_headerslike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\postCallGuardrailContext.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_postcallguardrailcontext_ts",
+      "target": "chatcore_postcallguardrailcontext_buildpostcallguardrailcontext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\postCallGuardrailContext.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_postcallguardrailcontext_buildpostcallguardrailcontext",
+      "callee": "resolveDisabledGuardrails",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\postCallGuardrailContext.ts",
+      "source_location": "L32"
+    }
+  ]
+}

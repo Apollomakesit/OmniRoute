@@ -1,0 +1,196 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_telemetry_summary_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "summary_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L6"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_telemetry_summary_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_telemetry_summary_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_monitoring_observability_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_telemetry_summary_route_ts",
+      "target": "monitoring_observability_buildtelemetrypayload",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_telemetry_summary_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_requesttelemetry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_telemetry_summary_route_ts",
+      "target": "utils_requesttelemetry_gettelemetrysummary",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_telemetry_summary_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_telemetry_summary_route_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_telemetry_summary_route_ts",
+      "target": "summary_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "summary_route_get",
+      "target": "e_github_repos_omniroute_open_sse_services_quotamonitor_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "summary_route_get",
+      "target": "e_github_repos_omniroute_open_sse_services_sessionmanager_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "summary_route_get",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "summary_route_get",
+      "callee": "getTelemetrySummary",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "summary_route_get",
+      "callee": "getQuotaMonitorSummary",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "summary_route_get",
+      "callee": "getActiveSessions",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "summary_route_get",
+      "callee": "buildTelemetryPayload",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "summary_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "summary_route_get",
+      "callee": "uptime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "summary_route_get",
+      "callee": "memoryUsage",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "summary_route_get",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "summary_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "summary_route_get",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\telemetry\\summary\\route.ts",
+      "source_location": "L30"
+    }
+  ]
+}

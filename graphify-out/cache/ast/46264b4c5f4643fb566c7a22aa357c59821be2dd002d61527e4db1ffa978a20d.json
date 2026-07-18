@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_skills_builtin_browser_ts",
+      "label": "browser.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\builtin\\browser.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "builtin_browser_browserskill",
+      "label": "browserSkill()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\builtin\\browser.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "builtin_browser_registerbrowserskill",
+      "label": "registerBrowserSkill()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\builtin\\browser.ts",
+      "source_location": "L20"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_builtin_browser_ts",
+      "target": "e_github_repos_omniroute_src_lib_skills_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\builtin\\browser.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_builtin_browser_ts",
+      "target": "skills_types_skillhandler",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\builtin\\browser.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_builtin_browser_ts",
+      "target": "builtin_browser_browserskill",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\builtin\\browser.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_builtin_browser_ts",
+      "target": "builtin_browser_registerbrowserskill",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\builtin\\browser.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "builtin_browser_browserskill",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\builtin\\browser.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "builtin_browser_registerbrowserskill",
+      "callee": "registerHandler",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\builtin\\browser.ts",
+      "source_location": "L21"
+    }
+  ]
+}

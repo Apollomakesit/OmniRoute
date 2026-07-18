@@ -1,0 +1,106 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_config_antigravityupstream_ts",
+      "label": "antigravityUpstream.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\antigravityUpstream.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "config_antigravityupstream_antigravity_base_urls",
+      "label": "ANTIGRAVITY_BASE_URLS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\antigravityUpstream.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "config_antigravityupstream_buildantigravityurls",
+      "label": "buildAntigravityUrls()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\antigravityUpstream.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "config_antigravityupstream_getantigravitymodelsdiscoveryurls",
+      "label": "getAntigravityModelsDiscoveryUrls()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\antigravityUpstream.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "config_antigravityupstream_getantigravityfetchavailablemodelsurls",
+      "label": "getAntigravityFetchAvailableModelsUrls()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\antigravityUpstream.ts",
+      "source_location": "L18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_antigravityupstream_ts",
+      "target": "config_antigravityupstream_antigravity_base_urls",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\antigravityUpstream.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_antigravityupstream_ts",
+      "target": "config_antigravityupstream_buildantigravityurls",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\antigravityUpstream.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_antigravityupstream_ts",
+      "target": "config_antigravityupstream_getantigravitymodelsdiscoveryurls",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\antigravityUpstream.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_antigravityupstream_ts",
+      "target": "config_antigravityupstream_getantigravityfetchavailablemodelsurls",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\antigravityUpstream.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "config_antigravityupstream_getantigravitymodelsdiscoveryurls",
+      "target": "config_antigravityupstream_buildantigravityurls",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\antigravityUpstream.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "config_antigravityupstream_getantigravityfetchavailablemodelsurls",
+      "target": "config_antigravityupstream_buildantigravityurls",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\antigravityUpstream.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "config_antigravityupstream_buildantigravityurls",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\antigravityUpstream.ts",
+      "source_location": "L11"
+    }
+  ]
+}

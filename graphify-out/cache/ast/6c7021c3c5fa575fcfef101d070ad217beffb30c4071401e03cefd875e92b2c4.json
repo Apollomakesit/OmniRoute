@@ -1,0 +1,204 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_memory_verify_ts",
+      "label": "verify.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "memory_verify_log",
+      "label": "log",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "memory_verify_verifyextractionpipeline",
+      "label": "verifyExtractionPipeline()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L12"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_verify_ts",
+      "target": "e_github_repos_omniroute_src_lib_memory_store_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_verify_ts",
+      "target": "memory_store_creatememory",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_verify_ts",
+      "target": "memory_store_listmemories",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_verify_ts",
+      "target": "memory_store_deletememory",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_verify_ts",
+      "target": "e_github_repos_omniroute_src_lib_memory_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_verify_ts",
+      "target": "memory_types_memorytype",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_verify_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_logger_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_verify_ts",
+      "target": "utils_logger_logger",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_verify_ts",
+      "target": "memory_verify_log",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_memory_verify_ts",
+      "target": "memory_verify_verifyextractionpipeline",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "memory_verify_verifyextractionpipeline",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "memory_verify_verifyextractionpipeline",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "memory_verify_verifyextractionpipeline",
+      "callee": "createMemory",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "memory_verify_verifyextractionpipeline",
+      "callee": "listMemories",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "memory_verify_verifyextractionpipeline",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "memory_verify_verifyextractionpipeline",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "memory_verify_verifyextractionpipeline",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "memory_verify_verifyextractionpipeline",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "memory_verify_verifyextractionpipeline",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "memory_verify_verifyextractionpipeline",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "memory_verify_verifyextractionpipeline",
+      "callee": "deleteMemory",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\memory\\verify.ts",
+      "source_location": "L50"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_state_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "state_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L10"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_state_route_ts",
+      "target": "e_github_repos_omniroute_src_mitm_manager_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_state_route_ts",
+      "target": "mitm_manager_getmitmstatus",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_state_route_ts",
+      "target": "mitm_manager_getallagentsstatus",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_state_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_state_route_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_state_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_errorresponse_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_state_route_ts",
+      "target": "api_errorresponse_createerrorresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_tools_agent_bridge_state_route_ts",
+      "target": "state_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "state_route_get",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "state_route_get",
+      "callee": "getMitmStatus",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "state_route_get",
+      "callee": "getAllAgentsStatus",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "state_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "state_route_get",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "state_route_get",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "state_route_get",
+      "callee": "createErrorResponse",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\tools\\agent-bridge\\state\\route.ts",
+      "source_location": "L16"
+    }
+  ]
+}

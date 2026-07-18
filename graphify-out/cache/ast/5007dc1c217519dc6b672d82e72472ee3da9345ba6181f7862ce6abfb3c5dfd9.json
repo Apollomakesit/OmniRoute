@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_load_k6_soak_js",
+      "label": "k6-soak.js",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\load\\k6-soak.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "load_k6_soak_options",
+      "label": "options",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\load\\k6-soak.js",
+      "source_location": "L6"
+    },
+    {
+      "id": "load_k6_soak_soakscenario",
+      "label": "soakScenario()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\load\\k6-soak.js",
+      "source_location": "L16"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_load_k6_soak_js",
+      "target": "http",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\load\\k6-soak.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_load_k6_soak_js",
+      "target": "k6",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\load\\k6-soak.js",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_load_k6_soak_js",
+      "target": "load_k6_soak_options",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\load\\k6-soak.js",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_load_k6_soak_js",
+      "target": "load_k6_soak_soakscenario",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\load\\k6-soak.js",
+      "source_location": "L16",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "load_k6_soak_soakscenario",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\load\\k6-soak.js",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "load_k6_soak_soakscenario",
+      "callee": "check",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\load\\k6-soak.js",
+      "source_location": "L18"
+    }
+  ]
+}

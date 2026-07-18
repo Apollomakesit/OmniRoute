@@ -1,0 +1,120 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_proxyrelay_cloudflareworkerscript_ts",
+      "label": "cloudflareWorkerScript.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyRelay\\cloudflareWorkerScript.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "proxyrelay_cloudflareworkerscript_buildcloudflareworkeruploadrequest",
+      "label": "buildCloudflareWorkerUploadRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyRelay\\cloudflareWorkerScript.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "proxyrelay_cloudflareworkerscript_buildcloudflareworkerscript",
+      "label": "buildCloudflareWorkerScript()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyRelay\\cloudflareWorkerScript.ts",
+      "source_location": "L78"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyrelay_cloudflareworkerscript_ts",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyRelay\\cloudflareWorkerScript.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyrelay_cloudflareworkerscript_ts",
+      "target": "proxyrelay_cloudflareworkerscript_buildcloudflareworkeruploadrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyRelay\\cloudflareWorkerScript.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyrelay_cloudflareworkerscript_ts",
+      "target": "proxyrelay_cloudflareworkerscript_buildcloudflareworkerscript",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyRelay\\cloudflareWorkerScript.ts",
+      "source_location": "L78",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "proxyrelay_cloudflareworkerscript_buildcloudflareworkeruploadrequest",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyRelay\\cloudflareWorkerScript.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "proxyrelay_cloudflareworkerscript_buildcloudflareworkeruploadrequest",
+      "callee": "randomUUID",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyRelay\\cloudflareWorkerScript.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "proxyrelay_cloudflareworkerscript_buildcloudflareworkeruploadrequest",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyRelay\\cloudflareWorkerScript.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "proxyrelay_cloudflareworkerscript_buildcloudflareworkeruploadrequest",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyRelay\\cloudflareWorkerScript.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "proxyrelay_cloudflareworkerscript_buildcloudflareworkeruploadrequest",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyRelay\\cloudflareWorkerScript.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "proxyrelay_cloudflareworkerscript_buildcloudflareworkeruploadrequest",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyRelay\\cloudflareWorkerScript.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "proxyrelay_cloudflareworkerscript_buildcloudflareworkeruploadrequest",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyRelay\\cloudflareWorkerScript.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "proxyrelay_cloudflareworkerscript_buildcloudflareworkeruploadrequest",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyRelay\\cloudflareWorkerScript.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "proxyrelay_cloudflareworkerscript_buildcloudflareworkeruploadrequest",
+      "callee": "concat",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyRelay\\cloudflareWorkerScript.ts",
+      "source_location": "L74"
+    }
+  ]
+}

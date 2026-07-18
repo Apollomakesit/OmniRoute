@@ -1,0 +1,153 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_skills_ts",
+      "label": "skills.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_skills_updatable_columns",
+      "label": "UPDATABLE_COLUMNS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "db_skills_skillpatch",
+      "label": "SkillPatch",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "db_skills_updateskill",
+      "label": "updateSkill()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L40"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_skills_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_skills_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_skills_ts",
+      "target": "db_skills_updatable_columns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_skills_ts",
+      "target": "db_skills_skillpatch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_skills_ts",
+      "target": "db_skills_updateskill",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_skills_updateskill",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "db_skills_updateskill",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "db_skills_updateskill",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "db_skills_updateskill",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "db_skills_updateskill",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "db_skills_updateskill",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "db_skills_updateskill",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "db_skills_updateskill",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "db_skills_updateskill",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "db_skills_updateskill",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\skills.ts",
+      "source_location": "L60"
+    }
+  ]
+}

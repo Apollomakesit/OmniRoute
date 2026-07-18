@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_ad_hoc_dbsetup_js",
+      "label": "dbsetup.js",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\dbsetup.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "ad_hoc_dbsetup_env",
+      "label": "env",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\dbsetup.js",
+      "source_location": "L5"
+    },
+    {
+      "id": "ad_hoc_dbsetup_command_args",
+      "label": "[command, ...args]",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\dbsetup.js",
+      "source_location": "L10"
+    },
+    {
+      "id": "ad_hoc_dbsetup_exec",
+      "label": "exec()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\dbsetup.js",
+      "source_location": "L16"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_dbsetup_js",
+      "target": "node_child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\dbsetup.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_dbsetup_js",
+      "target": "ad_hoc_dbsetup_env",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\dbsetup.js",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_dbsetup_js",
+      "target": "ad_hoc_dbsetup_command_args",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\dbsetup.js",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_ad_hoc_dbsetup_js",
+      "target": "ad_hoc_dbsetup_exec",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\dbsetup.js",
+      "source_location": "L16",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "ad_hoc_dbsetup_exec",
+      "callee": "spawn",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\ad-hoc\\dbsetup.js",
+      "source_location": "L17"
+    }
+  ]
+}

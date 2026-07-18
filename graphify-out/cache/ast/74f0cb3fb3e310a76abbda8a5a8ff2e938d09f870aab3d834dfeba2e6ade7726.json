@@ -1,0 +1,204 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_server_authz_peerstamp_ts",
+      "label": "peerStamp.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "authz_peerstamp_resolvestampedpeer",
+      "label": "resolveStampedPeer()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "authz_peerstamp_resolvestampedviaproxy",
+      "label": "resolveStampedViaProxy()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L56"
+    },
+    {
+      "id": "authz_peerstamp_classifystampedpeerlocality",
+      "label": "classifyStampedPeerLocality()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L89"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_peerstamp_ts",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_peerstamp_ts",
+      "target": "e_github_repos_omniroute_src_server_authz_routeguard_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_peerstamp_ts",
+      "target": "authz_routeguard_classifyhostlocality",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_peerstamp_ts",
+      "target": "authz_peerstamp_resolvestampedpeer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_peerstamp_ts",
+      "target": "authz_peerstamp_resolvestampedviaproxy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_peerstamp_ts",
+      "target": "authz_peerstamp_classifystampedpeerlocality",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_peerstamp_classifystampedpeerlocality",
+      "target": "authz_peerstamp_resolvestampedpeer",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_peerstamp_classifystampedpeerlocality",
+      "target": "authz_peerstamp_resolvestampedviaproxy",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L95",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "authz_peerstamp_resolvestampedpeer",
+      "callee": "indexOf",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "authz_peerstamp_resolvestampedpeer",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "authz_peerstamp_resolvestampedpeer",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "authz_peerstamp_resolvestampedpeer",
+      "callee": "timingSafeEqual",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "authz_peerstamp_resolvestampedpeer",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "authz_peerstamp_resolvestampedpeer",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "authz_peerstamp_resolvestampedviaproxy",
+      "callee": "indexOf",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "authz_peerstamp_resolvestampedviaproxy",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "authz_peerstamp_resolvestampedviaproxy",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "authz_peerstamp_resolvestampedviaproxy",
+      "callee": "timingSafeEqual",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "authz_peerstamp_resolvestampedviaproxy",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "authz_peerstamp_resolvestampedviaproxy",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "authz_peerstamp_classifystampedpeerlocality",
+      "callee": "classifyHostLocality",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\peerStamp.ts",
+      "source_location": "L96"
+    }
+  ]
+}

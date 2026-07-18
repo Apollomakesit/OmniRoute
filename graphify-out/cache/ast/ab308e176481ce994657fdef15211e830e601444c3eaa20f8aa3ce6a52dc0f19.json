@@ -1,0 +1,327 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_fallback_chains_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chains_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "chains_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "chains_route_delete",
+      "label": "DELETE()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L47"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_fallback_chains_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_fallback_chains_route_ts",
+      "target": "e_github_repos_omniroute_src_domain_fallbackpolicy_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_fallback_chains_route_ts",
+      "target": "domain_fallbackpolicy_getallfallbackchains",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_fallback_chains_route_ts",
+      "target": "domain_fallbackpolicy_registerfallback",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_fallback_chains_route_ts",
+      "target": "domain_fallbackpolicy_removefallback",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_fallback_chains_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_schemas_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_fallback_chains_route_ts",
+      "target": "validation_schemas_registerfallbackschema",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_fallback_chains_route_ts",
+      "target": "validation_schemas_removefallbackschema",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_fallback_chains_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_helpers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_fallback_chains_route_ts",
+      "target": "validation_helpers_isvalidationfailure",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_fallback_chains_route_ts",
+      "target": "validation_helpers_validatebody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_fallback_chains_route_ts",
+      "target": "chains_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_fallback_chains_route_ts",
+      "target": "chains_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_fallback_chains_route_ts",
+      "target": "chains_route_delete",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chains_route_get",
+      "callee": "getAllFallbackChains",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "chains_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "chains_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "chains_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "chains_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "chains_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "chains_route_post",
+      "callee": "validateBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "chains_route_post",
+      "callee": "isValidationFailure",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "chains_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "chains_route_post",
+      "callee": "registerFallback",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "chains_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "chains_route_post",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "chains_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "chains_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "chains_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "chains_route_delete",
+      "callee": "validateBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L64"
+    },
+    {
+      "caller_nid": "chains_route_delete",
+      "callee": "isValidationFailure",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "chains_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "chains_route_delete",
+      "callee": "removeFallback",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "chains_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "chains_route_delete",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "chains_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\fallback\\chains\\route.ts",
+      "source_location": "L73"
+    }
+  ]
+}

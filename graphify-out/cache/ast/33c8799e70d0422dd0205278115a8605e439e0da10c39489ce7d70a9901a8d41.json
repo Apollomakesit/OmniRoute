@@ -1,0 +1,270 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_features_lib_classify_mjs",
+      "label": "classify.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_classify_hardcoded_bots",
+      "label": "HARDCODED_BOTS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L5"
+    },
+    {
+      "id": "lib_classify_isbot",
+      "label": "isBot()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L7"
+    },
+    {
+      "id": "lib_classify_countthumbs",
+      "label": "countThumbs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L16"
+    },
+    {
+      "id": "lib_classify_uniquecommenters",
+      "label": "uniqueCommenters()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L22"
+    },
+    {
+      "id": "lib_classify_openlinkedprs",
+      "label": "openLinkedPrs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L35"
+    },
+    {
+      "id": "lib_classify_classifyissue",
+      "label": "classifyIssue()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L48"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_features_lib_classify_mjs",
+      "target": "lib_classify_hardcoded_bots",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_features_lib_classify_mjs",
+      "target": "lib_classify_isbot",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_features_lib_classify_mjs",
+      "target": "lib_classify_countthumbs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_features_lib_classify_mjs",
+      "target": "lib_classify_uniquecommenters",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_features_lib_classify_mjs",
+      "target": "lib_classify_openlinkedprs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_features_lib_classify_mjs",
+      "target": "lib_classify_classifyissue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_classify_uniquecommenters",
+      "target": "lib_classify_isbot",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_classify_classifyissue",
+      "target": "lib_classify_openlinkedprs",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_classify_classifyissue",
+      "target": "lib_classify_countthumbs",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_classify_classifyissue",
+      "target": "lib_classify_uniquecommenters",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L72",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_classify_isbot",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "lib_classify_isbot",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "lib_classify_countthumbs",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "lib_classify_countthumbs",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "lib_classify_uniquecommenters",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "lib_classify_uniquecommenters",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "lib_classify_openlinkedprs",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "lib_classify_openlinkedprs",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "lib_classify_openlinkedprs",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "lib_classify_openlinkedprs",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "lib_classify_classifyissue",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "lib_classify_classifyissue",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "lib_classify_classifyissue",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "lib_classify_classifyissue",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "lib_classify_classifyissue",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "lib_classify_classifyissue",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "lib_classify_classifyissue",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\classify.mjs",
+      "source_location": "L85"
+    }
+  ]
+}

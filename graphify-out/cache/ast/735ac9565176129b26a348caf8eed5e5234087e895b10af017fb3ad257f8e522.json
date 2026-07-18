@@ -1,0 +1,242 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_session_sessionrecorderbar_tsx",
+      "label": "SessionRecorderBar.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "session_sessionrecorderbar_sessionrecorderbarprops",
+      "label": "SessionRecorderBarProps",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "session_sessionrecorderbar_formatelapsed",
+      "label": "formatElapsed()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L15"
+    },
+    {
+      "id": "session_sessionrecorderbar_sessionrecorderbar",
+      "label": "SessionRecorderBar()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L23"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_session_sessionrecorderbar_tsx",
+      "target": "next_intl",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_session_sessionrecorderbar_tsx",
+      "target": "e_github_repos_omniroute_src_shared_utils_cn_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_session_sessionrecorderbar_tsx",
+      "target": "utils_cn_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_session_sessionrecorderbar_tsx",
+      "target": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_hooks_usesessionrecorder_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_session_sessionrecorderbar_tsx",
+      "target": "hooks_usesessionrecorder_sessioninfo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_session_sessionrecorderbar_tsx",
+      "target": "session_sessionrecorderbar_sessionrecorderbarprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_session_sessionrecorderbar_tsx",
+      "target": "session_sessionrecorderbar_formatelapsed",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_tools_traffic_inspector_components_session_sessionrecorderbar_tsx",
+      "target": "session_sessionrecorderbar_sessionrecorderbar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "session_sessionrecorderbar_sessionrecorderbar",
+      "target": "session_sessionrecorderbar_formatelapsed",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L43",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "session_sessionrecorderbar_formatelapsed",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "session_sessionrecorderbar_formatelapsed",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "session_sessionrecorderbar_formatelapsed",
+      "callee": "padStart",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "session_sessionrecorderbar_formatelapsed",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "session_sessionrecorderbar_formatelapsed",
+      "callee": "padStart",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "session_sessionrecorderbar_formatelapsed",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "session_sessionrecorderbar_formatelapsed",
+      "callee": "padStart",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "session_sessionrecorderbar_formatelapsed",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "session_sessionrecorderbar_formatelapsed",
+      "callee": "padStart",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "session_sessionrecorderbar_formatelapsed",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "session_sessionrecorderbar_sessionrecorderbar",
+      "callee": "useTranslations",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "session_sessionrecorderbar_sessionrecorderbar",
+      "callee": "cn",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "session_sessionrecorderbar_sessionrecorderbar",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "session_sessionrecorderbar_sessionrecorderbar",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "session_sessionrecorderbar_sessionrecorderbar",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "session_sessionrecorderbar_sessionrecorderbar",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "session_sessionrecorderbar_sessionrecorderbar",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\tools\\traffic-inspector\\components\\session\\SessionRecorderBar.tsx",
+      "source_location": "L66"
+    }
+  ]
+}

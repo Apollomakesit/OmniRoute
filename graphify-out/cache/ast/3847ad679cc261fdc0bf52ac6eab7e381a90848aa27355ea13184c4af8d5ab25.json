@@ -1,0 +1,728 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "label": "costCalculator.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "usage_costcalculator_normalizemodelname",
+      "label": "normalizeModelName()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "usage_costcalculator_costcalculationoptions",
+      "label": "CostCalculationOptions",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "usage_costcalculator_extractexactcostusd",
+      "label": "extractExactCostUsd()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L58"
+    },
+    {
+      "id": "usage_costcalculator_tonumber",
+      "label": "toNumber()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L68"
+    },
+    {
+      "id": "usage_costcalculator_normalizeservicetier",
+      "label": "normalizeServiceTier()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L77"
+    },
+    {
+      "id": "usage_costcalculator_stripcodexeffortsuffix",
+      "label": "stripCodexEffortSuffix()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L81"
+    },
+    {
+      "id": "usage_costcalculator_getcodexfastcostmultiplier",
+      "label": "getCodexFastCostMultiplier()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L85"
+    },
+    {
+      "id": "usage_costcalculator_computecostfrompricing",
+      "label": "computeCostFromPricing()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L127"
+    },
+    {
+      "id": "usage_costcalculator_calculatecost",
+      "label": "calculateCost()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L172"
+    },
+    {
+      "id": "usage_costcalculator_modalpricing",
+      "label": "ModalPricing",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L220"
+    },
+    {
+      "id": "usage_costcalculator_computeimagecost",
+      "label": "computeImageCost()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L223"
+    },
+    {
+      "id": "usage_costcalculator_computeaudiocost",
+      "label": "computeAudioCost()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L234"
+    },
+    {
+      "id": "usage_costcalculator_computererankcost",
+      "label": "computeRerankCost()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L257"
+    },
+    {
+      "id": "usage_costcalculator_computevideocost",
+      "label": "computeVideoCost()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L268"
+    },
+    {
+      "id": "usage_costcalculator_modality",
+      "label": "Modality",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L281"
+    },
+    {
+      "id": "usage_costcalculator_modalusage",
+      "label": "ModalUsage",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L282"
+    },
+    {
+      "id": "usage_costcalculator_calculatemodalcost",
+      "label": "calculateModalCost()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L294"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "e_github_repos_omniroute_src_lib_usage_flatrateproviders_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_flatrateproviders_isflatrateprovider",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_normalizemodelname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_costcalculationoptions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_extractexactcostusd",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_tonumber",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_normalizeservicetier",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_stripcodexeffortsuffix",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_getcodexfastcostmultiplier",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_computecostfrompricing",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L127",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_calculatecost",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L172",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_modalpricing",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L220",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_computeimagecost",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L223",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_computeaudiocost",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L234",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_computererankcost",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L257",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_computevideocost",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L268",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_modality",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L281",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_modalusage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L282",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "target": "usage_costcalculator_calculatemodalcost",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L294",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_getcodexfastcostmultiplier",
+      "target": "usage_costcalculator_normalizeservicetier",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_getcodexfastcostmultiplier",
+      "target": "usage_costcalculator_stripcodexeffortsuffix",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_getcodexfastcostmultiplier",
+      "target": "usage_costcalculator_normalizemodelname",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_computecostfrompricing",
+      "target": "usage_costcalculator_extractexactcostusd",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L135",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_computecostfrompricing",
+      "target": "usage_costcalculator_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L142",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_computecostfrompricing",
+      "target": "usage_costcalculator_getcodexfastcostmultiplier",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L169",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_calculatecost",
+      "target": "usage_costcalculator_extractexactcostusd",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L182",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_calculatecost",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L186",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_calculatecost",
+      "target": "usage_costcalculator_normalizemodelname",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L191",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_calculatecost",
+      "target": "usage_costcalculator_normalizeservicetier",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_calculatecost",
+      "target": "usage_costcalculator_stripcodexeffortsuffix",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L197",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_calculatecost",
+      "target": "usage_costcalculator_computecostfrompricing",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L209",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_computeimagecost",
+      "target": "usage_costcalculator_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L228",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_computeaudiocost",
+      "target": "usage_costcalculator_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L239",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_computererankcost",
+      "target": "usage_costcalculator_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L262",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_computevideocost",
+      "target": "usage_costcalculator_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L273",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_calculatemodalcost",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L302",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_calculatemodalcost",
+      "target": "usage_costcalculator_normalizemodelname",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L305",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_calculatemodalcost",
+      "target": "usage_costcalculator_computeimagecost",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L312",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_calculatemodalcost",
+      "target": "usage_costcalculator_computeaudiocost",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L314",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_calculatemodalcost",
+      "target": "usage_costcalculator_computererankcost",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L316",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_costcalculator_calculatemodalcost",
+      "target": "usage_costcalculator_computevideocost",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L318",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "usage_costcalculator_normalizemodelname",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "usage_costcalculator_normalizemodelname",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "usage_costcalculator_extractexactcostusd",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "usage_costcalculator_tonumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "usage_costcalculator_tonumber",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "usage_costcalculator_tonumber",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "usage_costcalculator_tonumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "usage_costcalculator_normalizeservicetier",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "usage_costcalculator_normalizeservicetier",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "usage_costcalculator_stripcodexeffortsuffix",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "usage_costcalculator_getcodexfastcostmultiplier",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "usage_costcalculator_getcodexfastcostmultiplier",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "usage_costcalculator_getcodexfastcostmultiplier",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "usage_costcalculator_getcodexfastcostmultiplier",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "usage_costcalculator_getcodexfastcostmultiplier",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "usage_costcalculator_computecostfrompricing",
+      "callee": "isFlatRateProvider",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "usage_costcalculator_computecostfrompricing",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "usage_costcalculator_calculatecost",
+      "callee": "getPricingForModel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L189"
+    },
+    {
+      "caller_nid": "usage_costcalculator_calculatecost",
+      "callee": "getPricingForModel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L193"
+    },
+    {
+      "caller_nid": "usage_costcalculator_calculatecost",
+      "callee": "getPricingForModel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L199"
+    },
+    {
+      "caller_nid": "usage_costcalculator_calculatecost",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L206"
+    },
+    {
+      "caller_nid": "usage_costcalculator_calculatecost",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L215"
+    },
+    {
+      "caller_nid": "usage_costcalculator_computeimagecost",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L229"
+    },
+    {
+      "caller_nid": "usage_costcalculator_computeimagecost",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L229"
+    },
+    {
+      "caller_nid": "usage_costcalculator_computeaudiocost",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L251"
+    },
+    {
+      "caller_nid": "usage_costcalculator_computererankcost",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L263"
+    },
+    {
+      "caller_nid": "usage_costcalculator_calculatemodalcost",
+      "callee": "getPricingForModel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L303"
+    },
+    {
+      "caller_nid": "usage_costcalculator_calculatemodalcost",
+      "callee": "getPricingForModel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L306"
+    },
+    {
+      "caller_nid": "usage_costcalculator_calculatemodalcost",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\costCalculator.ts",
+      "source_location": "L323"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_sidebarsearch_ts",
+      "label": "sidebarSearch.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_sidebarsearch_searchablelabeled",
+      "label": "SearchableLabeled",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "utils_sidebarsearch_searchablegroup",
+      "label": "SearchableGroup",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "utils_sidebarsearch_searchablechild",
+      "label": "SearchableChild",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "utils_sidebarsearch_searchablesection",
+      "label": "SearchableSection",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "utils_sidebarsearch_isgroupchild",
+      "label": "isGroupChild()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "utils_sidebarsearch_filtersidebarsectionsbyquery",
+      "label": "filterSidebarSectionsByQuery()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L41"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_sidebarsearch_ts",
+      "target": "utils_sidebarsearch_searchablelabeled",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_sidebarsearch_ts",
+      "target": "utils_sidebarsearch_searchablegroup",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_sidebarsearch_ts",
+      "target": "utils_sidebarsearch_searchablechild",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_sidebarsearch_ts",
+      "target": "utils_sidebarsearch_searchablesection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_sidebarsearch_ts",
+      "target": "utils_sidebarsearch_isgroupchild",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_sidebarsearch_ts",
+      "target": "utils_sidebarsearch_filtersidebarsectionsbyquery",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_sidebarsearch_filtersidebarsectionsbyquery",
+      "target": "utils_sidebarsearch_isgroupchild",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_sidebarsearch_filtersidebarsectionsbyquery",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "utils_sidebarsearch_filtersidebarsectionsbyquery",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "utils_sidebarsearch_filtersidebarsectionsbyquery",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "utils_sidebarsearch_filtersidebarsectionsbyquery",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "utils_sidebarsearch_filtersidebarsectionsbyquery",
+      "callee": "matches",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "utils_sidebarsearch_filtersidebarsectionsbyquery",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "utils_sidebarsearch_filtersidebarsectionsbyquery",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\sidebarSearch.ts",
+      "source_location": "L64"
+    }
+  ]
+}

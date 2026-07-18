@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_combo_combodata_ts",
+      "label": "comboData.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\comboData.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "combo_combodata_isrecord",
+      "label": "isRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\comboData.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "combo_combodata_dedupetargetsbyexecutionkey",
+      "label": "dedupeTargetsByExecutionKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\comboData.ts",
+      "source_location": "L17"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_combodata_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_combo_types_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\comboData.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_combodata_ts",
+      "target": "combo_types_resolvedcombotarget",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\comboData.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_combodata_ts",
+      "target": "combo_combodata_isrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\comboData.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_combo_combodata_ts",
+      "target": "combo_combodata_dedupetargetsbyexecutionkey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\comboData.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "combo_combodata_isrecord",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\comboData.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "combo_combodata_dedupetargetsbyexecutionkey",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\combo\\comboData.ts",
+      "source_location": "L19"
+    }
+  ]
+}

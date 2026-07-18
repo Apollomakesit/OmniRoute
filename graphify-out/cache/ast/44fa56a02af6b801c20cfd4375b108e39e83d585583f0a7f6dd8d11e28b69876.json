@@ -1,0 +1,182 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_skills_skillssh_ts",
+      "label": "skillssh.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "skills_skillssh_skillsshskillschema",
+      "label": "SkillsShSkillSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "skills_skillssh_skillsshsearchresponseschema",
+      "label": "SkillsShSearchResponseSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "skills_skillssh_skillsshsearchresponse",
+      "label": "SkillsShSearchResponse",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "skills_skillssh_searchskillssh",
+      "label": "searchSkillsSh()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "skills_skillssh_fetchskillmd",
+      "label": "fetchSkillMd()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L59"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_skillssh_ts",
+      "target": "zod",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_skillssh_ts",
+      "target": "skills_skillssh_skillsshskillschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_skillssh_ts",
+      "target": "skills_skillssh_skillsshsearchresponseschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_skillssh_ts",
+      "target": "skills_skillssh_skillsshsearchresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_skillssh_ts",
+      "target": "skills_skillssh_searchskillssh",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_skillssh_ts",
+      "target": "skills_skillssh_fetchskillmd",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L59",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "skills_skillssh_searchskillssh",
+      "callee": "encodeURIComponent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "skills_skillssh_searchskillssh",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "skills_skillssh_searchskillssh",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "skills_skillssh_searchskillssh",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "skills_skillssh_searchskillssh",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "skills_skillssh_searchskillssh",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "skills_skillssh_searchskillssh",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "skills_skillssh_fetchskillmd",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "skills_skillssh_fetchskillmd",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "skills_skillssh_fetchskillmd",
+      "callee": "text",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "skills_skillssh_fetchskillmd",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\skillssh.ts",
+      "source_location": "L71"
+    }
+  ]
+}

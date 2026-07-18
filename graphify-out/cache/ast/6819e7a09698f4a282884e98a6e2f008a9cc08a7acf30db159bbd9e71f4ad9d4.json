@@ -1,0 +1,136 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_engines_headroom_toon_ts",
+      "label": "toon.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "headroom_toon_encodetoonblock",
+      "label": "encodeToonBlock()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "headroom_toon_wraptoon",
+      "label": "wrapToon()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "headroom_toon_decodetoon",
+      "label": "decodeToon()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L26"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_headroom_toon_ts",
+      "target": "toon",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_headroom_toon_ts",
+      "target": "headroom_toon_encodetoonblock",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_headroom_toon_ts",
+      "target": "headroom_toon_wraptoon",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_engines_headroom_toon_ts",
+      "target": "headroom_toon_decodetoon",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "headroom_toon_encodetoonblock",
+      "callee": "toonEncode",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "headroom_toon_decodetoon",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "headroom_toon_decodetoon",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "headroom_toon_decodetoon",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "headroom_toon_decodetoon",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "headroom_toon_decodetoon",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "headroom_toon_decodetoon",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "headroom_toon_decodetoon",
+      "callee": "toonDecode",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "headroom_toon_decodetoon",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\engines\\headroom\\toon.ts",
+      "source_location": "L38"
+    }
+  ]
+}

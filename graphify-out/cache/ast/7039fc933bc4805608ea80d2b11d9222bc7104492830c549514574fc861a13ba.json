@@ -1,0 +1,105 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_cli_helper_config_generator_hermeshome_ts",
+      "label": "hermesHome.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\hermesHome.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "config_generator_hermeshome_gethermeshome",
+      "label": "getHermesHome()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\hermesHome.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "config_generator_hermeshome_gethermesconfigpath",
+      "label": "getHermesConfigPath()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\hermesHome.ts",
+      "source_location": "L38"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_config_generator_hermeshome_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\hermesHome.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_config_generator_hermeshome_ts",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\hermesHome.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_config_generator_hermeshome_ts",
+      "target": "config_generator_hermeshome_gethermeshome",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\hermesHome.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_cli_helper_config_generator_hermeshome_ts",
+      "target": "config_generator_hermeshome_gethermesconfigpath",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\hermesHome.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "config_generator_hermeshome_gethermesconfigpath",
+      "target": "config_generator_hermeshome_gethermeshome",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\hermesHome.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "config_generator_hermeshome_gethermeshome",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\hermesHome.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "config_generator_hermeshome_gethermeshome",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\hermesHome.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "config_generator_hermeshome_gethermeshome",
+      "callee": "homedir",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\hermesHome.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "config_generator_hermeshome_gethermesconfigpath",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\cli-helper\\config-generator\\hermesHome.ts",
+      "source_location": "L39"
+    }
+  ]
+}

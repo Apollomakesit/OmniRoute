@@ -1,0 +1,451 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_providercooldowntracker_ts",
+      "label": "providerCooldownTracker.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_providercooldowntracker_cooldownentry",
+      "label": "CooldownEntry",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "services_providercooldowntracker_cooldownmap",
+      "label": "cooldownMap",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "services_providercooldowntracker_startcleanupifneeded",
+      "label": "startCleanupIfNeeded()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "services_providercooldowntracker_getentryretentionms",
+      "label": "getEntryRetentionMs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L43"
+    },
+    {
+      "id": "services_providercooldowntracker_cleanupexpiredcooldownentries",
+      "label": "cleanupExpiredCooldownEntries()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L55"
+    },
+    {
+      "id": "services_providercooldowntracker_cooldownkey",
+      "label": "cooldownKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L66"
+    },
+    {
+      "id": "services_providercooldowntracker_recordprovidercooldown",
+      "label": "recordProviderCooldown()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L77"
+    },
+    {
+      "id": "services_providercooldowntracker_isproviderincooldown",
+      "label": "isProviderInCooldown()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L108"
+    },
+    {
+      "id": "services_providercooldowntracker_getremainingcooldownms",
+      "label": "getRemainingCooldownMs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L142"
+    },
+    {
+      "id": "services_providercooldowntracker_recordprovidersuccess",
+      "label": "recordProviderSuccess()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L175"
+    },
+    {
+      "id": "services_providercooldowntracker_clearcooldownstate",
+      "label": "clearCooldownState()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L189"
+    },
+    {
+      "id": "services_providercooldowntracker_getcooldownentrycount",
+      "label": "getCooldownEntryCount()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L196"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providercooldowntracker_ts",
+      "target": "e_github_repos_omniroute_src_lib_resilience_settings_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providercooldowntracker_ts",
+      "target": "resilience_settings_default_resilience_settings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providercooldowntracker_ts",
+      "target": "resilience_settings_resiliencesettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providercooldowntracker_ts",
+      "target": "services_providercooldowntracker_cooldownentry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providercooldowntracker_ts",
+      "target": "services_providercooldowntracker_cooldownmap",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providercooldowntracker_ts",
+      "target": "services_providercooldowntracker_startcleanupifneeded",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providercooldowntracker_ts",
+      "target": "services_providercooldowntracker_getentryretentionms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providercooldowntracker_ts",
+      "target": "services_providercooldowntracker_cleanupexpiredcooldownentries",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providercooldowntracker_ts",
+      "target": "services_providercooldowntracker_cooldownkey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providercooldowntracker_ts",
+      "target": "services_providercooldowntracker_recordprovidercooldown",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providercooldowntracker_ts",
+      "target": "services_providercooldowntracker_isproviderincooldown",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providercooldowntracker_ts",
+      "target": "services_providercooldowntracker_getremainingcooldownms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L142",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providercooldowntracker_ts",
+      "target": "services_providercooldowntracker_recordprovidersuccess",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L175",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providercooldowntracker_ts",
+      "target": "services_providercooldowntracker_clearcooldownstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L189",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_providercooldowntracker_ts",
+      "target": "services_providercooldowntracker_getcooldownentrycount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L196",
+      "weight": 1.0
+    },
+    {
+      "source": "services_providercooldowntracker_recordprovidercooldown",
+      "target": "services_providercooldowntracker_cooldownkey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "services_providercooldowntracker_recordprovidercooldown",
+      "target": "services_providercooldowntracker_getentryretentionms",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "services_providercooldowntracker_recordprovidercooldown",
+      "target": "services_providercooldowntracker_startcleanupifneeded",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "services_providercooldowntracker_isproviderincooldown",
+      "target": "services_providercooldowntracker_cooldownkey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L115",
+      "weight": 1.0
+    },
+    {
+      "source": "services_providercooldowntracker_getremainingcooldownms",
+      "target": "services_providercooldowntracker_cooldownkey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L149",
+      "weight": 1.0
+    },
+    {
+      "source": "services_providercooldowntracker_recordprovidersuccess",
+      "target": "services_providercooldowntracker_cooldownkey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L178",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_providercooldowntracker_startcleanupifneeded",
+      "callee": "setInterval",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_startcleanupifneeded",
+      "callee": "unref",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_getentryretentionms",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_cleanupexpiredcooldownentries",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_recordprovidercooldown",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_recordprovidercooldown",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_recordprovidercooldown",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_recordprovidercooldown",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_isproviderincooldown",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_isproviderincooldown",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_isproviderincooldown",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_isproviderincooldown",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_isproviderincooldown",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_isproviderincooldown",
+      "callee": "pow",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_getremainingcooldownms",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L150"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_getremainingcooldownms",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L153"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_getremainingcooldownms",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L164"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_getremainingcooldownms",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L164"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_getremainingcooldownms",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L165"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_getremainingcooldownms",
+      "callee": "pow",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L165"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_recordprovidersuccess",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L179"
+    },
+    {
+      "caller_nid": "services_providercooldowntracker_clearcooldownstate",
+      "callee": "clear",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\providerCooldownTracker.ts",
+      "source_location": "L190"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_secretsvalidator_ts",
+      "label": "secretsValidator.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_secretsvalidator_known_weak_secrets",
+      "label": "KNOWN_WEAK_SECRETS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "utils_secretsvalidator_secret_rules",
+      "label": "SECRET_RULES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "utils_secretsvalidator_validatesecrets",
+      "label": "validateSecrets()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L60"
+    },
+    {
+      "id": "utils_secretsvalidator_enforcesecrets",
+      "label": "enforceSecrets()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L110"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_secretsvalidator_ts",
+      "target": "utils_secretsvalidator_known_weak_secrets",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_secretsvalidator_ts",
+      "target": "utils_secretsvalidator_secret_rules",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_secretsvalidator_ts",
+      "target": "utils_secretsvalidator_validatesecrets",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_secretsvalidator_ts",
+      "target": "utils_secretsvalidator_enforcesecrets",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_secretsvalidator_enforcesecrets",
+      "target": "utils_secretsvalidator_validatesecrets",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L111",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_secretsvalidator_validatesecrets",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_validatesecrets",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_validatesecrets",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_validatesecrets",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_validatesecrets",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_validatesecrets",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_enforcesecrets",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_enforcesecrets",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L120"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_enforcesecrets",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_enforcesecrets",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_enforcesecrets",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L123"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_enforcesecrets",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_enforcesecrets",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_enforcesecrets",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_enforcesecrets",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_enforcesecrets",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_enforcesecrets",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_enforcesecrets",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "utils_secretsvalidator_enforcesecrets",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\secretsValidator.ts",
+      "source_location": "L133"
+    }
+  ]
+}

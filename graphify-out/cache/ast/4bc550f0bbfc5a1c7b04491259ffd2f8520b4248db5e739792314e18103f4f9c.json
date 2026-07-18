@@ -1,0 +1,219 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_cert_generate_ts",
+      "label": "generate.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "cert_generate_generatecert",
+      "label": "generateCert()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L19"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_cert_generate_ts",
+      "target": "path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_cert_generate_ts",
+      "target": "fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_cert_generate_ts",
+      "target": "e_github_repos_omniroute_src_mitm_datadir_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_cert_generate_ts",
+      "target": "mitm_datadir_resolvemitmdatadir",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_cert_generate_ts",
+      "target": "e_github_repos_omniroute_src_mitm_targets_antigravity_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_cert_generate_ts",
+      "target": "targets_antigravity_antigravity_target",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_cert_generate_ts",
+      "target": "cert_generate_generatecert",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "cert_generate_generatecert",
+      "target": "selfsigned",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "resolveMitmDataDir",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "mkdirSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "setFullYear",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "getFullYear",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "generate",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "writeFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "writeFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "cert_generate_generatecert",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\generate.ts",
+      "source_location": "L53"
+    }
+  ]
+}

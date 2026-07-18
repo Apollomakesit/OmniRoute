@@ -1,0 +1,147 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_scripts_features_lib_lifecycle_mjs",
+      "label": "lifecycle.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_lifecycle_isstaleneeddetails",
+      "label": "isStaleNeedDetails()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L5"
+    },
+    {
+      "id": "lib_lifecycle_isstaledefer",
+      "label": "isStaleDefer()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L25"
+    },
+    {
+      "id": "lib_lifecycle_detectclosedexternally",
+      "label": "detectClosedExternally()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L32"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_scripts_features_lib_lifecycle_mjs",
+      "target": "lib_lifecycle_isstaleneeddetails",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_features_lib_lifecycle_mjs",
+      "target": "lib_lifecycle_isstaledefer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_scripts_features_lib_lifecycle_mjs",
+      "target": "lib_lifecycle_detectclosedexternally",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L32",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_lifecycle_isstaleneeddetails",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "lib_lifecycle_isstaleneeddetails",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "lib_lifecycle_isstaleneeddetails",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "lib_lifecycle_isstaleneeddetails",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "lib_lifecycle_isstaleneeddetails",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "lib_lifecycle_isstaledefer",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "lib_lifecycle_isstaledefer",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "lib_lifecycle_isstaledefer",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "lib_lifecycle_detectclosedexternally",
+      "callee": "toUpperCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "lib_lifecycle_detectclosedexternally",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "lib_lifecycle_detectclosedexternally",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "lib_lifecycle_detectclosedexternally",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\scripts\\features\\lib\\lifecycle.mjs",
+      "source_location": "L34"
+    }
+  ]
+}

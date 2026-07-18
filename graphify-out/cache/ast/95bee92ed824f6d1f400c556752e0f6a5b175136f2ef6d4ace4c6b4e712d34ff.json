@@ -1,0 +1,102 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_spinner_mjs",
+      "label": "spinner.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\spinner.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "cli_spinner_withspinner",
+      "label": "withSpinner()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\spinner.mjs",
+      "source_location": "L3"
+    },
+    {
+      "id": "cli_spinner_shouldusespinner",
+      "label": "shouldUseSpinner()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\spinner.mjs",
+      "source_location": "L23"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_spinner_mjs",
+      "target": "ora",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\spinner.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_spinner_mjs",
+      "target": "cli_spinner_withspinner",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\spinner.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_spinner_mjs",
+      "target": "cli_spinner_shouldusespinner",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\spinner.mjs",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "cli_spinner_withspinner",
+      "target": "cli_spinner_shouldusespinner",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\spinner.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "cli_spinner_withspinner",
+      "callee": "start",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\spinner.mjs",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "cli_spinner_withspinner",
+      "callee": "ora",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\spinner.mjs",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "cli_spinner_withspinner",
+      "callee": "fn",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\spinner.mjs",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "cli_spinner_withspinner",
+      "callee": "succeed",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\spinner.mjs",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "cli_spinner_withspinner",
+      "callee": "fail",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\spinner.mjs",
+      "source_location": "L18"
+    }
+  ]
+}

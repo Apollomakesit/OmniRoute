@@ -1,0 +1,107 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_claudeadaptivethinking_ts",
+      "label": "claudeAdaptiveThinking.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeAdaptiveThinking.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_claudeadaptivethinking_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeAdaptiveThinking.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "services_claudeadaptivethinking_asrecord",
+      "label": "asRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeAdaptiveThinking.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "services_claudeadaptivethinking_normalizeclaudeadaptivethinking",
+      "label": "normalizeClaudeAdaptiveThinking()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeAdaptiveThinking.ts",
+      "source_location": "L31"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudeadaptivethinking_ts",
+      "target": "e_github_repos_omniroute_open_sse_src_shared_constants_modelspecs_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeAdaptiveThinking.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudeadaptivethinking_ts",
+      "target": "constants_modelspecs_isadaptivethinkingonly",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeAdaptiveThinking.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudeadaptivethinking_ts",
+      "target": "services_claudeadaptivethinking_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeAdaptiveThinking.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudeadaptivethinking_ts",
+      "target": "services_claudeadaptivethinking_asrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeAdaptiveThinking.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudeadaptivethinking_ts",
+      "target": "services_claudeadaptivethinking_normalizeclaudeadaptivethinking",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeAdaptiveThinking.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "services_claudeadaptivethinking_normalizeclaudeadaptivethinking",
+      "target": "services_claudeadaptivethinking_asrecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeAdaptiveThinking.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_claudeadaptivethinking_asrecord",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeAdaptiveThinking.ts",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "services_claudeadaptivethinking_normalizeclaudeadaptivethinking",
+      "callee": "isAdaptiveThinkingOnly",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeAdaptiveThinking.ts",
+      "source_location": "L35"
+    }
+  ]
+}

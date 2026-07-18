@@ -1,0 +1,146 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_server_authz_accessscopes_ts",
+      "label": "accessScopes.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "authz_accessscopes_admin_scope_prefixes",
+      "label": "ADMIN_SCOPE_PREFIXES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "authz_accessscopes_admin_mutation_prefixes",
+      "label": "ADMIN_MUTATION_PREFIXES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "authz_accessscopes_read_methods",
+      "label": "READ_METHODS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "authz_accessscopes_matchesprefix",
+      "label": "matchesPrefix()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "authz_accessscopes_inferrequiredscope",
+      "label": "inferRequiredScope()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L52"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accessscopes_ts",
+      "target": "e_github_repos_omniroute_src_lib_accesstokens_scopes_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accessscopes_ts",
+      "target": "accesstokens_scopes_accessscope",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accessscopes_ts",
+      "target": "authz_accessscopes_admin_scope_prefixes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accessscopes_ts",
+      "target": "authz_accessscopes_admin_mutation_prefixes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accessscopes_ts",
+      "target": "authz_accessscopes_read_methods",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accessscopes_ts",
+      "target": "authz_accessscopes_matchesprefix",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_server_authz_accessscopes_ts",
+      "target": "authz_accessscopes_inferrequiredscope",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "authz_accessscopes_inferrequiredscope",
+      "target": "authz_accessscopes_matchesprefix",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "authz_accessscopes_matchesprefix",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "authz_accessscopes_inferrequiredscope",
+      "callee": "toUpperCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "authz_accessscopes_inferrequiredscope",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\server\\authz\\accessScopes.ts",
+      "source_location": "L58"
+    }
+  ]
+}

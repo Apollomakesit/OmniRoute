@@ -1,0 +1,134 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_integration_comboroutingharness_ts",
+      "label": "_comboRoutingHarness.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\_comboRoutingHarness.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "integration_comboroutingharness_providerfromurl",
+      "label": "providerFromUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\_comboRoutingHarness.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "integration_comboroutingharness_dispatchcall",
+      "label": "DispatchCall",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\_comboRoutingHarness.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "integration_comboroutingharness_responsescript",
+      "label": "ResponseScript",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\_comboRoutingHarness.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "integration_comboroutingharness_createcomboroutingharness",
+      "label": "createComboRoutingHarness()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\_comboRoutingHarness.ts",
+      "source_location": "L29"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_integration_comboroutingharness_ts",
+      "target": "e_github_repos_omniroute_tests_integration_chatpipelineharness_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\_comboRoutingHarness.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_comboroutingharness_ts",
+      "target": "integration_chatpipelineharness_createchatpipelineharness",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\_comboRoutingHarness.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_comboroutingharness_ts",
+      "target": "integration_comboroutingharness_providerfromurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\_comboRoutingHarness.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_comboroutingharness_ts",
+      "target": "integration_comboroutingharness_dispatchcall",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\_comboRoutingHarness.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_comboroutingharness_ts",
+      "target": "integration_comboroutingharness_responsescript",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\_comboRoutingHarness.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_integration_comboroutingharness_ts",
+      "target": "integration_comboroutingharness_createcomboroutingharness",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\_comboRoutingHarness.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "integration_comboroutingharness_providerfromurl",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\_comboRoutingHarness.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "integration_comboroutingharness_providerfromurl",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\_comboRoutingHarness.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "integration_comboroutingharness_providerfromurl",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\_comboRoutingHarness.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "integration_comboroutingharness_providerfromurl",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\_comboRoutingHarness.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "integration_comboroutingharness_createcomboroutingharness",
+      "callee": "createChatPipelineHarness",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\integration\\_comboRoutingHarness.ts",
+      "source_location": "L30"
+    }
+  ]
+}

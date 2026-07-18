@@ -1,0 +1,107 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_services_codexdiscoverypolicy_ts",
+      "label": "codexDiscoveryPolicy.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\codexDiscoveryPolicy.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_codexdiscoverypolicy_codex_discovery_excluded_ids",
+      "label": "CODEX_DISCOVERY_EXCLUDED_IDS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\codexDiscoveryPolicy.ts",
+      "source_location": "L2"
+    },
+    {
+      "id": "services_codexdiscoverypolicy_codex_discovery_excluded_id_prefixes",
+      "label": "CODEX_DISCOVERY_EXCLUDED_ID_PREFIXES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\codexDiscoveryPolicy.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "services_codexdiscoverypolicy_codexdiscoverymodelidentity",
+      "label": "CodexDiscoveryModelIdentity",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\codexDiscoveryPolicy.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "services_codexdiscoverypolicy_iscodexdiscoverymodelexcluded",
+      "label": "isCodexDiscoveryModelExcluded()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\codexDiscoveryPolicy.ts",
+      "source_location": "L16"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_codexdiscoverypolicy_ts",
+      "target": "services_codexdiscoverypolicy_codex_discovery_excluded_ids",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\codexDiscoveryPolicy.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_codexdiscoverypolicy_ts",
+      "target": "services_codexdiscoverypolicy_codex_discovery_excluded_id_prefixes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\codexDiscoveryPolicy.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_codexdiscoverypolicy_ts",
+      "target": "services_codexdiscoverypolicy_codexdiscoverymodelidentity",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\codexDiscoveryPolicy.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_services_codexdiscoverypolicy_ts",
+      "target": "services_codexdiscoverypolicy_iscodexdiscoverymodelexcluded",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\codexDiscoveryPolicy.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_codexdiscoverypolicy_iscodexdiscoverymodelexcluded",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\codexDiscoveryPolicy.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "services_codexdiscoverypolicy_iscodexdiscoverymodelexcluded",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\codexDiscoveryPolicy.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "services_codexdiscoverypolicy_iscodexdiscoverymodelexcluded",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\codexDiscoveryPolicy.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "services_codexdiscoverypolicy_iscodexdiscoverymodelexcluded",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\services\\codexDiscoveryPolicy.ts",
+      "source_location": "L21"
+    }
+  ]
+}

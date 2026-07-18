@@ -1,0 +1,180 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_dashboard_dashboard_costs_quota_share_components_usagelogcard_tsx",
+      "label": "UsageLogCard.tsx",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_usagelogcard_usagelogcardprops",
+      "label": "UsageLogCardProps",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "components_usagelogcard_formattime",
+      "label": "formatTime()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L13"
+    },
+    {
+      "id": "components_usagelogcard_usagelogcard",
+      "label": "UsageLogCard()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L35"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_costs_quota_share_components_usagelogcard_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_costs_quota_share_components_usagelogcard_tsx",
+      "target": "next_intl",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_costs_quota_share_components_usagelogcard_tsx",
+      "target": "e_github_repos_omniroute_src_lib_db_quotaconsumption_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_costs_quota_share_components_usagelogcard_tsx",
+      "target": "db_quotaconsumption_consumptionevent",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_costs_quota_share_components_usagelogcard_tsx",
+      "target": "components_usagelogcard_usagelogcardprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_costs_quota_share_components_usagelogcard_tsx",
+      "target": "components_usagelogcard_formattime",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_dashboard_dashboard_costs_quota_share_components_usagelogcard_tsx",
+      "target": "components_usagelogcard_usagelogcard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L35",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "components_usagelogcard_formattime",
+      "callee": "toLocaleTimeString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "components_usagelogcard_formattime",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "components_usagelogcard_usagelogcard",
+      "callee": "useTranslations",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "components_usagelogcard_usagelogcard",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "components_usagelogcard_usagelogcard",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "components_usagelogcard_usagelogcard",
+      "callee": "useState",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "components_usagelogcard_usagelogcard",
+      "callee": "useEffect",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "components_usagelogcard_usagelogcard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "components_usagelogcard_usagelogcard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "components_usagelogcard_usagelogcard",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "components_usagelogcard_usagelogcard",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\(dashboard)\\dashboard\\costs\\quota-share\\components\\UsageLogCard.tsx",
+      "source_location": "L89"
+    }
+  ]
+}

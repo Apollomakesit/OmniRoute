@@ -1,0 +1,506 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "label": "processSupervisor.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "runtime_processsupervisor_serversupervisor",
+      "label": "ServerSupervisor",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L15"
+    },
+    {
+      "id": "runtime_processsupervisor_serversupervisor_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L16"
+    },
+    {
+      "id": "runtime_processsupervisor_serversupervisor_start",
+      "label": ".start()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L29"
+    },
+    {
+      "id": "runtime_processsupervisor_serversupervisor_handleexit",
+      "label": ".handleExit()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L72"
+    },
+    {
+      "id": "runtime_processsupervisor_serversupervisor_getrecentlog",
+      "label": ".getRecentLog()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L122"
+    },
+    {
+      "id": "runtime_processsupervisor_serversupervisor_dumpcrashlog",
+      "label": ".dumpCrashLog()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L126"
+    },
+    {
+      "id": "runtime_processsupervisor_serversupervisor_stop",
+      "label": ".stop()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L132"
+    },
+    {
+      "id": "runtime_processsupervisor_detectmitmcrash",
+      "label": "detectMitmCrash()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L148"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "target": "node_child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_utils_pid_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "target": "utils_pid_writepidfile",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "target": "utils_pid_cleanuppidfile",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "target": "utils_pid_killallsubprocesses",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_runtime_supervisorpolicy_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "target": "runtime_supervisorpolicy_restart_reset_ms",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "target": "runtime_supervisorpolicy_default_max_restarts",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "target": "runtime_supervisorpolicy_shouldexitinsteadofrestart",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "target": "runtime_supervisorpolicy_computerestartdelayms",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "target": "runtime_supervisorpolicy_waituntilportfree",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "target": "e_github_repos_omniroute_scripts_build_runtime_env_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "target": "build_runtime_env_buildnodeheapargs",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "target": "runtime_processsupervisor_serversupervisor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "runtime_processsupervisor_serversupervisor",
+      "target": "runtime_processsupervisor_serversupervisor_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "runtime_processsupervisor_serversupervisor",
+      "target": "runtime_processsupervisor_serversupervisor_start",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "runtime_processsupervisor_serversupervisor",
+      "target": "runtime_processsupervisor_serversupervisor_handleexit",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "runtime_processsupervisor_serversupervisor",
+      "target": "runtime_processsupervisor_serversupervisor_getrecentlog",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "runtime_processsupervisor_serversupervisor",
+      "target": "runtime_processsupervisor_serversupervisor_dumpcrashlog",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L126",
+      "weight": 1.0
+    },
+    {
+      "source": "runtime_processsupervisor_serversupervisor",
+      "target": "runtime_processsupervisor_serversupervisor_stop",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_runtime_processsupervisor_mjs",
+      "target": "runtime_processsupervisor_detectmitmcrash",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L148",
+      "weight": 1.0
+    },
+    {
+      "source": "runtime_processsupervisor_serversupervisor_handleexit",
+      "target": "runtime_processsupervisor_serversupervisor_start",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "runtime_processsupervisor_serversupervisor_handleexit",
+      "target": "runtime_processsupervisor_serversupervisor_dumpcrashlog",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L100",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_start",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_start",
+      "callee": "buildNodeHeapArgs",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_start",
+      "callee": "spawn",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_start",
+      "callee": "dirname",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_start",
+      "callee": "writePidFile",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_start",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_start",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L63"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_start",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_start",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L67"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_handleexit",
+      "callee": "cleanupPidFile",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_handleexit",
+      "callee": "shouldExitInsteadOfRestart",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_handleexit",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_handleexit",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_handleexit",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_handleexit",
+      "callee": "onCrashCallback",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_handleexit",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_handleexit",
+      "callee": "exit",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_handleexit",
+      "callee": "computeRestartDelayMs",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_handleexit",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_handleexit",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_dumpcrashlog",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_dumpcrashlog",
+      "callee": "forEach",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_dumpcrashlog",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_stop",
+      "callee": "kill",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L136"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_stop",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_serversupervisor_stop",
+      "callee": "killAllSubprocesses",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_detectmitmcrash",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_detectmitmcrash",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "runtime_processsupervisor_detectmitmcrash",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\runtime\\processSupervisor.mjs",
+      "source_location": "L151"
+    }
+  ]
+}

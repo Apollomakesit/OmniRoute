@@ -1,0 +1,168 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_logredaction_ts",
+      "label": "logRedaction.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_logredaction_patterns",
+      "label": "PATTERNS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "utils_logredaction_redactsecrets",
+      "label": "redactSecrets()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L36"
+    },
+    {
+      "id": "utils_logredaction_redactstate",
+      "label": "RedactState",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L45"
+    },
+    {
+      "id": "utils_logredaction_redactvalue",
+      "label": "redactValue()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "utils_logredaction_redactlogargs",
+      "label": "redactLogArgs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L98"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logredaction_ts",
+      "target": "utils_logredaction_patterns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logredaction_ts",
+      "target": "utils_logredaction_redactsecrets",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logredaction_ts",
+      "target": "utils_logredaction_redactstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logredaction_ts",
+      "target": "utils_logredaction_redactvalue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_logredaction_ts",
+      "target": "utils_logredaction_redactlogargs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_logredaction_redactvalue",
+      "target": "utils_logredaction_redactsecrets",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_logredaction_redactsecrets",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "utils_logredaction_redactsecrets",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "utils_logredaction_redactvalue",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L56"
+    },
+    {
+      "caller_nid": "utils_logredaction_redactvalue",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L57"
+    },
+    {
+      "caller_nid": "utils_logredaction_redactvalue",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "utils_logredaction_redactvalue",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "utils_logredaction_redactvalue",
+      "callee": "keys",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "utils_logredaction_redactlogargs",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "utils_logredaction_redactlogargs",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\logRedaction.ts",
+      "source_location": "L102"
+    }
+  ]
+}

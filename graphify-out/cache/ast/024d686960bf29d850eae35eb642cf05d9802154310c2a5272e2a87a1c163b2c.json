@@ -1,0 +1,574 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "count_tokens_route_options",
+      "label": "OPTIONS()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "count_tokens_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "count_tokens_route_safestringify",
+      "label": "safeStringify()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L102"
+    },
+    {
+      "id": "count_tokens_route_estimatecontentblocktokens",
+      "label": "estimateContentBlockTokens()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L116"
+    },
+    {
+      "id": "count_tokens_route_estimatetoolresulttokens",
+      "label": "estimateToolResultTokens()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L141"
+    },
+    {
+      "id": "count_tokens_route_buildestimatedcountresponse",
+      "label": "buildEstimatedCountResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L155"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_cors_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "utils_cors_cors_headers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_schemas_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "validation_schemas_v1counttokensschema",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_helpers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "validation_helpers_isvalidationfailure",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "validation_helpers_validatebody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_tiktokencounter_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "utils_tiktokencounter_counttexttokens",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_index_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "executors_index_getexecutor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_proxyfetch_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "utils_proxyfetch_runwithproxycontext",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "e_github_repos_omniroute_src_sse_services_model_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "services_model_getmodelinfo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "e_github_repos_omniroute_src_sse_services_auth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "services_auth_extractapikey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "services_auth_getprovidercredentials",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "services_auth_isvalidapikey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "e_github_repos_omniroute_src_sse_handlers_chathelpers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "handlers_chathelpers_saferesolveproxy",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "e_github_repos_omniroute_src_sse_utils_logger_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "count_tokens_route_options",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "count_tokens_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "count_tokens_route_safestringify",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "count_tokens_route_estimatecontentblocktokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "count_tokens_route_estimatetoolresulttokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L141",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_messages_count_tokens_route_ts",
+      "target": "count_tokens_route_buildestimatedcountresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L155",
+      "weight": 1.0
+    },
+    {
+      "source": "count_tokens_route_post",
+      "target": "count_tokens_route_buildestimatedcountresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "count_tokens_route_estimatecontentblocktokens",
+      "target": "count_tokens_route_safestringify",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "count_tokens_route_estimatecontentblocktokens",
+      "target": "count_tokens_route_estimatetoolresulttokens",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "count_tokens_route_buildestimatedcountresponse",
+      "target": "count_tokens_route_estimatecontentblocktokens",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L167",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "count_tokens_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "count_tokens_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "count_tokens_route_post",
+      "callee": "validateBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "count_tokens_route_post",
+      "callee": "isValidationFailure",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "count_tokens_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "count_tokens_route_post",
+      "callee": "getModelInfo",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "count_tokens_route_post",
+      "callee": "getProviderCredentials",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "count_tokens_route_post",
+      "callee": "getExecutor",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "count_tokens_route_post",
+      "callee": "safeResolveProxy",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "count_tokens_route_post",
+      "callee": "runWithProxyContext",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "count_tokens_route_post",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "count_tokens_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "count_tokens_route_post",
+      "callee": "debug",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "count_tokens_route_post",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "count_tokens_route_safestringify",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "count_tokens_route_estimatecontentblocktokens",
+      "callee": "countTextTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "count_tokens_route_estimatecontentblocktokens",
+      "callee": "countTextTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "count_tokens_route_estimatecontentblocktokens",
+      "callee": "countTextTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "count_tokens_route_estimatecontentblocktokens",
+      "callee": "countTextTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "count_tokens_route_estimatetoolresulttokens",
+      "callee": "countTextTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L142"
+    },
+    {
+      "caller_nid": "count_tokens_route_estimatetoolresulttokens",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L143"
+    },
+    {
+      "caller_nid": "count_tokens_route_estimatetoolresulttokens",
+      "callee": "countTextTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "count_tokens_route_buildestimatedcountresponse",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L156"
+    },
+    {
+      "caller_nid": "count_tokens_route_buildestimatedcountresponse",
+      "callee": "countTextTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "count_tokens_route_buildestimatedcountresponse",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L165"
+    },
+    {
+      "caller_nid": "count_tokens_route_buildestimatedcountresponse",
+      "callee": "countTextTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L173"
+    },
+    {
+      "caller_nid": "count_tokens_route_buildestimatedcountresponse",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L174"
+    },
+    {
+      "caller_nid": "count_tokens_route_buildestimatedcountresponse",
+      "callee": "countTextTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "count_tokens_route_buildestimatedcountresponse",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\messages\\count_tokens\\route.ts",
+      "source_location": "L183"
+    }
+  ]
+}

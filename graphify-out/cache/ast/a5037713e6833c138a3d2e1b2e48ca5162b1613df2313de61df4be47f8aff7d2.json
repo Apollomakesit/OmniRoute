@@ -1,0 +1,234 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_compression_harness_measure_ts",
+      "label": "measure.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "harness_measure_retention_kinds",
+      "label": "RETENTION_KINDS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "harness_measure_retentionscore",
+      "label": "RetentionScore",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "harness_measure_compressionmeasurement",
+      "label": "CompressionMeasurement",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L40"
+    },
+    {
+      "id": "harness_measure_extractentities",
+      "label": "extractEntities()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L49"
+    },
+    {
+      "id": "harness_measure_computeretention",
+      "label": "computeRetention()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L62"
+    },
+    {
+      "id": "harness_measure_measurecompression",
+      "label": "measureCompression()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L85"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_measure_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_stats_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_measure_ts",
+      "target": "compression_stats_estimatecompressiontokens",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_measure_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_compression_preservation_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_measure_ts",
+      "target": "compression_preservation_extractpreservedblocks",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_measure_ts",
+      "target": "harness_measure_retention_kinds",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_measure_ts",
+      "target": "harness_measure_retentionscore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_measure_ts",
+      "target": "harness_measure_compressionmeasurement",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_measure_ts",
+      "target": "harness_measure_extractentities",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_measure_ts",
+      "target": "harness_measure_computeretention",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_compression_harness_measure_ts",
+      "target": "harness_measure_measurecompression",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "harness_measure_computeretention",
+      "target": "harness_measure_extractentities",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "harness_measure_measurecompression",
+      "target": "harness_measure_computeretention",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L96",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "harness_measure_extractentities",
+      "callee": "extractPreservedBlocks",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "harness_measure_extractentities",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "harness_measure_extractentities",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "harness_measure_extractentities",
+      "callee": "add",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "harness_measure_computeretention",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "harness_measure_computeretention",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "harness_measure_measurecompression",
+      "callee": "estimateCompressionTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "harness_measure_measurecompression",
+      "callee": "estimateCompressionTokens",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "harness_measure_measurecompression",
+      "callee": "round",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\compression\\harness\\measure.ts",
+      "source_location": "L90"
+    }
+  ]
+}

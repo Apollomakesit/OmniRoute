@@ -1,0 +1,127 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_oneproxyrotator_ts",
+      "label": "oneproxyRotator.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oneproxyRotator.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_oneproxyrotator_rotateoneproxyproxy",
+      "label": "rotateOneproxyProxy()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oneproxyRotator.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "lib_oneproxyrotator_failoneproxyproxy",
+      "label": "failOneproxyProxy()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oneproxyRotator.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "lib_oneproxyrotator_resetsequentialindex",
+      "label": "resetSequentialIndex()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oneproxyRotator.ts",
+      "source_location": "L17"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_oneproxyrotator_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_oneproxy_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oneproxyRotator.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oneproxyrotator_ts",
+      "target": "db_oneproxy_getoneproxyproxyforrotation",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oneproxyRotator.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oneproxyrotator_ts",
+      "target": "db_oneproxy_markoneproxyproxyfailed",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oneproxyRotator.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oneproxyrotator_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_oneproxy_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oneproxyRotator.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oneproxyrotator_ts",
+      "target": "db_oneproxy_oneproxyproxyrecord",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oneproxyRotator.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oneproxyrotator_ts",
+      "target": "lib_oneproxyrotator_rotateoneproxyproxy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oneproxyRotator.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oneproxyrotator_ts",
+      "target": "lib_oneproxyrotator_failoneproxyproxy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oneproxyRotator.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_oneproxyrotator_ts",
+      "target": "lib_oneproxyrotator_resetsequentialindex",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oneproxyRotator.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_oneproxyrotator_rotateoneproxyproxy",
+      "callee": "getOneproxyProxyForRotation",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oneproxyRotator.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "lib_oneproxyrotator_failoneproxyproxy",
+      "callee": "markOneproxyProxyFailed",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\oneproxyRotator.ts",
+      "source_location": "L14"
+    }
+  ]
+}

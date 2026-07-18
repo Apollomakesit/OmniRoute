@@ -1,0 +1,845 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "label": "passthroughTailProcessor.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_passthroughtailprocessor_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "utils_passthroughtailprocessor_eventprefixbuffer",
+      "label": "EventPrefixBuffer",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "utils_passthroughtailprocessor_passthroughtailprocessorcontext",
+      "label": "PassthroughTailProcessorContext",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "utils_passthroughtailprocessor_asrecord",
+      "label": "asRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "utils_passthroughtailprocessor_getfunctioncallpendingkey",
+      "label": "getFunctionCallPendingKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L54"
+    },
+    {
+      "id": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "label": "handleResponsesTailPayload()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L61"
+    },
+    {
+      "id": "utils_passthroughtailprocessor_handleopenaitailpayload",
+      "label": "handleOpenAiTailPayload()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L195"
+    },
+    {
+      "id": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "label": "processBufferedPassthroughLine()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L210"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_usagetracking_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "utils_usagetracking_extractusage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_streamhelpers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "utils_streamhelpers_parsessedatapayload",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_responsesstreamhelpers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "utils_responsesstreamhelpers_backfillresponsescompletedoutput",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "utils_responsesstreamhelpers_normalizeresponsessseids",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "utils_responsesstreamhelpers_pushuniqueresponsesoutputitems",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "utils_responsesstreamhelpers_stringifyidvalue",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "utils_responsesstreamhelpers_stripresponseslifecycleecho",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_reasoningfields_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "utils_reasoningfields_getanyreasoningvalue",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "utils_passthroughtailprocessor_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "utils_passthroughtailprocessor_eventprefixbuffer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "utils_passthroughtailprocessor_passthroughtailprocessorcontext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "utils_passthroughtailprocessor_asrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "utils_passthroughtailprocessor_getfunctioncallpendingkey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "utils_passthroughtailprocessor_handleopenaitailpayload",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_passthroughtailprocessor_ts",
+      "target": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L210",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "target": "utils_passthroughtailprocessor_asrecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "target": "utils_passthroughtailprocessor_getfunctioncallpendingkey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_passthroughtailprocessor_handleopenaitailpayload",
+      "target": "utils_passthroughtailprocessor_asrecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L199",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "target": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L288",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "target": "utils_passthroughtailprocessor_handleopenaitailpayload",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L290",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_passthroughtailprocessor_asrecord",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "normalizeResponsesSseIds",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "stringifyIdValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "stringifyIdValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "setPassthroughResponsesId",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "extractUsage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "setUsage",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "addTotalContentLength",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "appendPassthroughContent",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "getResponsesReasoningKey",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "markResponsesReasoningSummarySeen",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "setPassthroughResponsesCurrentFunctionCallKey",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "getPassthroughResponsesCurrentFunctionCallKey",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L116"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "getPassthroughResponsesCurrentFunctionCallKey",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L129"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "pushUniqueResponsesOutputItems",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "ensureVisibleResponsesReasoningSummary",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L139"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "emitSyntheticResponsesReasoningSummary",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L140"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "pushUniqueResponsesOutputItems",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L141"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L143"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "getPassthroughResponsesCurrentFunctionCallKey",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L150"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "setPassthroughResponsesCurrentFunctionCallKey",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L151"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L158"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "pushUniqueResponsesOutputItems",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "pushUniqueResponsesOutputItems",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L170"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "values",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L171"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "clear",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L173"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "setPassthroughResponsesCurrentFunctionCallKey",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L174"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "hasPassthroughToolCalls",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L178"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "toResponsesCompletedWithToolCalls",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L180"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "stripResponsesLifecycleEcho",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L182"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "backfillResponsesCompletedOutput",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L183"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleresponsestailpayload",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L189"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleopenaitailpayload",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L196"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleopenaitailpayload",
+      "callee": "appendPassthroughContent",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L201"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleopenaitailpayload",
+      "callee": "addTotalContentLength",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L202"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleopenaitailpayload",
+      "callee": "getAnyReasoningValue",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L204"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_handleopenaitailpayload",
+      "callee": "appendPassthroughReasoning",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L206"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L214"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "getSkipPassthroughEvent",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L216"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "setSkipPassthroughEvent",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L218"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "clearPendingPassthroughEvent",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L219"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L224"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "setSkipPassthroughEvent",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L225"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "clearPendingPassthroughEvent",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L226"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L230"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L231"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "shouldAbortOnClaudeLifecycle",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L232"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "emitClaudeEmptyStreamErrorAndAbort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L233"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "remember",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L236"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L240"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "remember",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L241"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "flush",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L246"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "emitConvertedOutput",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L248"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "clearPendingPassthroughEvent",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L250"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L254"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "remember",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L255"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "parseSSEDataPayload",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L259"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L259"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "eventType",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L260"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L267"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L267"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L268"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "pushProviderPayload",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L272"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "shouldAbortOnClaudeLifecycle",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L273"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "emitClaudeEmptyStreamErrorAndAbort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L274"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "isClaudeEventPayload",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L278"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "updateClaudeEmptyResponseLifecycle",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L279"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L284"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "isClaudeEventPayload",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L285"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "pushClientPayload",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L293"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "prefixData",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L296"
+    },
+    {
+      "caller_nid": "utils_passthroughtailprocessor_processbufferedpassthroughline",
+      "callee": "emitConvertedOutput",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\passthroughTailProcessor.ts",
+      "source_location": "L297"
+    }
+  ]
+}

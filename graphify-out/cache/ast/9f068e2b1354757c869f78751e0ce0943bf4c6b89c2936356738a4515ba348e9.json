@@ -1,0 +1,118 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_tests_unit_repro_6557_noauth_connection_disable_ignored_test_ts",
+      "label": "repro-6557-noauth-connection-disable-ignored.test.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\repro-6557-noauth-connection-disable-ignored.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "unit_repro_6557_noauth_connection_disable_ignored_test_test_data_dir",
+      "label": "TEST_DATA_DIR",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\repro-6557-noauth-connection-disable-ignored.test.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "unit_repro_6557_noauth_connection_disable_ignored_test_resetstorage",
+      "label": "resetStorage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\repro-6557-noauth-connection-disable-ignored.test.ts",
+      "source_location": "L38"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_tests_unit_repro_6557_noauth_connection_disable_ignored_test_ts",
+      "target": "node_test",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\repro-6557-noauth-connection-disable-ignored.test.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_repro_6557_noauth_connection_disable_ignored_test_ts",
+      "target": "strict",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\repro-6557-noauth-connection-disable-ignored.test.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_repro_6557_noauth_connection_disable_ignored_test_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\repro-6557-noauth-connection-disable-ignored.test.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_repro_6557_noauth_connection_disable_ignored_test_ts",
+      "target": "node_os",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\repro-6557-noauth-connection-disable-ignored.test.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_repro_6557_noauth_connection_disable_ignored_test_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\repro-6557-noauth-connection-disable-ignored.test.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_repro_6557_noauth_connection_disable_ignored_test_ts",
+      "target": "unit_repro_6557_noauth_connection_disable_ignored_test_test_data_dir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\repro-6557-noauth-connection-disable-ignored.test.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_tests_unit_repro_6557_noauth_connection_disable_ignored_test_ts",
+      "target": "unit_repro_6557_noauth_connection_disable_ignored_test_resetstorage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\repro-6557-noauth-connection-disable-ignored.test.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "unit_repro_6557_noauth_connection_disable_ignored_test_resetstorage",
+      "callee": "resetDbInstance",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\repro-6557-noauth-connection-disable-ignored.test.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "unit_repro_6557_noauth_connection_disable_ignored_test_resetstorage",
+      "callee": "rmSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\repro-6557-noauth-connection-disable-ignored.test.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "unit_repro_6557_noauth_connection_disable_ignored_test_resetstorage",
+      "callee": "mkdirSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\tests\\unit\\repro-6557-noauth-connection-disable-ignored.test.ts",
+      "source_location": "L41"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_providers_managedavailablemodels_ts",
+      "label": "managedAvailableModels.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\managedAvailableModels.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "providers_managedavailablemodels_managedavailablemodel",
+      "label": "ManagedAvailableModel",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\managedAvailableModels.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "providers_managedavailablemodels_getcompatiblefallbackmodels",
+      "label": "getCompatibleFallbackModels()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\managedAvailableModels.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "providers_managedavailablemodels_compatibleprovidersupportsmodelimport",
+      "label": "compatibleProviderSupportsModelImport()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\managedAvailableModels.ts",
+      "source_location": "L19"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_providers_managedavailablemodels_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_models_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\managedAvailableModels.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_providers_managedavailablemodels_ts",
+      "target": "constants_models_getmodelsbyproviderid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\managedAvailableModels.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_providers_managedavailablemodels_ts",
+      "target": "e_github_repos_omniroute_src_shared_constants_providers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\managedAvailableModels.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_providers_managedavailablemodels_ts",
+      "target": "constants_providers_isclaudecodecompatibleprovider",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\managedAvailableModels.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_providers_managedavailablemodels_ts",
+      "target": "providers_managedavailablemodels_managedavailablemodel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\managedAvailableModels.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_providers_managedavailablemodels_ts",
+      "target": "providers_managedavailablemodels_getcompatiblefallbackmodels",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\managedAvailableModels.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_providers_managedavailablemodels_ts",
+      "target": "providers_managedavailablemodels_compatibleprovidersupportsmodelimport",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\managedAvailableModels.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "providers_managedavailablemodels_getcompatiblefallbackmodels",
+      "callee": "isClaudeCodeCompatibleProvider",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\managedAvailableModels.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "providers_managedavailablemodels_getcompatiblefallbackmodels",
+      "callee": "getModelsByProviderId",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\managedAvailableModels.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "providers_managedavailablemodels_compatibleprovidersupportsmodelimport",
+      "callee": "isClaudeCodeCompatibleProvider",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\providers\\managedAvailableModels.ts",
+      "source_location": "L20"
+    }
+  ]
+}

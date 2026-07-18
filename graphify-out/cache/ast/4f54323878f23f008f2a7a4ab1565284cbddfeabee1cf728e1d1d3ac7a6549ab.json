@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_upstreamtrust_ts",
+      "label": "upstreamTrust.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\upstreamTrust.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "mitm_upstreamtrust_configureupstreamca",
+      "label": "configureUpstreamCa()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\upstreamTrust.ts",
+      "source_location": "L26"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_upstreamtrust_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\upstreamTrust.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_upstreamtrust_ts",
+      "target": "node_module",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\upstreamTrust.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_upstreamtrust_ts",
+      "target": "mitm_upstreamtrust_configureupstreamca",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\upstreamTrust.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "mitm_upstreamtrust_configureupstreamca",
+      "target": "undici",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\upstreamTrust.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "mitm_upstreamtrust_configureupstreamca",
+      "callee": "existsSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\upstreamTrust.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "mitm_upstreamtrust_configureupstreamca",
+      "callee": "readFileSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\upstreamTrust.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "mitm_upstreamtrust_configureupstreamca",
+      "callee": "createRequire",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\upstreamTrust.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "mitm_upstreamtrust_configureupstreamca",
+      "callee": "require",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\upstreamTrust.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "mitm_upstreamtrust_configureupstreamca",
+      "callee": "setGlobalDispatcher",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\upstreamTrust.ts",
+      "source_location": "L39"
+    }
+  ]
+}

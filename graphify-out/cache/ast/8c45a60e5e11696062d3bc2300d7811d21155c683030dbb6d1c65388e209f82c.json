@@ -1,0 +1,188 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_system_globalpackagepath_ts",
+      "label": "globalPackagePath.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "system_globalpackagepath_execfileasync",
+      "label": "execFileAsync",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "system_globalpackagepath_execfilelike",
+      "label": "ExecFileLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "system_globalpackagepath_existslike",
+      "label": "ExistsLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "system_globalpackagepath_resolveglobalomniroutepath",
+      "label": "resolveGlobalOmniroutePath()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L28"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_system_globalpackagepath_ts",
+      "target": "child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_system_globalpackagepath_ts",
+      "target": "util",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_system_globalpackagepath_ts",
+      "target": "fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_system_globalpackagepath_ts",
+      "target": "path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_system_globalpackagepath_ts",
+      "target": "e_github_repos_omniroute_src_lib_system_autoupdate_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_system_globalpackagepath_ts",
+      "target": "system_autoupdate_project_root",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_system_globalpackagepath_ts",
+      "target": "system_globalpackagepath_execfileasync",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_system_globalpackagepath_ts",
+      "target": "system_globalpackagepath_execfilelike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_system_globalpackagepath_ts",
+      "target": "system_globalpackagepath_existslike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_system_globalpackagepath_ts",
+      "target": "system_globalpackagepath_resolveglobalomniroutepath",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "system_globalpackagepath_resolveglobalomniroutepath",
+      "callee": "execImpl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "system_globalpackagepath_resolveglobalomniroutepath",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "system_globalpackagepath_resolveglobalomniroutepath",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "system_globalpackagepath_resolveglobalomniroutepath",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "system_globalpackagepath_resolveglobalomniroutepath",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "system_globalpackagepath_resolveglobalomniroutepath",
+      "callee": "fsExists",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "system_globalpackagepath_resolveglobalomniroutepath",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\system\\globalPackagePath.ts",
+      "source_location": "L43"
+    }
+  ]
+}

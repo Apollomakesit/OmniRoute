@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_proxyhealth_statuspolicy_ts",
+      "label": "statusPolicy.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\statusPolicy.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "proxyhealth_statuspolicy_resolvehealthcheckstatuswrite",
+      "label": "resolveHealthCheckStatusWrite()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\statusPolicy.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "proxyhealth_statuspolicy_isproxyhealthautodeactivateenabled",
+      "label": "isProxyHealthAutoDeactivateEnabled()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\statusPolicy.ts",
+      "source_location": "L37"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_statuspolicy_ts",
+      "target": "proxyhealth_statuspolicy_resolvehealthcheckstatuswrite",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\statusPolicy.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_statuspolicy_ts",
+      "target": "proxyhealth_statuspolicy_isproxyhealthautodeactivateenabled",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\statusPolicy.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "proxyhealth_statuspolicy_resolvehealthcheckstatuswrite",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\statusPolicy.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "proxyhealth_statuspolicy_resolvehealthcheckstatuswrite",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\statusPolicy.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "proxyhealth_statuspolicy_isproxyhealthautodeactivateenabled",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\statusPolicy.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "proxyhealth_statuspolicy_isproxyhealthautodeactivateenabled",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth\\statusPolicy.ts",
+      "source_location": "L40"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_skills_providersettings_ts",
+      "label": "providerSettings.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\providerSettings.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "skills_providersettings_skillsprovider",
+      "label": "SkillsProvider",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\providerSettings.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "skills_providersettings_normalizeskillsprovider",
+      "label": "normalizeSkillsProvider()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\providerSettings.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "skills_providersettings_getskillsprovidersetting",
+      "label": "getSkillsProviderSetting()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\providerSettings.ts",
+      "source_location": "L11"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_providersettings_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_settings_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\providerSettings.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_providersettings_ts",
+      "target": "db_settings_getsettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\providerSettings.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_providersettings_ts",
+      "target": "skills_providersettings_skillsprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\providerSettings.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_providersettings_ts",
+      "target": "skills_providersettings_normalizeskillsprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\providerSettings.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_skills_providersettings_ts",
+      "target": "skills_providersettings_getskillsprovidersetting",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\providerSettings.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "skills_providersettings_getskillsprovidersetting",
+      "target": "skills_providersettings_normalizeskillsprovider",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\providerSettings.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "skills_providersettings_getskillsprovidersetting",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\skills\\providerSettings.ts",
+      "source_location": "L12"
+    }
+  ]
+}

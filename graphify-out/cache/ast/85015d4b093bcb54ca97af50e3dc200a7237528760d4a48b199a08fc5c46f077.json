@@ -1,0 +1,382 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_plugin_mjs",
+      "label": "plugin.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_plugin_runnpm",
+      "label": "runNpm()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L11"
+    },
+    {
+      "id": "commands_plugin_registerplugin",
+      "label": "registerPlugin()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L40"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_plugin_mjs",
+      "target": "node_child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_plugin_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_plugin_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_plugin_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_i18n_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_plugin_mjs",
+      "target": "cli_i18n_t",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_plugin_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_output_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_plugin_mjs",
+      "target": "cli_output_emit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_plugin_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_plugins_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_plugin_mjs",
+      "target": "cli_plugins_discoverplugins",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_plugin_mjs",
+      "target": "commands_plugin_runnpm",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_plugin_mjs",
+      "target": "commands_plugin_registerplugin",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L40",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_plugin_runnpm",
+      "callee": "spawnSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "option",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "alias",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L156"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "action",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L184"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "description",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L184"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "command",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L184"
+    },
+    {
+      "caller_nid": "commands_plugin_registerplugin",
+      "callee": "t",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\plugin.mjs",
+      "source_location": "L186"
+    }
+  ]
+}

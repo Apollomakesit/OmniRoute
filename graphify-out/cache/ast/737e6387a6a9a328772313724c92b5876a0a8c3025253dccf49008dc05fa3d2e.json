@@ -1,0 +1,107 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_quota_burnrate_ts",
+      "label": "burnRate.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\burnRate.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "quota_burnrate_burnratesample",
+      "label": "BurnRateSample",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\burnRate.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "quota_burnrate_burnrateresult",
+      "label": "BurnRateResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\burnRate.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "quota_burnrate_computeburnratefromwindow",
+      "label": "computeBurnRateFromWindow()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\burnRate.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "quota_burnrate_computeburnrate",
+      "label": "computeBurnRate()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\burnRate.ts",
+      "source_location": "L72"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_burnrate_ts",
+      "target": "quota_burnrate_burnratesample",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\burnRate.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_burnrate_ts",
+      "target": "quota_burnrate_burnrateresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\burnRate.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_burnrate_ts",
+      "target": "quota_burnrate_computeburnratefromwindow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\burnRate.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_quota_burnrate_ts",
+      "target": "quota_burnrate_computeburnrate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\burnRate.ts",
+      "source_location": "L72",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "quota_burnrate_computeburnratefromwindow",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\burnRate.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "quota_burnrate_computeburnratefromwindow",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\burnRate.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "quota_burnrate_computeburnratefromwindow",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\burnRate.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "quota_burnrate_computeburnrate",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\quota\\burnRate.ts",
+      "source_location": "L104"
+    }
+  ]
+}

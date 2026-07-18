@@ -1,0 +1,863 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "id_route_logger",
+      "label": "logger",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "id_route_ensuretable",
+      "label": "ensureTable()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "id_route_options",
+      "label": "OPTIONS()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "id_route_approveschema",
+      "label": "ApproveSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "id_route_messageschema",
+      "label": "MessageSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "id_route_cancelschema",
+      "label": "CancelSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "id_route_taskactionschema",
+      "label": "TaskActionSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L46"
+    },
+    {
+      "id": "id_route_cloudagentcredentialsrequiredresponse",
+      "label": "cloudAgentCredentialsRequiredResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L52"
+    },
+    {
+      "id": "id_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L59"
+    },
+    {
+      "id": "id_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L118"
+    },
+    {
+      "id": "id_route_delete",
+      "label": "DELETE()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L198"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_cloudagent_registry_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "cloudagent_registry_getagent",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_cloudagent_db_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "cloudagent_db_createcloudagenttasktable",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "cloudagent_db_getcloudagenttaskbyid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "cloudagent_db_updatecloudagenttask",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "cloudagent_db_deletecloudagenttask",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_cloudagent_api_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "cloudagent_api_getcloudagentcorsheaders",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "cloudagent_api_getcloudagentcredentials",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "cloudagent_api_requirecloudagentmanagementauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "cloudagent_api_serializecloudagenttask",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "zod",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "pino",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "id_route_logger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "id_route_ensuretable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "id_route_options",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "id_route_approveschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "id_route_messageschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "id_route_cancelschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "id_route_taskactionschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "id_route_cloudagentcredentialsrequiredresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "id_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "id_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_agents_tasks_id_route_ts",
+      "target": "id_route_delete",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L198",
+      "weight": 1.0
+    },
+    {
+      "source": "id_route_get",
+      "target": "id_route_ensuretable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "id_route_post",
+      "target": "id_route_ensuretable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "id_route_post",
+      "target": "id_route_cloudagentcredentialsrequiredresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L160",
+      "weight": 1.0
+    },
+    {
+      "source": "id_route_delete",
+      "target": "id_route_ensuretable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L203",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "id_route_ensuretable",
+      "callee": "createCloudAgentTaskTable",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "id_route_options",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "id_route_cloudagentcredentialsrequiredresponse",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "id_route_cloudagentcredentialsrequiredresponse",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "requireCloudAgentManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "getCloudAgentTaskById",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "getAgent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "getCloudAgentCredentials",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "getStatus",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "updateCloudAgentTask",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L82"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "getCloudAgentTaskById",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L100"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "serializeCloudAgentTask",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "id_route_get",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "requireCloudAgentManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "safeParse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L126"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L128"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L130"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "getCloudAgentTaskById",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L136"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "getAgent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L146"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L156"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "getCloudAgentCredentials",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "approvePlan",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "updateCloudAgentTask",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L165"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L167"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "getCloudAgentCredentials",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L170"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "sendMessage",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L172"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "serializeCloudAgentTask",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L173"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L174"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "updateCloudAgentTask",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L175"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L175"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "updateCloudAgentTask",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "getCloudAgentTaskById",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L180"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "serializeCloudAgentTask",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L182"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L183"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L186"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L187"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L190"
+    },
+    {
+      "caller_nid": "id_route_post",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L193"
+    },
+    {
+      "caller_nid": "id_route_delete",
+      "callee": "requireCloudAgentManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L204"
+    },
+    {
+      "caller_nid": "id_route_delete",
+      "callee": "getCloudAgentTaskById",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L208"
+    },
+    {
+      "caller_nid": "id_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L210"
+    },
+    {
+      "caller_nid": "id_route_delete",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L212"
+    },
+    {
+      "caller_nid": "id_route_delete",
+      "callee": "deleteCloudAgentTask",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L216"
+    },
+    {
+      "caller_nid": "id_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L217"
+    },
+    {
+      "caller_nid": "id_route_delete",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L217"
+    },
+    {
+      "caller_nid": "id_route_delete",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L219"
+    },
+    {
+      "caller_nid": "id_route_delete",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L222"
+    },
+    {
+      "caller_nid": "id_route_delete",
+      "callee": "getCloudAgentCorsHeaders",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\agents\\tasks\\[id]\\route.ts",
+      "source_location": "L225"
+    }
+  ]
+}

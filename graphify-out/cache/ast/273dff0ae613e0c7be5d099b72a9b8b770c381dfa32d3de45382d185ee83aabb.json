@@ -1,0 +1,130 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_synced_available_models_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\synced-available-models\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "synced_available_models_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\synced-available-models\\route.ts",
+      "source_location": "L8"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_synced_available_models_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_models_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\synced-available-models\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_synced_available_models_route_ts",
+      "target": "db_models_getsyncedavailablemodels",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\synced-available-models\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_synced_available_models_route_ts",
+      "target": "db_models_getallsyncedavailablemodels",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\synced-available-models\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_synced_available_models_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_apiauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\synced-available-models\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_synced_available_models_route_ts",
+      "target": "utils_apiauth_isauthenticated",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\synced-available-models\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_synced_available_models_route_ts",
+      "target": "synced_available_models_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\synced-available-models\\route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "synced_available_models_route_get",
+      "callee": "isAuthenticated",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\synced-available-models\\route.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "synced_available_models_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\synced-available-models\\route.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "synced_available_models_route_get",
+      "callee": "getSyncedAvailableModels",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\synced-available-models\\route.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "synced_available_models_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\synced-available-models\\route.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "synced_available_models_route_get",
+      "callee": "getAllSyncedAvailableModels",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\synced-available-models\\route.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "synced_available_models_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\synced-available-models\\route.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "synced_available_models_route_get",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\synced-available-models\\route.ts",
+      "source_location": "L28"
+    }
+  ]
+}

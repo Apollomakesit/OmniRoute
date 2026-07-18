@@ -1,0 +1,142 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_services_claudecodecch_ts",
+      "label": "claudeCodeCCH.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_claudecodecch_ensurexxhash",
+      "label": "ensureXxhash()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "services_claudecodecch_computecch",
+      "label": "computeCCH()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "services_claudecodecch_signrequestbody",
+      "label": "signRequestBody()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L41"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudecodecch_ts",
+      "target": "xxhash_wasm",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudecodecch_ts",
+      "target": "services_claudecodecch_ensurexxhash",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudecodecch_ts",
+      "target": "services_claudecodecch_computecch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_services_claudecodecch_ts",
+      "target": "services_claudecodecch_signrequestbody",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "services_claudecodecch_computecch",
+      "target": "services_claudecodecch_ensurexxhash",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "services_claudecodecch_signrequestbody",
+      "target": "services_claudecodecch_computecch",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "services_claudecodecch_ensurexxhash",
+      "callee": "(async () => {\n      const hasher = await xxhashInit();\n      xxhash64Fn = hasher.h64Raw;\n    })",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "services_claudecodecch_computecch",
+      "callee": "xxhash64Fn!",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "services_claudecodecch_computecch",
+      "callee": "padStart",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "services_claudecodecch_computecch",
+      "callee": "toString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "services_claudecodecch_signrequestbody",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "services_claudecodecch_signrequestbody",
+      "callee": "encode",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "services_claudecodecch_signrequestbody",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\services\\claudeCodeCCH.ts",
+      "source_location": "L46"
+    }
+  ]
+}

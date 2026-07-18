@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_mitm_cert_install_stub_ts",
+      "label": "install.stub.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\install.stub.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "cert_install_stub_checkcertinstalled",
+      "label": "checkCertInstalled()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\install.stub.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "cert_install_stub_installcert",
+      "label": "installCert()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\install.stub.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "cert_install_stub_uninstallcert",
+      "label": "uninstallCert()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\install.stub.ts",
+      "source_location": "L21"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_mitm_cert_install_stub_ts",
+      "target": "e_github_repos_omniroute_src_lib_build_profile_featuredisabled_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\install.stub.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_cert_install_stub_ts",
+      "target": "build_profile_featuredisabled_featuredisablederror",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\install.stub.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_cert_install_stub_ts",
+      "target": "cert_install_stub_checkcertinstalled",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\install.stub.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_cert_install_stub_ts",
+      "target": "cert_install_stub_installcert",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\install.stub.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_mitm_cert_install_stub_ts",
+      "target": "cert_install_stub_uninstallcert",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\install.stub.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "cert_install_stub_installcert",
+      "callee": "featureDisabledError",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\install.stub.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "cert_install_stub_uninstallcert",
+      "callee": "featureDisabledError",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\mitm\\cert\\install.stub.ts",
+      "source_location": "L22"
+    }
+  ]
+}

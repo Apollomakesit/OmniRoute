@@ -1,0 +1,128 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_helpers_apikeyscope_ts",
+      "label": "apiKeyScope.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_helpers\\apiKeyScope.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "helpers_apikeyscope_apikeyrequestscope",
+      "label": "ApiKeyRequestScope",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_helpers\\apiKeyScope.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "helpers_apikeyscope_getapikeyrequestscope",
+      "label": "getApiKeyRequestScope()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_helpers\\apiKeyScope.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_helpers_apikeyscope_ts",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_helpers\\apiKeyScope.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_helpers_apikeyscope_ts",
+      "target": "lib_localdb_getapikeymetadata",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_helpers\\apiKeyScope.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_helpers_apikeyscope_ts",
+      "target": "e_github_repos_omniroute_src_sse_services_auth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_helpers\\apiKeyScope.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_helpers_apikeyscope_ts",
+      "target": "services_auth_extractapikey",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_helpers\\apiKeyScope.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_helpers_apikeyscope_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_apiauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_helpers\\apiKeyScope.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_helpers_apikeyscope_ts",
+      "target": "utils_apiauth_isdashboardsessionauthenticated",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_helpers\\apiKeyScope.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_helpers_apikeyscope_ts",
+      "target": "helpers_apikeyscope_apikeyrequestscope",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_helpers\\apiKeyScope.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_helpers_apikeyscope_ts",
+      "target": "helpers_apikeyscope_getapikeyrequestscope",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_helpers\\apiKeyScope.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "helpers_apikeyscope_getapikeyrequestscope",
+      "callee": "isDashboardSessionAuthenticated",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_helpers\\apiKeyScope.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "helpers_apikeyscope_getapikeyrequestscope",
+      "callee": "extractApiKey",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_helpers\\apiKeyScope.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "helpers_apikeyscope_getapikeyrequestscope",
+      "callee": "getApiKeyMetadata",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\_helpers\\apiKeyScope.ts",
+      "source_location": "L20"
+    }
+  ]
+}

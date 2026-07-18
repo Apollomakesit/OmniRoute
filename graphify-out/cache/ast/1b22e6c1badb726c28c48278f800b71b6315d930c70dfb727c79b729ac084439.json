@@ -1,0 +1,38 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_handlers_chatcore_compressionusagereceipt_ts",
+      "label": "compressionUsageReceipt.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionUsageReceipt.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "chatcore_compressionusagereceipt_attachcompressionusagereceiptafteranalytics",
+      "label": "attachCompressionUsageReceiptAfterAnalytics()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionUsageReceipt.ts",
+      "source_location": "L12"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_handlers_chatcore_compressionusagereceipt_ts",
+      "target": "chatcore_compressionusagereceipt_attachcompressionusagereceiptafteranalytics",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionUsageReceipt.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "chatcore_compressionusagereceipt_attachcompressionusagereceiptafteranalytics",
+      "callee": "(async () => {\n    try {\n      if (pendingWrite) await pendingWrite;\n      const { attachCompressionUsageReceipt } = await import(\"@/lib/db/compressionAnalytics.ts\");\n      attachCompressionUsageReceipt(skillRequestId, usage, source);\n    } catch {\n      // Compression analytics are best-effort and must never affect responses.\n    }\n  })",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\handlers\\chatCore\\compressionUsageReceipt.ts",
+      "source_location": "L18"
+    }
+  ]
+}

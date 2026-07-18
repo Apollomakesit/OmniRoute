@@ -1,0 +1,201 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_recovery_ts",
+      "label": "recovery.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_recovery_dbinstance",
+      "label": "DbInstance",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "db_recovery_encrypted_columns",
+      "label": "ENCRYPTED_COLUMNS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "db_recovery_buildwhereclause",
+      "label": "buildWhereClause()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "db_recovery_countencryptedcredentials",
+      "label": "countEncryptedCredentials()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "db_recovery_resetencryptedcolumns",
+      "label": "resetEncryptedColumns()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L21"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_recovery_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_recovery_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_recovery_ts",
+      "target": "db_recovery_dbinstance",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_recovery_ts",
+      "target": "db_recovery_encrypted_columns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_recovery_ts",
+      "target": "db_recovery_buildwhereclause",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_recovery_ts",
+      "target": "db_recovery_countencryptedcredentials",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_recovery_ts",
+      "target": "db_recovery_resetencryptedcolumns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "db_recovery_countencryptedcredentials",
+      "target": "db_recovery_buildwhereclause",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "db_recovery_resetencryptedcolumns",
+      "target": "db_recovery_countencryptedcredentials",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "db_recovery_resetencryptedcolumns",
+      "target": "db_recovery_buildwhereclause",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_recovery_buildwhereclause",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "db_recovery_buildwhereclause",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "db_recovery_countencryptedcredentials",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "db_recovery_countencryptedcredentials",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "db_recovery_resetencryptedcolumns",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "db_recovery_resetencryptedcolumns",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "db_recovery_resetencryptedcolumns",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "db_recovery_resetencryptedcolumns",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\recovery.ts",
+      "source_location": "L30"
+    }
+  ]
+}

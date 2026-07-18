@@ -1,0 +1,648 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "label": "detailedLogs.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_detailedlogs_requestdetaillog",
+      "label": "RequestDetailLog",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "db_detailedlogs_requestdetaillogstableexists",
+      "label": "requestDetailLogsTableExists()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "db_detailedlogs_resetrequestdetaillogstableexistscache",
+      "label": "resetRequestDetailLogsTableExistsCache()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L51"
+    },
+    {
+      "id": "db_detailedlogs_isdetailedloggingenabled",
+      "label": "isDetailedLoggingEnabled()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L56"
+    },
+    {
+      "id": "db_detailedlogs_saverequestdetaillog",
+      "label": "saveRequestDetailLog()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L67"
+    },
+    {
+      "id": "db_detailedlogs_getrequestdetaillogs",
+      "label": "getRequestDetailLogs()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L102"
+    },
+    {
+      "id": "db_detailedlogs_getrequestdetaillogbyid",
+      "label": "getRequestDetailLogById()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L119"
+    },
+    {
+      "id": "db_detailedlogs_getrequestdetaillogbycalllogid",
+      "label": "getRequestDetailLogByCallLogId()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L129"
+    },
+    {
+      "id": "db_detailedlogs_getrequestdetaillogcount",
+      "label": "getRequestDetailLogCount()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L146"
+    },
+    {
+      "id": "db_detailedlogs_mapdetailedlogrow",
+      "label": "mapDetailedLogRow()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L155"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "uuid",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_settings_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "db_settings_getsettings",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "e_github_repos_omniroute_src_lib_compliance_nolog_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "compliance_nolog_isnolog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "e_github_repos_omniroute_src_lib_logpayloads_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "lib_logpayloads_protectpayloadforlog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "lib_logpayloads_serializepayloadforstorage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "lib_logpayloads_parsestoredpayload",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_streampayloadcollector_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "utils_streampayloadcollector_compactstructuredstreampayload",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "db_detailedlogs_requestdetaillog",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "db_detailedlogs_requestdetaillogstableexists",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "db_detailedlogs_resetrequestdetaillogstableexistscache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "db_detailedlogs_isdetailedloggingenabled",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "db_detailedlogs_saverequestdetaillog",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "db_detailedlogs_getrequestdetaillogs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "db_detailedlogs_getrequestdetaillogbyid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "db_detailedlogs_getrequestdetaillogbycalllogid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L129",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "db_detailedlogs_getrequestdetaillogcount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L146",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_detailedlogs_ts",
+      "target": "db_detailedlogs_mapdetailedlogrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L155",
+      "weight": 1.0
+    },
+    {
+      "source": "db_detailedlogs_saverequestdetaillog",
+      "target": "db_detailedlogs_requestdetaillogstableexists",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "db_detailedlogs_getrequestdetaillogs",
+      "target": "db_detailedlogs_requestdetaillogstableexists",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "db_detailedlogs_getrequestdetaillogbyid",
+      "target": "db_detailedlogs_requestdetaillogstableexists",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "db_detailedlogs_getrequestdetaillogbyid",
+      "target": "db_detailedlogs_mapdetailedlogrow",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "db_detailedlogs_getrequestdetaillogbycalllogid",
+      "target": "db_detailedlogs_requestdetaillogstableexists",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L130",
+      "weight": 1.0
+    },
+    {
+      "source": "db_detailedlogs_getrequestdetaillogbycalllogid",
+      "target": "db_detailedlogs_mapdetailedlogrow",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L142",
+      "weight": 1.0
+    },
+    {
+      "source": "db_detailedlogs_getrequestdetaillogcount",
+      "target": "db_detailedlogs_requestdetaillogstableexists",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L147",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_detailedlogs_requestdetaillogstableexists",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L43"
+    },
+    {
+      "caller_nid": "db_detailedlogs_requestdetaillogstableexists",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "db_detailedlogs_requestdetaillogstableexists",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "db_detailedlogs_requestdetaillogstableexists",
+      "callee": "Boolean",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "db_detailedlogs_isdetailedloggingenabled",
+      "callee": "getSettings",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L58"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "Boolean",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "isNoLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "uuidv4",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "compactStructuredStreamPayload",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "compactStructuredStreamPayload",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L76"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "serializePayloadForStorage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "protectPayloadForLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "serializePayloadForStorage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "protectPayloadForLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "serializePayloadForStorage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "protectPayloadForLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "serializePayloadForStorage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "db_detailedlogs_saverequestdetaillog",
+      "callee": "protectPayloadForLog",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "db_detailedlogs_getrequestdetaillogs",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "db_detailedlogs_getrequestdetaillogs",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "db_detailedlogs_getrequestdetaillogs",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "db_detailedlogs_getrequestdetaillogs",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L115"
+    },
+    {
+      "caller_nid": "db_detailedlogs_getrequestdetaillogbyid",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L121"
+    },
+    {
+      "caller_nid": "db_detailedlogs_getrequestdetaillogbyid",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "db_detailedlogs_getrequestdetaillogbyid",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L122"
+    },
+    {
+      "caller_nid": "db_detailedlogs_getrequestdetaillogbycalllogid",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L131"
+    },
+    {
+      "caller_nid": "db_detailedlogs_getrequestdetaillogbycalllogid",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "db_detailedlogs_getrequestdetaillogbycalllogid",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "db_detailedlogs_getrequestdetaillogcount",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "db_detailedlogs_getrequestdetaillogcount",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "db_detailedlogs_getrequestdetaillogcount",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L149"
+    },
+    {
+      "caller_nid": "db_detailedlogs_mapdetailedlogrow",
+      "callee": "parseStoredPayload",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L160"
+    },
+    {
+      "caller_nid": "db_detailedlogs_mapdetailedlogrow",
+      "callee": "parseStoredPayload",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "db_detailedlogs_mapdetailedlogrow",
+      "callee": "parseStoredPayload",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "db_detailedlogs_mapdetailedlogrow",
+      "callee": "parseStoredPayload",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\detailedLogs.ts",
+      "source_location": "L163"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_bin_cli_commands_reset_encrypted_columns_mjs",
+      "label": "reset-encrypted-columns.mjs",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "commands_reset_encrypted_columns_encrypted_columns",
+      "label": "ENCRYPTED_COLUMNS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L6"
+    },
+    {
+      "id": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "label": "runResetEncryptedColumns()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L12"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_reset_encrypted_columns_mjs",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_reset_encrypted_columns_mjs",
+      "target": "e_github_repos_omniroute_bin_cli_data_dir_mjs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_reset_encrypted_columns_mjs",
+      "target": "cli_data_dir_resolvedatadir",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_reset_encrypted_columns_mjs",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_reset_encrypted_columns_mjs",
+      "target": "commands_reset_encrypted_columns_encrypted_columns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_bin_cli_commands_reset_encrypted_columns_mjs",
+      "target": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "target": "node_module",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L47",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "resolveDataDir",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "join",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "existsSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "createRequire",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "require",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L65"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "commands_reset_encrypted_columns_runresetencryptedcolumns",
+      "callee": "close",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\bin\\cli\\commands\\reset-encrypted-columns.mjs",
+      "source_location": "L85"
+    }
+  ]
+}

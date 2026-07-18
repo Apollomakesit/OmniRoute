@@ -1,0 +1,721 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "label": "piiSanitizer.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_piisanitizer_isenabled",
+      "label": "isEnabled()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "lib_piisanitizer_valid_modes",
+      "label": "VALID_MODES",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "lib_piisanitizer_piimode",
+      "label": "PiiMode",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "lib_piisanitizer_getmode",
+      "label": "getMode()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "lib_piisanitizer_piipattern",
+      "label": "PIIPattern",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "lib_piisanitizer_pii_patterns",
+      "label": "PII_PATTERNS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L40"
+    },
+    {
+      "id": "lib_piisanitizer_sanitizeresult",
+      "label": "SanitizeResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L111"
+    },
+    {
+      "id": "lib_piisanitizer_sanitizepii",
+      "label": "sanitizePII()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L125"
+    },
+    {
+      "id": "lib_piisanitizer_sanitizepiichunk",
+      "label": "sanitizePIIChunk()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L280"
+    },
+    {
+      "id": "lib_piisanitizer_sanitizepiiresponse",
+      "label": "sanitizePIIResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L290"
+    },
+    {
+      "id": "lib_piisanitizer_isvalidluhn",
+      "label": "isValidLuhn()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L348"
+    },
+    {
+      "id": "lib_piisanitizer_isvalidcpf",
+      "label": "isValidCPF()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L363"
+    },
+    {
+      "id": "lib_piisanitizer_isvalidcnpj",
+      "label": "isValidCNPJ()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L387"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_featureflags_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "target": "utils_featureflags_isfeatureflagenabled",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "target": "utils_featureflags_resolvefeatureflag",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "target": "lib_piisanitizer_isenabled",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "target": "lib_piisanitizer_valid_modes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "target": "lib_piisanitizer_piimode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "target": "lib_piisanitizer_getmode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "target": "lib_piisanitizer_piipattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "target": "lib_piisanitizer_pii_patterns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "target": "lib_piisanitizer_sanitizeresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "target": "lib_piisanitizer_sanitizepii",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "target": "lib_piisanitizer_sanitizepiichunk",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L280",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "target": "lib_piisanitizer_sanitizepiiresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L290",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "target": "lib_piisanitizer_isvalidluhn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L348",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "target": "lib_piisanitizer_isvalidcpf",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L363",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_piisanitizer_ts",
+      "target": "lib_piisanitizer_isvalidcnpj",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L387",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_piisanitizer_sanitizepii",
+      "target": "lib_piisanitizer_isenabled",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L126",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_piisanitizer_sanitizepii",
+      "target": "lib_piisanitizer_getmode",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L130",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_piisanitizer_sanitizepii",
+      "target": "lib_piisanitizer_isvalidluhn",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L180",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_piisanitizer_sanitizepii",
+      "target": "lib_piisanitizer_isvalidcpf",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L183",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_piisanitizer_sanitizepii",
+      "target": "lib_piisanitizer_isvalidcnpj",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L186",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_piisanitizer_sanitizepiichunk",
+      "target": "lib_piisanitizer_isenabled",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L281",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_piisanitizer_sanitizepiichunk",
+      "target": "lib_piisanitizer_sanitizepii",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L283",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_piisanitizer_sanitizepiiresponse",
+      "target": "lib_piisanitizer_isenabled",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L291",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_piisanitizer_sanitizepiiresponse",
+      "target": "lib_piisanitizer_sanitizepii",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L335",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_piisanitizer_isenabled",
+      "callee": "isFeatureFlagEnabled",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_getmode",
+      "callee": "resolveFeatureFlag",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_getmode",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_getmode",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_getmode",
+      "callee": "error",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L152"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L155"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L173"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L180"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L200"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L216"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L216"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L218"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "find",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L219"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L220"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L229"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L230"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L230"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L236"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L237"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L237"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "sort",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L246"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L252"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "min",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L256"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L257"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L259"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L265"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepii",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L265"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepiiresponse",
+      "callee": "deepSanitize",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L327"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepiiresponse",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L329"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepiiresponse",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L334"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepiiresponse",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L336"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_sanitizepiiresponse",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L340"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidluhn",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L352"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcpf",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L364"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcpf",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L366"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcpf",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L370"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcpf",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L374"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcpf",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L378"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcpf",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L382"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcnpj",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L388"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcnpj",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L390"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcnpj",
+      "callee": "substring",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L393"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcnpj",
+      "callee": "substring",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L394"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcnpj",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L398"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcnpj",
+      "callee": "charAt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L398"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcnpj",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L402"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcnpj",
+      "callee": "charAt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L402"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcnpj",
+      "callee": "substring",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L405"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcnpj",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L409"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcnpj",
+      "callee": "charAt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L409"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcnpj",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L413"
+    },
+    {
+      "caller_nid": "lib_piisanitizer_isvalidcnpj",
+      "callee": "charAt",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\piiSanitizer.ts",
+      "source_location": "L413"
+    }
+  ]
+}

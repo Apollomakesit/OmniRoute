@@ -1,0 +1,606 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "label": "process.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "headroom_process_headroom_dir",
+      "label": "HEADROOM_DIR",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "headroom_process_pid_file",
+      "label": "PID_FILE",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "headroom_process_log_file",
+      "label": "LOG_FILE",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "headroom_process_startresult",
+      "label": "StartResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "headroom_process_stopresult",
+      "label": "StopResult",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "headroom_process_headroomerror",
+      "label": "HeadroomError",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L36"
+    },
+    {
+      "id": "headroom_process_headroomerror_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "headroom_process_ensuredir",
+      "label": "ensureDir()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L44"
+    },
+    {
+      "id": "headroom_process_readpid",
+      "label": "readPid()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L48"
+    },
+    {
+      "id": "headroom_process_writepid",
+      "label": "writePid()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L59"
+    },
+    {
+      "id": "headroom_process_clearpid",
+      "label": "clearPid()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L64"
+    },
+    {
+      "id": "headroom_process_ispidalive",
+      "label": "isPidAlive()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L72"
+    },
+    {
+      "id": "headroom_process_getmanagedpid",
+      "label": "getManagedPid()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L82"
+    },
+    {
+      "id": "headroom_process_safeport",
+      "label": "safePort()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L87"
+    },
+    {
+      "id": "headroom_process_startheadroomproxy",
+      "label": "startHeadroomProxy()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L92"
+    },
+    {
+      "id": "headroom_process_stopheadroomproxy",
+      "label": "stopHeadroomProxy()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L156"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "node_child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "db_core_data_dir",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "e_github_repos_omniroute_src_lib_headroom_detect_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "headroom_detect_findheadroombinary",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "headroom_process_headroom_dir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "headroom_process_pid_file",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "headroom_process_log_file",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "headroom_process_startresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "headroom_process_stopresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "headroom_process_headroomerror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "headroom_process_headroomerror",
+      "target": "headroom_process_headroomerror_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "headroom_process_ensuredir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "headroom_process_readpid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "headroom_process_writepid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "headroom_process_clearpid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "headroom_process_ispidalive",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "headroom_process_getmanagedpid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "headroom_process_safeport",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "headroom_process_startheadroomproxy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_headroom_process_ts",
+      "target": "headroom_process_stopheadroomproxy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L156",
+      "weight": 1.0
+    },
+    {
+      "source": "headroom_process_writepid",
+      "target": "headroom_process_ensuredir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "headroom_process_getmanagedpid",
+      "target": "headroom_process_readpid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "headroom_process_getmanagedpid",
+      "target": "headroom_process_ispidalive",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "headroom_process_startheadroomproxy",
+      "target": "headroom_process_getmanagedpid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "headroom_process_startheadroomproxy",
+      "target": "headroom_process_ensuredir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "headroom_process_startheadroomproxy",
+      "target": "headroom_process_safeport",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "headroom_process_startheadroomproxy",
+      "target": "headroom_process_writepid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "headroom_process_stopheadroomproxy",
+      "target": "headroom_process_getmanagedpid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L157",
+      "weight": 1.0
+    },
+    {
+      "source": "headroom_process_stopheadroomproxy",
+      "target": "headroom_process_clearpid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L170",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "headroom_process_headroomerror_constructor",
+      "callee": "super",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "headroom_process_ensuredir",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "headroom_process_ensuredir",
+      "callee": "mkdirSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "headroom_process_readpid",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "headroom_process_readpid",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "headroom_process_readpid",
+      "callee": "readFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "headroom_process_readpid",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "headroom_process_readpid",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L53"
+    },
+    {
+      "caller_nid": "headroom_process_writepid",
+      "callee": "writeFileSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "headroom_process_writepid",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "headroom_process_clearpid",
+      "callee": "existsSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "headroom_process_clearpid",
+      "callee": "unlinkSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "headroom_process_ispidalive",
+      "callee": "kill",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "headroom_process_safeport",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "headroom_process_safeport",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L89"
+    },
+    {
+      "caller_nid": "headroom_process_startheadroomproxy",
+      "callee": "findHeadroomBinary",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "headroom_process_startheadroomproxy",
+      "callee": "openSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "headroom_process_startheadroomproxy",
+      "callee": "spawn",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "headroom_process_startheadroomproxy",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "headroom_process_startheadroomproxy",
+      "callee": "closeSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L114"
+    },
+    {
+      "caller_nid": "headroom_process_startheadroomproxy",
+      "callee": "unref",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L118"
+    },
+    {
+      "caller_nid": "headroom_process_startheadroomproxy",
+      "callee": "closeSync",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L148"
+    },
+    {
+      "caller_nid": "headroom_process_stopheadroomproxy",
+      "callee": "kill",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L160"
+    },
+    {
+      "caller_nid": "headroom_process_stopheadroomproxy",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "headroom_process_stopheadroomproxy",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\headroom\\process.ts",
+      "source_location": "L174"
+    }
+  ]
+}

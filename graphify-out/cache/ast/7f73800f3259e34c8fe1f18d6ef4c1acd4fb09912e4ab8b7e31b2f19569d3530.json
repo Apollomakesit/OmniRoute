@@ -1,0 +1,774 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "validate_route_getoutboundcausecode",
+      "label": "getOutboundCauseCode()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "validate_route_augmentdockerlocalhosthint",
+      "label": "augmentDockerLocalhostHint()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "validate_route_sanitizeanthropicbaseurl",
+      "label": "sanitizeAnthropicBaseUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L58"
+    },
+    {
+      "id": "validate_route_sanitizeclaudecodecompatiblebaseurl",
+      "label": "sanitizeClaudeCodeCompatibleBaseUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L65"
+    },
+    {
+      "id": "validate_route_getmodelserrormessage",
+      "label": "getModelsErrorMessage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L73"
+    },
+    {
+      "id": "validate_route_getchaterrormessage",
+      "label": "getChatErrorMessage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L83"
+    },
+    {
+      "id": "validate_route_probechatfallback",
+      "label": "probeChatFallback()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L91"
+    },
+    {
+      "id": "validate_route_sanitizeauditbaseurl",
+      "label": "sanitizeAuditBaseUrl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L120"
+    },
+    {
+      "id": "validate_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L131"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_api_requiremanagementauth_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "api_requiremanagementauth_requiremanagementauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_compliance_index_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "compliance_index_getauditrequestcontext",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "compliance_index_logauditevent",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_providers_validation_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "providers_validation_validateclaudecodecompatibleprovider",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_network_safeoutboundfetch_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "network_safeoutboundfetch_safe_outbound_fetch_presets",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "network_safeoutboundfetch_safeoutboundfetcherror",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "network_safeoutboundfetch_getsafeoutboundfetcherrorstatus",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "network_safeoutboundfetch_safeoutboundfetch",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_network_outboundurlguard_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "network_outboundurlguard_getprovidervalidationguard",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_featureflags_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "utils_featureflags_iscccompatibleproviderenabled",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_schemas_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "validation_schemas_providernodevalidateschema",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_validation_helpers_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "validation_helpers_isvalidationfailure",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "validation_helpers_validatebody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "validate_route_getoutboundcausecode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "validate_route_augmentdockerlocalhosthint",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "validate_route_sanitizeanthropicbaseurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "validate_route_sanitizeclaudecodecompatiblebaseurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "validate_route_getmodelserrormessage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "validate_route_getchaterrormessage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "validate_route_probechatfallback",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "validate_route_sanitizeauditbaseurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_provider_nodes_validate_route_ts",
+      "target": "validate_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L131",
+      "weight": 1.0
+    },
+    {
+      "source": "validate_route_augmentdockerlocalhosthint",
+      "target": "validate_route_getoutboundcausecode",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "validate_route_post",
+      "target": "validate_route_sanitizeclaudecodecompatiblebaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L172",
+      "weight": 1.0
+    },
+    {
+      "source": "validate_route_post",
+      "target": "validate_route_sanitizeanthropicbaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L186",
+      "weight": 1.0
+    },
+    {
+      "source": "validate_route_post",
+      "target": "validate_route_probechatfallback",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L210",
+      "weight": 1.0
+    },
+    {
+      "source": "validate_route_post",
+      "target": "validate_route_getchaterrormessage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L219",
+      "weight": 1.0
+    },
+    {
+      "source": "validate_route_post",
+      "target": "validate_route_getmodelserrormessage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L223",
+      "weight": 1.0
+    },
+    {
+      "source": "validate_route_post",
+      "target": "validate_route_augmentdockerlocalhosthint",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L266",
+      "weight": 1.0
+    },
+    {
+      "source": "validate_route_post",
+      "target": "validate_route_sanitizeauditbaseurl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L279",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "validate_route_augmentdockerlocalhosthint",
+      "callee": "test",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "validate_route_sanitizeanthropicbaseurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "validate_route_sanitizeanthropicbaseurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "validate_route_sanitizeanthropicbaseurl",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L59"
+    },
+    {
+      "caller_nid": "validate_route_sanitizeclaudecodecompatiblebaseurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "validate_route_sanitizeclaudecodecompatiblebaseurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "validate_route_sanitizeclaudecodecompatiblebaseurl",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "validate_route_probechatfallback",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L102"
+    },
+    {
+      "caller_nid": "validate_route_probechatfallback",
+      "callee": "safeOutboundFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "validate_route_probechatfallback",
+      "callee": "getProviderValidationGuard",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "validate_route_probechatfallback",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L112"
+    },
+    {
+      "caller_nid": "validate_route_sanitizeauditbaseurl",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L124"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "requireManagementAuth",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "getAuditRequestContext",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L138"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L140"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "validateBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L152"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "isValidationFailure",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L153"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L154"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "isCcCompatibleProviderEnabled",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L163"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "validateClaudeCodeCompatibleProvider",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L169"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "safeOutboundFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L191"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "getProviderValidationGuard",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L193"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L202"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L205"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L216"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L217"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L223"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L227"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "safeOutboundFetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L229"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "getProviderValidationGuard",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L231"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L235"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L237"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L245"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L246"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L252"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L256"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "getSafeOutboundFetchErrorStatus",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L258"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "logAuditEvent",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L268"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L283"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "log",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L285"
+    },
+    {
+      "caller_nid": "validate_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\provider-nodes\\validate\\route.ts",
+      "source_location": "L287"
+    }
+  ]
+}

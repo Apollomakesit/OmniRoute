@@ -1,0 +1,234 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_iputils_ts",
+      "label": "ipUtils.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_iputils_extractclientip",
+      "label": "extractClientIp()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "lib_iputils_normalizepeer",
+      "label": "normalizePeer()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "lib_iputils_isloopbackpeer",
+      "label": "isLoopbackPeer()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L48"
+    },
+    {
+      "id": "lib_iputils_getclientipfromrequest",
+      "label": "getClientIpFromRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L65"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_iputils_ts",
+      "target": "node_net",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_iputils_ts",
+      "target": "lib_iputils_extractclientip",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_iputils_ts",
+      "target": "lib_iputils_normalizepeer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_iputils_ts",
+      "target": "lib_iputils_isloopbackpeer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_iputils_ts",
+      "target": "lib_iputils_getclientipfromrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_iputils_isloopbackpeer",
+      "target": "lib_iputils_normalizepeer",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_iputils_getclientipfromrequest",
+      "target": "lib_iputils_normalizepeer",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_iputils_getclientipfromrequest",
+      "target": "lib_iputils_isloopbackpeer",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_iputils_getclientipfromrequest",
+      "target": "lib_iputils_extractclientip",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L89",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_iputils_extractclientip",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "lib_iputils_extractclientip",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "lib_iputils_extractclientip",
+      "callee": "isIP",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "lib_iputils_extractclientip",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L26"
+    },
+    {
+      "caller_nid": "lib_iputils_normalizepeer",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "lib_iputils_normalizepeer",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "lib_iputils_normalizepeer",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "lib_iputils_isloopbackpeer",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "lib_iputils_getclientipfromrequest",
+      "callee": "Boolean",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "lib_iputils_getclientipfromrequest",
+      "callee": "getHeader",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "lib_iputils_getclientipfromrequest",
+      "callee": "isIP",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "lib_iputils_getclientipfromrequest",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "lib_iputils_getclientipfromrequest",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "lib_iputils_getclientipfromrequest",
+      "callee": "getHeader",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "lib_iputils_getclientipfromrequest",
+      "callee": "getHeader",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\ipUtils.ts",
+      "source_location": "L88"
+    }
+  ]
+}

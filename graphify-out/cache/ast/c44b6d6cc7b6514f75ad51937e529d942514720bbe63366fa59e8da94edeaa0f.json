@@ -1,0 +1,870 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "bifrost_route_bifrostrequestschema",
+      "label": "BifrostRequestSchema",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "bifrost_route_json_cors_headers",
+      "label": "JSON_CORS_HEADERS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L58"
+    },
+    {
+      "id": "bifrost_route_bifrost_base_url",
+      "label": "BIFROST_BASE_URL",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L63"
+    },
+    {
+      "id": "bifrost_route_bifrost_timeout_ms",
+      "label": "BIFROST_TIMEOUT_MS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L65"
+    },
+    {
+      "id": "bifrost_route_injectionguard",
+      "label": "injectionGuard",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L69"
+    },
+    {
+      "id": "bifrost_route_relayusagerecorder",
+      "label": "RelayUsageRecorder",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L71"
+    },
+    {
+      "id": "bifrost_route_options",
+      "label": "OPTIONS()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L73"
+    },
+    {
+      "id": "bifrost_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L77"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_cors_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "utils_cors_cors_headers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "utils_cors_handlecorsoptions",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "e_github_repos_omniroute_src_middleware_promptinjectionguard_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "middleware_promptinjectionguard_createinjectionguard",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_relayproxies_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "db_relayproxies_getrelaytokenbyhash",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "db_relayproxies_checkratelimit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "db_relayproxies_recordrelayusage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "utils_error_builderrorbody",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_providerpluginmanifesturl_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "config_providerpluginmanifesturl_getproviderpluginmanifestheader",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "zod",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_relaysecurity_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "completions_relaysecurity_checkipratelimit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "completions_relaysecurity_extracttoken",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "completions_relaysecurity_getclientip",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "completions_relaysecurity_hashtoken",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "completions_relaysecurity_sanitizeforensicheader",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_streamfinalizer_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "completions_streamfinalizer_finalizereadablestream",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "bifrost_route_bifrostrequestschema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "bifrost_route_json_cors_headers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "bifrost_route_bifrost_base_url",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "bifrost_route_bifrost_timeout_ms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "bifrost_route_injectionguard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "bifrost_route_relayusagerecorder",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "bifrost_route_options",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_app_api_v1_relay_chat_completions_bifrost_route_ts",
+      "target": "bifrost_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "bifrost_route_post",
+      "target": "bifrost_route_injectionguard",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L220",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "bifrost_route_options",
+      "callee": "handleCorsOptions",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "getClientIp",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L79"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "sanitizeForensicHeader",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L105"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "extractToken",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L125"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L127"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "hashToken",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "getRelayTokenByHash",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "recordRelayUsage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L136"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L137"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L140"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L150"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L150"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L151"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L151"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "checkIpRateLimit",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "recordRelayUsage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L161"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L162"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L165"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L169"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L169"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L173"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "checkRateLimit",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L179"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "recordRelayUsage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L182"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L185"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L189"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L189"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L193"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "clone",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L200"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "catch",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L201"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "json",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L201"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L203"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L203"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "safeParse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L209"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L212"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L213"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "recordRelayUsage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L222"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L223"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L226"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L231"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L232"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L239"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L240"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L242"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L247"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L247"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "Boolean",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L254"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "getProviderPluginManifestHeader",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L261"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L269"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "fetch",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L276"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L279"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L283"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L301"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L302"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L304"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L304"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "finalizeReadableStream",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L308"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "clearTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L321"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "recordUsage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L322"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L332"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "buildErrorBody",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L333"
+    },
+    {
+      "caller_nid": "bifrost_route_post",
+      "callee": "String",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\app\\api\\v1\\relay\\chat\\completions\\bifrost\\route.ts",
+      "source_location": "L337"
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_acp_manager_ts",
+      "label": "manager.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "acp_manager_acpsession",
+      "label": "AcpSession",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "acp_manager_acpmanager",
+      "label": "AcpManager",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "acp_manager_acpmanager_spawn",
+      "label": ".spawn()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L44"
+    },
+    {
+      "id": "acp_manager_acpmanager_sendinput",
+      "label": ".sendInput()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L100"
+    },
+    {
+      "id": "acp_manager_acpmanager_sendprompt",
+      "label": ".sendPrompt()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L112"
+    },
+    {
+      "id": "acp_manager_acpmanager_kill",
+      "label": ".kill()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L159"
+    },
+    {
+      "id": "acp_manager_acpmanager_getactivesessions",
+      "label": ".getActiveSessions()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L180"
+    },
+    {
+      "id": "acp_manager_acpmanager_getsession",
+      "label": ".getSession()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L187"
+    },
+    {
+      "id": "acp_manager_acpmanager_killall",
+      "label": ".killAll()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L194"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_acp_manager_ts",
+      "target": "child_process",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_acp_manager_ts",
+      "target": "events",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_acp_manager_ts",
+      "target": "acp_manager_acpsession",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_acp_manager_ts",
+      "target": "acp_manager_acpmanager",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "acp_manager_acpmanager",
+      "target": "acp_manager_acpmanager_spawn",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "acp_manager_acpmanager",
+      "target": "acp_manager_acpmanager_sendinput",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "acp_manager_acpmanager",
+      "target": "acp_manager_acpmanager_sendprompt",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "acp_manager_acpmanager",
+      "target": "acp_manager_acpmanager_kill",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L159",
+      "weight": 1.0
+    },
+    {
+      "source": "acp_manager_acpmanager",
+      "target": "acp_manager_acpmanager_getactivesessions",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L180",
+      "weight": 1.0
+    },
+    {
+      "source": "acp_manager_acpmanager",
+      "target": "acp_manager_acpmanager_getsession",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L187",
+      "weight": 1.0
+    },
+    {
+      "source": "acp_manager_acpmanager",
+      "target": "acp_manager_acpmanager_killall",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L194",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_acp_manager_ts",
+      "target": "acp_manager_acpmanager",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L202",
+      "weight": 1.0
+    },
+    {
+      "source": "acp_manager_acpmanager_sendprompt",
+      "target": "acp_manager_acpmanager_sendinput",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "acp_manager_acpmanager_killall",
+      "target": "acp_manager_acpmanager_kill",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L196",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "acp_manager_acpmanager_spawn",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_spawn",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_spawn",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_spawn",
+      "callee": "randomUUID",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L55"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_spawn",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_spawn",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L78"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_spawn",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_spawn",
+      "callee": "on",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_spawn",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_sendinput",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L101"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_sendinput",
+      "callee": "write",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_sendprompt",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_kill",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L160"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_kill",
+      "callee": "setTimeout",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L166"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_kill",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L173"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_getactivesessions",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_getactivesessions",
+      "callee": "from",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_getactivesessions",
+      "callee": "values",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "acp_manager_acpmanager_getsession",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\acp\\manager.ts",
+      "source_location": "L188"
+    }
+  ]
+}

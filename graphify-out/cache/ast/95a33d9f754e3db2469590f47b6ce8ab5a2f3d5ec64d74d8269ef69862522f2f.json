@@ -1,0 +1,127 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_utils_proxyfamily_ts",
+      "label": "proxyFamily.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\proxyFamily.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_proxyfamily_proxyfamily",
+      "label": "ProxyFamily",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\proxyFamily.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "utils_proxyfamily_stripipv6brackets",
+      "label": "stripIpv6Brackets()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\proxyFamily.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "utils_proxyfamily_detectipliteralfamily",
+      "label": "detectIpLiteralFamily()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\proxyFamily.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "utils_proxyfamily_parseproxyfamily",
+      "label": "parseProxyFamily()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\proxyFamily.ts",
+      "source_location": "L22"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_proxyfamily_ts",
+      "target": "node_net",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\proxyFamily.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_proxyfamily_ts",
+      "target": "utils_proxyfamily_proxyfamily",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\proxyFamily.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_proxyfamily_ts",
+      "target": "utils_proxyfamily_stripipv6brackets",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\proxyFamily.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_proxyfamily_ts",
+      "target": "utils_proxyfamily_detectipliteralfamily",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\proxyFamily.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_utils_proxyfamily_ts",
+      "target": "utils_proxyfamily_parseproxyfamily",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\proxyFamily.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_proxyfamily_detectipliteralfamily",
+      "target": "utils_proxyfamily_stripipv6brackets",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\proxyFamily.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_proxyfamily_stripipv6brackets",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\proxyFamily.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "utils_proxyfamily_stripipv6brackets",
+      "callee": "endsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\proxyFamily.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "utils_proxyfamily_stripipv6brackets",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\proxyFamily.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "utils_proxyfamily_detectipliteralfamily",
+      "callee": "isIP",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\utils\\proxyFamily.ts",
+      "source_location": "L17"
+    }
+  ]
+}

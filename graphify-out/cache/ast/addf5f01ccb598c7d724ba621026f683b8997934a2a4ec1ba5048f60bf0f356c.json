@@ -1,0 +1,916 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "label": "usageStats.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "usage_usagestats_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "usage_usagestats_usagebucket",
+      "label": "UsageBucket",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "usage_usagestats_usagebreakdown",
+      "label": "UsageBreakdown",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "usage_usagestats_activerequest",
+      "label": "ActiveRequest",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L36"
+    },
+    {
+      "id": "usage_usagestats_asrecord",
+      "label": "asRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L43"
+    },
+    {
+      "id": "usage_usagestats_tonumber",
+      "label": "toNumber()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "usage_usagestats_tostringorempty",
+      "label": "toStringOrEmpty()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L56"
+    },
+    {
+      "id": "usage_usagestats_buildusagesourcesql",
+      "label": "buildUsageSourceSql()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L60"
+    },
+    {
+      "id": "usage_usagestats_calculateaggregatecost",
+      "label": "calculateAggregateCost()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L154"
+    },
+    {
+      "id": "usage_usagestats_addusage",
+      "label": "addUsage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L174"
+    },
+    {
+      "id": "usage_usagestats_getapikeystatskey",
+      "label": "getApiKeyStatsKey()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L187"
+    },
+    {
+      "id": "usage_usagestats_getmonthlyprovidertokensforconnection",
+      "label": "getMonthlyProviderTokensForConnection()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L198"
+    },
+    {
+      "id": "usage_usagestats_getconnectionspendusdsinceadded",
+      "label": "getConnectionSpendUsdSinceAdded()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L233"
+    },
+    {
+      "id": "usage_usagestats_getusagestats",
+      "label": "getUsageStats()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L289"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_apikeys_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "db_apikeys_getapikeys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "e_github_repos_omniroute_src_lib_usage_usagehistory_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_usagehistory_getpendingrequests",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "e_github_repos_omniroute_src_lib_display_names_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "display_names_getaccountdisplayname",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "e_github_repos_omniroute_src_lib_usage_costcalculator_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_costcalculator_calculatecost",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "e_github_repos_omniroute_src_lib_usage_aggregatehistory_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_aggregatehistory_getrawdatacutoffdate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_aggregatehistory_isaggregationenabled",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_usagestats_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_usagestats_usagebucket",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_usagestats_usagebreakdown",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_usagestats_activerequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_usagestats_asrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_usagestats_tonumber",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_usagestats_tostringorempty",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_usagestats_buildusagesourcesql",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_usagestats_calculateaggregatecost",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L154",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_usagestats_addusage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L174",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_usagestats_getapikeystatskey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L187",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_usagestats_getmonthlyprovidertokensforconnection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L198",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_usagestats_getconnectionspendusdsinceadded",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L233",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_usage_usagestats_ts",
+      "target": "usage_usagestats_getusagestats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L289",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_usagestats_calculateaggregatecost",
+      "target": "usage_usagestats_tostringorempty",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L155",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_usagestats_calculateaggregatecost",
+      "target": "usage_usagestats_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L158",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_usagestats_getusagestats",
+      "target": "usage_usagestats_buildusagesourcesql",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L293",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_usagestats_getusagestats",
+      "target": "e_github_repos_omniroute_src_lib_localdb_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L296",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_usagestats_getusagestats",
+      "target": "usage_usagestats_asrecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L305",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_usagestats_getusagestats",
+      "target": "usage_usagestats_tostringorempty",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L306",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_usagestats_getusagestats",
+      "target": "usage_usagestats_tonumber",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L399",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_usagestats_getusagestats",
+      "target": "usage_usagestats_calculateaggregatecost",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L402",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_usagestats_getusagestats",
+      "target": "usage_usagestats_addusage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L418",
+      "weight": 1.0
+    },
+    {
+      "source": "usage_usagestats_getusagestats",
+      "target": "usage_usagestats_getapikeystatskey",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L516",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "usage_usagestats_asrecord",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "usage_usagestats_tonumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "usage_usagestats_tonumber",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "usage_usagestats_tonumber",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "usage_usagestats_tonumber",
+      "callee": "isFinite",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "usage_usagestats_calculateaggregatecost",
+      "callee": "calculateCost",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "usage_usagestats_getmonthlyprovidertokensforconnection",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L203"
+    },
+    {
+      "caller_nid": "usage_usagestats_getmonthlyprovidertokensforconnection",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L205"
+    },
+    {
+      "caller_nid": "usage_usagestats_getmonthlyprovidertokensforconnection",
+      "callee": "UTC",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L206"
+    },
+    {
+      "caller_nid": "usage_usagestats_getmonthlyprovidertokensforconnection",
+      "callee": "getUTCFullYear",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L206"
+    },
+    {
+      "caller_nid": "usage_usagestats_getmonthlyprovidertokensforconnection",
+      "callee": "getUTCMonth",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L206"
+    },
+    {
+      "caller_nid": "usage_usagestats_getmonthlyprovidertokensforconnection",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L208"
+    },
+    {
+      "caller_nid": "usage_usagestats_getmonthlyprovidertokensforconnection",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L208"
+    },
+    {
+      "caller_nid": "usage_usagestats_getmonthlyprovidertokensforconnection",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L219"
+    },
+    {
+      "caller_nid": "usage_usagestats_getmonthlyprovidertokensforconnection",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L219"
+    },
+    {
+      "caller_nid": "usage_usagestats_getconnectionspendusdsinceadded",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L239"
+    },
+    {
+      "caller_nid": "usage_usagestats_getconnectionspendusdsinceadded",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L240"
+    },
+    {
+      "caller_nid": "usage_usagestats_getconnectionspendusdsinceadded",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L240"
+    },
+    {
+      "caller_nid": "usage_usagestats_getconnectionspendusdsinceadded",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L266"
+    },
+    {
+      "caller_nid": "usage_usagestats_getconnectionspendusdsinceadded",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L266"
+    },
+    {
+      "caller_nid": "usage_usagestats_getconnectionspendusdsinceadded",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L269"
+    },
+    {
+      "caller_nid": "usage_usagestats_getconnectionspendusdsinceadded",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L270"
+    },
+    {
+      "caller_nid": "usage_usagestats_getconnectionspendusdsinceadded",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L271"
+    },
+    {
+      "caller_nid": "usage_usagestats_getconnectionspendusdsinceadded",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L272"
+    },
+    {
+      "caller_nid": "usage_usagestats_getconnectionspendusdsinceadded",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L273"
+    },
+    {
+      "caller_nid": "usage_usagestats_getconnectionspendusdsinceadded",
+      "callee": "calculateCost",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L275"
+    },
+    {
+      "caller_nid": "usage_usagestats_getconnectionspendusdsinceadded",
+      "callee": "max",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L282"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L290"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "isAggregationEnabled",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L291"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "getRawDataCutoffDate",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L292"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "getProviderConnections",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L299"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L300"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "getApiKeys",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L314"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L317"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "getPendingRequests",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L324"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L353"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L354"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "getAccountDisplayName",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L357"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "match",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L358"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L359"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L371"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L371"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L375"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L376"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L378"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L381"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L383"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L383"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L398"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L439"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L439"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L455"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "getAccountDisplayName",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L464"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L492"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L492"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L507"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L518"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L535"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L536"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L546"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L546"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L565"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L565"
+    },
+    {
+      "caller_nid": "usage_usagestats_getusagestats",
+      "callee": "getTime",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\usage\\usageStats.ts",
+      "source_location": "L570"
+    }
+  ]
+}

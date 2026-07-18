@@ -1,0 +1,220 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_pluginmetrics_ts",
+      "label": "pluginMetrics.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_pluginmetrics_pluginmetricrow",
+      "label": "PluginMetricRow",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "db_pluginmetrics_rowtometric",
+      "label": "rowToMetric()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "db_pluginmetrics_recordpluginmetric",
+      "label": "recordPluginMetric()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L40"
+    },
+    {
+      "id": "db_pluginmetrics_getpluginmetrics",
+      "label": "getPluginMetrics()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L67"
+    },
+    {
+      "id": "db_pluginmetrics_clearpluginmetrics",
+      "label": "clearPluginMetrics()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L82"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_pluginmetrics_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_pluginmetrics_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_pluginmetrics_ts",
+      "target": "db_pluginmetrics_pluginmetricrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_pluginmetrics_ts",
+      "target": "db_pluginmetrics_rowtometric",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_pluginmetrics_ts",
+      "target": "db_pluginmetrics_recordpluginmetric",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_pluginmetrics_ts",
+      "target": "db_pluginmetrics_getpluginmetrics",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_pluginmetrics_ts",
+      "target": "db_pluginmetrics_clearpluginmetrics",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L82",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_pluginmetrics_recordpluginmetric",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "db_pluginmetrics_recordpluginmetric",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "db_pluginmetrics_recordpluginmetric",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "db_pluginmetrics_recordpluginmetric",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "db_pluginmetrics_getpluginmetrics",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "db_pluginmetrics_getpluginmetrics",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "db_pluginmetrics_getpluginmetrics",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "db_pluginmetrics_getpluginmetrics",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "db_pluginmetrics_getpluginmetrics",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "db_pluginmetrics_getpluginmetrics",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L73"
+    },
+    {
+      "caller_nid": "db_pluginmetrics_clearpluginmetrics",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L83"
+    },
+    {
+      "caller_nid": "db_pluginmetrics_clearpluginmetrics",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "db_pluginmetrics_clearpluginmetrics",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "db_pluginmetrics_clearpluginmetrics",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "db_pluginmetrics_clearpluginmetrics",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\pluginMetrics.ts",
+      "source_location": "L86"
+    }
+  ]
+}

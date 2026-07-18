@@ -1,0 +1,720 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "label": "claudeHelper.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "helpers_claudehelper_claude_format_providers_without_output_config",
+      "label": "CLAUDE_FORMAT_PROVIDERS_WITHOUT_OUTPUT_CONFIG",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "helpers_claudehelper_claudecontentblock",
+      "label": "ClaudeContentBlock",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "helpers_claudehelper_claudemessage",
+      "label": "ClaudeMessage",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "helpers_claudehelper_claudetool",
+      "label": "ClaudeTool",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L43"
+    },
+    {
+      "id": "helpers_claudehelper_clauderequestbody",
+      "label": "ClaudeRequestBody",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "helpers_claudehelper_hasvalidcontent",
+      "label": "hasValidContent()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L59"
+    },
+    {
+      "id": "helpers_claudehelper_splitmisplacedtoolresults",
+      "label": "splitMisplacedToolResults()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L76"
+    },
+    {
+      "id": "helpers_claudehelper_fixtooluseordering",
+      "label": "fixToolUseOrdering()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L130"
+    },
+    {
+      "id": "helpers_claudehelper_ensuremessagecontentarray",
+      "label": "ensureMessageContentArray()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L198"
+    },
+    {
+      "id": "helpers_claudehelper_markmessagecachecontrol",
+      "label": "markMessageCacheControl()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L207"
+    },
+    {
+      "id": "helpers_claudehelper_prepareclauderequest",
+      "label": "prepareClaudeRequest()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L221"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_defaultthinkingsignature_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "config_defaultthinkingsignature_default_thinking_claude_signature",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "e_github_repos_omniroute_open_sse_services_reasoningcache_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "services_reasoningcache_lookupreasoning",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "services_reasoningcache_recordreplay",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_providermodels_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "config_providermodels_getmodeltargetformat",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "helpers_claudehelper_claude_format_providers_without_output_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "helpers_claudehelper_claudecontentblock",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "helpers_claudehelper_claudemessage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "helpers_claudehelper_claudetool",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "helpers_claudehelper_clauderequestbody",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "helpers_claudehelper_hasvalidcontent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "helpers_claudehelper_splitmisplacedtoolresults",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "helpers_claudehelper_fixtooluseordering",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L130",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "helpers_claudehelper_ensuremessagecontentarray",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L198",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "helpers_claudehelper_markmessagecachecontrol",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L207",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_translator_helpers_claudehelper_ts",
+      "target": "helpers_claudehelper_prepareclauderequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L221",
+      "weight": 1.0
+    },
+    {
+      "source": "helpers_claudehelper_markmessagecachecontrol",
+      "target": "helpers_claudehelper_ensuremessagecontentarray",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L208",
+      "weight": 1.0
+    },
+    {
+      "source": "helpers_claudehelper_prepareclauderequest",
+      "target": "helpers_claudehelper_hasvalidcontent",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L286",
+      "weight": 1.0
+    },
+    {
+      "source": "helpers_claudehelper_prepareclauderequest",
+      "target": "helpers_claudehelper_splitmisplacedtoolresults",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L339",
+      "weight": 1.0
+    },
+    {
+      "source": "helpers_claudehelper_prepareclauderequest",
+      "target": "helpers_claudehelper_fixtooluseordering",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L343",
+      "weight": 1.0
+    },
+    {
+      "source": "helpers_claudehelper_prepareclauderequest",
+      "target": "helpers_claudehelper_markmessagecachecontrol",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L364",
+      "weight": 1.0
+    },
+    {
+      "source": "helpers_claudehelper_prepareclauderequest",
+      "target": "helpers_claudehelper_ensuremessagecontentarray",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L385",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "helpers_claudehelper_hasvalidcontent",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_hasvalidcontent",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L61"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_hasvalidcontent",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_splitmisplacedtoolresults",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L77"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_splitmisplacedtoolresults",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_splitmisplacedtoolresults",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L92"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_splitmisplacedtoolresults",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L96"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_splitmisplacedtoolresults",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_splitmisplacedtoolresults",
+      "callee": "recordToolUseIds",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_splitmisplacedtoolresults",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_splitmisplacedtoolresults",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L106"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_splitmisplacedtoolresults",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L110"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_splitmisplacedtoolresults",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L113"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_splitmisplacedtoolresults",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_splitmisplacedtoolresults",
+      "callee": "recordToolUseIds",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L120"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_fixtooluseordering",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L135"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_fixtooluseordering",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L136"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_fixtooluseordering",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L145"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_fixtooluseordering",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_fixtooluseordering",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L150"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_fixtooluseordering",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L168"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_fixtooluseordering",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L171"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_fixtooluseordering",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L177"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_fixtooluseordering",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L178"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_fixtooluseordering",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L181"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_fixtooluseordering",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L182"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_fixtooluseordering",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L188"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_fixtooluseordering",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L191"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_ensuremessagecontentarray",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L199"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_ensuremessagecontentarray",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L200"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "has",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L230"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L237"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "getModelTargetFormat",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L253"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L257"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L258"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L268"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L278"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L287"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L295"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L296"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L299"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L312"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L313"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L313"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L333"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L334"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "reduce",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L357"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "some",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L424"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "push",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L443"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "lookupReasoning",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L491"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "recordReplay",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L494"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "unshift",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L520"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "lookupReasoning",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L528"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "recordReplay",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L531"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "unshift",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L534"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L547"
+    },
+    {
+      "caller_nid": "helpers_claudehelper_prepareclauderequest",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\translator\\helpers\\claudeHelper.ts",
+      "source_location": "L548"
+    }
+  ]
+}

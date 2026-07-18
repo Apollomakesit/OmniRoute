@@ -1,0 +1,168 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_combos_autopromote_ts",
+      "label": "autoPromote.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "combos_autopromote_steplike",
+      "label": "StepLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "combos_autopromote_combostepmodelid",
+      "label": "comboStepModelId()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "combos_autopromote_promotemodeltofront",
+      "label": "promoteModelToFront()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "combos_autopromote_promotecombodeps",
+      "label": "PromoteComboDeps",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "combos_autopromote_promotesuccessfulcombomodel",
+      "label": "promoteSuccessfulComboModel()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L64"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_combos_autopromote_ts",
+      "target": "combos_autopromote_steplike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_combos_autopromote_ts",
+      "target": "combos_autopromote_combostepmodelid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_combos_autopromote_ts",
+      "target": "combos_autopromote_promotemodeltofront",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_combos_autopromote_ts",
+      "target": "combos_autopromote_promotecombodeps",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_combos_autopromote_ts",
+      "target": "combos_autopromote_promotesuccessfulcombomodel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "combos_autopromote_promotesuccessfulcombomodel",
+      "target": "combos_autopromote_promotemodeltofront",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L73",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "combos_autopromote_combostepmodelid",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "combos_autopromote_combostepmodelid",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "combos_autopromote_promotemodeltofront",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L38"
+    },
+    {
+      "caller_nid": "combos_autopromote_promotemodeltofront",
+      "callee": "findIndex",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "combos_autopromote_promotemodeltofront",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "combos_autopromote_promotesuccessfulcombomodel",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "combos_autopromote_promotesuccessfulcombomodel",
+      "callee": "updateCombo",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "combos_autopromote_promotesuccessfulcombomodel",
+      "callee": "info",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L81"
+    },
+    {
+      "caller_nid": "combos_autopromote_promotesuccessfulcombomodel",
+      "callee": "warn",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\combos\\autoPromote.ts",
+      "source_location": "L84"
+    }
+  ]
+}

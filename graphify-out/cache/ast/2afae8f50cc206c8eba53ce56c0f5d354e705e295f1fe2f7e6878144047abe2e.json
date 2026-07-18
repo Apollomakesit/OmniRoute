@@ -1,0 +1,93 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_middleware_requirejsoncontenttype_ts",
+      "label": "requireJsonContentType.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\requireJsonContentType.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "middleware_requirejsoncontenttype_requirejsoncontenttype",
+      "label": "requireJsonContentType()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\requireJsonContentType.ts",
+      "source_location": "L26"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_requirejsoncontenttype_ts",
+      "target": "e_github_repos_omniroute_src_shared_utils_cors_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\requireJsonContentType.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_requirejsoncontenttype_ts",
+      "target": "utils_cors_cors_headers",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\requireJsonContentType.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_middleware_requirejsoncontenttype_ts",
+      "target": "middleware_requirejsoncontenttype_requirejsoncontenttype",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\requireJsonContentType.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "middleware_requirejsoncontenttype_requirejsoncontenttype",
+      "callee": "toUpperCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\requireJsonContentType.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "middleware_requirejsoncontenttype_requirejsoncontenttype",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\requireJsonContentType.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "middleware_requirejsoncontenttype_requirejsoncontenttype",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\requireJsonContentType.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "middleware_requirejsoncontenttype_requirejsoncontenttype",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\requireJsonContentType.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "middleware_requirejsoncontenttype_requirejsoncontenttype",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\requireJsonContentType.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "middleware_requirejsoncontenttype_requirejsoncontenttype",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\middleware\\requireJsonContentType.ts",
+      "source_location": "L35"
+    }
+  ]
+}

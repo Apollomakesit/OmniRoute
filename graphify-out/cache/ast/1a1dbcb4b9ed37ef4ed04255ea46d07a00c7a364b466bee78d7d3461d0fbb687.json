@@ -1,0 +1,600 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "label": "syncTokens.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_synctokens_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "db_synctokens_synctokenrecord",
+      "label": "SyncTokenRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "db_synctokens_statementlike",
+      "label": "StatementLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "db_synctokens_dblike",
+      "label": "DbLike",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "db_synctokens_asrecord",
+      "label": "asRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "db_synctokens_tosynctokenrecord",
+      "label": "toSyncTokenRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "db_synctokens_ensuresynctokenstable",
+      "label": "ensureSyncTokensTable()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L51"
+    },
+    {
+      "id": "db_synctokens_listsynctokens",
+      "label": "listSyncTokens()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L71"
+    },
+    {
+      "id": "db_synctokens_getsynctokenbyid",
+      "label": "getSyncTokenById()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L85"
+    },
+    {
+      "id": "db_synctokens_getsynctokenbyhash",
+      "label": "getSyncTokenByHash()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L92"
+    },
+    {
+      "id": "db_synctokens_createsynctokenrecord",
+      "label": "createSyncTokenRecord()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L99"
+    },
+    {
+      "id": "db_synctokens_revokesynctoken",
+      "label": "revokeSyncToken()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L138"
+    },
+    {
+      "id": "db_synctokens_touchsynctokenlastused",
+      "label": "touchSyncTokenLastUsed()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L156"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "uuid",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_core_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "db_core_getdbinstance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "db_core_rowtocamel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "e_github_repos_omniroute_src_lib_db_backup_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "db_backup_backupdbfile",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "db_synctokens_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "db_synctokens_synctokenrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "db_synctokens_statementlike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "db_synctokens_dblike",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "db_synctokens_asrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "db_synctokens_tosynctokenrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "db_synctokens_ensuresynctokenstable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "db_synctokens_listsynctokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "db_synctokens_getsynctokenbyid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "db_synctokens_getsynctokenbyhash",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "db_synctokens_createsynctokenrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "db_synctokens_revokesynctoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L138",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_db_synctokens_ts",
+      "target": "db_synctokens_touchsynctokenlastused",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L156",
+      "weight": 1.0
+    },
+    {
+      "source": "db_synctokens_tosynctokenrecord",
+      "target": "db_synctokens_asrecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "db_synctokens_listsynctokens",
+      "target": "db_synctokens_ensuresynctokenstable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "db_synctokens_getsynctokenbyid",
+      "target": "db_synctokens_ensuresynctokenstable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "db_synctokens_getsynctokenbyid",
+      "target": "db_synctokens_tosynctokenrecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "db_synctokens_getsynctokenbyhash",
+      "target": "db_synctokens_ensuresynctokenstable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "db_synctokens_getsynctokenbyhash",
+      "target": "db_synctokens_tosynctokenrecord",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "db_synctokens_createsynctokenrecord",
+      "target": "db_synctokens_ensuresynctokenstable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "db_synctokens_revokesynctoken",
+      "target": "db_synctokens_ensuresynctokenstable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "db_synctokens_revokesynctoken",
+      "target": "db_synctokens_getsynctokenbyid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L142",
+      "weight": 1.0
+    },
+    {
+      "source": "db_synctokens_touchsynctokenlastused",
+      "target": "db_synctokens_ensuresynctokenstable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L158",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "db_synctokens_asrecord",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "db_synctokens_tosynctokenrecord",
+      "callee": "rowToCamel",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "db_synctokens_tosynctokenrecord",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "db_synctokens_tosynctokenrecord",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "db_synctokens_ensuresynctokenstable",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "db_synctokens_listsynctokens",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "db_synctokens_listsynctokens",
+      "callee": "all",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "db_synctokens_listsynctokens",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "db_synctokens_listsynctokens",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "db_synctokens_listsynctokens",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "db_synctokens_getsynctokenbyid",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "db_synctokens_getsynctokenbyid",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "db_synctokens_getsynctokenbyid",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L88"
+    },
+    {
+      "caller_nid": "db_synctokens_getsynctokenbyhash",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L93"
+    },
+    {
+      "caller_nid": "db_synctokens_getsynctokenbyhash",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "db_synctokens_getsynctokenbyhash",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "db_synctokens_createsynctokenrecord",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "db_synctokens_createsynctokenrecord",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "db_synctokens_createsynctokenrecord",
+      "callee": "uuidv4",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "db_synctokens_createsynctokenrecord",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "db_synctokens_createsynctokenrecord",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "db_synctokens_createsynctokenrecord",
+      "callee": "backupDbFile",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L134"
+    },
+    {
+      "caller_nid": "db_synctokens_revokesynctoken",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L139"
+    },
+    {
+      "caller_nid": "db_synctokens_revokesynctoken",
+      "callee": "toISOString",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L146"
+    },
+    {
+      "caller_nid": "db_synctokens_revokesynctoken",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "db_synctokens_revokesynctoken",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L147"
+    },
+    {
+      "caller_nid": "db_synctokens_revokesynctoken",
+      "callee": "backupDbFile",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L152"
+    },
+    {
+      "caller_nid": "db_synctokens_touchsynctokenlastused",
+      "callee": "getDbInstance",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L157"
+    },
+    {
+      "caller_nid": "db_synctokens_touchsynctokenlastused",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "db_synctokens_touchsynctokenlastused",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L159"
+    },
+    {
+      "caller_nid": "db_synctokens_touchsynctokenlastused",
+      "callee": "Number",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\db\\syncTokens.ts",
+      "source_location": "L162"
+    }
+  ]
+}

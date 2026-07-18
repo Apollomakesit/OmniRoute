@@ -1,0 +1,623 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "label": "copilot-m365-web.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "executors_copilot_m365_web_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "executors_copilot_m365_web_setcopilotm365websocketfortesting",
+      "label": "__setCopilotM365WebSocketForTesting()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "executors_copilot_m365_web_ssechunk",
+      "label": "sseChunk()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "executors_copilot_m365_web_errorresponse",
+      "label": "errorResponse()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L45"
+    },
+    {
+      "id": "executors_copilot_m365_web_copilotm365webexecutor",
+      "label": "CopilotM365WebExecutor",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L52"
+    },
+    {
+      "id": "executors_copilot_m365_web_copilotm365webexecutor_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L53"
+    },
+    {
+      "id": "executors_copilot_m365_web_copilotm365webexecutor_wschat",
+      "label": ".wsChat()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L57"
+    },
+    {
+      "id": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "label": ".execute()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L231"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "ws",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "e_github_repos_omniroute_open_sse_config_constants_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "config_constants_fetch_timeout_ms",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_error_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "utils_error_sanitizeerrormessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_base_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_base_baseexecutor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_base_executeinput",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_base_executorlog",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_copilot_m365_connection_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_connection_buildprompt",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_connection_buildwsurl",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_connection_redactwsurl",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_connection_resolveconnectionparams",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "e_github_repos_omniroute_open_sse_executors_copilot_m365_frames_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_frames_accumulatebotcontent",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_frames_buildchatinvocation",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_frames_encodeframe",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_frames_extractfinalresultmessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_frames_handshakeerror",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_frames_handshakeframe",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_frames_iscompletionframe",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_frames_keepaliveframe",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_frames_parseframe",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_frames_splitframes",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_web_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_web_setcopilotm365websocketfortesting",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_web_ssechunk",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_web_errorresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_executors_copilot_m365_web_ts",
+      "target": "executors_copilot_m365_web_copilotm365webexecutor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_copilot_m365_web_copilotm365webexecutor",
+      "target": "executors_copilot_m365_web_copilotm365webexecutor_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_copilot_m365_web_copilotm365webexecutor",
+      "target": "executors_copilot_m365_web_copilotm365webexecutor_wschat",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_copilot_m365_web_copilotm365webexecutor",
+      "target": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L231",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "target": "executors_copilot_m365_web_errorresponse",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L244",
+      "weight": 1.0
+    },
+    {
+      "source": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "target": "executors_copilot_m365_web_copilotm365webexecutor_wschat",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L264",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "executors_copilot_m365_web_ssechunk",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_ssechunk",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_ssechunk",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_ssechunk",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_errorresponse",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_constructor",
+      "callee": "super",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L54"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L240"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "buildPrompt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L240"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "resolveConnectionParams",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L251"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L257"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "buildWsUrl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L261"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "redactWsUrl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L281"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L283"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "getReader",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L287"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "read",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L291"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "split",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L293"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "decode",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L293"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "startsWith",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L294"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L295"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L295"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L298"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "stringify",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L309"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L310"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "floor",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L312"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L312"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "redactWsUrl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L325"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L327"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "sanitizeErrorMessage",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L330"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "redactWsUrl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L335"
+    },
+    {
+      "caller_nid": "executors_copilot_m365_web_copilotm365webexecutor_execute",
+      "callee": "slice",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\executors\\copilot-m365-web.ts",
+      "source_location": "L337"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_open_sse_config_providerfieldstrips_ts",
+      "label": "providerFieldStrips.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerFieldStrips.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "config_providerfieldstrips_known_offending_fields",
+      "label": "KNOWN_OFFENDING_FIELDS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerFieldStrips.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "config_providerfieldstrips_findoffendingfield",
+      "label": "findOffendingField()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerFieldStrips.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "config_providerfieldstrips_detectunsupportedparam",
+      "label": "detectUnsupportedParam()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerFieldStrips.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "config_providerfieldstrips_stripgroqunsupportedfields",
+      "label": "stripGroqUnsupportedFields()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerFieldStrips.ts",
+      "source_location": "L46"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_providerfieldstrips_ts",
+      "target": "config_providerfieldstrips_known_offending_fields",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerFieldStrips.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_providerfieldstrips_ts",
+      "target": "config_providerfieldstrips_findoffendingfield",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerFieldStrips.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_providerfieldstrips_ts",
+      "target": "config_providerfieldstrips_detectunsupportedparam",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerFieldStrips.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_open_sse_config_providerfieldstrips_ts",
+      "target": "config_providerfieldstrips_stripgroqunsupportedfields",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerFieldStrips.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "config_providerfieldstrips_findoffendingfield",
+      "callee": "includes",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerFieldStrips.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "config_providerfieldstrips_detectunsupportedparam",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerFieldStrips.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "config_providerfieldstrips_stripgroqunsupportedfields",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerFieldStrips.ts",
+      "source_location": "L52"
+    },
+    {
+      "caller_nid": "config_providerfieldstrips_stripgroqunsupportedfields",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\open-sse\\config\\providerFieldStrips.ts",
+      "source_location": "L53"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_shared_utils_upstreamerror_ts",
+      "label": "upstreamError.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_upstreamerror_jsonrecord",
+      "label": "JsonRecord",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "utils_upstreamerror_tojsonerrorpayload",
+      "label": "toJsonErrorPayload()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "utils_upstreamerror_extracterrormessage",
+      "label": "extractErrorMessage()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L82"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_upstreamerror_ts",
+      "target": "utils_upstreamerror_jsonrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_upstreamerror_ts",
+      "target": "utils_upstreamerror_tojsonerrorpayload",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_shared_utils_upstreamerror_ts",
+      "target": "utils_upstreamerror_extracterrormessage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_upstreamerror_tojsonerrorpayload",
+      "target": "utils_upstreamerror_extracterrormessage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "utils_upstreamerror_tojsonerrorpayload",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "utils_upstreamerror_tojsonerrorpayload",
+      "callee": "parse",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L66"
+    },
+    {
+      "caller_nid": "utils_upstreamerror_extracterrormessage",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "utils_upstreamerror_extracterrormessage",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "utils_upstreamerror_extracterrormessage",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L90"
+    },
+    {
+      "caller_nid": "utils_upstreamerror_extracterrormessage",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "utils_upstreamerror_extracterrormessage",
+      "callee": "isArray",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "utils_upstreamerror_extracterrormessage",
+      "callee": "filter",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "utils_upstreamerror_extracterrormessage",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "utils_upstreamerror_extracterrormessage",
+      "callee": "join",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L104"
+    },
+    {
+      "caller_nid": "utils_upstreamerror_extracterrormessage",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L107"
+    },
+    {
+      "caller_nid": "utils_upstreamerror_extracterrormessage",
+      "callee": "trim",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\shared\\utils\\upstreamError.ts",
+      "source_location": "L108"
+    }
+  ]
+}

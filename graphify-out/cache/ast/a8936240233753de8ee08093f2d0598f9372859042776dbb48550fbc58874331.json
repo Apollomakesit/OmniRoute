@@ -1,0 +1,440 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "label": "proxyHealth.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_proxyhealth_fast_fail_timeout_ms",
+      "label": "FAST_FAIL_TIMEOUT_MS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "lib_proxyhealth_health_cache_ttl_ms",
+      "label": "HEALTH_CACHE_TTL_MS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "lib_proxyhealth_unhealthy_cache_ttl_ms",
+      "label": "UNHEALTHY_CACHE_TTL_MS",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "lib_proxyhealth_proxyhealthentry",
+      "label": "ProxyHealthEntry",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "lib_proxyhealth_proxyhealthcache",
+      "label": "proxyHealthCache",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "lib_proxyhealth_proxyhealthinflight",
+      "label": "proxyHealthInflight",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "lib_proxyhealth_tcpcheck",
+      "label": "TcpCheck",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "lib_proxyhealth_isproxyreachable",
+      "label": "isProxyReachable()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L45"
+    },
+    {
+      "id": "lib_proxyhealth_getcachedproxyhealth",
+      "label": "getCachedProxyHealth()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L108"
+    },
+    {
+      "id": "lib_proxyhealth_invalidateproxyhealth",
+      "label": "invalidateProxyHealth()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L118"
+    },
+    {
+      "id": "lib_proxyhealth_getallproxyhealthstatuses",
+      "label": "getAllProxyHealthStatuses()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L126"
+    },
+    {
+      "id": "lib_proxyhealth_defaultportforscheme",
+      "label": "defaultPortForScheme()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L143"
+    },
+    {
+      "id": "lib_proxyhealth_setproxyhealthtcpcheckfortesting",
+      "label": "__setProxyHealthTcpCheckForTesting()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L171"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "node_net",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "e_github_repos_omniroute_open_sse_utils_proxyfamily_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "utils_proxyfamily_stripipv6brackets",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "lib_proxyhealth_fast_fail_timeout_ms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "lib_proxyhealth_health_cache_ttl_ms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "lib_proxyhealth_unhealthy_cache_ttl_ms",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "lib_proxyhealth_proxyhealthentry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "lib_proxyhealth_proxyhealthcache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "lib_proxyhealth_proxyhealthinflight",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "lib_proxyhealth_tcpcheck",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "lib_proxyhealth_isproxyreachable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "lib_proxyhealth_getcachedproxyhealth",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "lib_proxyhealth_invalidateproxyhealth",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "lib_proxyhealth_getallproxyhealthstatuses",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L126",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "lib_proxyhealth_defaultportforscheme",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L143",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "lib_proxyhealth_tcpcheck",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L156",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_lib_proxyhealth_ts",
+      "target": "lib_proxyhealth_setproxyhealthtcpcheckfortesting",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L171",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_proxyhealth_isproxyreachable",
+      "target": "lib_proxyhealth_defaultportforscheme",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L69",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "lib_proxyhealth_isproxyreachable",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L50"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_isproxyreachable",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L51"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_isproxyreachable",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L60"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_isproxyreachable",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L62"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_isproxyreachable",
+      "callee": "stripIpv6Brackets",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L68"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_isproxyreachable",
+      "callee": "parseInt",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L69"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_isproxyreachable",
+      "callee": "isNaN",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L71"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_isproxyreachable",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L72"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_isproxyreachable",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L74"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_isproxyreachable",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L80"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_isproxyreachable",
+      "callee": "then",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_isproxyreachable",
+      "callee": "tcpCheckImpl",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_isproxyreachable",
+      "callee": "set",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_isproxyreachable",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L98"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_isproxyreachable",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_getcachedproxyhealth",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L109"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_getcachedproxyhealth",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L111"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_invalidateproxyhealth",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L119"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_invalidateproxyhealth",
+      "callee": "delete",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L120"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_getallproxyhealthstatuses",
+      "callee": "now",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L132"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_getallproxyhealthstatuses",
+      "callee": "map",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_getallproxyhealthstatuses",
+      "callee": "entries",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L133"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_defaultportforscheme",
+      "callee": "toLowerCase",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L144"
+    },
+    {
+      "caller_nid": "lib_proxyhealth_defaultportforscheme",
+      "callee": "replace",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\lib\\proxyHealth.ts",
+      "source_location": "L144"
+    }
+  ]
+}

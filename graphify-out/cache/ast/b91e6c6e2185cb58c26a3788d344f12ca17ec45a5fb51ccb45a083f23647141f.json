@@ -1,0 +1,144 @@
+{
+  "nodes": [
+    {
+      "id": "e_github_repos_omniroute_src_domain_assessment_migration_ts",
+      "label": "migration.ts",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "assessment_migration_runassessmentmigration",
+      "label": "runAssessmentMigration()",
+      "file_type": "code",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L84"
+    }
+  ],
+  "edges": [
+    {
+      "source": "e_github_repos_omniroute_src_domain_assessment_migration_ts",
+      "target": "node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_assessment_migration_ts",
+      "target": "node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "e_github_repos_omniroute_src_domain_assessment_migration_ts",
+      "target": "assessment_migration_runassessmentmigration",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "assessment_migration_runassessmentmigration",
+      "target": "e_github_repos_omniroute_src_lib_db_adapters_driverfactory_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L90",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "assessment_migration_runassessmentmigration",
+      "callee": "dirname",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L85"
+    },
+    {
+      "caller_nid": "assessment_migration_runassessmentmigration",
+      "callee": "existsSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L86"
+    },
+    {
+      "caller_nid": "assessment_migration_runassessmentmigration",
+      "callee": "mkdirSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L87"
+    },
+    {
+      "caller_nid": "assessment_migration_runassessmentmigration",
+      "callee": "tryOpenSync",
+      "is_member_call": false,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L91"
+    },
+    {
+      "caller_nid": "assessment_migration_runassessmentmigration",
+      "callee": "pragma",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L94"
+    },
+    {
+      "caller_nid": "assessment_migration_runassessmentmigration",
+      "callee": "pragma",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L95"
+    },
+    {
+      "caller_nid": "assessment_migration_runassessmentmigration",
+      "callee": "exec",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L97"
+    },
+    {
+      "caller_nid": "assessment_migration_runassessmentmigration",
+      "callee": "get",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "assessment_migration_runassessmentmigration",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L99"
+    },
+    {
+      "caller_nid": "assessment_migration_runassessmentmigration",
+      "callee": "run",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "assessment_migration_runassessmentmigration",
+      "callee": "prepare",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L103"
+    },
+    {
+      "caller_nid": "assessment_migration_runassessmentmigration",
+      "callee": "close",
+      "is_member_call": true,
+      "source_file": "E:\\Github Repos\\OmniRoute\\src\\domain\\assessment\\migration.ts",
+      "source_location": "L108"
+    }
+  ]
+}
